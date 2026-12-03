@@ -12,3 +12,6 @@ __pycache__/
 
 # Coverage data written by pytest --cov
 .coverage
+
+# Built packages written by uv build
+dist/

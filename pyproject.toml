@@ -10,6 +10,17 @@ dependencies = [
     "pyyaml>=6.0.4",
 ]
 
+# Built with uv's own build backend, so other projects (such as DoPolitics)
+# can install the models and check these files with the same rules.
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+# The package folder sits at the top of the repository (a flat layout), not
+# under src/. Only state_officeholders/ is packaged; the data stays here.
+module-root = ""
+
 [dependency-groups]
 dev = [
     "pre-commit>=4.7.0",
