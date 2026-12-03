@@ -1,0 +1,37 @@
+[project]
+name = "state-officeholders"
+version = "0.1.0"
+description = "Every elected state office in the US, how it is chosen, and who holds it."
+requires-python = ">=3.13"
+license = "CC0-1.0"
+license-files = ["LICENSE"]
+dependencies = [
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.4",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.6",
+    "ty>=0.0.112",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = ["--strict-markers"]
+
+[tool.coverage.run]
+# Measured only when pytest is given --cov, as CI does.
+source = ["state_officeholders"]
+# Also check that both sides of each `if` were tried.
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+# CI fails below this. It sits just under the measured figure so coverage
+# cannot slide unnoticed; it is a floor, not a target.
+fail_under = 85

@@ -1,0 +1,116 @@
+# Illinois: its elected state offices.
+#
+# The executive offices and the Supreme Court come from the Illinois
+# Constitution, as published by the Legislative Reference Bureau. The State
+# Senate and State House are added once their partisan ballot is confirmed;
+# see research/manual-checks.md.
+state: IL
+
+offices:
+  # Art. V, Sec. 1: "The Executive Branch shall include a Governor, Lieutenant
+  # Governor, Attorney General, Secretary of State, Comptroller and Treasurer
+  # elected by the electors of the State." Sec. 2: they "shall hold office for
+  # four years". Sec. 4: one joint vote for Governor and Lieutenant Governor
+  # "nominated by the same political party or petition".
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://lrb.ilga.gov/Commission/lrb/con5.htm
+
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://lrb.ilga.gov/Commission/lrb/con5.htm
+
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://lrb.ilga.gov/Commission/lrb/con5.htm
+      - https://www.illinoisattorneygeneral.gov/
+    actions:
+      - label: File a complaint with the Attorney General
+        url: https://www.illinoisattorneygeneral.gov/File-A-Complaint/
+
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://lrb.ilga.gov/Commission/lrb/con5.htm
+
+  - slug: comptroller
+    title: Comptroller
+    category: statewide
+    seats: 1
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://lrb.ilga.gov/Commission/lrb/con5.htm
+      - https://illinoiscomptroller.gov/
+    actions:
+      # "This application allows taxpayers to learn whether they can claim an
+      # uncashed check worth more than $5, issued within the last ten years."
+      - label: Check for uncashed state checks owed to you
+        url: https://illinoiscomptroller.gov/constituent-services/public-services-community-programs/check-for-cash
+
+  - slug: treasurer
+    title: Treasurer
+    category: statewide
+    seats: 1
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://lrb.ilga.gov/Commission/lrb/con5.htm
+      - https://www.illinoistreasurer.gov/
+    actions:
+      # "Search ICash for unclaimed money belonging to you, your family, or
+      # your organization."
+      - label: Search ICash for unclaimed money
+        url: https://icash.illinoistreasurer.gov/
+
+  # Art. VI, Sec. 2: five Judicial Districts; "The First Judicial District
+  # consists of Cook County." Sec. 3: "seven Judges. Three shall be selected
+  # from the First Judicial District and one from each of the other Judicial
+  # Districts." Sec. 10: terms "shall be ten years". Illinois Courts:
+  # "Justices are elected in partisan elections for 10 years and may be
+  # retained in office for additional terms of 10 years."
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 1
+    districts: supreme-court
+    seats_by_district:
+      "1": 3
+    partisan: true
+    selection: contested
+    term_years: 10
+    holders_from: curated
+    sources:
+      - https://lrb.ilga.gov/Commission/lrb/con6.htm
+      - https://www.illinoiscourts.gov/courts/supreme-court/

@@ -1,0 +1,68 @@
+# state-officeholders
+
+Every elected state office in the United States, how it is chosen, and who holds it. One file per state, each fact tied to an official source, in the public domain.
+
+[![CI](https://github.com/jrwiegsDev/state-officeholders/actions/workflows/ci.yml/badge.svg)](https://github.com/jrwiegsDev/state-officeholders/actions/workflows/ci.yml)
+
+## Why
+
+The same title carries very different power from one state to the next, and some of the most powerful offices have names that hide what they do. Texas elects a Railroad Commission that oversees its oil and natural gas industry and pipelines, and no longer any railroads; Illinois elects its Supreme Court justices by district. Data on state legislators is easy to find ([Open States](https://open.pluralpolicy.com/) publishes it for every state). The rest of the elected state offices, such as treasurers, comptrollers, commissions, courts and boards, is scattered across hundreds of official sites, some of which turn away automated tools. This repository gathers it by hand, with a source for every fact.
+
+It is built for [DoPolitics](https://dopolitics.org), which shows a person their elected officials from their street address, and is open for anyone to use.
+
+## What is in it
+
+`data/<state>.yaml` holds one state, named by its postal code (`il.yaml`, `tx.yaml`). Each file lists:
+
+- **Offices:** every elected office, with its title, its category (`legislature`, `statewide`, `commission`, `court` or `board`), its number of seats, whether it is elected statewide or by district, whether the ballot is partisan, whether voters choose in a contested election or a yes-or-no retention vote, its term length, and official pages where a resident can act (file a complaint, find unclaimed money).
+- **Holders:** the people in the offices that Open States does not cover, each with an id, the dates of their term, their next election, and sources.
+
+Legislators, governors, lieutenant governors, attorneys general and secretaries of state are marked `holders_from: openstates`: their holders come from Open States, so they are not repeated here.
+
+## Sources
+
+Every office and every holder lists at least one source, and only official sources count: the office's own site, the legislature, the secretary of state or election authority, the state's courts, or the state's constitution and statutes. The files quote the sentence that states each fact in a comment beside it.
+
+Some official sites refuse automated requests or ask tools not to fetch them in their `robots.txt`. Those facts are not skipped: they are listed in [research/manual-checks.md](research/manual-checks.md), checked by a person in a browser, and recorded with the page as the source and a note of who checked it and when.
+
+[research/patterns.md](research/patterns.md) collects what each state has taught: a checklist to run for every state, where facts are usually found, how official sites behave, and the edge cases the data has to capture.
+
+## The rules a file must follow
+
+The rules live in `state_officeholders/models.py` ([Pydantic](https://docs.pydantic.dev/) models). Among them: no unknown or misspelled fields, `https` links only, no two offices with the same slug, a district on a holder exactly when the office is elected by district, no more holders in a district than it has seats, and no party on a holder of a nonpartisan office.
+
+The same rules are published as a JSON Schema in [`schema/state.schema.json`](schema/state.schema.json), for checking the files from any language.
+
+## Checking the files
+
+Requires [uv](https://docs.astral.sh/uv/).
+
+```
+uv sync
+uv run python -m state_officeholders.validate
+```
+
+The validator prints each problem with its file, field and reason, and exits with an error if there is one. After changing `models.py`, regenerate the schema:
+
+```
+uv run python -m state_officeholders.validate --write-schema
+```
+
+Tests, the linter, the formatter check and the type checker:
+
+```
+uv run pytest
+uv run ruff check .
+uv run ruff format --check .
+uv run ty check
+```
+
+`uv run pre-commit install` runs the checks and the validator before each commit. CI runs all of them on every pull request.
+
+## Status
+
+Started in December 2026. Illinois and Texas have their first offices; the other states follow, and the offices still waiting on a hand check are listed in [research/manual-checks.md](research/manual-checks.md).
+
+## License
+
+Public domain under [CC0 1.0](LICENSE): copy, change and use the data for any purpose, without asking.
