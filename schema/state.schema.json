@@ -1,0 +1,302 @@
+{
+  "$defs": {
+    "ActionLink": {
+      "additionalProperties": false,
+      "description": "An official page where a resident can do something about the office.",
+      "properties": {
+        "label": {
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "url": {
+          "pattern": "^https://\\S+$",
+          "title": "Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "label",
+        "url"
+      ],
+      "title": "ActionLink",
+      "type": "object"
+    },
+    "Category": {
+      "description": "Which section of the officials tile an office appears in.",
+      "enum": [
+        "legislature",
+        "statewide",
+        "commission",
+        "court",
+        "board"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "Holder": {
+      "additionalProperties": false,
+      "description": "A person holding an office whose holders are listed in this file.",
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "office": {
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "title": "Office",
+          "type": "string"
+        },
+        "district": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "District"
+        },
+        "seat": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Seat"
+        },
+        "name": {
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "party": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Party"
+        },
+        "started_on": {
+          "format": "date",
+          "title": "Started On",
+          "type": "string"
+        },
+        "term_ends_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Term Ends On"
+        },
+        "next_election": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Next Election"
+        },
+        "next_election_kind": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Selection"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "sources": {
+          "items": {
+            "pattern": "^https://\\S+$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "office",
+        "name",
+        "started_on",
+        "sources"
+      ],
+      "title": "Holder",
+      "type": "object"
+    },
+    "HoldersFrom": {
+      "description": "Where DoPolitics gets the people who hold the office.",
+      "enum": [
+        "openstates",
+        "curated"
+      ],
+      "title": "HoldersFrom",
+      "type": "string"
+    },
+    "Office": {
+      "additionalProperties": false,
+      "description": "One elected office in the state.",
+      "properties": {
+        "slug": {
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "title": "Slug",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "category": {
+          "$ref": "#/$defs/Category"
+        },
+        "seats": {
+          "minimum": 1,
+          "title": "Seats",
+          "type": "integer"
+        },
+        "districts": {
+          "anyOf": [
+            {
+              "pattern": "^[a-z][a-z0-9-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Districts"
+        },
+        "seats_by_district": {
+          "additionalProperties": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "default": {},
+          "propertyNames": {
+            "minLength": 1
+          },
+          "title": "Seats By District",
+          "type": "object"
+        },
+        "partisan": {
+          "title": "Partisan",
+          "type": "boolean"
+        },
+        "selection": {
+          "$ref": "#/$defs/Selection"
+        },
+        "term_years": {
+          "maximum": 15,
+          "minimum": 1,
+          "title": "Term Years",
+          "type": "integer"
+        },
+        "holders_from": {
+          "$ref": "#/$defs/HoldersFrom"
+        },
+        "sources": {
+          "items": {
+            "pattern": "^https://\\S+$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        },
+        "actions": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ActionLink"
+          },
+          "title": "Actions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "slug",
+        "title",
+        "category",
+        "seats",
+        "partisan",
+        "selection",
+        "term_years",
+        "holders_from",
+        "sources"
+      ],
+      "title": "Office",
+      "type": "object"
+    },
+    "Selection": {
+      "description": "How voters choose who holds the office.",
+      "enum": [
+        "contested",
+        "retention"
+      ],
+      "title": "Selection",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Everything in one state's file.",
+  "properties": {
+    "state": {
+      "pattern": "^[A-Z]{2}$",
+      "title": "State",
+      "type": "string"
+    },
+    "offices": {
+      "items": {
+        "$ref": "#/$defs/Office"
+      },
+      "minItems": 1,
+      "title": "Offices",
+      "type": "array"
+    },
+    "holders": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Holder"
+      },
+      "title": "Holders",
+      "type": "array"
+    }
+  },
+  "required": [
+    "state",
+    "offices"
+  ],
+  "title": "StateFile",
+  "type": "object"
+}

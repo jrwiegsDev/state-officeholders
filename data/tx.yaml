@@ -1,0 +1,162 @@
+# Texas: its elected state offices.
+#
+# Terms come from the Secretary of State's 2026 candidate guide, which also
+# says party candidates are nominated in primaries: "Republican or Democratic
+# party candidates file with a party chair during primary season." The
+# Secretary of State is appointed, so it is not listed (to be confirmed in the
+# constitution; see research/manual-checks.md). The State Board of Education
+# is added with the other elected boards.
+state: TX
+
+offices:
+  # Candidate guide: Governor, Lieutenant Governor, Attorney General,
+  # Comptroller, Commissioner of the General Land Office and Commissioner of
+  # Agriculture each serve 4 years.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+
+  - slug: comptroller
+    title: Comptroller of Public Accounts
+    category: statewide
+    seats: 1
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+      - https://comptroller.texas.gov/
+    actions:
+      # The Comptroller's site links here; claimittexas.org redirects to it.
+      - label: Search for unclaimed property
+        url: https://www.claimittexas.gov/
+
+  - slug: land-commissioner
+    title: Commissioner of the General Land Office
+    category: statewide
+    seats: 1
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+
+  - slug: agriculture-commissioner
+    title: Commissioner of Agriculture
+    category: statewide
+    seats: 1
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+
+  # Candidate guide: "Railroad Commissioner ... 6 years". The Secretary of
+  # State's list of elected officers names three commissioners. The
+  # Commission "is the state agency with primary regulatory jurisdiction over
+  # the oil and natural gas industry, pipeline transporters" and "no longer
+  # has any jurisdiction or authority over railroads in Texas".
+  - slug: railroad-commission
+    title: Railroad Commissioner
+    category: commission
+    seats: 3
+    partisan: true
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://www.rrc.texas.gov/about-us/
+    actions:
+      - label: File a complaint with the Railroad Commission
+        url: https://www.rrc.texas.gov/complaints/
+
+  # Candidate guide: "State Senator ... 4 yrs." and "State Representative ...
+  # 2 yrs."; "All 150 State Representatives" are elected in 2026.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    partisan: true
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+
+  # Texas courts: "Composed of the chief justice and eight justices, the
+  # Supreme Court of Texas is the court of last resort for civil matters" and
+  # "Supreme Court justices are elected to staggered six-year terms in
+  # statewide elections."
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 9
+    partisan: true
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://www.txcourts.gov/supreme/
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+
+  # Texas courts: "The Court consists of a Presiding Judge and eight Judges.
+  # They are elected by the voters of the entire state, and they hold their
+  # offices for terms of six years."
+  - slug: court-of-criminal-appeals
+    title: Judge of the Court of Criminal Appeals
+    category: court
+    seats: 9
+    partisan: true
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://www.txcourts.gov/cca/
+      - https://www.sos.texas.gov/elections/candidates-guide-2026

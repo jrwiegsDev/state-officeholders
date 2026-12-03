@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Coverage data written by pytest --cov
+.coverage
