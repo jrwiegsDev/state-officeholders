@@ -1,0 +1,378 @@
+# Delaware: its elected state offices.
+#
+# The constitution was read on Delaware Code Online, one page per article
+# (Art. II legislature, Art. III executive, Art. V elections), and the
+# election code in Title 15, all on 2026-12-04.
+#
+# Who runs elections: the Department of Elections, headed by the State
+# Election Commissioner (Anthony Albence), who "is appointed by the Governor
+# and confirmed by the State Senate for a term of 4 years" and "collects and
+# reports election results" (https://elections.delaware.gov/aboutagency.html;
+# name from https://elections.delaware.gov/public/letter.html).
+#
+# Governor and Lieutenant Governor are elected separately. Art. III, Sec.
+# 19(a) has the Lieutenant Governor "chosen at the same time, in the same
+# manner, for the same term ... as the Governor", but the official 2024
+# results report them as two contests with different totals (Meyer 279,585;
+# Gay 272,828), so they are not one joint vote.
+#
+# Ballot: party-nominated for every office here. 15 Del. C. Sec. 3101A: "The
+# nominations of candidates by all major political parties for all offices to
+# be decided at a general election shall be conducted by direct primary."
+# Sec. 3107: the candidate "who receives a plurality of the votes cast in that
+# candidate's party's primary election for that office shall be the nominee
+# of that candidate's party"
+# (https://delcode.delaware.gov/title15/c031/sc01/index.html).
+#
+# Terms. Art. III, Sec. 24: "The terms of office of all State and County
+# officers made elective by this Constitution begin on the first Tuesday in
+# January next after their election, unless otherwise provided in this
+# Constitution." That gives 2019-01-01, 2023-01-03, 2025-01-07, 2027-01-05,
+# 2029-01-02 and 2031-01-07; each of those dates below is computed from that
+# rule unless an official page states it. The Governor's own rule overrides
+# it (Art. III, Sec. 5: "4 years from the third Tuesday in January next
+# ensuing the Governor's election"). General elections are "held biennially
+# on the Tuesday next after the first Monday in the month of November" (Art.
+# V, Sec. 1): 2028-11-07 and 2030-11-05, computed from that rule.
+#
+# 2026 results: https://elections.delaware.gov/results/enr/GE2026.html, which
+# the results index lists as "Tuesday, November 3, 2026: General Election
+# Official Results". The page draws its tables by script from its own data
+# file, Election_StatewideResults_ID_GE2026.json on the same host, read
+# directly: every record has "Results Type":"OFFICIAL RESULTS", "Precincts
+# Reported":530 of "Total Precincts":530, and "ReportTime":
+# "2026-11-10T13:49:42.721-05:00". The winners below count as certified on
+# that "OFFICIAL RESULTS" mark, the same standard as Alaska. Its limit: the
+# legal certification is the Superior Court's "certificates of the election,
+# under the seal of the Court" (Art. V, Sec. 6(f)), then for the Attorney
+# General, Treasurer, Auditor and Insurance Commissioner "The Governor, after
+# receiving the certificates ... shall examine the returns and declare each
+# individual elected" (15 Del. C. Sec. 5710(a)). Neither a court certificate
+# nor a Governor's declaration is posted online (results index and election
+# archive checked); that stays a hand check.
+#
+# Not on the 2026 ballot: Governor, Lieutenant Governor and Insurance
+# Commissioner, all elected in presidential years.
+#
+# Left out because they are appointed:
+# - Secretary of State: 29 Del. C. Sec. 8702(a)(1), "The Secretary is
+#   appointed, confirmed, and holds office as provided in § 10 of Article III
+#   of the Delaware Constitution"
+#   (https://delcode.delaware.gov/title29/c087/sc01/index.html). Art. III,
+#   Sec. 10(b): "The Governor shall appoint, by and with the consent of a
+#   majority of all the members elected to the Senate, members of the
+#   Governor's cabinet". The office does not run elections.
+# - State Election Commissioner (see above).
+# Art. III elects no superintendent, comptroller, or agriculture, labor or
+# land commissioner: its only statewide elected officers are the Governor,
+# Lieutenant Governor (Secs. 2, 19) and the four in Sec. 21.
+state: DE
+
+offices:
+  # Art. III, Sec. 2: "The Governor shall be chosen by the qualified electors
+  # of this State, once in every 4 years, at the general election." Sec. 5:
+  # "The Governor shall hold office during 4 years from the third Tuesday in
+  # January next ensuing the Governor's election; and shall not be elected a
+  # third time to that office." Open States lists Matt Meyer, 2025-01-21 to
+  # 2029-01-16 (checked 2026-12-04), and no election has chosen a successor.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://delcode.delaware.gov/constitution/constitution-04.html
+      - https://elections.delaware.gov/reports/GE2024.html
+    actions:
+      # Loaded 2026-12-04 (title "Contact - Governor Matt Meyer - State of
+      # Delaware", with office addresses in Dover and Wilmington).
+      - label: Contact the Governor's office
+        url: https://governor.delaware.gov/contact/
+
+  # Art. III, Sec. 19(a): "A Lieutenant Governor shall be chosen at the same
+  # time, in the same manner, for the same term, and subject to the same
+  # provisions as the Governor; ... the Lieutenant Governor shall be
+  # President of the Senate, but shall have no vote unless the Senate be
+  # equally divided." Open States lists Kyle Evans Gay, 2025-01-21 to
+  # 2029-01-16 (checked 2026-12-04).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://delcode.delaware.gov/constitution/constitution-04.html
+      - https://elections.delaware.gov/reports/GE2024.html
+      - https://ltgov.delaware.gov/about-the-office/
+    actions:
+      # Loaded 2026-12-04 and links the office's Scheduling Request Form.
+      - label: Contact the Lieutenant Governor's office
+        url: https://ltgov.delaware.gov/contact/
+
+  # Art. III, Sec. 21: "The terms of office of the Attorney General, the
+  # Insurance Commissioner, the Auditor of Accounts, and the State Treasurer
+  # shall be 4 years. These officers shall be chosen by the qualified
+  # electors of this State at general elections and be commissioned by the
+  # Governor." "Delaware's Attorney General, the State's chief law
+  # enforcement officer, has broad responsibility to combat crime, safeguard
+  # families, fight fraud, and protect consumers in the First State."
+  # Curated: Open States lists Kathy Jennings to 2027-01-05 with no row for
+  # the new term she won in 2026 (checked 2026-12-04).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://delcode.delaware.gov/constitution/constitution-04.html
+      - https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE2026.json
+      - https://attorneygeneral.delaware.gov/about/
+    actions:
+      # Loaded 2026-12-04 with the form and the line "please call (800)
+      # 220-5424 or e-mail consumer.protection@delaware.gov for assistance."
+      # Not the home page's "Delaware Department of Justice Complaint Form",
+      # which is for complaints about DOJ employees.
+      - label: File a consumer complaint with the Attorney General
+        url: https://attorneygeneral.delaware.gov/fraud/cmu/complaint/
+
+  # Art. III, Sec. 21 (above). "The Office of the State Treasurer provides
+  # strategic leadership on the State's investments, banking services and
+  # debt management programs." Curated: Open States has no Treasurer
+  # (checked 2026-12-04), and an open seat was won in 2026.
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://delcode.delaware.gov/constitution/constitution-04.html
+      - https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE2026.json
+      - https://treasurer.delaware.gov/
+    actions:
+      # Loaded 2026-12-04: the plan is "sponsored by the State of Delaware and
+      # managed by Fidelity Investments".
+      - label: Open a DE529 education savings account
+        url: https://treasurer.delaware.gov/education-savings-plan/
+
+  # Art. III, Sec. 21 (above). "The Auditor shall conduct audits of all the
+  # financial transactions of all state agencies." (29 Del. C. Sec. 2906(a))
+  # The office calls itself "Delaware State Auditor". Curated: Open States
+  # has no Auditor of Accounts (checked 2026-12-04).
+  - slug: auditor
+    title: Auditor of Accounts
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://delcode.delaware.gov/constitution/constitution-04.html
+      - https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE2026.json
+      - https://delcode.delaware.gov/title29/c029/index.html
+    actions:
+      # Loaded 2026-12-04: "You may choose to remain anonymous, even if you
+      # provide us with contact information."
+      - label: Report fraud, waste or abuse in state government
+        url: https://reportfraud.auditor.delaware.gov/
+
+  # 18 Del. C. Sec. 301(b): "The Commissioner shall be elected by the
+  # qualified electors of the State at a general election for a term of 4
+  # years and shall be commissioned by the Governor." Sec. 301(c): "the
+  # Commissioner shall assume office on the 1st Tuesday of January after
+  # election." Curated: Open States has no Insurance Commissioner (checked
+  # 2026-12-04).
+  - slug: insurance-commissioner
+    title: Insurance Commissioner
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://delcode.delaware.gov/title18/c003/index.html
+      - https://elections.delaware.gov/reports/GE2024.html
+      - https://insurance.delaware.gov/
+    actions:
+      # Loaded 2026-12-04 (title "File a Complaint/Appeal - Delaware
+      # Department of Insurance").
+      - label: File an insurance complaint or appeal
+        url: https://insurance.delaware.gov/services/filecomplaint/
+
+  # 29 Del. C. Sec. 802: "The Senate shall be composed of 21 members who
+  # shall be chosen to hold office for a term established under § 806 of
+  # this title." Sec. 806 sets 4-year terms with one 2-year term per decade
+  # by district: "(a) The Senators from the 1st, 5th, 7th, 8th, 9th, 12th,
+  # 13th, 14th, 15th, 19th and 20th Senatorial Districts shall be elected for
+  # 4-year terms in 2022 and 2026 and for a 2-year term in 2030. (b) The
+  # Senators from the 2nd, 3rd, 4th, 6th, 10th, 11th, 16th, 17th, 18th and
+  # 21st Senatorial Districts shall be elected for a 2-year term in 2022 and
+  # for 4-year terms in 2024 and 2028." Art. II, Sec. 3(e): "The terms of
+  # Senators and Representatives begin on the day next after their
+  # election": 2026-11-04, computed from that rule. Districts are numbered
+  # (Sec. 803).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://delcode.delaware.gov/title29/c008/sc01/index.html
+      - https://delcode.delaware.gov/constitution/constitution-03.html
+      - https://delcode.delaware.gov/title15/c031/sc01/index.html
+
+  # 29 Del. C. Sec. 801: "The House of Representatives shall be composed of
+  # 41 members who shall be chosen to hold office for 2 years. The State
+  # shall be divided into 41 representative districts, from each of which
+  # shall be chosen, by the qualified electors thereof, 1 Representative."
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://delcode.delaware.gov/title29/c008/sc01/index.html
+      - https://delcode.delaware.gov/constitution/constitution-03.html
+      - https://delcode.delaware.gov/title15/c031/sc01/index.html
+
+holders:
+  # Term dates are computed from Art. III, Sec. 24 ("begin on the first
+  # Tuesday in January next after their election") unless a quote states
+  # them. Parties are the official results' label "Democratic Party", written
+  # as the noun; the holders' own pages state no party.
+
+  # "Attorney General Kathy Jennings was sworn in on January 1, 2019 and
+  # serves as Delaware's 46th Attorney General." the term start 2023-01-03 and
+  # the term end 2027-01-05 are computed from Art. III, Sec. 24 and Sec. 21
+  # ("shall be 4 years"), counting from that 2019 start. 2026 results:
+  # "Results Type":
+  # "OFFICIAL RESULTS" ... "Contest Title":"Attorney General" ...
+  # "KATHY JENNINGS" "Democratic Party" "240,626" ... "DAVID C. \"DAVE\"
+  # GRAHAM" "Republican Party" "137,516".
+  # Re-elected 2026 (certified); next term begins 2027-01-05, ends
+  # 2031-01-07, both computed from Art. III, Sec. 24 ("begin on the first
+  # Tuesday in January next after their election") and Sec. 21 ("shall be
+  # 4 years"). next_election is computed from Art. V, Sec. 1.
+  - id: 3ff90ac3-ed96-44fe-abc8-022f70373b49
+    office: attorney-general
+    name: Kathy Jennings
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-05
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://attorneygeneral.delaware.gov/executive/biography/
+      - https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE2026.json
+
+  # "Colleen C. Davis was elected State Treasurer in November 2018 and
+  # re-elected to a second term in 2022." took_office_on 2019-01-01,
+  # the term start 2023-01-03 and the term end 2027-01-05 are computed from
+  # Art. III, Sec. 24. Party from the 2022 official results: "OFFICIAL
+  # RESULTS ... State Treasurer ... COLLEEN DAVIS Democratic Party ...
+  # 170,438". Not on the 2026 general election ballot.
+  - id: a7ee298d-ba08-423b-a183-c6b561e9ee42
+    office: treasurer
+    name: Colleen C. Davis
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-05
+    sources:
+      - https://treasurer.delaware.gov/about-colleen-davis/
+      - https://elections.delaware.gov/reports/GE2022.html
+
+  # 2026 results ("OFFICIAL RESULTS", see the top): "Contest Title":"State
+  # Treasurer" ... "TED LAUZEN" "Democratic Party" "235,779" ... "MICHAEL
+  # RAMONE" "Republican Party" "141,812". Name as the results print it, in
+  # capitals; no official page yet gives his own styling. took_office_on,
+  # the term start 2027-01-05 and the term end 2031-01-07 are computed from
+  # Art. III, Sec. 24 and Sec. 21 ("shall be 4 years"); next_election is
+  # computed from Art. V, Sec. 1.
+  - id: cf3594fc-5b8f-4dd5-9a67-52f472e2c47e
+    office: treasurer
+    name: Ted Lauzen
+    party: Democrat
+    took_office_on: 2027-01-05
+    terms:
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE2026.json
+
+  # "Delaware State Auditor Lydia E. York began her term of office on
+  # January 3, 2023". the term end 2027-01-05 is computed from Art. III,
+  # Sec. 24. 2026 results: "Contest Title":"Auditor of Accounts" ...
+  # "LYDIA YORK" "Democratic Party" "227,685" ... "APRIL CALLAWAY"
+  # "Republican Party" "130,928" ... "AUSTIN CASSIDY" "Independent Party of
+  # Delaware" "18,380".
+  # Re-elected 2026 (certified); next term begins 2027-01-05, ends
+  # 2031-01-07, both computed from Art. III, Sec. 24 ("begin on the first
+  # Tuesday in January next after their election") and Sec. 21 ("shall be
+  # 4 years"). next_election is computed from Art. V, Sec. 1.
+  - id: fdce05f2-2113-4b6b-8f11-ae3e87b08348
+    office: auditor
+    name: Lydia E. York
+    party: Democrat
+    took_office_on: 2023-01-03
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-05
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://auditor.delaware.gov/about-the-auditor/
+      - https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE2026.json
+
+  # "Trinidad Navarro was elected in 2016 as the State of Delaware's 26th
+  # Insurance Commissioner. He was re-elected in 2020 and 2024."
+  # took_office_on 2017-01-03, the term start 2025-01-07 and the term end
+  # 2029-01-02 are computed from 18 Del. C. Sec. 301(c) ("shall assume
+  # office on the 1st Tuesday of January after election") and Sec. 301(b)
+  # ("a term of 4 years"). next_election is computed from Art. V, Sec. 1 for
+  # 2028, four years after 2024. Party from the 2024 official results:
+  # "Insurance Commissioner ... TRINIDAD NAVARRO Democratic Party ...
+  # 289,336".
+  - id: 75db3969-020b-4214-b87f-26c0ec8d20f3
+    office: insurance-commissioner
+    name: Trinidad Navarro
+    party: Democrat
+    took_office_on: 2017-01-03
+    terms:
+      - began_on: 2025-01-07
+        ends_on: 2029-01-02
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://insurance.delaware.gov/bio/
+      - https://elections.delaware.gov/reports/GE2024.html

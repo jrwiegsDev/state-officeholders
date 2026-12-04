@@ -1,0 +1,263 @@
+# Florida: its elected state offices.
+#
+# The constitution is read on one page of Online Sunshine, the Legislature's
+# site (https://www.leg.state.fl.us/statutes/index.cfm?submenu=3, read
+# 2026-12-04); every "Art." quote below is from that page. Statutes are the
+# 2026 Florida Statutes on the same site.
+#
+# Who runs elections: the appointed Secretary of State. Fla. Stat. 97.012:
+# "The Secretary of State is the chief election officer of the state"
+# (https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0097/Sections/0097.012.html).
+# Statewide results are certified by the Elections Canvassing Commission,
+# "the Governor and two members of the Cabinet selected by the Governor"
+# (Fla. Stat. 102.111(1),
+# https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0102/Sections/0102.111.html).
+#
+# Governor and Lieutenant Governor: one joint ticket. Art. IV, Sec. 5(a):
+# "all candidates for the offices of governor and lieutenant governor shall
+# form joint candidacies in a manner prescribed by law so that each voter
+# shall cast a single vote for a candidate for governor and a candidate for
+# lieutenant governor running together." The three Cabinet officers are
+# elected separately: "There shall be a cabinet composed of an attorney
+# general, a chief financial officer, and a commissioner of agriculture."
+# (Art. IV, Sec. 4(a))
+#
+# Party nominations, Fla. Stat. 100.061: "a primary election for nomination
+# of candidates of political parties shall be held on the Tuesday 11 weeks
+# prior to the general election. The candidate receiving the highest number
+# of votes cast in each contest in the primary election shall be declared
+# nominated for such office."
+# (https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0100/Sections/0100.061.html)
+#
+# Terms, Art. IV, Sec. 5(a): "the electors shall choose a governor and a
+# lieutenant governor and members of the cabinet each for a term of four
+# years beginning on the first Tuesday after the first Monday in January of
+# the succeeding year." Applied to the calendar that gives 2023-01-03,
+# 2027-01-05 and 2031-01-07; each of those dates below is computed from that
+# rule.
+#
+# 2026 results: not read. Every Department of State host (dos.fl.gov,
+# results.elections.myflorida.com, floridaelectionwatch.gov) refused, so the
+# Elections Canvassing Commission's certificate is a hand check. Byron
+# Donalds and Bryan Avila are named "Governor-elect" and "Lieutenant
+# Governor-elect" only in the Senate Journal of 2026-11-17, and "Daily
+# journals are provisional" (https://www.flsenate.gov/Session/Journals). No
+# Cabinet winner is named on any official page read. So no holder-elect is
+# listed here: the winners wait on a hand check of the certified canvass.
+#
+# Left out because they are appointed:
+# - Secretary of State. Fla. Stat. 20.10(1): "The Secretary of State shall be
+#   appointed by the Governor, subject to confirmation by the Senate, and
+#   shall serve at the pleasure of the Governor."
+#   (https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0020/Sections/0020.10.html)
+# - Commissioner of Education. Art. IX, Sec. 2: "The state board of education
+#   shall consist of seven members appointed by the governor to staggered
+#   4-year terms, subject to confirmation by the senate. The state board of
+#   education shall appoint the commissioner of education."
+#   (https://www.leg.state.fl.us/statutes/index.cfm?submenu=3). Florida has
+#   no elected superintendent of public instruction.
+# - Insurance Commissioner. The Financial Services Commission, "A body
+#   consisting of Florida's governor and Cabinet, the Commission appoints two
+#   officials to handle the regulation of banking, securities and insurance."
+#   (https://myfloridacfo.com/about/about-dfs)
+# - Auditor. Art. III, Sec. 2: "The legislature shall appoint an auditor to
+#   serve at its pleasure" (https://www.leg.state.fl.us/statutes/index.cfm?submenu=3).
+# The Treasurer and Comptroller are no longer separate offices: the Chief
+# Financial Officer took their place (see that office below).
+state: FL
+
+offices:
+  # Art. IV, Sec. 1(a): "The supreme executive power shall be vested in a
+  # governor". Open States lists Governor Ron DeSantis, term ending
+  # 2027-01-05 (checked 2026-12-04), so holders come from Open States.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+      - https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0100/Sections/0100.061.html
+    actions:
+      # Loaded 2026-12-04 with the heading "Contact Governor Ron DeSantis" and
+      # a form. Its address carries the holder's name, so it will change in
+      # January 2027.
+      - label: Contact the Governor's office
+        url: https://www.flgov.com/eog/leadership/people/ron-desantis/contact
+
+  # Art. IV, Sec. 2: "There shall be a lieutenant governor, who shall perform
+  # such duties pertaining to the office of governor as shall be assigned by
+  # the governor". Open States lists Lieutenant Governor Jay Collins, term
+  # ending 2027-01-05 (checked 2026-12-04), so holders come from Open States.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+      - https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0014/Sections/0014.055.html
+    actions:
+      # Loaded 2026-12-04 with the title "Contact the Lt. Governor". Its
+      # address carries the holder's name.
+      - label: Contact the Lieutenant Governor's office
+        url: https://www.flgov.com/eog/leadership/people/jay-collins/contact
+
+  # Art. IV, Sec. 4(b): "The attorney general shall be the chief state legal
+  # officer." Open States lists Attorney General James Uthmeier (checked
+  # 2026-12-04), so holders come from Open States. No action link: the
+  # Attorney General's site refused (hand check).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+      - https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0100/Sections/0100.061.html
+
+  # Art. IV, Sec. 4(c): "The chief financial officer shall serve as the chief
+  # fiscal officer of the state, and shall settle and approve accounts
+  # against the state, and shall keep all state funds and securities." The
+  # office took the place of the Treasurer and Comptroller, "merging the
+  # Department of Insurance, Treasury, State Fire Marshal and the Department
+  # of Banking and Finance into the Department of Financial Services
+  # effective January 2003", so it has its own slug rather than comptroller.
+  # Curated: Open States has no Chief Financial Officer (checked 2026-12-04).
+  - slug: chief-financial-officer
+    title: Chief Financial Officer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+      - https://myfloridacfo.com/about/meet-the-cfo
+      - https://myfloridacfo.com/about/about-dfs
+    actions:
+      # Loaded 2026-12-04: "The Florida Department of Financial Services
+      # safeguards abandoned financial assets until it can return them to
+      # their rightful owners." Its "Property Search" portal refused, so the
+      # search form itself is a hand check.
+      - label: Search for unclaimed property
+        url: https://claimyourcashfl.gov/
+
+  # Art. IV, Sec. 4(d): "The commissioner of agriculture shall have
+  # supervision of matters pertaining to agriculture except as otherwise
+  # provided by law." No action link: fdacs.gov's robots.txt disallows `*`
+  # (hand check). Curated: Open States has no Commissioner of Agriculture
+  # (checked 2026-12-04).
+  - slug: agriculture-commissioner
+    title: Commissioner of Agriculture
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+      - https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-and-florida-cabinet-protect-over-55000-acres-across-florida
+
+  # flsenate.gov: "Senators are elected to serve four-year terms. Currently,
+  # 40 Senators serve the people of Florida." Art. III, Sec. 15(a): "Senators
+  # shall be elected for terms of four years, those from odd-numbered
+  # districts in the years the numbers of which are multiples of four and
+  # those from even-numbered districts in even-numbered years the numbers of
+  # which are not multiples of four". Art. III, Sec. 15(d): "Members of the
+  # legislature shall take office upon election." Whether that is election
+  # day or certification is not stated on any page read. The Senate list
+  # showed District 39 as "Vacant" on 2026-12-04 (Bryan Avila "Resigned
+  # 8/25/2026").
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.flsenate.gov/Senators
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+      - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
+
+  # Art. III, Sec. 15(b): "Members of the house of representatives shall be
+  # elected for terms of two years in each even-numbered year." The Senate's
+  # redistricting page: "The average number of people in each of 120 state
+  # house districts increased from 156,678 to 179,485." (The House's own
+  # sites refused.)
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.flsenate.gov/Session/Redistricting
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+
+holders:
+  # The current term of the Governor, Lieutenant Governor and Cabinet began
+  # 2023-01-03 and ends 2027-01-05, computed from Art. IV, Sec. 5(a) (see the
+  # top). No holder-elect is listed: the 2026 winners wait on a hand check of
+  # the certified canvass, and no Cabinet winner is named on any page read.
+  # Neither holder's next election is listed: no 2026 result was read.
+
+  # "Today, in a ceremony held inside the Florida Cabinet Meeting Room, Blaise
+  # Ingoglia was officially sworn in by Governor Ron DeSantis as Florida's
+  # next Chief Financial Officer (CFO) and State Fire Marshal." (dated
+  # 7/21/2025). Party from his former Senate page: "Senator Blaise Ingoglia /
+  # Party: Republican / Resigned 7/21/2025". He was appointed to finish the
+  # term that began 2023-01-03 (Art. IV, Sec. 1(f)), so his term here begins
+  # on his own first day. The term's end is computed from Art. IV, Sec. 5(a):
+  # "beginning on the first Tuesday after the first Monday in January of the
+  # succeeding year".
+  - id: 07de7c3e-a357-4f7c-937a-384f4775afc6
+    office: chief-financial-officer
+    name: Blaise Ingoglia
+    party: Republican
+    took_office_on: 2025-07-21
+    terms:
+      - began_on: 2025-07-21
+        ends_on: 2027-01-05
+    sources:
+      - https://myfloridacfo.com/news/newsletter/past-issues/news-details/2025/07/21/florida-s-leading-voices-applaud-governor-ron-desantis--appointment-of-cfo-blaise-ingoglia
+      - https://myfloridacfo.com/about/meet-the-cfo
+      - https://www.flsenate.gov/Senators/2024-2026/S11
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+
+  # "said Commissioner of Agriculture Wilton Simpson." (Governor's press
+  # release, November 19, 2026). Party from his former Senate page: "Senator
+  # Wilton Simpson / President / Party: Republican". The day he took office
+  # is not on any page read (fdacs.gov disallowed), so it is left out.
+  # the term start and the term end computed from Art. IV, Sec. 5(a): "a term
+  # of four years beginning on the first Tuesday after the first Monday in
+  # January of the succeeding year".
+  - id: 81f33492-70d6-4cae-b4a0-caae927fd774
+    office: agriculture-commissioner
+    name: Wilton Simpson
+    party: Republican
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-05
+    sources:
+      - https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-and-florida-cabinet-protect-over-55000-acres-across-florida
+      - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
+      - https://www.flsenate.gov/Senators/2020-2022/S10
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
