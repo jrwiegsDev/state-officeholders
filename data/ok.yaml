@@ -1,0 +1,674 @@
+# Oklahoma: its elected state offices.
+#
+# The constitution and statutes were not read: the Election Board links them
+# on www.oscn.net, whose robots.txt disallows everything, and the Secretary of
+# State links them on govt.westlaw.com, which answered robots.txt with a
+# Cloudflare HTTP 403 (hand check). The offices, terms and start days below
+# come instead from the State Election Board's "STATE OF OKLAHOMA TERMS OF
+# OFFICE" (dated 3/2025), linked from its Candidate Filing page as "Terms of
+# Office for Federal, State, County, and Judicial Offices"
+# (https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf),
+# read on 2026-12-04. It lists every office with its term years, next ballot
+# year, term-start rule, the next term's beginning date and a constitutional
+# or statutory reference. Party for current holders: the Board's "2024 Roster
+# of Oklahoma State and County Officers ... Including Holdover State
+# Officials", published March 18, 2025
+# (https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf),
+# "R - Republican". Party for holders-elect: the Board's "CANDIDATES FOR
+# ELECTIVE OFFICE 2026", the official proof for printing state ballots
+# (https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf),
+# which lists each filer under a party heading ("Republican", "Democrat",
+# "Libertarian", "Independent").
+#
+# The 2026 results. "County election results will be certified Friday after
+# 5 p.m. State and federal election results will be certified on Tuesday,
+# November 10." (Statement from the Secretary of the State Election Board,
+# November 4, 2026,
+# https://oklahoma.gov/elections/newsroom/2026/october/statement-from-secretary-of-the-state-election-board1.html).
+# Afterwards the Board's "Review of the Results Reporting Issues in Cleveland
+# and Comanche Counties at the November 3, 2026 General Election" (November
+# 13, 2026,
+# https://oklahoma.gov/content/dam/ok/en/elections/election-results/2026-election-results/20261103-reporting-issues-review.pdf)
+# says Oklahoma "was among the first to officially certify those results,
+# which occurred on Tuesday, November 10, 2026." (p. 8), and the Board's
+# agenda for that day's 5:00 P.M. meeting lists "possible action regarding
+# the certification of the results in the General Election" (item 4,
+# https://oklahoma.gov/content/dam/ok/en/elections/agendas/agendas-2026/agenda-20261110.pdf).
+# The official results page links only "OK ELECTION RESULTS PAGE" on
+# results.okelections.us, whose robots.txt answered HTTP 403, so no certified
+# vote total was read (hand check). A holder-elect is listed below only where
+# another official page names the winner; the winners for Lieutenant
+# Governor, Attorney General, State Treasurer and Insurance Commissioner are
+# pending.
+#
+# Who runs elections: the State Election Board, led by its Secretary, who by
+# law is also the Secretary of the State Senate, not elected by voters.
+# "Administration and governance of the agency is the responsibility of the
+# Secretary of the State Election Board, who is the chief state election
+# official. The Secretary serves a two-year term." "Paul Ziriax ... has
+# served as Secretary of the State Election Board since 2009 ... (Since 1913,
+# Oklahoma law has required the Secretary of the State Senate to serve as the
+# Secretary of the State Election Board.)" The three-member board, appointed
+# by the Governor from party lists with Senate consent, handles "certifying
+# state and federal election results, appointing county election board
+# members, and deciding contests of candidacy."
+# (https://oklahoma.gov/elections/about-us/secretary-and-board.html). Open
+# States lists Ziriax as "chief election officer" ending 2021-12-31, though
+# the Board says he still serves; the office is not elected, so it is not
+# listed here.
+#
+# Governor and Lieutenant Governor: elected separately. The 2026 candidate
+# list has separate GOVERNOR and LIEUTENANT GOVERNOR contests with different
+# candidates (pp. 6-7).
+#
+# Ballot: parties nominate, in closed primaries with an August runoff.
+# "Oklahoma has modified, closed primaries. This includes runoff primaries."
+# "Candidates who receive the majority of the votes cast for their office in
+# their respective political party's primary election will advance to the
+# general election in November. If no candidate receives a majority of the
+# votes, the two candidates receiving the highest number of votes will
+# advance to the runoff primary election in August."
+# (https://oklahoma.gov/elections/elections-results/primary-and-runoff-primary-elections.html).
+# "There are three recognized parties in Oklahoma: Republican, Democratic,
+# and Libertarian." Independents go straight to the general election
+# (https://oklahoma.gov/elections/elections-results/general-elections.html).
+# Two rules settle offices without a general election: "If candidates from
+# only one political party file for an office, the elected official will be
+# chosen during the primary election or runoff primary election. No general
+# election will be held." (primary page), and "If a candidate files
+# unopposed, the candidate will be deemed the elected official by default
+# (unless a contest of candidacy is filed) and will not appear on any
+# ballot." (general elections page). The 2026 State Auditor and Inspector
+# contest fell under the second rule.
+#
+# Terms. All eight elected executives serve four years and were all on the
+# 2026 ballot. Seven start on the "2nd Monday in January" ("(b) Oklahoma
+# Constitution Article 6, Section 4"), and the Insurance Commissioner on the
+# same day under "(c) Oklahoma Constitution Article 6, Section 23"; the Terms
+# PDF gives the next term's start as "January 11, 2027" for all eight.
+# Applied to the calendar, the second-Monday rule gives 2019-01-14,
+# 2023-01-09 and 2031-01-13 (the PDF also gives "January 13, 2031" for
+# offices starting that year). The next regular election, 2030-11-05, is
+# computed from the Board's 2026 calendar rule, "November 3 (1st Tuesday
+# after 1st Monday) General Election"
+# (https://oklahoma.gov/elections/elections-results/next-election/2026-statutory-election-dates-and-deadlines.html),
+# four years on. Term limits were not read (constitution unreadable).
+#
+# Left out because voters do not elect them:
+# - Secretary of State, appointed: "The Secretary of State is appointed by the
+#   Governor by and with the consent of the Senate for a term of four years
+#   to run concurrently with the term of the Governor."
+#   (https://oklahoma.gov/sos/about/divisions-duties.html). "From statehood
+#   until 1975, the office of Secretary of State was an elective office. In
+#   1975, the passage of State Question 511 amended the Constitution, and
+#   provided for the gubernatorial appointment"
+#   (https://oklahoma.gov/sos/about/former-secretaries.html). Current:
+#   "Secretary of State Benjamin M. Lepak" (https://oklahoma.gov/sos/about.html).
+#   The office does not run elections.
+# - Secretary of Agriculture, appointed: "Governor-elect Kevin Stitt announced
+#   today his nomination of Blayne Arthur as the next Oklahoma Secretary of
+#   Agriculture, a position that will require State Senate confirmation."
+#   (https://oklahoma.gov/governor/newsroom/newsroom/2018/december/governor-elect-kevin-stitt-announces-secretary-of-agriculture.html).
+# The Terms PDF names exactly eight elected executive offices plus the
+# Corporation Commission, so Oklahoma has no elected comptroller, agriculture
+# or land commissioner. The Corporation Commission (three seats, six-year
+# staggered terms) is left for a later pass.
+state: OK
+
+offices:
+  # Terms PDF: "EXECUTIVE Governor 4 2026 2nd Monday in January January 11,
+  # 2027 (b) ... (b) Oklahoma Constitution Article 6, Section 4". 2026
+  # candidate list: "GOVERNOR Republican 00005 CHARLES McCALL ... 00056 MIKE
+  # MAZZEI ... Democrat 00187 CYNDI MUNSON ... Independent 00425 JERRY
+  # GRIFFIN" (p. 6). Elected separately from the Lieutenant Governor.
+  #
+  # Curated: Open States lists Kevin Stitt, 2019-01-14 to 2027-01-11, and no
+  # successor (checked 2026-12-04), while the 2026 winner, Mike Mazzei, is
+  # named on an official page and the Board certified the state results on
+  # 2026-11-10.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+    actions:
+      # Loaded (HTTP 200) 2026-12-04: "Submit a request for assistance with a
+      # state agency or other entity."
+      - label: Contact the Governor's office or ask for help with a state agency
+        url: https://oklahoma.gov/governor/contact.html
+
+  # Terms PDF: "Lieutenant Governor 4 2026 2nd Monday in January January 11,
+  # 2027 (b)". 2026 candidate list: "LIEUTENANT GOVERNOR Republican 00197
+  # DARRELL WEAVER ... 00386 T. W. SHANNON ... Democrat 00454 KELLY FORBES"
+  # (p. 7). The Lieutenant Governor "is President of the Oklahoma State
+  # Senate and serves on multiple constitutional boards and commissions,
+  # including serving as Chairman of the Oklahoma Tourism Commission and
+  # Route 66 Centennial Commission." (https://oklahoma.gov/ltgovpinnell.html).
+  #
+  # Open States lists Matt Pinnell, 2019-01-14 to 2027-01-11 (checked
+  # 2026-12-04), which matches his current term, 2023-01-09 to 2027-01-11,
+  # computed from the second-Monday rule. So holders come from Open States.
+  #
+  # No winner is listed for 2026. It is an open seat (Pinnell did not file;
+  # filers: R Darrell Weaver, H. Victor Flores, T. W. Shannon, Justin JJ
+  # Humphrey, Brian Hill, David Ostrowe; D Kelly Forbes). The Board certified
+  # the state results on 2026-11-10, but its results host refuses tools and no
+  # readable official page names the winner (hand check). Open States has no
+  # successor, so once the winner is read on an official page this office
+  # should turn `curated`, with Pinnell's row (id
+  # c363ab87-72b9-4c52-af58-c5cb2da323d2, from his Open States file) ending
+  # 2027-01-11.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+      - https://oklahoma.gov/ltgovpinnell.html
+    actions:
+      # Loaded (HTTP 200) 2026-12-04, but its body is mostly drawn by script;
+      # the tool saw only "Stay up to date with the Lt. Governor's latest
+      # news". The office's site is named after the holder (/ltgovpinnell),
+      # so this address will likely change on 2027-01-11.
+      - label: Contact the Lieutenant Governor's staff
+        url: https://oklahoma.gov/ltgovpinnell/contact/staff.html
+
+  # Terms PDF: "Attorney General 4 2026 2nd Monday in January January 11,
+  # 2027 (b)". 2026 candidate list: "ATTORNEY GENERAL Republican 00267 JON
+  # ECHOLS 00445 JEFF STARLING Democrat 00163 NICK COFFEY" (p. 9). Through
+  # its Consumer Protection Unit the office works toward "a safe and fair
+  # marketplace in Oklahoma", "taking legal action when necessary against
+  # individuals or businesses engaged in deceptive, fraudulent or unfair
+  # advertising or sales practices."
+  # (https://oklahoma.gov/oag/about/divisions/cpu.html).
+  #
+  # Open States lists Gentner Drummond, 2023-01-09 to 2027-01-11 (checked
+  # 2026-12-04). His own page agrees on the start ("Sworn in as Attorney
+  # General on Jan. 9, 2023", https://oklahoma.gov/oag/about/bio.html), and
+  # the Terms PDF gives the end. So holders come from Open States.
+  #
+  # No winner is listed for 2026. It is an open seat (Drummond filed for
+  # Governor; filers: R Jon Echols, Jeff Starling; D Nick Coffey), and no
+  # readable official page names the winner (hand check). Once one does,
+  # this office should turn `curated`, with Drummond's row (id
+  # e55fbb4f-73e3-4ee7-a4c6-6e5ae860d360, from his Open States file) ending
+  # 2027-01-11.
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+      - https://oklahoma.gov/oag/about/divisions/cpu.html
+    actions:
+      # Loaded 2026-12-04 with "Consumer Complaint Form". The old link
+      # /oag/about/divisions/cpu/consumer-complaints.html redirects here.
+      - label: File a consumer complaint with the Attorney General
+        url: https://oklahoma.gov/oag/complaints-tiplines/complaints/consumer.html
+
+  # Terms PDF: "State Treasurer 4 2026 2nd Monday in January January 11, 2027
+  # (b)". "The Oklahoma State Treasurer provides for the safe and efficient
+  # operation of state government through effective banking, investment, and
+  # cash management." "The treasurer has no power to impose taxes or set tax
+  # rates." The mission includes "reuniting individuals and businesses with
+  # their unclaimed property".
+  # (https://oklahoma.gov/treasurer/inside-the-office.html).
+  #
+  # Curated: Open States has no State Treasurer (checked 2026-12-04). Only
+  # the current holder is listed: the 2026 winner is pending. Todd Russ, the
+  # incumbent, ran for re-election against sitting State Auditor Cindy Byrd
+  # in the Republican primary, and L Kiefer Perry also filed; no readable
+  # official page names the winner (hand check).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/treasurer/inside-the-office.html
+    actions:
+      # The Treasurer's "Search Unclaimed Property" link
+      # (/treasurer/unclaimed-property/search-unclaimed-property.html)
+      # redirects here. Loaded 2026-12-04 with the title "OK Unclaimed
+      # Property"; its body is drawn by script.
+      - label: Search for unclaimed property
+        url: https://yourmoney.ok.gov/
+
+  # Terms PDF: "State Auditor and Inspector 4 2026 2nd Monday in January
+  # January 11, 2027 (b)". 2026 candidate list: "STATE AUDITOR AND INSPECTOR
+  # Republican 00206 MELISSA CAPPS McLoud, OK" (p. 8), the only filer.
+  #
+  # Curated: Open States has no State Auditor and Inspector (checked
+  # 2026-12-04). No description or action link: the office's own site,
+  # www.sai.ok.gov (oklahoma.gov/auditor.html redirects there), disallows
+  # everything in robots.txt (hand check).
+  - slug: auditor
+    title: State Auditor and Inspector
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+
+  # Terms PDF: "Supt. of Public Instruction 4 2026 2nd Monday in January
+  # January 11, 2027 (b)". 2026 candidate list: "SUPERINTENDENT OF PUBLIC
+  # INSTRUCTION Republican 00041 TONI HASENBECK ... 00264 ROBERT FRANKLIN ...
+  # Democrat 00047 CRAIG McVAY 00308 JENNETTIE MARSHALL" (p. 11). Titled as
+  # the State Department of Education writes it. The Superintendent heads the
+  # Department, "the state education agency of the State of Oklahoma charged
+  # with determining the policies and directing the administration and
+  # supervision of the public school system of Oklahoma"
+  # (https://oklahoma.gov/education/about.html).
+  #
+  # Curated: Open States has no Superintendent (checked 2026-12-04). When
+  # appointing the current holder in 2025, the Governor asked the Legislature
+  # to send voters "a State Question to make the State Superintendent an
+  # appointed position". Whether State Question 845 or 847 (both on the
+  # 2026-11-03 ballot) did so was not read (hand check); if one did, the
+  # office's 2030 election changes. No action link: the Department's About
+  # page is informational, and no resident-facing tool was checked.
+  - slug: superintendent-of-public-instruction
+    title: State Superintendent of Public Instruction
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+      - https://oklahoma.gov/education/about.html
+
+  # Terms PDF: "Commissioner of Labor 4 2026 2nd Monday in January January
+  # 11, 2027 (b)". "As stipulated by the Constitution of Oklahoma, the Labor
+  # Commissioner is elected every four years and serves as the head of the
+  # Department of Labor."
+  # (https://oklahoma.gov/labor/about/administration.html). The Department
+  # "enforces Oklahoma labor laws, licenses regulated
+  # industries, conducts safety inspections, and provides free guidance to
+  # employers and employees"
+  # (https://oklahoma.gov/labor/about/understanding-odol-s-role.html).
+  #
+  # Curated: Open States has no Commissioner of Labor (checked 2026-12-04).
+  - slug: labor-commissioner
+    title: Commissioner of Labor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/labor/about/administration.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+    actions:
+      # The Wage & Hour Unit "works to ensure workers across the state are
+      # paid fairly and on time" and investigates wage claims.
+      - label: File a wage claim (Wage & Hour Unit)
+        url: https://oklahoma.gov/labor/workplace-rights/wage-hour.html
+
+  # Terms PDF: "State Insurance Commissioner 4 2026 2nd Monday in January
+  # January 11, 2027 (c) ... (c) Oklahoma Constitution Article 6, Section
+  # 23". "That's when voters created the Office of the Insurance Commissioner
+  # an elected role that helps oversee the insurance industry and protect
+  # consumers like you." The Insurance Department ensures "insurance
+  # companies are financially sound, comply with laws, and treat Oklahomans
+  # fairly." (https://www.oid.ok.gov/).
+  #
+  # Curated: Open States has no Insurance Commissioner (checked 2026-12-04).
+  # Only the current holder is listed: the 2026 winner is pending. It is an
+  # open seat (Glen Mulready did not file; filers: R Marty L Quinn, Bob
+  # Sullivan, Greta Shuler, Chris Merideth; D Craig MacIntyre), and no
+  # readable official page names the winner (hand check).
+  - slug: insurance-commissioner
+    title: Insurance Commissioner
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://www.oid.ok.gov/
+    actions:
+      # Loaded 2026-12-04 with "File an Online Complaint - Oklahoma Insurance
+      # Department". The Consumer Assistance Division "investigates consumer
+      # requests for assistance (RFA) or complaints".
+      - label: File an insurance complaint
+        url: https://www.oid.ok.gov/consumers/file-an-online-complaint/
+
+  # Terms PDF: "LEGISLATIVE State Senate (48) Even-numbered districts 4 2026
+  # 15th day after General November 18, 2026 (f) Odd-numbered districts 4
+  # 2028 15th day after General November 22, 2028 (f) ... (f) Title 14 O.S.
+  # Section 80.35.14". So 48 single-member districts with four-year terms,
+  # staggered by district parity. 2026 elected the 24 even-numbered
+  # districts, plus a special election for the unexpired District 17 term
+  # ("STATE SENATOR DISTRICT 2 ... DISTRICT 17 (unexpired) ... DISTRICT 48",
+  # 2026 candidate list). No multi-member districts: the candidate list and
+  # the 2024 roster give one seat per numbered district, and Open States
+  # writes the districts as plain numbers.
+  #
+  # The 2026 class took office 2026-11-18, the 15th day after the 2026-11-03
+  # general election (stated in the Terms PDF). Open States' Oklahoma
+  # legislature folder was last updated 2026-10-22 ("People legislators
+  # update ok 2026-10-22-00-22",
+  # https://github.com/openstates/people/tree/main/data/ok/legislature) and
+  # does not list that class yet (checked 2026-12-04). The House swore its
+  # members in a day early: "The members of the Oklahoma House of
+  # Representatives took their oaths of office Tuesday, Nov. 17, 2026"
+  # (https://www.okhouse.gov/posts/news-20261116_2). If Open States has not
+  # listed the class by about 2026-12-15, both chambers turn curated, as for
+  # New Hampshire (Joe, 2026-12-04; research/manual-checks.md). Senate seating
+  # beyond the Terms PDF was not readable (oksenate.gov answers with a
+  # JavaScript challenge; hand check).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+
+  # Terms PDF: "State House of Representatives (101) 2 2026 15th day after
+  # General November 22, 2028 (g) ... (g) Title 14 O.S. Section 145". "The
+  # Oklahoma House of Representatives consists of 101 members and is the
+  # larger chamber of the bicameral Oklahoma Legislature. All members are
+  # elected to a concurrent two-year term" (https://www.okhouse.gov/). The
+  # PDF's House row pairs "2026" with "November 22, 2028", which looks like a
+  # drafting slip: by its own rule the 2026 term began 2026-11-18, computed
+  # (15th day after the 2026-11-03 general election), and 2028-11-22 starts
+  # the term after. 101 single-member districts, written as plain numbers by
+  # Open States.
+  #
+  # The 2026 class took office 2026-11-18 (computed as above). The House
+  # swore members in a day earlier: "The members of the Oklahoma House of
+  # Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the
+  # House Chamber. ... Three members will take their oaths at a later date.
+  # In the 61st Legislature, the House will consist of 75 Republicans and 26
+  # Democrats. There are 25 freshmen members."
+  # (https://www.okhouse.gov/posts/news-20261116_2). Open States' Oklahoma
+  # legislature folder, last updated 2026-10-22, does not list that class
+  # yet: it still has Kevin West in District 54 (now Labor
+  # Commissioner-elect) and lacks freshmen such as Chris White (District 1)
+  # and Heath Kufahl (District 54) (checked 2026-12-04).
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://www.okhouse.gov/
+      - https://www.okhouse.gov/posts/news-20261116_2
+
+holders:
+  # Current terms run 2023-01-09 to 2027-01-11: the start is computed from
+  # the second-Monday rule (confirmed by the Treasurer's own page), and the
+  # end is stated in the Terms PDF as the next term's start. Terms won in
+  # 2026 run 2027-01-11 (stated) to 2031-01-13 (computed from the
+  # second-Monday rule). The Board certified the state results on
+  # 2026-11-10 (see the top); a holder-elect is listed only where an official
+  # page names the winner. The next election, 2030-11-05, is computed (see
+  # the top). Party for current holders: 2024 Roster ("R - Republican"); for
+  # holders-elect: the 2026 candidate list's party heading. Ids are Open
+  # States' where it lists the person, in any folder (an id is the person).
+
+  # "Governor Stitt is the 28th Governor of Oklahoma, first elected in 2018
+  # as a political outsider and now serving in his second term." took_office_on,
+  # 2019-01-14, is computed from the second-Monday rule for the 2018 win;
+  # Open States also starts his term 2019-01-14. Roster: "STATE OFFICERS
+  # Governor - Kevin Stitt, R, Oklahoma City" (p. 1). He filed for nothing in
+  # 2026, so no next election. Open States id from its executive folder.
+  - id: b4b14ac3-5ee6-4404-a4fc-ec6ea805ac90
+    office: governor
+    name: Kevin Stitt
+    party: Republican
+    took_office_on: 2019-01-14
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://oklahoma.gov/governor/about.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # "\"Congratulations to my friend Mike Mazzei on being elected the 29th
+  # Governor of Oklahoma,\" said Governor Stitt." (Governor's release,
+  # November 4, 2026). Certified with the state results on 2026-11-10
+  # (review PDF, p. 8); the certified totals are on the closed results site
+  # (hand check). took_office_on and the term start, 2027-01-11, are stated
+  # in the Terms PDF; the end, 2031-01-13, is computed from the second-Monday
+  # rule. Party: 2026 candidate list, "GOVERNOR Republican ... 00056 MIKE
+  # MAZZEI Tulsa, OK" (p. 6). Open States id from its retired folder: a
+  # Republican Oklahoma senator (District 25), 2011-01-01 to 2016-12-31, the
+  # only Mike Mazzei in its Oklahoma data.
+  - id: a3f1788f-85ba-413f-8705-38d4088ac2f5
+    office: governor
+    name: Mike Mazzei
+    party: Republican
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://oklahoma.gov/governor/newsroom/newsroom/2026/governor-stitt-congratulates-governor-elect-mike-mazzei--looks-a.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/election-results/2026-election-results/20261103-reporting-issues-review.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+
+  # "The position of state treasurer, the chief elected financial officer of
+  # the state, is held by Todd Russ, who assumed office on January 9, 2023."
+  # That states took_office_on and the current term's start. Roster: "State
+  # Treasurer - Todd Russ, R, Cordell" (p. 1). The 2026 winner is pending
+  # (see the office). Open States id from its retired folder: a Republican
+  # Oklahoma representative (District 55) whose role ends 2022-11-23, the
+  # only Todd Russ in its Oklahoma data.
+  - id: 5d10cf52-65f1-4534-bba8-c8637c428f41
+    office: treasurer
+    name: Todd Russ
+    party: Republican
+    took_office_on: 2023-01-09
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://oklahoma.gov/treasurer/inside-the-office.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # Roster: "State Auditor and Inspector - Cindy Byrd, R, Coalgate" (p. 1).
+  # The current term's start, 2023-01-09, is computed from the second-Monday
+  # rule (the office was on the 2026 ballot with a four-year term). Her first
+  # day in office is not on any page read (www.sai.ok.gov disallows tools;
+  # hand check), so took_office_on is left out. She filed for Treasurer in
+  # 2026, not for this office. Open States has no record of her in data/ok,
+  # so the id is new.
+  - id: 16227697-2839-455d-b33b-9639d62df512
+    office: auditor
+    name: Cindy Byrd
+    party: Republican
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # Elected without appearing on any ballot. 2026 candidate list: "STATE
+  # AUDITOR AND INSPECTOR Republican 00206 MELISSA CAPPS McLoud, OK" (p. 8),
+  # the only filer. "If a candidate files unopposed, the candidate will be
+  # deemed the elected official by default (unless a contest of candidacy is
+  # filed) and will not appear on any ballot." (general elections page). The
+  # Board's 2026 contests of candidacy list none for this office ("2026-01
+  # Timmons v. Jones ... 2026-05 Roberts v. Gau"). No canvass applies, and
+  # no certificate of election was found. took_office_on and the term
+  # start, 2027-01-11, are stated in the Terms PDF; the end, 2031-01-13, is
+  # computed from the second-Monday rule. Party: the candidate list's
+  # "Republican" heading. Open States has no record of her in data/ok, so
+  # the id is new. Listing an unopposed filer as holder-elect on this rule
+  # (with no canvass) was approved by Joe on 2026-12-04.
+  - id: c5e51098-96e5-406a-9fd9-feeae5681897
+    office: auditor
+    name: Melissa Capps
+    party: Republican
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+      - https://oklahoma.gov/elections/elections-results/general-elections.html
+      - https://oklahoma.gov/elections/candidates/candidate-filing-archives/2026-candidate-filing-archives1/2026-contests-of-candidacy.html
+
+  # Appointed to fill a vacancy. "Governor Kevin Stitt released the following
+  # statement today following news of State Superintendent Ryan Walters'
+  # resignation" (Friday, September 26, 2025). "Today, Governor Kevin Stitt
+  # announced that he will make his first appointment to State
+  # Superintendent, announcing Lindel Fields of Tulsa." (Thursday, October
+  # 02, 2025). "The current State Superintendent of Public Instruction is
+  # Lindel Fields." (State Department of Education). No official page dates
+  # his oath, so took_office_on and his term's start are left out (lead: the
+  # Department called him "State Superintendent" by 2025-10-03). The term
+  # ends 2027-01-11 (Terms PDF). As an appointee he has never been on a
+  # ballot and no official page states a party, so party is left out. Open
+  # States has no record of him in data/ok, so the id is new.
+  - id: 641c79c9-a3da-48ae-9bfd-b817e861ca74
+    office: superintendent-of-public-instruction
+    name: Lindel Fields
+    terms:
+      - ends_on: 2027-01-11
+    sources:
+      - https://oklahoma.gov/governor/newsroom/newsroom/2025/governor-stitt-appoints-new-superintendent--announces-oklahoma-t.html
+      - https://oklahoma.gov/education/about.html
+      - https://oklahoma.gov/governor/newsroom/newsroom/2025/governor-stitt-comments-on-superintendent-walters--resignation.html
+
+  # "As State Superintendent-Elect, Dr. Franklin brings decades of
+  # educational experience, a collaborative leadership style, and a deep
+  # commitment to supporting students, educators, and schools throughout
+  # Oklahoma." (State Department of Education). "Franklin will take office in
+  # January 2027." (Department release). Certified with the state results on
+  # 2026-11-10 (review PDF, p. 8); totals not read (hand check).
+  # took_office_on and the term start, 2027-01-11, are stated in the Terms
+  # PDF; the end, 2031-01-13, is computed from the second-Monday rule. Party:
+  # 2026 candidate list, "SUPERINTENDENT OF PUBLIC INSTRUCTION Republican ...
+  # 00264 ROBERT FRANKLIN Sand Springs, OK" (p. 11). Open States has no
+  # record of him in data/ok, so the id is new.
+  - id: a29f352d-c903-4123-87cd-98ee4e18d9be
+    office: superintendent-of-public-instruction
+    name: Robert Franklin
+    party: Republican
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://oklahoma.gov/education/state-board-of-education/superintendent-elect-franklin.html
+      - https://oklahoma.gov/education/divisions/media/newsroom/2026/superintendent-franklin-names-baker-chief-of-staff.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/election-results/2026-election-results/20261103-reporting-issues-review.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+
+  # "Leslie Osborn was elected as Oklahoma's twentieth Labor Commissioner in
+  # 2018 and is currently serving a four-year term." took_office_on,
+  # 2019-01-14, is computed from the second-Monday rule for the 2018 win.
+  # Roster: "Commissioner of Labor - Leslie Kathryn Osborn, R, Mustang"
+  # (p. 1). She did not file in 2026. Open States id from its retired folder:
+  # a Republican Oklahoma representative (District 47) whose role ends
+  # 2018-11-06, the only Leslie Osborn in its Oklahoma data.
+  - id: 2c5ee022-b40d-4e54-ad28-2a7105cfb37d
+    office: labor-commissioner
+    name: Leslie Osborn
+    party: Republican
+    took_office_on: 2019-01-14
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://oklahoma.gov/labor/about/administration.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # "In the last two years, Gann, Rep. Rick West, R-Heavener, and
+  # now-Labor Commissioner-elect Kevin West, have filed 16 appeals at the
+  # Oklahoma Supreme Court" (House news post, 2026-12-04). Certified with the
+  # state results on 2026-11-10 (review PDF, p. 8); totals not read (hand
+  # check). took_office_on and the term start, 2027-01-11, are stated in the
+  # Terms PDF; the end, 2031-01-13, is computed from the second-Monday rule.
+  # Party: 2026 candidate list, "COMMISSIONER OF LABOR ... Republican 00064
+  # KEVIN WEST Moore, OK" (p. 12). Open States id from its legislature
+  # folder, where he is still listed as the District 54 representative.
+  # The House's own news post (https://www.okhouse.gov/posts/news-20261204_1)
+  # is taken as an official page, not a caucus release (Joe, 2026-12-04).
+  - id: fa002548-470f-4cf0-8365-f6f5aa0c50c7
+    office: labor-commissioner
+    name: Kevin West
+    party: Republican
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.okhouse.gov/posts/news-20261204_1
+      - https://oklahoma.gov/content/dam/ok/en/elections/election-results/2026-election-results/20261103-reporting-issues-review.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+
+  # "Glen Mulready serves as Oklahoma's 13th insurance commissioner. ... he
+  # was recently unopposed in his bid for reelection, and will start a
+  # second term as insurance commissioner in 2023." The page also says
+  # "first elected to the state-wide position in 2019" (sic). took_office_on,
+  # 2019-01-14, is computed from the second-Monday rule: the start of the
+  # four-year first term that ended as his second began in 2023.
+  # Roster: "Insurance Commissioner - Glen Mulready, R, Tulsa" (p. 1). He did
+  # not file in 2026; the winner is pending (see the office). Open States id
+  # from its retired folder: a Republican Oklahoma representative (District
+  # 68) whose role ends 2018-11-06, the only Glen Mulready in its Oklahoma
+  # data.
+  - id: f34846c4-b7c7-4fda-b77a-ba6c04819319
+    office: insurance-commissioner
+    name: Glen Mulready
+    party: Republican
+    took_office_on: 2019-01-14
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://www.oid.ok.gov/about-oid/commissioner/
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf

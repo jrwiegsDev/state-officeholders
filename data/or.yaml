@@ -1,0 +1,415 @@
+# Oregon: its elected state offices.
+#
+# The constitution was read on the Legislature's site as one page
+# (https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx), and the
+# Oregon Revised Statutes one page per chapter
+# (https://www.oregonlegislature.gov/bills_laws/ors/ors<chapter>.html), on
+# 2026-12-04. Officers' parties, election years and term ends come from the
+# Oregon Blue Book on the Secretary of State's site
+# (https://sos.oregon.gov/blue-book/government/Pages/<office>-bio.aspx) and its
+# "State Officials ... History" PDF
+# (https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf).
+#
+# Who runs elections: the elected Secretary of State. The Blue Book says the
+# secretary "is the auditor of public accounts, chief elections officer,
+# public records administrator and custodian of the State Seal" and
+# "supervises all elections, local and statewide"
+# (https://sos.oregon.gov/blue-book/government/Pages/secretary-of-state-bio.aspx).
+# The Secretary of State canvasses the vote for every state office "except
+# the office of Governor after the general election" (ORS 254.555(1)(a)). The
+# Governor's returns go to the Legislative Assembly instead: they "shall be
+# sealed up, and transmitted to the Secretary of State; directed to the
+# Speaker of the House of Representatives, who shall open, and publish them
+# in the presence of both houses of the Legislative Assembly" (Const. Art. V,
+# Sec. 4).
+#
+# The 2026 general results are not yet certified, so no November winner is
+# listed. The Secretary of State's "Current & Upcoming Elections" page
+# (https://sos.oregon.gov/elections/Pages/current-election.aspx, read
+# 2026-12-04) says "Election results are unofficial until they are
+# certified" and "Final election results will be certified and made
+# available on December 10." December 10 is the 37th day after 2026-11-03,
+# the ORS 254.555(1) deadline (computed). The results site,
+# https://results.oregonvotes.gov/, is headed "Unofficial ... General
+# Election November 3, 2026 ... Results last updated: 12/4/2026 | 3:15 PM PT".
+# Of the five executives only the Governor was on the November ballot; the
+# Commissioner of the Bureau of Labor and Industries was decided at the May
+# primary (see that office), and the other three were elected in 2024.
+#
+# No Lieutenant Governor and no joint ticket. "There is no lieutenant
+# governor in Oregon." (Blue Book, Governor page). The Secretary of State is
+# first in succession and runs elections (above): if the Governor's office
+# becomes vacant, it passes to "the Secretary of State; or if there be none
+# ... then the State Treasurer; ... then the President of the Senate; ...
+# then the Speaker of the House of Representatives" (Const. Art. V, Sec. 8a).
+#
+# Elected statewide executives: five. "Oregonians elect five statewide
+# officials to manage the executive branch of government. These officials
+# are the governor, secretary of state, treasurer, attorney general, and
+# commissioner of labor and industries."
+# (https://sos.oregon.gov/blue-book/government/Pages/state-executive.aspx).
+# ORS 249.215(4) defines "state office" as "the office of Governor, Secretary
+# of State, State Treasurer, Attorney General and Commissioner of the Bureau
+# of Labor and Industries".
+#
+# Ballot: parties nominate, by closed major-party primaries, for every office
+# here but the Commissioner of the Bureau of Labor and Industries, which is
+# nonpartisan. "A candidate of a major political party for public office or a
+# candidate for nonpartisan office shall be nominated only in the manner
+# provided in ORS 249.016 to 249.205." (ORS 249.016). An elector may run "for
+# the nomination to an office by the major political party of which the
+# elector is a member" (ORS 249.020(1)). The primary is held "on the third
+# Tuesday in May of each even-numbered year", the general "on the first
+# Tuesday after the first Monday in November of each even-numbered year" (ORS
+# 254.056). A candidate nominated by several parties appears once, with the
+# member party first: "the name of the political party of which the
+# candidate is a member and the names of not more than two other political
+# parties selected by the candidate shall be printed with the name of the
+# candidate" (ORS 254.135(3)(a)(F)); "The name of each candidate nominated
+# shall be printed on the ballot in but one place" (ORS 254.135(3)(a)). So
+# the first label is the holder's party. Ranked-choice voting is not in use:
+# Measure 117 (2024) failed, "Yes 893,668, No 1,219,013" (2024 official
+# abstract). Party: the Blue Book officer pages say "Democrat" ("Elizabeth
+# Steiner; Portland; Democrat"), as does its history PDF ("D = Democrat");
+# the 2024 official abstract's key reads "(D) Democratic".
+#
+# Terms: four years for all five executives. Start days: "all officers,
+# except the Governor elected at any regular general biennial election after
+# the adoption of this amendment shall assume the duties of their respective
+# offices on the first Monday in January following such election" (Const.
+# Art. II, Sec. 14). That gives 2023-01-02, 2025-01-06, 2027-01-04 and
+# 2029-01-01. The Governor's term starts on an event, not a date (see that
+# office). Cycles: the Governor and the Commissioner of the Bureau of Labor
+# and Industries in midterm years (2022, 2026); the Secretary of State,
+# Treasurer and Attorney General in presidential years (2024, 2028).
+#
+# Left out because voters do not elect them:
+# - Superintendent of Public Instruction: the Governor holds it ex officio
+#   (ORS 326.300(1); see the Governor).
+# - Auditor: the Secretary of State. "The Secretary of State shall be by
+#   virtue of holding the office, Auditor of Public Accounts" (Art. VI, Sec.
+#   2).
+# - Insurance Commissioner: within the Department of Consumer and Business
+#   Services, whose director the Governor appoints: "the Governor shall
+#   appoint the director, who shall hold office at the pleasure of the
+#   Governor" (ORS 705.105(3),
+#   https://www.oregonlegislature.gov/bills_laws/ors/ors705.html). The
+#   subsection on the Commissioner's own appointment was not quoted.
+# - Director of Agriculture: "The director shall be appointed by the
+#   Governor, subject to confirmation by the Senate ... and shall serve
+#   during the pleasure of the Governor." (ORS 561.010,
+#   https://www.oregonlegislature.gov/bills_laws/ors/ors561.html).
+# Oregon has no elected comptroller, land commissioner or utility
+# commission; state lands are run by the State Land Board (Governor,
+# Secretary of State, Treasurer; Blue Book).
+state: OR
+
+offices:
+  # "The cheif [sic] executive power of the State, shall be vested in a
+  # Governor, who shall hold his office for the term of four years; and no
+  # person shall be eligible to such office more than Eight, in any period of
+  # twelve years." (Art. V, Sec. 1). "The official term of the Governor shall
+  # commence upon the publication of the returns by the Speaker of the House
+  # of Representatives, as provided in section 4, Article V, Oregon
+  # Constitution ... and the Governor shall be inaugurated by taking the oath
+  # of office." (ORS 176.010). "The term of office of the Governor ceases when
+  # the successor of the Governor, having been declared elected by the
+  # Legislative Assembly as provided in the Constitution, is inaugurated by
+  # taking the oath of office." (ORS 176.020). Plurality wins: "The person
+  # having the highest number of votes for Governor, shall be elected" (Art.
+  # V, Sec. 5). The Governor is also the Superintendent of Public
+  # Instruction: "As provided by section 1, Article VIII of the Oregon
+  # Constitution, the Governor is the Superintendent of Public Instruction."
+  # (ORS 326.300(1), https://www.oregonlegislature.gov/bills_laws/ors/ors326.html),
+  # so that is not a separate office.
+  #
+  # Open States lists Governor Tina Kotek, 2023-01-09 to 2027-01-11 (checked
+  # 2026-12-04). Blue Book: "Tina Kotek, Portland; Democrat; elected 2022;
+  # term expires January 2027." So holders come from Open States. The
+  # 2027-01-11 end is Open States', not computed from a date rule: the term
+  # ends when the successor is declared and sworn in (ORS 176.020). Recent
+  # terms began on the second Monday of January, the day legislators' terms
+  # begin (Blue Book history: "Kotek, Tina—D Jan. 9, 2023–"; "Kitzhaber,
+  # John—D Jan. 10, 2011–"), but no page read states the 2027 date.
+  #
+  # The 2026 result is pending, so no successor or new term is listed. The
+  # Secretary of State does not canvass the Governor's general-election vote
+  # (ORS 254.555(1)(a)); the Speaker publishes the returns before both houses
+  # (Art. V, Sec. 4), and the term begins on that publication (ORS 176.010).
+  # The latest official figure is the unofficial count: "Governor ... 1318
+  # out of 1318 Precincts Reported ... Brett Smith Pacific Green 58,308 ...
+  # Tina Kotek Democrat, Working Families 1,062,797 ... Christine Drazan
+  # Republican, Libertarian 869,593 ... Write-in 2,402 ... total votes
+  # 1,993,100" (https://results.oregonvotes.gov/resultsSW.aspx?type=SWPAR&map=CTY,
+  # "Results last updated: 12/4/2026 | 3:15 PM PT"); the page marks no
+  # winner. Once the Legislative Assembly declares the result and the start
+  # day is stated, curate this office with Kotek's row (id
+  # c136922d-c34a-4b53-a56b-2201b139d469, from her Open States executive
+  # file; she also has a retired record as a former representative,
+  # 818b4cd1-...).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx
+      - https://www.oregonlegislature.gov/bills_laws/ors/ors176.html
+      - https://sos.oregon.gov/blue-book/government/Pages/governor-bio.aspx
+      - https://sos.oregon.gov/elections/Pages/current-election.aspx
+      - https://results.oregonvotes.gov/resultsSW.aspx?type=SWPAR&map=CTY
+    actions:
+      # Loaded 2026-12-04 (HTTP 200) with forms for messages, help with state
+      # services, event invitations, meetings and public records.
+      - label: Contact the Governor or ask her office for help with a state agency
+        url: https://www.oregon.gov/gov/pages/contact-us.aspx
+
+  # "There shall be elected by the qualified electors of the State, at the
+  # times and places of choosing Members of the Legislative Assembly, a
+  # Secretary, and Treasurer of State, who shall severally hold their offices
+  # for the term of four years; but no person shall be eligible to either of
+  # said offices more than Eight in any period of Twelve years" (Art. VI,
+  # Sec. 1). "The Secretary of State shall be by virtue of holding the
+  # office, Auditor of Public Accounts, and shall perform such other duties
+  # as shall be assigned to the Secretary of State by law." (Art. VI, Sec.
+  # 2). First in succession to the Governor (Art. V, Sec. 8a, quoted at the
+  # top).
+  #
+  # Open States lists Secretary of State Tobias Read, 2025-01-06 to
+  # 2029-01-01 (checked 2026-12-04), which agrees with the Blue Book history
+  # ("Read, Tobias—D Jan. 6, 2025- Elected 2024") and with the term computed
+  # from Art. II, Sec. 14. So holders come from Open States. Not on the 2026
+  # ballot.
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx
+      - https://sos.oregon.gov/blue-book/government/Pages/secretary-of-state-bio.aspx
+      - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
+    actions:
+      # Loaded 2026-12-04 (HTTP 200): "Welcome to Oregon's My Vote website."
+      - label: Check your voter registration and ballot status (My Vote)
+        url: https://sos.oregon.gov/elections/Pages/myvote.aspx?lang=en
+
+  # Elected with the Secretary of State for four years (Art. VI, Sec. 1,
+  # quoted above). "The powers, and duties of the Treasurer of State shall be
+  # such as may be prescribed by law." (Art. VI, Sec. 4). Blue Book: "The
+  # state treasurer is elected to a four-year term and is limited to two
+  # consecutive terms in office during any 12-year period." Second in
+  # succession to the Governor (Art. V, Sec. 8a).
+  #
+  # Curated: Open States has no Treasurer in its executive folder (checked
+  # 2026-12-04). It has Elizabeth Steiner only in its retired folder, as a
+  # former state senator (see Holders).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx
+      - https://sos.oregon.gov/blue-book/government/Pages/treasurer-bio.aspx
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, title "Oregon Unclaimed Property -
+      # Official State Website"); its search is drawn by script.
+      - label: Search for unclaimed property owed to you
+        url: https://unclaimed.oregon.gov
+
+  # A statutory office, not in the constitution. "The Attorney General shall
+  # be elected by the electors of this state at the regular general election
+  # in the same manner as other state officers are elected. The term of the
+  # Attorney General shall commence on the first Monday in January of the
+  # year succeeding election. The Attorney General shall hold office for the
+  # term of four years" (ORS 180.020). Vacancies are filled by the Governor
+  # "until the next general election" (ORS 180.040).
+  #
+  # Open States lists Attorney General Dan Rayfield, 2024-12-31 to 2029-01-01
+  # (checked 2026-12-04). The start is his oath day: "Dan was sworn in as
+  # Oregon's Attorney General on December 31, 2024."
+  # (https://www.doj.state.or.us/oregon-department-of-justice/office-of-the-attorney-general/attorney-general-dan-rayfield/);
+  # the Blue Book history gives "Jan. 1, 2025". The end agrees with the term
+  # computed from ORS 180.020. So holders come from Open States. Not on the
+  # 2026 ballot.
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.oregonlegislature.gov/bills_laws/ors/ors180.html
+      - https://sos.oregon.gov/blue-book/government/Pages/justice-bio.aspx
+      - https://www.doj.state.or.us/oregon-department-of-justice/office-of-the-attorney-general/attorney-general-dan-rayfield/
+    actions:
+      # Loaded 2026-12-04 (HTTP 200) with "File a Complaint Online" and the
+      # consumer hotline. The complaint form itself is on
+      # justice.oregon.gov, whose robots.txt disallows tools (hand check).
+      - label: Get help with a consumer problem or file a complaint
+        url: https://www.doj.state.or.us/consumer-protection/
+
+  # A statutory office. "The Bureau of Labor and Industries shall be under
+  # the control of the Commissioner of the Bureau of Labor and Industries
+  # which office hereby is created. ... The Commissioner of the Bureau of
+  # Labor and Industries shall be elected for a term of four years." (ORS
+  # 651.030(1), (2)). Slug `labor-commissioner`; the Blue Book history says
+  # the "Labor Commissioner" title became "Commissioner of the Bureau of
+  # Labor and Industries" in 1979.
+  #
+  # Ballot: nonpartisan. "'Nonpartisan office' means the office of judge,
+  # Commissioner of the Bureau of Labor and Industries, ..." (ORS
+  # 249.002(7)). "If a candidate for nonpartisan office receives a majority
+  # of votes cast for the office, that candidate is elected" at the May
+  # primary; otherwise the top two go on to November (ORS 249.088(1)). Blue
+  # Book: "Christina Stephenson, Washington County; nonpartisan".
+  #
+  # Curated: Open States has no Commissioner in any folder (checked
+  # 2026-12-04).
+  #
+  # The 2026 race was not on the November ballot (the statewide nonpartisan
+  # results page lists only circuit court judges and three district
+  # attorneys), so it was decided at the 2026-05-19 primary, whose results
+  # were certified 2026-06-25: "Today, Oregon Secretary of State Tobias Read
+  # certified the results of the 2026 May statewide election."
+  # (https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/secretary-read-certifies-may-2026-election-results-confirms-historic-turnout).
+  # That release names no winners, and the "2026 May Primary Election
+  # Official Results" PDF
+  # (https://records.sos.state.or.us/ORSOSCMSearch/Search/RecordViewer.aspx?uri=16180585)
+  # answered HTTP 500, so the winner is unknown and no successor is listed
+  # (hand check). The new term, 2027-01-04 to 2031-01-06, is computed from
+  # Art. II, Sec. 14.
+  #
+  # The action link redirects (301) to https://complaints.boli.oregon.gov/home/landing
+  # (title "BOLI COMPLAINTS FILING").
+  - slug: labor-commissioner
+    title: Commissioner of the Bureau of Labor and Industries
+    category: statewide
+    seats: 1
+    ballot: nonpartisan
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.oregonlegislature.gov/bills_laws/ors/ors651.html
+      - https://www.oregonlegislature.gov/bills_laws/ors/ors249.html
+      - https://sos.oregon.gov/blue-book/government/Pages/labor-industries-bio.aspx
+    actions:
+      - label: File a wage or discrimination complaint with BOLI
+        url: https://www.oregon.gov/boli/workers/Pages/complaint.aspx
+
+  # "the Senate shall never exceed thirty and the House of Representatives
+  # sixty members" (Art. IV, Sec. 2). "The 30 senatorial districts are as
+  # follows" (ORS 188.305, the 2021 plan), each made of two House districts
+  # ("Senate District ... House District Numbers ... 1 1 & 2 ... 2 3 & 4").
+  # Single-member districts. "The Senators shall be elected for the term of
+  # four years, and Representatives for the term of two years. The term of
+  # each Senator and Representative shall commence on the second Monday in
+  # January following his election". Senators are staggered: "The Senators
+  # shall continue to be divided into two classes ... so that one-half, as
+  # nearly as possible, of the number of Senators shall be elected
+  # biennially." (Art. IV, Sec. 4(1), (2)). The classes are not odd and even:
+  # the 2026 results list Senate contests in Districts 3, 4, 6, 7, 8, 10, 11,
+  # 13, 15, 16, 17, 19, 20, 24 and 26 (unofficial). Members elected
+  # 2026-11-03 take office 2027-01-11, computed from the second-Monday rule.
+  # Open States writes the districts as plain numbers, "1" to "30" (checked
+  # 2026-12-04).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx
+      - https://www.oregonlegislature.gov/bills_laws/ors/ors188.html
+
+  # The House districts run to "(60) Sixtieth" (ORS 188.300, the 2021 plan).
+  # Single-member districts, two-year terms beginning the second Monday of
+  # January (Art. IV, Sec. 4(1), quoted above), so all 60 members elected
+  # 2026-11-03 take office 2027-01-11, computed from that rule. Open States
+  # writes the districts as plain numbers, "1" to "60" (checked 2026-12-04).
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx
+      - https://www.oregonlegislature.gov/bills_laws/ors/ors188.html
+
+holders:
+  # Term dates are computed from Art. II, Sec. 14 ("on the first Monday in
+  # January following such election"; see the top), except where a quote
+  # below states them. Ids are Open States' where it lists the person, in
+  # any folder (an id is the person).
+
+  # "Elizabeth Steiner; Portland; Democrat; elected November 2024; term
+  # expires January 2029." (Blue Book). "Elizabeth Steiner is Oregon's 30th
+  # Treasurer." (https://www.oregon.gov/treasury/Pages/About-Treasurer-Steiner.aspx).
+  # 2024 official abstract: "State Treasurer ... King Mary (WF) Boquist Brian
+  # J (R) **Steiner Elizabeth (D) ... Total 155,473 919,794 1,050,119 1,882".
+  # took_office_on and the term, 2025-01-06 to 2029-01-01, are computed from
+  # Art. II, Sec. 14; the Blue Book history prints "Steiner, Elizabeth—D Jan.
+  # x, 2025-", so the day is not stated. The next election,
+  # 2028-11-07, is computed from ORS 254.056(1). Party: Blue Book,
+  # "Democrat". Open States id from its retired folder, filed as "Elizabeth
+  # Steiner Hayward": a Democratic Oregon senator (District 17) whose role
+  # ends 2025-01-06, the day her Treasurer's term began.
+  - id: 6d13ab21-8561-4e7b-aa00-82a9fe1b9519
+    office: treasurer
+    name: Elizabeth Steiner
+    party: Democrat
+    took_office_on: 2025-01-06
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://sos.oregon.gov/blue-book/government/Pages/treasurer-bio.aspx
+      - https://www.oregon.gov/treasury/Pages/About-Treasurer-Steiner.aspx
+      - https://records.sos.state.or.us/ORSOSCMSearch/Search/RecordViewer.aspx?uri=13735458
+
+  # "Hoyle, Val Jan. 7, 2019– Dec. 16, 2022 Elected 2018 ... Stephenson,
+  # Christina Jan. 2, 2023– Elected 2022" (Blue Book history, p. 23). That
+  # states took_office_on and the term's start, matching Art. II, Sec. 14.
+  # "Christina Stephenson, Washington County; nonpartisan; elected Nov 2022;
+  # term expires January 2027." (Blue Book). "Commissioner Christina
+  # Stephenson Term of office 2023-2027 ... Christina Stephenson is Oregon's
+  # 11th Labor Commissioner." (BOLI). The term's end, 2027-01-04, is computed
+  # from Art. II, Sec. 14. No party: the office is nonpartisan (ORS
+  # 249.002(7)). No next election: the 2026 race was decided at the
+  # 2026-05-19 primary, and its winner is a hand check (see the office), so
+  # no row follows hers. Open States has no record of her in data/or, so the
+  # id is new.
+  - id: 362f03ee-968b-4a86-b7a1-aacddf0f9b71
+    office: labor-commissioner
+    name: Christina Stephenson
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+    sources:
+      - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
+      - https://sos.oregon.gov/blue-book/government/Pages/labor-industries-bio.aspx
+      - https://www.oregon.gov/boli/about/Pages/about-the-commissioner.aspx

@@ -1,0 +1,411 @@
+# Pennsylvania: its elected state offices.
+#
+# Pennsylvania's constitution, statutes and legislature are closed to tools.
+# www.palegis.us (the General Assembly's site, which also hosts the
+# Constitution and the Consolidated Statutes) and the old
+# www.legis.state.pa.us answered robots.txt with HTTP 403 ("403 Forbidden -
+# You do not have permission to view this directory or page", Legislative
+# Data Processing Center) on 2026-12-04; www.pasen.gov redirects its pages
+# there; www.pacodeandbulletin.gov disallows every path. So no text of Art.
+# II (legislature), Art. IV (executive) or the Election Code was read
+# directly (hand check). Constitution facts below come only where another
+# official body quotes them: the Treasury Department quotes Art. IV, Sec. 18
+# in full (https://www.patreasury.gov/historical-bios/), and the
+# Legislative Reapportionment Commission paraphrases Art. II, Sec. 16
+# (https://www.redistricting.state.pa.us/legislative/). The Department of
+# State's results site (www.electionreturns.pa.gov) and candidate database
+# (www.pavoterservices.pa.gov) answered with an Incapsula challenge, so no
+# official statewide result was read there (hand check).
+#
+# Certification: the 2026 general election is not yet certified by the
+# Secretary of the Commonwealth. Counties had to certify by 2026-11-23:
+# "Last day for the county boards of elections to certify returns from the
+# November election with the Secretary of the Commonwealth." (2026 General
+# Election Calendar, PDF page 16,
+# https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2026/2026-general-election-calendar.pdf).
+# No certification release was on pa.gov on 2026-12-04 (the pa.gov sitemap
+# has none, and the newsroom list, drawn by script, loaded empty; hand
+# check). In 2024 the Secretary certified on December 4 ("Secretary of the
+# Commonwealth Al Schmidt certified the results of Pennsylvania's 2024
+# general election today",
+# https://www.pa.gov/agencies/dos/newsroom/secretary-of-the-commonwealth-certifies-2024-general-election-re).
+# So no 2026 winner is listed below.
+#
+# Who runs elections: the Department of State, led by the Secretary of the
+# Commonwealth, who is appointed (see the left-out offices below). "The
+# Pennsylvania Department of State, led by the Secretary of the
+# Commonwealth, is responsible for ensuring the integrity of the electoral
+# process" (https://www.pa.gov/agencies/dos/about). County boards of
+# elections run the count and certify to the Secretary.
+#
+# Governor and Lieutenant Governor: nominated separately at the primary,
+# elected jointly in the general. The 2026 filing-fee table lists "1.
+# Governor $200 2,000 ..." and "2. Lt. Governor $200 1,000 ..." as separate
+# nomination-petition offices (2026 calendar, PDF page 18), and "The
+# Republican race for lieutenant governor was the only contested statewide
+# race on the ballot" (Secretary's primary certification, June 17, 2026,
+# https://www.pa.gov/agencies/dos/newsroom/secretary-of-the-commonwealth-certifies-2026-primary-election-re).
+# In the general: "Governor and Lieutenant Governor – Statewide – Vote for
+# the candidates of one party for Governor and Lieutenant Governor", with
+# "JOSH SHAPIRO AND AUSTIN DAVIS (DEMOCRATIC) [101]" as one choice
+# (Philadelphia City Commissioners, https://vote.phila.gov/voting/candidates-for-office/).
+#
+# Ballot: parties nominate, in closed primaries. "Pennsylvania has a closed
+# primary system. This means that Republican voters can vote only for
+# Republican candidates and Democratic voters can vote only for Democratic
+# candidates. The candidates who receive the highest number of votes go on
+# to run in the general election."
+# (https://www.pa.gov/agencies/vote/elections/types-of-elections). Minor
+# parties and political bodies reach the general ballot by nomination papers
+# (2026 calendar). Party: the Philadelphia County Board of Elections results
+# label "TIM DEFOOR REP Republican" and "STACY GARRITY REP Republican" (2024
+# general,
+# https://philadelphiaresults.azurewebsites.us/ResultsSW.aspx?type=STW&map=CTY&cid=04&eid=61),
+# written below as Republican. Those pages are headed "Unofficial 2024
+# General Election Results", so they are used only for the party label, not
+# for totals.
+#
+# Terms. Only the Auditor General's and State Treasurer's rule was read:
+# "The terms of the Auditor General and of the State Treasurer shall each be
+# four years from the third Tuesday of January next ensuing his election.
+# They shall be chosen by the qualified electors of the Commonwealth at
+# general elections but shall not be eligible to serve continuously for
+# more than two successive terms." (Art. IV, Sec. 18, as quoted by the
+# Treasury Department). That gives 2025-01-21 and 2029-01-16. The Governor's,
+# Lieutenant Governor's and Attorney General's terms (Art. IV, Secs. 3 and
+# 4.1) and the legislators' (Art. II, Secs. 2-3) were not readable; their
+# four- and two-year lengths below rest on the election pattern, and their
+# start days (leads: 2027-01-19 for the Governor, 2026-12-01 for
+# legislators) are not written as fields.
+#
+# Only five executive offices are elected statewide: "In a general election,
+# Pennsylvanians vote for ... Pennsylvania governor and lieutenant governor,
+# Pennsylvania General Assembly members (state Senators and state
+# Representatives), Attorney general, auditor general, and state treasurer"
+# (types-of-elections page). The last three were elected in 2024; only the
+# Governor and Lieutenant Governor were on the 2026 statewide ballot ("In
+# 2026, statewide offices appearing on the ballot include the following:
+# Governor Lieutenant Governor", 2026 calendar, PDF page 20).
+#
+# Left out because they are appointed:
+# - Secretary of the Commonwealth, who runs the Department of State and
+#   elections, appointed by the Governor with Senate confirmation. "Gov. Josh
+#   Shapiro appointed Al Schmidt as Acting Secretary of the Commonwealth on
+#   Jan. 17, 2023, and Schmidt officially became Secretary on June 29, 2023."
+#   (https://www.pa.gov/governor/administration/cabinet/state). "Pursuant to
+#   Pennsylvania Constitution Article IV Section 8b, Schmidt took office
+#   after the Senate did not act upon his nomination within 25 legislative
+#   days." (https://www.pa.gov/agencies/dos/newsroom/al-schmidt-takes-office-as-secretary-of-the-commonwealth-).
+#   Open States files him as "secretary of state" (Al-Schmidt-6726e869-...,
+#   end 2027-01-04); the office is appointed, so it is not listed here.
+# - Secretary of Education, Insurance Commissioner, Secretary of Agriculture,
+#   Secretary of Labor and Industry and Secretary of Revenue, all members of
+#   "The Governor's Cabinet" ("Dr. Carrie Rowe Secretary of Education",
+#   "Michael Humphreys Insurance Commissioner", "Russell Redding Secretary of
+#   Agriculture", "Nancy Walker Secretary of Labor and Industry",
+#   https://www.pa.gov/governor/administration/cabinet). None is on any
+#   ballot.
+# Pennsylvania has no elected Secretary of State, comptroller, insurance,
+# labor, agriculture or land commissioner.
+state: PA
+
+offices:
+  # "In a general election, Pennsylvanians vote for federal, state, and
+  # local officials, including: ... Pennsylvania governor and lieutenant
+  # governor," (types-of-elections page). Joint ticket in the general,
+  # separate primaries (see the top). Term length four years on the election
+  # pattern (elected 2022 and 2026); Art. IV, Sec. 3 was not readable.
+  #
+  # Open States lists Governor Josh Shapiro, 2023-01-17 to 2027-01-19
+  # (checked 2026-12-04), which covers his current term: "January 17, 2023
+  # ... Today, following his swearing-in as the 48th Governor of
+  # Pennsylvania, Governor Josh Shapiro delivered his inaugural address"
+  # (https://www.pa.gov/governor/newsroom/2023-press-releases/governor-shapiro-inaugural-address-as-prepared).
+  # So holders come from Open States.
+  #
+  # The 2026 result is pending certification by the Secretary of the
+  # Commonwealth (see the top). The latest official figure is the counties'
+  # reported total in the Department of State's risk-limiting audit report
+  # (Arlo export dated 2026-11-19,
+  # https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/risk-limiting-audit-reports/2026-general-election/audit-report-november-3-2026-general-election-2026-11-19t1653z.csv,
+  # linked from
+  # https://www.pa.gov/agencies/vote/elections/post-election-audits):
+  # "Governor,Targeted,1,1,5033209,JOSH SHAPIRO: 3027775; STACY GARRITY:
+  # 1912587; KEN KRAWCHUK: 64834". The audit met its risk limit
+  # ("1,Governor,Targeted,14,Yes,0.0688778413"), but it is not a
+  # certification. Running mates: Austin Davis (D), Jason Richey (R), John
+  # Thomas (Libertarian) (vote.phila.gov). Once the Secretary certifies (and
+  # the 2027 start day is read on an official page; lead 2027-01-19, the
+  # third Tuesday), this office should turn `curated`: if Shapiro is
+  # re-elected, his row (id ac7497c7-0a0d-495f-98ce-75dedbfeb0c7, from his
+  # Open States executive file; a retired record for him as a former
+  # representative is 0aa38ee7-...) lists both terms. Hand check: whether the
+  # General Assembly must also open and declare these returns in January
+  # (Art. IV, Sec. 2, lead).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.pa.gov/agencies/vote/elections/types-of-elections
+      - https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2026/2026-general-election-calendar.pdf
+      - https://vote.phila.gov/voting/candidates-for-office/
+      - https://www.pa.gov/agencies/vote/elections/post-election-audits
+    actions:
+      # Loaded 2026-12-04: "Contact the Governor's Office ... Call the
+      # Governor's Office: 717-787-2500".
+      - label: Contact the Governor's office
+        url: https://www.pa.gov/governor/contact-us
+
+  # "Pennsylvania's Lieutenant Governor also serves as President of the
+  # State Senate and presides over the legislative body when it is in
+  # session." "According to the Pennsylvania Constitution, the lieutenant
+  # governor serves as chair of the state Board of Pardons"
+  # (https://www.pa.gov/ltgovernor/about/lt-governor-austin-davis).
+  # Nominated separately ("2. Lt. Governor $200 1,000", 2026 calendar, PDF
+  # page 18), elected jointly with the Governor. Term length as for the
+  # Governor.
+  #
+  # Open States lists Lieutenant Governor Austin A. Davis, 2023-01-17 to
+  # 2027-01-19 (checked 2026-12-04), so holders come from Open States. The
+  # 2026 result is pending certification by the Secretary of the
+  # Commonwealth: Davis is Shapiro's running mate on the ticket that leads
+  # the audit report's count (quoted under the Governor). Once certified,
+  # this office should turn `curated` as for the Governor (Davis's id
+  # e5de67f9-3e82-4e65-89ce-47aa0772d1f8, from his Open States executive
+  # file).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2026/2026-general-election-calendar.pdf
+      - https://www.pa.gov/agencies/dos/newsroom/secretary-of-the-commonwealth-certifies-2026-primary-election-re
+      - https://www.pa.gov/ltgovernor/about/lt-governor-austin-davis
+      - https://vote.phila.gov/voting/candidates-for-office/
+    actions:
+      # Loaded 2026-12-04: "Apply for Clemency ... Apply online". The
+      # Lieutenant Governor chairs the Board of Pardons (office page).
+      - label: Apply for a pardon or commutation (Board of Pardons, chaired by the Lieutenant Governor)
+        url: https://www.pa.gov/services/bop/apply-for-clemency
+      # Loaded 2026-12-04: "Contact the Lt. Governor's Office".
+      - label: Contact the Lieutenant Governor's office
+        url: https://www.pa.gov/ltgovernor/contact-the-lt--governor-s-office
+
+  # "At the primary election of 1978, Pennsylvania voters approved a
+  # Constitutional amendment providing for the election of an Attorney
+  # General effective with the general election of 1980."
+  # (https://www.attorneygeneral.gov/the-office/history/). Under the
+  # Commonwealth Attorneys Act the Attorney General is "the Commonwealth's
+  # chief law enforcement officer charged with the responsibility for the
+  # prosecution of organized crime and public corruption"
+  # (https://www.attorneygeneral.gov/the-office/meet-the-attorney-general/).
+  # Term length four years on the office's own list of elected Attorneys
+  # General ("Josh Shapiro January 17, 2017 January 17, 2023", "David W.
+  # Sunday January 21, 2025 Present"); Art. IV, Sec. 4.1 was not readable.
+  #
+  # Open States lists Attorney General Dave Sunday, 2025-01-21 to 2029-01-16
+  # (checked 2026-12-04), and the office's history page agrees on the start
+  # ("David W. Sunday January 21, 2025 Present"). So holders come from Open
+  # States. Not on the 2026 ballot.
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.attorneygeneral.gov/the-office/history/
+      - https://www.attorneygeneral.gov/the-office/meet-the-attorney-general/
+      - https://www.pa.gov/agencies/vote/elections/types-of-elections
+    actions:
+      # Loaded 2026-12-04: "receives more than 50,000 complaints and
+      # referrals each year".
+      - label: File a consumer complaint with the Attorney General
+        url: https://www.attorneygeneral.gov/submit-a-complaint/
+
+  # Art. IV, Sec. 18 (quoted at the top, from the Treasury's page). "The
+  # position of auditor general was created by an act of the General
+  # Assembly in 1809 and appointed by the governor until 1850, when it became
+  # an elected office. The auditor general can serve a maximum of two,
+  # four-year terms." "The Pennsylvania Department of the Auditor General is
+  # the chief fiscal watchdog of the Commonwealth. It is responsible for
+  # using audits to ensure that taxpayer dollars are spent legally and
+  # properly." (https://www.paauditor.gov/about-the-department/). Slug
+  # `auditor`, as in every other state, titled as Pennsylvania titles it.
+  #
+  # Curated: Open States has no Auditor General (checked 2026-12-04).
+  - slug: auditor
+    title: Auditor General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.patreasury.gov/historical-bios/
+      - https://www.paauditor.gov/about-the-department/
+      - https://www.pa.gov/agencies/vote/elections/types-of-elections
+    actions:
+      # Loaded 2026-12-04: "we may review allegations of improper use of
+      # state tax dollars if the subject of the audit is within our
+      # statutory authority"; the department "has no enforcement authority"
+      # and cannot review federal, county or local money.
+      - label: Report misuse of state tax dollars to the Auditor General
+        url: https://www.paauditor.gov/take-action/file-a-report/
+
+  # Art. IV, Sec. 18 (quoted at the top). "Under Pennsylvania's state
+  # constitution, the State Treasurer serves as chief executive of the
+  # Pennsylvania Treasury Department (Treasury)." "Treasury is an independent
+  # agency responsible for the receipt and disbursement of funds by the
+  # Commonwealth, as well as the deposit, investment, and safekeeping of
+  # money and securities belonging to the Commonwealth."
+  # (https://www.patreasury.gov/about/).
+  #
+  # Curated: Open States has no State Treasurer (checked 2026-12-04).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.patreasury.gov/historical-bios/
+      - https://www.patreasury.gov/about/
+      - https://www.pa.gov/agencies/vote/elections/types-of-elections
+    actions:
+      # https://www.patreasury.gov/unclaimed-property/ redirects here (meta
+      # refresh). Loaded 2026-12-04 with the title "PA Unclaimed Property";
+      # its body is drawn by script, so the search form was not seen.
+      - label: Search for unclaimed property
+        url: https://www.searchandclaimpa.gov/
+
+  # "Article 2, Section 16 of the Pennsylvania Constitution provides for the
+  # Commonwealth to be divided into 50 senatorial and 203 representative
+  # districts." (Legislative Reapportionment Commission). 50 single-member
+  # districts from the Commission's 2021 plan (adopted 2022-02-04); they
+  # split counties ("MONTGOMERY and PHILADELPHIA Counties. Part of
+  # MONTGOMERY County ... and Part of PHILADELPHIA County",
+  # https://www.pa.gov/agencies/vote/resources/redistricting/pennsylvania-redistricting-state-senate),
+  # so they need their own map. Four-year staggered terms (lead; Art. II, Sec. 3
+  # was not readable): Philadelphia's 2026 ballot had Senate
+  # districts 2, 4 and 8 only ("Senator in the General Assembly – 2nd
+  # District – Vote for 1 ... 4th District ... 8th District",
+  # vote.phila.gov), though districts 1, 3, 5 and 7 also lie in
+  # Philadelphia, which fits even-numbered seats in 2026. Titled as the
+  # ballot titles it.
+  #
+  # Holders from Open States, although it does not list the 2026 class yet:
+  # its Pennsylvania legislators were last updated 2026-11-05 ("People
+  # legislators update pa 2026-11-05-00-33", commit 81ef38c,
+  # https://github.com/openstates/people/tree/main/data/pa/legislature),
+  # with no end dates and no role starting 2026-12-01. The new members'
+  # terms likely began 2026-12-01 (lead: Art. II, Sec. 2 starts terms "on the first day of
+  # December next after their election"; the constitution was not readable,
+  # and Open States' role dates fit it: 57 roles start 2022-12-01, 20 start
+  # 2024-12-01). If Open States has not listed the 2026 class by about
+  # 2026-12-15, both chambers turn curated, as for New Hampshire (Joe,
+  # 2026-12-04; research/manual-checks.md). Open States writes the districts
+  # "1" to "50", plain numbers, so no district_names are needed.
+  - slug: state-senate
+    title: Senator in the General Assembly
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.redistricting.state.pa.us/legislative/
+      - https://www.pa.gov/agencies/vote/resources/redistricting/pennsylvania-redistricting-state-senate
+      - https://vote.phila.gov/voting/candidates-for-office/
+
+  # "50 senatorial and 203 representative districts" (Art. II, Sec. 16, as
+  # paraphrased above). 203 single-member districts from the Legislative
+  # Reapportionment Commission's plan. Two-year terms (lead; Art. II, Sec. 3
+  # was not readable): every seat was on the 2026 ballot ("In 2026, offices
+  # appearing on the ballot include: Governor Lieutenant Governor Senator in
+  # the General Assembly Representative in the General Assembly", 2026
+  # calendar, PDF page 20). Titled as the ballot titles it.
+  #
+  # Holders from Open States, which does not list the 2026 class yet (last
+  # updated 2026-11-05; see the Senate). The new members' terms likely began
+  # 2026-12-01 (lead, as for the Senate). Open States writes the districts
+  # "1" to "203", plain numbers, so no district_names are needed.
+  - slug: state-house
+    title: Representative in the General Assembly
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.redistricting.state.pa.us/legislative/
+      - https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2026/2026-general-election-calendar.pdf
+
+holders:
+  # Term dates are computed from Art. IV, Sec. 18 ("four years from the third
+  # Tuesday of January next ensuing his election"; see the top), except where
+  # a quote below states them: the current terms began 2025-01-21 (stated by
+  # both offices) and end 2029-01-16, computed from that rule. Both holders
+  # are in their second successive term, so neither may run in 2028 (Sec.
+  # 18), and no next election is given. Open States has no record of either
+  # in data/pa (executive, legislature or retired), so both ids are new.
+
+  # "Timothy L. DeFoor is Pennsylvania's 50th Auditor General. He was elected
+  # and then sworn in to office for his first term on January 19, 2021. He
+  # was reelected in 2024 and sworn in for a second term of office on January
+  # 21, 2025." That states took_office_on and the current term's start; the
+  # end, 2029-01-16, is computed from Art. IV, Sec. 18. Party: Philadelphia
+  # County Board of Elections, 2024 general, "AUDITOR GENERAL (VOTE FOR 1)
+  # ... TIM DEFOOR REP Republican".
+  - id: 6319751d-f898-48c5-be3b-f78f7040a92d
+    office: auditor
+    name: Timothy L. DeFoor
+    party: Republican
+    took_office_on: 2021-01-19
+    terms:
+      - began_on: 2025-01-21
+        ends_on: 2029-01-16
+    sources:
+      - https://www.paauditor.gov/about-the-department/about-the-auditor-general/
+      - https://www.patreasury.gov/historical-bios/
+      - https://philadelphiaresults.azurewebsites.us/ResultsSW.aspx?type=STW&map=CTY&cid=04&eid=61
+
+  # "Stacy was elected to her first term as Treasurer on November 3, 2020,
+  # and was sworn into office on January 19, 2021. She was elected to her
+  # second term on November 5, 2024, and was sworn in on January 21, 2025."
+  # That states took_office_on and the current term's start; the end,
+  # 2029-01-16, is computed from Art. IV, Sec. 18. Party: Philadelphia County
+  # Board of Elections, 2024 general, "STATE TREASURER (VOTE FOR 1) ... STACY
+  # GARRITY REP Republican". She was the Republican nominee for Governor in
+  # 2026 and trails on the reported count (see the Governor); she stays
+  # Treasurer to 2029 either way.
+  - id: 14676ce0-f0c5-4bdb-bb20-c49e9837be99
+    office: treasurer
+    name: Stacy Garrity
+    party: Republican
+    took_office_on: 2021-01-19
+    terms:
+      - began_on: 2025-01-21
+        ends_on: 2029-01-16
+    sources:
+      - https://www.patreasury.gov/treasurer/
+      - https://www.patreasury.gov/historical-bios/
+      - https://philadelphiaresults.azurewebsites.us/ResultsSW.aspx?type=STW&map=CTY&cid=04&eid=61

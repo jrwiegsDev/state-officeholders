@@ -1,0 +1,679 @@
+# South Carolina: its elected state offices.
+#
+# The constitution was read in the General Assembly's per-article PDFs
+# (https://www.scstatehouse.gov/scconstitution/A03.pdf for the legislature,
+# A04.pdf for the executive, A06.pdf for the other elected officers, A11.pdf
+# for education, A13.pdf for the militia), on 2026-12-04. The .php article
+# pages linked from the constitution's index answer HTTP 404; the PDFs load.
+# The S.C. Code of Laws was read on the same site's chapter pages
+# (https://www.scstatehouse.gov/code/t<NN>c<NNN>.php).
+#
+# Who runs elections: the State Election Commission, an appointed board, not
+# an elected officer. "There is hereby created the State Election Commission
+# composed of five members ... to be appointed by the Governor to serve terms
+# of four years" (S.C. Code 7-3-10(A)); its executive director "shall be the
+# chief administrative officer for the State Election Commission" (7-3-20(A)).
+# Conway Belangia has been executive director since April 2026 ("South
+# Carolina Senate Confirms Conway Belangia as State Election Commission
+# Executive Director", Commission post of 2026-04-21). Open States still lists
+# Howard Knapp as South Carolina's "chief election officer" (role ending
+# 2026-12-31): stale, and not an elected office, so not listed here. "The
+# State Election Commission shall, ex officio, constitute the Board of State
+# Canvassers." (7-17-210), which "shall then proceed to determine and declare
+# what persons have been duly elected" (7-17-250).
+#
+# The 2026 winners come from the Commission's candidate tracking for the
+# "11/3/2026 Statewide General Election"
+# (https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596),
+# whose "Candidate Status" column reads "Elected" or "Defeated in Election";
+# the list is drawn by a session form post, so it was read in a rendered page.
+# The 2022 general (electionId=21643) gives the sitting holders' party labels.
+# Certification: the Board of State Canvassers' approved minutes of
+# 2026-11-10 (https://scvotes.gov/wp-content/uploads/2026/11/11.10.2026-SBC-Minutes_Approved.pdf):
+# "Chairman Bolchoz made a motion to certify the results of all contests, with
+# the exception of those requiring recounts, in a single motion. ... The
+# motion passed unanimously." Recounts were ordered only for "U.S. House
+# District 2", "State House District 27" and "State House District 89". The
+# minutes of 2026-11-11 (https://scvotes.gov/wp-content/uploads/2026/11/11.11.2026-SBC-Minutes_Approved.pdf)
+# certify those recounts and, "due to amended vote totals reported by Calhoun
+# County", record that the Board "voted unanimously to approve the amended
+# results and recertify the 2026 General Election." Hand check: vote totals
+# were not read, because the official results host (www.enr-scvotes.org)
+# answered even its robots.txt with HTTP 403 "Request blocked".
+#
+# Governor and Lieutenant Governor: a joint ticket in the general election
+# since 2018. "All candidates for the offices of Governor and Lieutenant
+# Governor must be elected jointly in a manner prescribed by law so that each
+# voter casts a single vote to elect a candidate for the office of Governor
+# and Lieutenant Governor." (Art. IV, Sec. 8(C)). The running mate is named
+# after the primary: "A person nominated for the Office of Governor by primary
+# or convention ... must designate a qualified elector to be elected jointly
+# as Lieutenant Governor." and "No later than August first, a gubernatorial
+# candidate's designation for Lieutenant Governor must be in writing" (S.C.
+# Code 7-11-12(A), (C)).
+#
+# Ballot: parties nominate, with no fusion. "Nominations for candidates for
+# the offices to be voted on in a general or special election may be by
+# political party primary, by political party convention, or by petition"
+# (7-11-10(A)); "A candidate must not be nominated by more than one political
+# party for a single office for the same election." (7-11-10(C)). Primaries
+# are held "on the second Tuesday in June of each general election year, and
+# a second and third primary each two weeks successively thereafter, if
+# necessary" (7-13-40). Party: the candidate tracking's ballot label,
+# "Republican".
+#
+# Terms. "The term of office of the Governor shall be four years, beginning at
+# noon on the first Wednesday following the second Tuesday in January next
+# after his election and ending at noon on the first Wednesday following the
+# second Tuesday in January four years later." (Art. IV, Sec. 4). The
+# Lieutenant Governor must "continue in office for the same period" (Art. IV,
+# Sec. 8(A)), and the other elected officers hold office "for a term of four
+# years, coterminous with that of the Governor" (Art. VI, Sec. 7). Applied to
+# the calendar that gives 2023-01-11, 2027-01-13 and 2031-01-15. "The
+# Governor shall be elected by the qualified voters of the State at the
+# regular election every other even-numbered year after 1970." (Art. IV, Sec.
+# 3), and general elections fall "on the first Tuesday following the first
+# Monday in November in each even-numbered year" (7-13-10), so the next is
+# 2030-11-05, computed from those rules. Term limit: the Governor only. "No
+# person shall be elected Governor for more than two successive terms." (Art.
+# IV, Sec. 3).
+#
+# Left out because it is appointed:
+# - Adjutant General: elected until a 2015 amendment. "Beginning upon the
+#   expiration of the term of the Adjutant General serving in office on the
+#   date of the ratification of the provisions of this paragraph, the
+#   Adjutant General must be appointed by the Governor, upon the advice and
+#   consent of the Senate." (Art. VI, Sec. 7, second paragraph, added by 2015
+#   Act No. 1; same in Art. XIII, Sec. 4). The term then running ended in
+#   January 2019, so the office has been appointed since. It was not on the
+#   2026 ballot.
+# The Commission's 2026 general office list names exactly seven state
+# executive contests (Governor and Lieutenant Governor, Secretary of State,
+# State Treasurer, Attorney General, Comptroller General, State
+# Superintendent of Education, Commissioner of Agriculture), and Art. VI,
+# Sec. 7 names no others, so South Carolina has no elected auditor,
+# insurance, labor or land commissioner.
+state: SC
+
+offices:
+  # "The supreme executive authority of this State shall be vested in a Chief
+  # Magistrate, who shall be styled \"The Governor of the State of South
+  # Carolina.\"" (Art. IV, Sec. 1). Art. IV, Secs. 3-4 (quoted at the top).
+  # 2026: "Governor and Lieutenant Governor | Alan Wilson | Mike Reichenbach
+  # (Active) | Republican | State | Elected".
+  #
+  # Curated, like the other six: Open States lists the Governor, Lieutenant
+  # Governor and Attorney General with terms ending 2027-01-13 and no
+  # successor, and has no Secretary of State, Treasurer, Comptroller General,
+  # Superintendent of Education or Commissioner of Agriculture (checked
+  # 2026-12-04). Every office changes hands or starts a new term on
+  # 2027-01-13.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.scstatehouse.gov/scconstitution/A04.pdf
+      - https://www.scstatehouse.gov/code/t07c011.php
+      - https://www.scstatehouse.gov/code/t07c013.php
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, title "Contact | S.C. Governor Henry
+      # McMaster").
+      - label: Contact the Governor's office
+        url: https://governor.sc.gov/contact-governors-office
+
+  # "A Lieutenant Governor must be chosen at the same time, in the same
+  # manner, continue in office for the same period, and be possessed of the
+  # same qualifications as the Governor." (Art. IV, Sec. 8(A)). Joint ticket
+  # (Art. IV, Sec. 8(C), quoted at the top). The office has not presided over
+  # the Senate since 2019: Art. IV, Secs. 9 and 10 ("Lieutenant Governor to be
+  # President of Senate") are "Reserved by 2014 Act No. 214 ... eff November
+  # 6, 2018".
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.scstatehouse.gov/scconstitution/A04.pdf
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+    actions:
+      # The office's own site, ltgov.sc.gov, resolves but no connection
+      # completed on 2026-12-04 (hand check). The Governor's contact page,
+      # loaded the same day, lists "Contact Lt. Governor Evette" with a mail
+      # address.
+      - label: Contact the Lieutenant Governor (mail address on the Governor's contact page)
+        url: https://governor.sc.gov/contact-governors-office
+
+  # "There shall be elected by the qualified voters of the State a Secretary
+  # of State, an Attorney General, a Treasurer, a Superintendent of
+  # Education, Comptroller General, Commissioner of Agriculture, and an
+  # Adjutant General who shall hold their respective offices for a term of
+  # four years, coterminous with that of the Governor." (Art. VI, Sec. 7). The
+  # office "regulates charitable organizations, professional fundraisers,
+  # nonprofit raffles, business opportunities, and employment agencies"
+  # (https://sos.sc.gov/about-us/mission-statement). Not the chief election
+  # official (the State Election Commission is; see the top).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.scstatehouse.gov/scconstitution/A06.pdf
+      - https://sos.sc.gov/about-us/mission-statement
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, "Search Charities | SC Secretary of
+      # State"): "The online Charities Search allows users to search for a
+      # charity by name and view the most recent financial information filed
+      # by the charity with the Secretary of State's Office."
+      - label: Search a charity's filings before you donate
+        url: https://sos.sc.gov/online-filings/charities-pfrs-and-raffles/search-charities
+
+  # Art. VI, Sec. 7 (quoted above). "The Attorney General is South Carolina's
+  # Chief Criminal Prosecutor, Chief Legal Officer and Securities
+  # Commissioner."
+  # (https://www.scag.gov/about-the-office/our-responsibilities/). General
+  # consumer complaints go to the Department of Consumer Affairs, not the
+  # Attorney General.
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.scstatehouse.gov/scconstitution/A06.pdf
+      - https://www.scag.gov/about-the-office/our-responsibilities/
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, "Submit a Complaint - South Carolina
+      # Attorney General").
+      - label: Report investment or securities fraud to the Attorney General
+        url: https://www.scag.gov/inside-the-office/legal-services-division/securities/enforcement/submit-a-complaint/
+
+  # Art. VI, Sec. 7 (quoted above). "The Office of the State Treasurer serves
+  # as the bank for South Carolina state government and is responsible for
+  # the safety and security of the Palmetto State's money"; it also runs the
+  # Unclaimed Property Program
+  # (https://treasurer.sc.gov/about-us/our-responsibilities/).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.scstatehouse.gov/scconstitution/A06.pdf
+      - https://treasurer.sc.gov/about-us/our-responsibilities/
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+    actions:
+      # Vendor-hosted; linked from the Treasurer's Unclaimed Property page.
+      # Loaded 2026-12-04 (HTTP 200, title "South Carolina Official
+      # Unclaimed Property Site").
+      - label: Search for unclaimed property
+        url: https://southcarolina.findyourunclaimedproperty.com/app/claim-search
+
+  # Art. VI, Sec. 7 (quoted above). "As the state's top accountant and chief
+  # fiscal watchdog, the Comptroller supervises state spending, keeps the
+  # state's books and maintains accounting controls over state agencies."
+  # (https://cg.sc.gov/about). Slug `comptroller`, titled as South Carolina
+  # titles it.
+  - slug: comptroller
+    title: Comptroller General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.scstatehouse.gov/scconstitution/A06.pdf
+      - https://cg.sc.gov/about
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+    actions:
+      # The SC Vendor Payments Dashboard, run with the Department of
+      # Administration, is published here.
+      - label: See how the state spends money (fiscal transparency)
+        url: https://cg.sc.gov/fiscal-transparency
+
+  # Art. VI, Sec. 7 (quoted above). "There shall be a State Superintendent of
+  # Education who shall be the chief administrative officer of the public
+  # education system of the State" (Art. XI, Sec. 2). Slug reused from
+  # Georgia's elected State School Superintendent, titled as South Carolina
+  # titles it.
+  - slug: superintendent-of-public-instruction
+    title: State Superintendent of Education
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.scstatehouse.gov/scconstitution/A06.pdf
+      - https://www.scstatehouse.gov/scconstitution/A11.pdf
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+    actions:
+      # Read 2026-12-04: the School and District Report Cards "provide
+      # information about each school and district, including test
+      # performance, teacher qualifications". It links the report card site,
+      # screportcards.com, whose home page was not fetched, so the
+      # Department's page is given.
+      - label: Look up your school's report card
+        url: https://ed.sc.gov/data/report-cards/sc-school-report-card/
+
+  # Art. VI, Sec. 7 (quoted above). "The mission of the South Carolina
+  # Department of Agriculture is to promote and nurture the growth and
+  # development of South Carolina's agriculture industry and its related
+  # businesses while assuring the safety and security of the buying public."
+  # (https://agriculture.sc.gov/inside-scda/).
+  - slug: agriculture-commissioner
+    title: Commissioner of Agriculture
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.scstatehouse.gov/scconstitution/A06.pdf
+      - https://agriculture.sc.gov/inside-scda/
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+    actions:
+      # "We test the accuracy of fuel pumps by inspecting every pump in the
+      # state each year." No online form: "If you think you've received \"bad
+      # gas\" or contaminated fuel, contact SCDA at 803-737-9700".
+      - label: Report a bad gas pump or contaminated fuel (call 803-737-9700)
+        url: https://agriculture.sc.gov/permits-and-inspections/gas-pumps-and-scales/
+
+  # "The legislative power of this State shall be vested in two distinct
+  # branches, the one to be styled the \"Senate\" and the other the \"House of
+  # Representatives\"" (Art. III, Sec. 1). The constitution still prints "The
+  # Senate shall be composed of one member from each County, to be elected for
+  # the term of four years" (Art. III, Sec. 6), but the districts are set by
+  # statute: "Commencing with the 2024 General Election, one member of the
+  # Senate must be elected from each of the following districts" (S.C. Code
+  # 2-1-75), through "DISTRICT 46". The Senate's member page lists 46
+  # members. All 46 seats were elected together in 2024 for four years, and
+  # the Senate was not on the 2026 general ballot; the next regular election
+  # is 2028-11-07, computed from 7-13-10. Special elections: Senate District
+  # 15 (2026), and Districts 10 and 31 (primaries in January 2027, per
+  # Commission posts of 2026-11-25 and 2026-11-17). Open States lists
+  # Lieutenant Governor-elect Reichenbach as the District 31 senator.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.scstatehouse.gov/scconstitution/A03.pdf
+      - https://www.scstatehouse.gov/code/t02c001.php
+      - https://www.scstatehouse.gov/member.php?chamber=S
+
+  # "The House of Representatives shall consist of one hundred and
+  # twenty-four members" (Art. III, Sec. 3). "Beginning with the 2024 General
+  # Election, one representative of the House of Representatives must be
+  # elected from each of the following districts" (S.C. Code 2-1-46),
+  # through "DISTRICT 124". Representatives "shall be elected ... at the
+  # general election to be held on Tuesday after the first Monday in November
+  # of every even-numbered year" (2-1-20); "Terms of office shall be for two
+  # years." (2-1-40). "The terms of office of the Senators and
+  # Representatives chosen at a general election shall begin on the Monday
+  # following such election." (Art. III, Sec. 10), so the members elected
+  # 2026-11-03 took office 2026-11-09, computed from that rule. Recounts in
+  # House Districts 27 and 89 were certified 2026-11-11 (see the top).
+  #
+  # Open States has not caught up: its last South Carolina legislators update
+  # is dated 2026-09-10 ("People legislators update sc 2026-09-10-00-26",
+  # https://github.com/openstates/people/tree/main/data/sc/legislature;
+  # later commits touching the folder are cleanups across states), so it does
+  # not list the House members who took office 2026-11-09. If it has not
+  # listed them by about 2026-12-15, the House turns curated, as for New
+  # Hampshire (Joe, 2026-12-04; research/manual-checks.md). Its district names
+  # are plain numbers, "1" to "46" (upper) and "1" to "124" (lower), so no
+  # district_names are needed.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.scstatehouse.gov/scconstitution/A03.pdf
+      - https://www.scstatehouse.gov/code/t02c001.php
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+
+holders:
+  # Term dates are computed from Art. IV, Sec. 4 ("beginning at noon on the
+  # first Wednesday following the second Tuesday in January next after his
+  # election"; see the top), applied to every office through Art. IV, Sec.
+  # 8(A) and Art. VI, Sec. 7 ("coterminous with that of the Governor"), except
+  # where a quote below states them: current terms run 2023-01-11 to
+  # 2027-01-13, and the terms won on 2026-11-03 run 2027-01-13 to 2031-01-15.
+  # Every statewide result was certified by the Board of State Canvassers on
+  # 2026-11-10 ("Chairman Bolchoz made a motion to certify the results of all
+  # contests, with the exception of those requiring recounts, in a single
+  # motion. ... The motion passed unanimously."; no statewide executive
+  # contest was recounted) and recertified on 2026-11-11 (see the top). The
+  # next election, 2030-11-05, is computed from Art. IV, Sec. 3 and S.C. Code
+  # 7-13-10. Party: the 2022 ballot label for sitting holders, the 2026 label
+  # for holders-elect. Ids are Open States' where it lists the person, in any
+  # folder (an id is the person). Open States' retired "Dwight A Loftis" and
+  # "Leola C Robinson-Simpson" are other people, not Curtis Loftis or Cody
+  # Simpson.
+
+  # "McMaster was sworn in as governor in January 2017 following then -
+  # Governor Nikki Haley's appointment as United States Ambassador to the
+  # United Nations. He was elected to a full term as governor in November
+  # 2018 and re-elected in November 2022." The Senate Journal of 2017-01-25:
+  # "If you all were waiting with us last night ... the paper was signed, the
+  # Senate had voted and she resigned, elevating our friend the former
+  # Lieutenant Governor to become our Governor." took_office_on, 2017-01-24,
+  # is derived from that "last night"; Open States also starts his role
+  # 2017-01-24. 2022: "Governor and Lieutenant Governor | Henry McMaster |
+  # Pamela Evette (Active) | Republican | State | Elected". Term-limited (Art.
+  # IV, Sec. 3), so no next election. Open States id from its executive
+  # folder.
+  - id: 333130a9-ecba-4992-b223-d2af0c9f2a06
+    office: governor
+    name: Henry McMaster
+    party: Republican
+    took_office_on: 2017-01-24
+    terms:
+      - began_on: 2023-01-11
+        ends_on: 2027-01-13
+    sources:
+      - https://governor.sc.gov/governors-biography
+      - https://www.scstatehouse.gov/sess122_2017-2018/sj17/20170125.htm
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=21643
+
+  # Open seat. 2026: "Governor and Lieutenant Governor | Alan Wilson | Mike
+  # Reichenbach (Active) | Republican | State | Elected". Certified
+  # 2026-11-10. took_office_on and the term, 2027-01-13 to 2031-01-15, are
+  # computed from Art. IV, Sec. 4. Eligible for a second term. Now the
+  # Attorney General (listed under that office too); same id as that row: an
+  # id is the person. Open States id from its executive folder.
+  - id: b9f92b67-9de4-489e-861b-995274f4d20e
+    office: governor
+    name: Alan Wilson
+    party: Republican
+    took_office_on: 2027-01-13
+    terms:
+      - began_on: 2027-01-13
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.10.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.11.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/state-election-commission-certifies-2026-statewide-general-election/
+
+  # "Pamela S. Evette of Travelers Rest was elected as the 93rd Lieutenant
+  # Governor of South Carolina on November 6, 2018." took_office_on,
+  # 2019-01-09, is computed from Art. IV, Secs. 4 and 8(A) for the 2018 win;
+  # Open States also starts her role 2019-01-09. 2022: "Henry McMaster |
+  # Pamela Evette (Active) | Republican | State | Elected". She lost the 2026
+  # Republican primary for Governor ("Pamela Evette | Not Designated |
+  # Republican | State | Defeated In Primary"), so she has no row after
+  # 2027-01-13. Open States id from its executive folder.
+  - id: f96c83a2-ed1e-4ff6-b5a7-7bb83afdf2df
+    office: lieutenant-governor
+    name: Pamela S. Evette
+    party: Republican
+    took_office_on: 2019-01-09
+    terms:
+      - began_on: 2023-01-11
+        ends_on: 2027-01-13
+    sources:
+      - https://governor.sc.gov/lieutenant-governor
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=21643
+
+  # Wilson's running mate. 2026: "Governor and Lieutenant Governor | Alan
+  # Wilson | Mike Reichenbach (Active) | Republican | State | Elected".
+  # Certified 2026-11-10. took_office_on and the term, 2027-01-13 to
+  # 2031-01-15, are computed from Art. IV, Secs. 4 and 8(A). Open States id
+  # from its legislature folder (a sitting senator, District 31).
+  - id: c2a237ba-67b6-4280-9cf2-430f1d10d28e
+    office: lieutenant-governor
+    name: Mike Reichenbach
+    party: Republican
+    took_office_on: 2027-01-13
+    terms:
+      - began_on: 2027-01-13
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.10.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.11.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/state-election-commission-certifies-2026-statewide-general-election/
+
+  # Re-elected, so his row lists both terms. "On November 5th, 2002, he was
+  # elected as South Carolina's 41st Secretary of State. Voters returned
+  # Secretary Hammond to office in 2006, 2010, 2014, 2018 and most recently in
+  # 2022." took_office_on, 2003-01-15, is computed from Art. IV, Sec. 4
+  # (through Art. VI, Sec. 7) for the 2002 win. 2022: "Secretary of State |
+  # Mark Hammond | Republican | State | Elected". 2026: "Secretary of State |
+  # Mark Hammond | Republican | State | Elected; Jason Belton | Democratic |
+  # Defeated in Election". Certified 2026-11-10. Open States has no record of
+  # him in data/sc, so the id is new.
+  - id: c2fe6c9d-9b76-41a6-a6c9-aaa60e054112
+    office: secretary-of-state
+    name: Mark Hammond
+    party: Republican
+    took_office_on: 2003-01-15
+    terms:
+      - began_on: 2023-01-11
+        ends_on: 2027-01-13
+      - began_on: 2027-01-13
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sos.sc.gov/about-us/secretarys-biography
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=21643
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.10.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.11.2026-SBC-Minutes_Approved.pdf
+
+  # "Alan Wilson was elected South Carolina's 51st Attorney General on
+  # November 2, 2010, re-elected to a second term on November 4, 2014,
+  # re-elected to a third term on November 6, 2018, and re-elected to a
+  # fourth term on November 8, 2022." took_office_on, 2011-01-12, is computed
+  # from Art. IV, Sec. 4 (through Art. VI, Sec. 7) for the 2010 win; Open
+  # States also starts his role 2011-01-12. 2022: "Attorney General | Alan
+  # Wilson | Republican | State | Elected". He ran for Governor in 2026, not
+  # for re-election, and becomes Governor on 2027-01-13 (listed under that
+  # office, same id). Open States id from its executive folder.
+  - id: b9f92b67-9de4-489e-861b-995274f4d20e
+    office: attorney-general
+    name: Alan Wilson
+    party: Republican
+    took_office_on: 2011-01-12
+    terms:
+      - began_on: 2023-01-11
+        ends_on: 2027-01-13
+    sources:
+      - https://www.scag.gov/
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=21643
+
+  # Open seat. 2026: "Attorney General | David Stumbo | Republican | State |
+  # Elected; Richard Hricik | Democratic | Defeated in Election". Certified
+  # 2026-11-10. took_office_on and the term, 2027-01-13 to 2031-01-15, are
+  # computed from Art. IV, Sec. 4 (through Art. VI, Sec. 7). Open States has
+  # no record of him in data/sc, so the id is new.
+  - id: e56a4530-b9c7-420c-a0e5-128b255395bc
+    office: attorney-general
+    name: David Stumbo
+    party: Republican
+    took_office_on: 2027-01-13
+    terms:
+      - began_on: 2027-01-13
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.10.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.11.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/state-election-commission-certifies-2026-statewide-general-election/
+
+  # Re-elected, so his row lists both terms. "Curtis Loftis is the State
+  # Treasurer of South Carolina. First elected in 2010, he is currently
+  # serving his fourth term as State Treasurer." took_office_on, 2011-01-12,
+  # is computed from Art. IV, Sec. 4 (through Art. VI, Sec. 7) for the 2010
+  # win. 2022: "State Treasurer | Curtis Loftis | Republican | State |
+  # Elected". 2026: "State Treasurer | Curtis Loftis | Republican | State |
+  # Elected; Vincent Coe | Democratic | Defeated in Election". Certified
+  # 2026-11-10. Open States has no record of him in data/sc (its retired
+  # "Dwight A Loftis" is another person), so the id is new.
+  - id: ee12b935-7e04-4631-9055-2acbe06703c1
+    office: treasurer
+    name: Curtis Loftis
+    party: Republican
+    took_office_on: 2011-01-12
+    terms:
+      - began_on: 2023-01-11
+        ends_on: 2027-01-13
+      - began_on: 2027-01-13
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://treasurer.sc.gov/about-us/meet-the-treasurer/
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=21643
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.10.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.11.2026-SBC-Minutes_Approved.pdf
+
+  # Appointed mid-term. "On May 12, 2023, he was appointed by Governor Henry
+  # McMaster to serve as Comptroller General until such time as the General
+  # Assembly shall elect a successor or a successor shall otherwise qualify
+  # as prescribed by law". That states took_office_on and his term's start
+  # (an appointee's own first day); the end, 2027-01-13, is computed from
+  # Art. IV, Sec. 4 (through Art. VI, Sec. 7). Party left out: he was never
+  # on a ballot and no official page read gives it. Not a 2026 candidate.
+  # Open States has no record of him in data/sc, so the id is new.
+  - id: 6a1b705d-f697-4310-97c5-bb6a4dc03ca0
+    office: comptroller
+    name: Brian J. Gaines
+    took_office_on: 2023-05-12
+    terms:
+      - began_on: 2023-05-12
+        ends_on: 2027-01-13
+    sources:
+      - https://cg.sc.gov/about/meet-comptroller-general
+
+  # Open seat. 2026: "Comptroller General | Mike Burkhold | Republican |
+  # State | Elected; Tiffany Boozer | Democratic | Defeated in Election".
+  # Certified 2026-11-10. took_office_on and the term, 2027-01-13 to
+  # 2031-01-15, are computed from Art. IV, Sec. 4 (through Art. VI, Sec. 7).
+  # Open States has no record of him in data/sc, so the id is new.
+  - id: d04ce656-85a8-44c0-8cc0-35211c1b44c3
+    office: comptroller
+    name: Mike Burkhold
+    party: Republican
+    took_office_on: 2027-01-13
+    terms:
+      - began_on: 2027-01-13
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.10.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.11.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/state-election-commission-certifies-2026-statewide-general-election/
+
+  # Re-elected, so her row lists both terms. "The Honorable Ellen E. Weaver
+  # was sworn in as South Carolina's 19th State Superintendent of Education
+  # on January 11, 2023." That states took_office_on and the current term's
+  # start, matching Art. IV, Sec. 4; the other dates are computed from it.
+  # 2022: "State Superintendent of Education | Ellen Weaver | Republican |
+  # State | Elected". 2026: "State Superintendent of Education | Ellen Weaver
+  # | Republican | State | Elected; Sylvia Wright | Democratic | Defeated in
+  # Election". Certified 2026-11-10. Open States has no record of her in
+  # data/sc, so the id is new.
+  - id: 553d92fe-fe30-43ff-accf-99249e3880e2
+    office: superintendent-of-public-instruction
+    name: Ellen E. Weaver
+    party: Republican
+    took_office_on: 2023-01-11
+    terms:
+      - began_on: 2023-01-11
+        ends_on: 2027-01-13
+      - began_on: 2027-01-13
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://ed.sc.gov/
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=21643
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.10.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.11.2026-SBC-Minutes_Approved.pdf
+
+  # "Hugh E. Weathers has been serving as South Carolina's Commissioner of
+  # Agriculture since September 2004." took_office_on is left out: the page
+  # gives only the month, and the agency's home page instead says "elected
+  # Commissioner of Agriculture in January 2005". 2022: "Commissioner of
+  # Agriculture | Hugh Weathers | Republican | State | Elected". Not a 2026
+  # candidate. Open States has no record of him in data/sc, so the id is new.
+  - id: 447e758e-d46f-4b75-b12d-887b76a04367
+    office: agriculture-commissioner
+    name: Hugh E. Weathers
+    party: Republican
+    terms:
+      - began_on: 2023-01-11
+        ends_on: 2027-01-13
+    sources:
+      - https://agriculture.sc.gov/inside-scda/meet-the-commissioner/
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=21643
+
+  # Open seat. 2026: "Commissioner of Agriculture | Cody Simpson | Republican
+  # | State | Elected; DeShawn Blanding | Democratic | Defeated in Election".
+  # Certified 2026-11-10. took_office_on and the term, 2027-01-13 to
+  # 2031-01-15, are computed from Art. IV, Sec. 4 (through Art. VI, Sec. 7).
+  # Open States has no record of him in data/sc (its retired "Leola C
+  # Robinson-Simpson" is another person), so the id is new.
+  - id: 2946afb6-891e-4b11-8476-9dcd28a2e512
+    office: agriculture-commissioner
+    name: Cody Simpson
+    party: Republican
+    took_office_on: 2027-01-13
+    terms:
+      - began_on: 2027-01-13
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.10.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/wp-content/uploads/2026/11/11.11.2026-SBC-Minutes_Approved.pdf
+      - https://scvotes.gov/state-election-commission-certifies-2026-statewide-general-election/
