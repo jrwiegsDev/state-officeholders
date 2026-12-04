@@ -1,0 +1,959 @@
+# Massachusetts: its elected state offices.
+#
+# The constitution, with every amendment, was read as one page on the
+# legislature's site (https://malegislature.gov/Laws/Constitution) on
+# 2026-12-04; superseded text is printed there in brackets, and the live rules
+# are in the amendments. Statutes were read one section per page,
+# https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter<NN>/Section<N>
+# (G.L. c. 53 and c. 54).
+#
+# Who runs elections: the elected Secretary of the Commonwealth. "The
+# Secretary of the Commonwealth is the chief record-keeping, public
+# information, securities regulator, and elections officer of the
+# Commonwealth." (https://www.mass.gov/orgs/secretary-of-the-commonwealth).
+# Results are certified by the Governor with at least five members of the
+# Governor's Council: "The state secretary shall lay before the governor and
+# council the copies of the votes cast. After such delivery, the governor,
+# with at least five councillors, shall examine the copies. They shall
+# tabulate said votes and determine who appear to be elected to the several
+# offices" (G.L. c. 54, Sec. 115). "The governor shall, in the presence of at
+# least five councillors, certify to the results of the examination of the
+# copies of the records of votes cast for governor and lieutenant governor,
+# for councillors, for state secretary, state treasurer, state auditor and
+# attorney general, and for senators and representatives in the general
+# court ... No certification shall be made ... until after five o'clock in
+# the afternoon of the fifteenth day following a state election" (G.L. c. 54,
+# Sec. 116), so not before 2026-11-18, computed from that rule.
+#
+# The 2026 results come from PD43+, the Secretary of the Commonwealth's
+# results database (https://electionstats.state.ma.us/), headed "Secretary of
+# the Commonwealth of Massachusetts / William Francis Galvin" and "all from
+# Public Document 43". The Secretary's site menu, reproduced on PD43+, links
+# it as "Certified Election Results", and mass.gov's Voting page links it as
+# "View past election results" (https://www.mass.gov/topics/voting). The 2026
+# contest pages carry no "official", "unofficial" or certification-date line.
+# The 2026 results are taken as certified on that "Certified Election
+# Results" label, not on the Governor and Council's certification record:
+# no official page read gives the date the Governor and Council certified,
+# and the Secretary's own site (www.sec.state.ma.us), which would carry the
+# release, refuses tools (hand check). Every 2026 winner for a statewide
+# office is the incumbent, so no office changes hands. The constitution also
+# has the Secretary lay the Governor's and Lieutenant Governor's returns
+# before the General Court "on the said first Wednesday in January, to be by
+# them examined; and in case of the election of either of said officers, the
+# choice shall be by them declared and published" (Amendments Art. XVI), on
+# 2027-01-06.
+#
+# Governor and Lieutenant Governor: nominated separately, elected jointly.
+# "Names of candidates of political parties for the offices of governor and
+# lieutenant-governor shall be grouped on the official ballot for use at
+# state elections according to the parties they represent, and the voter may
+# cast a single vote for any such group, which shall count as a vote for each
+# candidate in such group, but may not cast a vote for only one of the
+# candidates in such group." (Amendments Art. LXXXVI). The 2026 state primary
+# had separate contests ("2026 Governor Statewide Democratic Primary: Maura
+# Healey won against no opponents"; "2026 Lieutenant Governor Statewide
+# Democratic Primary Kimberley Driscoll won against no opponents"), and the
+# general one ticket ("Healey and Driscoll | Democratic | 1,691,156 |
+# 62.3%").
+#
+# Ballot: parties nominate. "candidates of political parties for all elective
+# offices, except presidential elector, shall be nominated ... in primaries
+# or caucuses ... All nominations and elections in primaries and caucuses
+# shall be by direct plurality vote." (G.L. c. 53, Sec. 2). A 2026 initiative
+# to replace party primaries failed: Question 3, "This proposed law would
+# eliminate political party primaries for state elections and instead
+# establish a system where there would be a single, all-party primary ...":
+# Yes 1,036,345 (39.1%), No 1,613,458 (60.9%)
+# (https://electionstats.state.ma.us/ballot_questions/search/year_from:2026/year_to:2026).
+# Party: PD43+ labels the candidates "Democratic", written below as Democrat.
+#
+# Terms. "The governor, lieutenant-governor, secretary, treasurer and
+# receiver-general, attorney general, and auditor shall be elected
+# quadrennially and councillors, senators and representatives shall be
+# elected biennially." (Amendments Art. LXIV as replaced by Art. LXXXII, Sec.
+# 1). Elections "shall be held quadrennially on the Tuesday next after the
+# first Monday in November" for the six executives and "biennially on the
+# Tuesday next after the first Monday in November" for the legislature (Art.
+# LXXXII, Sec. 3), so the next are 2030-11-05 and 2028-11-07, computed from
+# that rule. Start days, all from Art. LXXXII, Sec. 1:
+# - Governor and Lieutenant Governor: "The terms of the governor and
+#   lieutenant-governor shall begin at noon on the Thursday next following
+#   the first Wednesday in January succeeding their election and shall end at
+#   noon on the Thursday next following the first Wednesday in January in the
+#   fifth year following their election." That gives 2023-01-05, 2027-01-07
+#   and 2031-01-02. The terms end and begin at noon, so the outgoing and new
+#   terms share a day.
+# - Secretary, Treasurer and Receiver-General, Attorney General, Auditor:
+#   "The terms of the secretary, treasurer and receiver-general, attorney
+#   general, and auditor shall begin with the third Wednesday in January
+#   succeeding their election and shall extend to the third Wednesday in
+#   January in the fifth year following their election and until their
+#   successors are chosen and qualified." That gives 2023-01-18, 2027-01-20
+#   and 2031-01-15.
+# - Senators and representatives: "The terms of senators and representatives
+#   shall begin with the first Wednesday in January succeeding their election
+#   and shall extend to the first Wednesday in January in the third year
+#   following their election", so 2027-01-06 to 2029-01-03.
+# Term limits: none in the constitution's text. The old Treasurer limit ("no
+# man shall be eligible as treasurer and receiver-general more than five
+# years successively", Part 2, Ch. II, Sec. IV, Art. I) is printed in
+# brackets as annulled ("[See Amendments, Arts. XVII, LXIV, LXXIX, LXXX and
+# LXXXII.]").
+#
+# Left out because voters do not elect them:
+# - Comptroller, appointed: "There shall be an office of the comptroller which
+#   shall be an independent state agency. The comptroller ... shall be
+#   appointed by the governor for a term coterminous with the governor's."
+#   (G.L. c. 7A, Sec. 1,
+#   https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter7A/Section1).
+# - Commissioner of Elementary and Secondary Education, appointed: "Whenever a
+#   vacancy occurs in the position of commissioner, the board shall by a
+#   two-thirds vote of all its members submit to the secretary, for the
+#   secretary's approval, a recommended candidate ... The secretary may
+#   appoint the recommended candidate as commissioner." (G.L. c. 15, Sec. 1F,
+#   https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter15/Section1F).
+# Art. LXXXII names only the six executives below, and the 2026 general
+# results list exactly these six statewide state offices, so Massachusetts
+# elects no insurance, agriculture or labor commissioner. The Governor's
+# Council (eight councillors elected by district) is left for a later pass.
+state: MA
+
+offices:
+  # "There shall be a supreme executive magistrate, who shall be styled, The
+  # Governor of the Commonwealth of Massachusetts" (Part 2, Ch. II, Sec. I,
+  # Art. I). Terms and joint election: Art. LXXXII, Sec. 1 and Art. LXXXVI
+  # (quoted at the top). 2026 results: "2026 Governor General Election ...
+  # Healey and Driscoll | Democratic; Minogue and Oliver | Republican; James
+  # and Kittredge | Independent".
+  #
+  # Curated, like the other five: Open States lists all six executives
+  # (checked 2026-12-04) but with no 2027 terms, and with wrong dates for
+  # five of them: the Governor ends 2027-01-02 (the constitution gives
+  # 2027-01-07), the Attorney General runs 2023-01-04 to 2027-01-06 (her page
+  # and the constitution give 2023-01-18 to 2027-01-20), and the Secretary,
+  # Treasurer and Auditor end 2027-01-06 (the constitution gives 2027-01-20).
+  # Only the Lieutenant Governor's dates are right.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://malegislature.gov/Laws/Constitution
+      - https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter53/Section2
+      - https://electionstats.state.ma.us/elections/view/173526/
+    actions:
+      # Loaded 2026-12-04 (title "Governor's Office Scheduling and Special
+      # Request Forms"); the Governor's page links its "#email-the-governor-"
+      # section as "Email the Governor's Constituent Services Office".
+      - label: Email the Governor's Office of Constituent Services
+        url: https://www.mass.gov/info-details/governors-office-scheduling-and-special-request-forms
+
+  # "There shall be [annually] elected a lieutenant governor of the
+  # commonwealth of Massachusetts ... and the day and manner of his election,
+  # and the qualifications of the electors, shall be the same as are required
+  # in the election of a governor." (Part 2, Ch. II, Sec. II, Art. I). "the
+  # lieutenant governor shall always be a member of the council except when
+  # the chair of the governor shall be vacant." (Part 2, Ch. II, Sec. II,
+  # Art. II). Separate primary, joint general (quoted at the top): "2026
+  # Lieutenant Governor Statewide Democratic Primary Kimberley Driscoll won
+  # against no opponents."
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://malegislature.gov/Laws/Constitution
+      - https://www.mass.gov/person/kim-driscoll-lieutenant-governor
+      - https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:4
+    actions:
+      # No separate Lieutenant Governor contact form was found; the
+      # Governor's constituent services page serves both offices.
+      - label: Email the Governor's and Lieutenant Governor's Office of Constituent Services
+        url: https://www.mass.gov/info-details/governors-office-scheduling-and-special-request-forms
+
+  # Elected quadrennially; terms begin "with the third Wednesday in January
+  # succeeding their election" (Art. LXXXII, Sec. 1, quoted at the top). "The
+  # Attorney General is the chief lawyer and law enforcement officer of the
+  # Commonwealth of Massachusetts."
+  # (https://www.mass.gov/person/andrea-joy-campbell-attorney-general).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://malegislature.gov/Laws/Constitution
+      - https://www.mass.gov/person/andrea-joy-campbell-attorney-general
+      - https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/stage:General
+    actions:
+      # Loaded 2026-12-04: "Are you having a problem with a business? File a
+      # complaint with the Attorney General's Office (AGO)." Its "File a
+      # complaint online" button goes to massago.hylandcloud.com (not
+      # fetched).
+      - label: File a consumer complaint with the Attorney General
+        url: https://www.mass.gov/how-to/file-a-consumer-complaint
+
+  # The constitution's "secretary" (Art. LXXXII, Sec. 1), titled as the office
+  # titles itself; slug secretary-of-state, as in other states. "The
+  # Secretary of the Commonwealth is the chief record-keeping, public
+  # information, securities regulator, and elections officer of the
+  # Commonwealth." (https://www.mass.gov/orgs/secretary-of-the-commonwealth).
+  - slug: secretary-of-state
+    title: Secretary of the Commonwealth
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://malegislature.gov/Laws/Constitution
+      - https://www.mass.gov/orgs/secretary-of-the-commonwealth
+      - https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/stage:General
+    actions:
+      # mass.gov's Voting page, loaded 2026-12-04. It links "Check your
+      # registration status" and "Find your polling place and view a sample
+      # ballot" on www.sec.state.ma.us, which refuses tools, so those tools
+      # were not loaded (hand check).
+      - label: Register to vote, check your registration, or find your polling place
+        url: https://www.mass.gov/topics/voting
+
+  # The constitution's "treasurer and receiver-general" (Art. LXXXII, Sec. 1).
+  # "Deborah B. Goldberg is the Massachusetts State Treasurer and Receiver
+  # General. In that role she is responsible for the state's cash and debt
+  # management, unclaimed property, and chairs state boards and commissions,
+  # including the Massachusetts School Building Authority, the Pension
+  # Reserves Investment Management Board, the State Board of Retirement,
+  # Massachusetts State Lottery Commission, and the Massachusetts Clean Water
+  # Trust." (https://www.masstreasury.gov/about).
+  - slug: treasurer
+    title: Treasurer and Receiver-General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://malegislature.gov/Laws/Constitution
+      - https://www.masstreasury.gov/about
+      - https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/stage:General
+    actions:
+      # The Treasurer's site links it as "Find Unclaimed Property". Loaded
+      # 2026-12-04 with only the title "Massachusetts Unclaimed Property"; its
+      # body is drawn by script, so the search form was not seen (hand
+      # check).
+      - label: Search for unclaimed property
+        url: https://www.findmassmoney.gov/
+
+  # The constitution's "auditor" (Art. LXXXII, Sec. 1). "State Auditor Diana
+  # DiZoglio serves as the chief accountability officer for Massachusetts
+  # state government and its residents. Her office conducts audits of state
+  # entities and contractors to assess their performance and recommend
+  # improvements to make government work better."
+  # (https://www.mass.gov/info-details/about-the-office-of-the-state-auditor).
+  - slug: auditor
+    title: Auditor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://malegislature.gov/Laws/Constitution
+      - https://www.mass.gov/info-details/about-the-office-of-the-state-auditor
+      - https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/stage:General
+    actions:
+      # Loaded 2026-12-04 (title "Report waste and abuse online | Mass.gov"),
+      # linked from the Auditor's page.
+      - label: Report waste and abuse to the State Auditor
+        url: https://www.mass.gov/forms/report-waste-and-abuse-online
+
+  # "The Senate shall consist of forty members. ... Each district shall elect
+  # one senator" (Amendments Art. CI, Sec. 2). Two-year terms beginning "with
+  # the first Wednesday in January succeeding their election" (Art. LXXXII,
+  # Sec. 1), so the senators elected 2026-11-03 take office 2027-01-06,
+  # computed from that rule. All 40 seats are elected together, with no
+  # staggering. The Senate member page: "Democrats: 35 Republicans: 5
+  # Independent: 0 Vacant: 0". Districts carry names, not numbers; see
+  # district_names below.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://malegislature.gov/Laws/Constitution
+      - https://malegislature.gov/Legislators/Members/Senate
+
+  # "The House of Representatives shall consist of one hundred and sixty
+  # members. The General Court shall ... divide the Commonwealth into one
+  # hundred and sixty representative districts of contiguous territory so
+  # that each representative will represent an equal number of inhabitants"
+  # (Amendments Art. CI, Sec. 1). Terms as for the Senate (Art. LXXXII, Sec.
+  # 1), so 2027-01-06, computed. The House member page: "Democrats: 131
+  # Republicans: 25 Independent: 0 Unenrolled: 1 Vacant: 3"; the vacancies
+  # end when the new terms begin. Districts carry names ("3rd Worcester");
+  # see district_names below.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://malegislature.gov/Laws/Constitution
+      - https://malegislature.gov/Legislators/Members/House
+
+holders:
+  # Every incumbent was re-elected on 2026-11-03, so each office has one row
+  # with the current term and the new one. Term dates are computed from Art.
+  # LXXXII, Sec. 1 (quoted at the top), except where a quote below states
+  # them. The 2027 terms rest on the 2026 results being certified: taken as
+  # certified on the Secretary's PD43+ "Certified Election Results" label,
+  # not on the Governor and Council's certification record, which was not
+  # read (hand check). The next election, 2030-11-05, is computed from Art.
+  # LXXXII, Sec. 3; no term limit applies. Ids are Open States' (an id is the
+  # person), from its executive folder.
+
+  # "Maura Healey is the 73rd Governor of Massachusetts. In 2022, she became
+  # the first woman elected Governor in state history". 2022 results: "2022
+  # Governor Statewide General Election Maura Healey won (64%) against 2
+  # opponents. ... Maura Healey | Democratic | 1,584,403 | 63.7%".
+  # took_office_on and the current term's start, 2023-01-05, are computed
+  # from Art. LXXXII, Sec. 1 ("at noon on the Thursday next following the
+  # first Wednesday in January"); her page gives no date, and the Lieutenant
+  # Governor's page states the same day for their joint swearing-in. The
+  # current term ends 2027-01-07, computed from that rule; Open States ends
+  # it 2027-01-02.
+  # 2027 term, 2027-01-07 to 2031-01-02, computed from Art. LXXXII, Sec. 1:
+  # "2026 Governor General Election ... Healey and Driscoll | Democratic |
+  # 1,691,156 | 62.3%; Minogue and Oliver | Republican | 930,508 | 34.3%;
+  # James and Kittredge | Independent | 89,951 | 3.3%". Certified on the
+  # Secretary's PD43+ "Certified Election Results" label, not on the Governor
+  # and Council's certification record (hand check); the General Court
+  # declares the Governor's election on 2027-01-06 (Amendments Art. XVI).
+  # Open States id: Maura-Healey-d90a06b9-....
+  - id: d90a06b9-0edf-4fda-a823-4247987244dc
+    office: governor
+    name: Maura Healey
+    party: Democrat
+    took_office_on: 2023-01-05
+    terms:
+      - began_on: 2023-01-05
+        ends_on: 2027-01-07
+      - began_on: 2027-01-07
+        ends_on: 2031-01-02
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.mass.gov/person/maura-healey-governor
+      - https://electionstats.state.ma.us/elections/search/year_from:2018/year_to:2022/office_id:3/stage:General
+      - https://electionstats.state.ma.us/elections/view/173526/
+
+  # "Kim Driscoll is the 73rd Lieutenant Governor of the Commonwealth of
+  # Massachusetts. She was sworn in on January 5, 2023, joining Governor
+  # Maura Healey". That states took_office_on and the current term's start,
+  # matching Art. LXXXII, Sec. 1; the current term ends 2027-01-07, computed
+  # from that rule (Open States agrees). The name is written as her page
+  # writes it; the 2026 primary prints "Kimberley Driscoll", Open States
+  # "Kimberly Driscoll" (with "Kim Driscoll" among its other names).
+  # 2027 term, 2027-01-07 to 2031-01-02, computed from Art. LXXXII, Sec. 1:
+  # "Healey and Driscoll | Democratic | 1,691,156 | 62.3%". Certified on the
+  # Secretary's PD43+ "Certified Election Results" label, not on the Governor
+  # and Council's certification record (hand check); the General Court
+  # declares the Lieutenant Governor's election on 2027-01-06 (Amendments
+  # Art. XVI). Open States id: Kimberly-Driscoll-0587c400-....
+  - id: 0587c400-b81a-4ced-b560-a4009519076a
+    office: lieutenant-governor
+    name: Kim Driscoll
+    party: Democrat
+    took_office_on: 2023-01-05
+    terms:
+      - began_on: 2023-01-05
+        ends_on: 2027-01-07
+      - began_on: 2027-01-07
+        ends_on: 2031-01-02
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.mass.gov/person/kim-driscoll-lieutenant-governor
+      - https://electionstats.state.ma.us/elections/view/173526/
+      - https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:4
+
+  # "On January 18, 2023, Andrea Joy Campbell was sworn in to be the 45th
+  # Attorney General of the Commonwealth of Massachusetts". That states
+  # took_office_on and the current term's start, matching Art. LXXXII, Sec. 1
+  # ("the third Wednesday in January"); the current term ends 2027-01-20,
+  # computed from that rule. Open States runs it 2023-01-04 to 2027-01-06.
+  # 2022 results: "2022 Attorney General Statewide General Election Andrea
+  # Joy Campbell won (63%) against 1 opponent. ... Andrea Joy Campbell |
+  # Democratic | 1,539,624 | 62.8%".
+  # 2027 term, 2027-01-20 to 2031-01-15, computed from Art. LXXXII, Sec. 1:
+  # "2026 Attorney General Statewide General Election Andrea Joy Campbell won
+  # (66%) against 1 opponent. ... Andrea Joy Campbell | Democratic |
+  # 1,758,655 | 65.9%; Michael C. Walsh | Republican | 907,846 | 34.0%".
+  # Certified on the Secretary's PD43+ "Certified Election Results" label,
+  # not on the Governor and Council's certification record (hand check).
+  # Open States id: Andrea-Campbell-4e8f36fb-....
+  - id: 4e8f36fb-9017-4a35-a692-7f09958dcf61
+    office: attorney-general
+    name: Andrea Joy Campbell
+    party: Democrat
+    took_office_on: 2023-01-18
+    terms:
+      - began_on: 2023-01-18
+        ends_on: 2027-01-20
+      - began_on: 2027-01-20
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.mass.gov/person/andrea-joy-campbell-attorney-general
+      - https://electionstats.state.ma.us/elections/search/year_from:2018/year_to:2022/office_id:12/stage:General
+      - https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/stage:General
+
+  # PD43+ results for Secretary of the Commonwealth: "1990 ... Michael Joseph
+  # Connolly won (46%); 1994 ... William Francis Galvin won (55%) ...
+  # William Francis Galvin | Democratic | 1,077,506 | 54.7%", and he won
+  # every race since ("2022 ... William Francis Galvin | Democratic |
+  # 1,665,808 | 67.7%"). took_office_on, 1995-01-18, is computed from Art.
+  # LXXXII, Sec. 1 ("the third Wednesday in January") for the 1994 win; the
+  # current term, 2023-01-18 to 2027-01-20, is computed from the same rule.
+  # The Secretary's "Effective Dates of Office" page, which may state the
+  # day, is on www.sec.state.ma.us, which refuses tools (hand check). Open
+  # States types him "chief election officer" and ends his term 2027-01-06.
+  # The name is written as the Secretary's own header writes it ("Secretary
+  # of the Commonwealth of Massachusetts William Francis Galvin"); Open
+  # States writes "William Galvin".
+  # 2027 term, 2027-01-20 to 2031-01-15, computed from Art. LXXXII, Sec. 1:
+  # "2026 Secretary of the Commonwealth Statewide General Election William
+  # Francis Galvin won (72%) against 1 opponent. ... William Francis Galvin |
+  # Democratic | 1,906,591 | 71.7%; Anne R. Brensley | Republican | 751,736
+  # | 28.3%". Certified on the Secretary's PD43+ "Certified Election Results"
+  # label, not on the Governor and Council's certification record (hand
+  # check). Open States id: William-Galvin-ead7f955-....
+  - id: ead7f955-7ff0-4ac0-bc29-35688074b79f
+    office: secretary-of-state
+    name: William Francis Galvin
+    party: Democrat
+    took_office_on: 1995-01-18
+    terms:
+      - began_on: 2023-01-18
+        ends_on: 2027-01-20
+      - began_on: 2027-01-20
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://electionstats.state.ma.us/elections/search/year_from:1990/year_to:2022/office_id:45/stage:General
+      - https://electionstats.state.ma.us/
+      - https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/stage:General
+
+  # "Deborah B. Goldberg is the Massachusetts State Treasurer and Receiver
+  # General." PD43+ results for Treasurer: "2010 Treasurer ... Steven
+  # Grossman won (55%); 2014 Treasurer ... Deborah B. Goldberg | Democratic |
+  # 1,120,192 | 55.1%; 2018 ... Deborah B. Goldberg | Democratic | 1,761,282
+  # | 67.6%; 2022 ... Deborah B. Goldberg | Democratic | 1,709,555 | 76.5%".
+  # took_office_on, 2015-01-21, is computed from Art. LXXXII, Sec. 1 ("the
+  # third Wednesday in January") for the 2014 win; the current term,
+  # 2023-01-18 to 2027-01-20, is computed from the same rule (hand check:
+  # the Secretary's "Effective Dates of Office" page). Open States ends her
+  # term 2027-01-06.
+  # 2027 term, 2027-01-20 to 2031-01-15, computed from Art. LXXXII, Sec. 1:
+  # "2026 Treasurer Statewide General Election Deborah B. Goldberg won (66%)
+  # against 1 opponent. ... Deborah B. Goldberg | Democratic | 1,742,791 |
+  # 66.2%; Elizabeth Dionne | Republican | 888,234 | 33.7%". Certified on the
+  # Secretary's PD43+ "Certified Election Results" label, not on the
+  # Governor and Council's certification record (hand check). Open States
+  # id: Deborah-B-Goldberg-34e31265-....
+  - id: 34e31265-0ac9-4817-b54a-3dc5a02b313c
+    office: treasurer
+    name: Deborah B. Goldberg
+    party: Democrat
+    took_office_on: 2015-01-21
+    terms:
+      - began_on: 2023-01-18
+        ends_on: 2027-01-20
+      - began_on: 2027-01-20
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.masstreasury.gov/about
+      - https://electionstats.state.ma.us/elections/search/year_from:1990/year_to:2022/office_id:53/stage:General
+      - https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/stage:General
+
+  # "Diana DiZoglio serves as the 26th Auditor of the Commonwealth of
+  # Massachusetts." PD43+ results for Auditor: "2018 Auditor ... Suzanne M.
+  # Bump won (62%); 2022 Auditor Statewide General Election Diana DiZoglio
+  # won (55%) against 4 opponents. ... Diana DiZoglio | Democratic |
+  # 1,310,773 | 55.1%". took_office_on and the current term's start,
+  # 2023-01-18, are computed from Art. LXXXII, Sec. 1 ("the third Wednesday
+  # in January") for the 2022 win; her page gives no date (hand check: the
+  # Secretary's "Effective Dates of Office" page). The current term ends
+  # 2027-01-20, computed; Open States ends it 2027-01-06.
+  # 2027 term, 2027-01-20 to 2031-01-15, computed from Art. LXXXII, Sec. 1:
+  # "2026 Auditor Statewide General Election Diana DiZoglio won (84%) against
+  # 1 opponent. ... Diana DiZoglio | Democratic | 2,049,359 | 83.7%; Al
+  # Ozonoff | Libertarian | 390,457 | 15.9%". Certified on the Secretary's
+  # PD43+ "Certified Election Results" label, not on the Governor and
+  # Council's certification record (hand check). Open States id:
+  # Diana-DiZoglio-ec37a070-... (the same record carries her House and
+  # Senate roles).
+  - id: ec37a070-639f-4c27-9228-33c9d38f9639
+    office: auditor
+    name: Diana DiZoglio
+    party: Democrat
+    took_office_on: 2023-01-18
+    terms:
+      - began_on: 2023-01-18
+        ends_on: 2027-01-20
+      - began_on: 2027-01-20
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.mass.gov/person/diana-dizoglio-state-auditor
+      - https://electionstats.state.ma.us/elections/search/year_from:1990/year_to:2022/office_id:90/stage:General
+      - https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/stage:General
+
+# Districts Open States writes as names. Its Massachusetts files (checked
+# 2026-12-04) write every Senate and House district by name ("First Essex",
+# "Barnstable, Dukes and Nantucket", "3rd Worcester"). Each name is matched
+# to its map district in the Census Bureau's 2024 Gazetteer files for state
+# legislative districts
+# (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_sldu_national.zip
+# and 2024_Gaz_sldl_national.zip), whose names differ only in punctuation
+# ("Berkshire-Hampden-Franklin-Hampshire District" for Open States'
+# "Berkshire, Hampden, Franklin and Hampshire"); every name matched exactly
+# one district, in the same word order. Codes are the GEOID without the
+# state's "25": the Census codes Senate districts D01 to D40 and House
+# districts 001 to 160. The House seats for 1st Franklin, 16th Middlesex and
+# 17th Middlesex were vacant on 2026-12-04, so no current Open States file
+# names them; they are spelled as Open States' retired files write them
+# (Natalie M. Blais, "1st Franklin", ending 2026-01-28; Rodney M. Elliott,
+# "16th Middlesex", ending 2026-08-12; David M. Nangle, "17th Middlesex").
+district_names:
+  upper:
+    - name: "Berkshire, Hampden, Franklin and Hampshire"
+      codes: ["D01"]
+    - name: Hampden and Hampshire
+      codes: ["D02"]
+    - name: Hampden
+      codes: ["D03"]
+    - name: "Hampden, Hampshire and Worcester"
+      codes: ["D04"]
+    - name: "Hampshire, Franklin and Worcester"
+      codes: ["D05"]
+    - name: Worcester and Hampshire
+      codes: ["D06"]
+    - name: Worcester and Hampden
+      codes: ["D07"]
+    - name: Second Worcester
+      codes: ["D08"]
+    - name: First Worcester
+      codes: ["D09"]
+    - name: Worcester and Middlesex
+      codes: ["D10"]
+    - name: First Middlesex
+      codes: ["D11"]
+    - name: Middlesex and Worcester
+      codes: ["D12"]
+    - name: Middlesex and Norfolk
+      codes: ["D13"]
+    - name: "Norfolk, Worcester and Middlesex"
+      codes: ["D14"]
+    - name: Third Middlesex
+      codes: ["D15"]
+    - name: Fourth Middlesex
+      codes: ["D16"]
+    - name: Norfolk and Middlesex
+      codes: ["D17"]
+    - name: Norfolk and Suffolk
+      codes: ["D18"]
+    - name: First Essex
+      codes: ["D19"]
+    - name: Second Essex and Middlesex
+      codes: ["D20"]
+    - name: First Essex and Middlesex
+      codes: ["D21"]
+    - name: Second Essex
+      codes: ["D22"]
+    - name: Fifth Middlesex
+      codes: ["D23"]
+    - name: Third Essex
+      codes: ["D24"]
+    - name: Third Suffolk
+      codes: ["D25"]
+    - name: Middlesex and Suffolk
+      codes: ["D26"]
+    - name: Second Middlesex
+      codes: ["D27"]
+    - name: Suffolk and Middlesex
+      codes: ["D28"]
+    - name: Second Suffolk
+      codes: ["D29"]
+    - name: First Suffolk
+      codes: ["D30"]
+    - name: First Plymouth and Norfolk
+      codes: ["D31"]
+    - name: Norfolk and Plymouth
+      codes: ["D32"]
+    - name: "Norfolk, Plymouth and Bristol"
+      codes: ["D33"]
+    - name: Second Plymouth and Norfolk
+      codes: ["D34"]
+    - name: Bristol and Norfolk
+      codes: ["D35"]
+    - name: Third Bristol and Plymouth
+      codes: ["D36"]
+    - name: First Bristol and Plymouth
+      codes: ["D37"]
+    - name: Second Bristol and Plymouth
+      codes: ["D38"]
+    - name: Plymouth and Barnstable
+      codes: ["D39"]
+    - name: Cape and Islands
+      codes: ["D40"]
+  lower:
+    - name: "1st Barnstable"
+      codes: ["001"]
+    - name: "2nd Barnstable"
+      codes: ["002"]
+    - name: "3rd Barnstable"
+      codes: ["003"]
+    - name: "4th Barnstable"
+      codes: ["004"]
+    - name: "5th Barnstable"
+      codes: ["005"]
+    - name: "Barnstable, Dukes and Nantucket"
+      codes: ["006"]
+    - name: "1st Berkshire"
+      codes: ["007"]
+    - name: "2nd Berkshire"
+      codes: ["008"]
+    - name: "3rd Berkshire"
+      codes: ["009"]
+    - name: "1st Bristol"
+      codes: ["010"]
+    - name: "2nd Bristol"
+      codes: ["011"]
+    - name: "3rd Bristol"
+      codes: ["012"]
+    - name: "4th Bristol"
+      codes: ["013"]
+    - name: "5th Bristol"
+      codes: ["014"]
+    - name: "6th Bristol"
+      codes: ["015"]
+    - name: "7th Bristol"
+      codes: ["016"]
+    - name: "8th Bristol"
+      codes: ["017"]
+    - name: "9th Bristol"
+      codes: ["018"]
+    - name: "10th Bristol"
+      codes: ["019"]
+    - name: "11th Bristol"
+      codes: ["020"]
+    - name: "12th Bristol"
+      codes: ["021"]
+    - name: "13th Bristol"
+      codes: ["022"]
+    - name: "14th Bristol"
+      codes: ["023"]
+    - name: "1st Essex"
+      codes: ["024"]
+    - name: "2nd Essex"
+      codes: ["025"]
+    - name: "3rd Essex"
+      codes: ["026"]
+    - name: "4th Essex"
+      codes: ["027"]
+    - name: "5th Essex"
+      codes: ["028"]
+    - name: "6th Essex"
+      codes: ["029"]
+    - name: "7th Essex"
+      codes: ["030"]
+    - name: "8th Essex"
+      codes: ["031"]
+    - name: "9th Essex"
+      codes: ["032"]
+    - name: "10th Essex"
+      codes: ["033"]
+    - name: "11th Essex"
+      codes: ["034"]
+    - name: "12th Essex"
+      codes: ["035"]
+    - name: "13th Essex"
+      codes: ["036"]
+    - name: "14th Essex"
+      codes: ["037"]
+    - name: "15th Essex"
+      codes: ["038"]
+    - name: "16th Essex"
+      codes: ["039"]
+    - name: "17th Essex"
+      codes: ["040"]
+    - name: "18th Essex"
+      codes: ["041"]
+    - name: "1st Franklin"
+      codes: ["042"]
+    - name: "2nd Franklin"
+      codes: ["043"]
+    - name: "1st Hampden"
+      codes: ["044"]
+    - name: "2nd Hampden"
+      codes: ["045"]
+    - name: "3rd Hampden"
+      codes: ["046"]
+    - name: "4th Hampden"
+      codes: ["047"]
+    - name: "5th Hampden"
+      codes: ["048"]
+    - name: "6th Hampden"
+      codes: ["049"]
+    - name: "7th Hampden"
+      codes: ["050"]
+    - name: "8th Hampden"
+      codes: ["051"]
+    - name: "9th Hampden"
+      codes: ["052"]
+    - name: "10th Hampden"
+      codes: ["053"]
+    - name: "11th Hampden"
+      codes: ["054"]
+    - name: "12th Hampden"
+      codes: ["055"]
+    - name: "1st Hampshire"
+      codes: ["056"]
+    - name: "2nd Hampshire"
+      codes: ["057"]
+    - name: "3rd Hampshire"
+      codes: ["058"]
+    - name: "1st Middlesex"
+      codes: ["059"]
+    - name: "2nd Middlesex"
+      codes: ["060"]
+    - name: "3rd Middlesex"
+      codes: ["061"]
+    - name: "4th Middlesex"
+      codes: ["062"]
+    - name: "5th Middlesex"
+      codes: ["063"]
+    - name: "6th Middlesex"
+      codes: ["064"]
+    - name: "7th Middlesex"
+      codes: ["065"]
+    - name: "8th Middlesex"
+      codes: ["066"]
+    - name: "9th Middlesex"
+      codes: ["067"]
+    - name: "10th Middlesex"
+      codes: ["068"]
+    - name: "11th Middlesex"
+      codes: ["069"]
+    - name: "12th Middlesex"
+      codes: ["070"]
+    - name: "13th Middlesex"
+      codes: ["071"]
+    - name: "14th Middlesex"
+      codes: ["072"]
+    - name: "15th Middlesex"
+      codes: ["073"]
+    - name: "16th Middlesex"
+      codes: ["074"]
+    - name: "17th Middlesex"
+      codes: ["075"]
+    - name: "18th Middlesex"
+      codes: ["076"]
+    - name: "19th Middlesex"
+      codes: ["077"]
+    - name: "20th Middlesex"
+      codes: ["078"]
+    - name: "21st Middlesex"
+      codes: ["079"]
+    - name: "22nd Middlesex"
+      codes: ["080"]
+    - name: "23rd Middlesex"
+      codes: ["081"]
+    - name: "24th Middlesex"
+      codes: ["082"]
+    - name: "25th Middlesex"
+      codes: ["083"]
+    - name: "26th Middlesex"
+      codes: ["084"]
+    - name: "27th Middlesex"
+      codes: ["085"]
+    - name: "28th Middlesex"
+      codes: ["086"]
+    - name: "29th Middlesex"
+      codes: ["087"]
+    - name: "30th Middlesex"
+      codes: ["088"]
+    - name: "31st Middlesex"
+      codes: ["089"]
+    - name: "32nd Middlesex"
+      codes: ["090"]
+    - name: "33rd Middlesex"
+      codes: ["091"]
+    - name: "34th Middlesex"
+      codes: ["092"]
+    - name: "35th Middlesex"
+      codes: ["093"]
+    - name: "36th Middlesex"
+      codes: ["094"]
+    - name: "37th Middlesex"
+      codes: ["095"]
+    - name: "1st Norfolk"
+      codes: ["096"]
+    - name: "2nd Norfolk"
+      codes: ["097"]
+    - name: "3rd Norfolk"
+      codes: ["098"]
+    - name: "4th Norfolk"
+      codes: ["099"]
+    - name: "5th Norfolk"
+      codes: ["100"]
+    - name: "6th Norfolk"
+      codes: ["101"]
+    - name: "7th Norfolk"
+      codes: ["102"]
+    - name: "8th Norfolk"
+      codes: ["103"]
+    - name: "9th Norfolk"
+      codes: ["104"]
+    - name: "10th Norfolk"
+      codes: ["105"]
+    - name: "11th Norfolk"
+      codes: ["106"]
+    - name: "12th Norfolk"
+      codes: ["107"]
+    - name: "13th Norfolk"
+      codes: ["108"]
+    - name: "14th Norfolk"
+      codes: ["109"]
+    - name: "15th Norfolk"
+      codes: ["110"]
+    - name: "1st Plymouth"
+      codes: ["111"]
+    - name: "2nd Plymouth"
+      codes: ["112"]
+    - name: "3rd Plymouth"
+      codes: ["113"]
+    - name: "4th Plymouth"
+      codes: ["114"]
+    - name: "5th Plymouth"
+      codes: ["115"]
+    - name: "6th Plymouth"
+      codes: ["116"]
+    - name: "7th Plymouth"
+      codes: ["117"]
+    - name: "8th Plymouth"
+      codes: ["118"]
+    - name: "9th Plymouth"
+      codes: ["119"]
+    - name: "10th Plymouth"
+      codes: ["120"]
+    - name: "11th Plymouth"
+      codes: ["121"]
+    - name: "12th Plymouth"
+      codes: ["122"]
+    - name: "1st Suffolk"
+      codes: ["123"]
+    - name: "2nd Suffolk"
+      codes: ["124"]
+    - name: "3rd Suffolk"
+      codes: ["125"]
+    - name: "4th Suffolk"
+      codes: ["126"]
+    - name: "5th Suffolk"
+      codes: ["127"]
+    - name: "6th Suffolk"
+      codes: ["128"]
+    - name: "7th Suffolk"
+      codes: ["129"]
+    - name: "8th Suffolk"
+      codes: ["130"]
+    - name: "9th Suffolk"
+      codes: ["131"]
+    - name: "10th Suffolk"
+      codes: ["132"]
+    - name: "11th Suffolk"
+      codes: ["133"]
+    - name: "12th Suffolk"
+      codes: ["134"]
+    - name: "13th Suffolk"
+      codes: ["135"]
+    - name: "14th Suffolk"
+      codes: ["136"]
+    - name: "15th Suffolk"
+      codes: ["137"]
+    - name: "16th Suffolk"
+      codes: ["138"]
+    - name: "17th Suffolk"
+      codes: ["139"]
+    - name: "18th Suffolk"
+      codes: ["140"]
+    - name: "19th Suffolk"
+      codes: ["141"]
+    - name: "1st Worcester"
+      codes: ["142"]
+    - name: "2nd Worcester"
+      codes: ["143"]
+    - name: "3rd Worcester"
+      codes: ["144"]
+    - name: "4th Worcester"
+      codes: ["145"]
+    - name: "5th Worcester"
+      codes: ["146"]
+    - name: "6th Worcester"
+      codes: ["147"]
+    - name: "7th Worcester"
+      codes: ["148"]
+    - name: "8th Worcester"
+      codes: ["149"]
+    - name: "9th Worcester"
+      codes: ["150"]
+    - name: "10th Worcester"
+      codes: ["151"]
+    - name: "11th Worcester"
+      codes: ["152"]
+    - name: "12th Worcester"
+      codes: ["153"]
+    - name: "13th Worcester"
+      codes: ["154"]
+    - name: "14th Worcester"
+      codes: ["155"]
+    - name: "15th Worcester"
+      codes: ["156"]
+    - name: "16th Worcester"
+      codes: ["157"]
+    - name: "17th Worcester"
+      codes: ["158"]
+    - name: "18th Worcester"
+      codes: ["159"]
+    - name: "19th Worcester"
+      codes: ["160"]

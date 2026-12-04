@@ -1,0 +1,437 @@
+# Missouri: its elected state offices.
+#
+# The constitution and the Revised Statutes of Missouri (RSMo) were read on
+# the Revisor of Statutes' site, one page per section
+# (https://revisor.mo.gov/main/OneSection.aspx?section=<n> for statutes;
+# constitution sections from https://revisor.mo.gov/main/Home.aspx?constit=y,
+# whose PageSelect.aspx links redirect to
+# OneSection.aspx?section=IV++++17&bid=<id>&constit=y), on 2026-12-04.
+#
+# Who runs elections: the elected Secretary of State. "The secretary of state
+# shall be the chief state election official responsible for the
+# coordination of state responsibilities under the National Voter
+# Registration Act of 1993." (RSMo 115.136.1). Local elections: "The county
+# clerk shall be the election authority, except that in a city or county
+# having a board of election commissioners, the board of election
+# commissioners shall be the election authority." (RSMo 115.015). Statewide
+# results are canvassed by the Board of State Canvassers (the Secretary of
+# State and "two disinterested judges of a court of record", Const. Art. IV,
+# Sec. 18), which "shall, not later than the second Tuesday in December
+# following the general election, issue a statement announcing the results
+# of the general election for ... state auditor" (RSMo 115.511.2). For 2026
+# that deadline is 2026-12-08, computed from that rule, four days after this
+# file was written.
+#
+# The 2026 results are not yet read statewide. Every Secretary of State host
+# (www.sos.mo.gov, enr.sos.mo.gov, s1.sos.mo.gov, enrarchives.sos.mo.gov,
+# voteroutreach.sos.mo.gov) answered even robots.txt with HTTP 403 and a
+# Cloudflare challenge, so the statewide count, the canvass and the Official
+# Manual are hand checks. Two county election authorities' official abstracts
+# were read instead (official returns for their jurisdictions only, RSMo
+# 115.507.2): the Kansas City Board of Election Commissioners' "2026 General
+# Election Summary OFFICIAL"
+# (https://kceb.org/wp/wp-content/uploads/2026/11/2026-General-Election-Summary-OFFICIAL.pdf)
+# and the Jackson County Election Board's "ALL-Election-Summary-Official.pdf"
+# (https://jcebmo.org/wp-content/uploads/ALL-Election-Summary-Official.pdf).
+# Their only statewide executive contest is "STATE AUDITOR OF MISSOURI" /
+# "FOR STATE AUDITOR".
+#
+# Governor and Lieutenant Governor: elected separately. "The Lieutenant
+# Governor is elected separately from the Governor and each can be a member
+# of different political parties." (https://ltgov.mo.gov/faqs/).
+#
+# Ballot: parties nominate, by primary. "Political parties and groups of
+# voters may nominate candidates in the manner provided by this subchapter
+# and in no other manner." (RSMo 115.307). "Except as otherwise provided in
+# this subchapter, all candidates for elective office shall be nominated at a
+# primary election" (115.339). "The person receiving the greatest number of
+# votes at a primary election as a party candidate for an office shall be the
+# only candidate of that party for the office at the general election."
+# (115.343). The primary is "the first Tuesday after the first Monday in
+# August of even-numbered years" and the general election "the first Tuesday
+# after the first Monday in November of even-numbered years" (115.121). The
+# ballot shows "the name of each candidate, the candidate's party"
+# (115.237.2). Party: the county results print "REP", "DEM", "LIB" (Kansas
+# City) and "(REP)", "(DEM)", "(LIB)" (Jackson County), written below as
+# Republican and Democrat.
+#
+# Terms. "The governor, lieutenant governor, secretary of state, state
+# treasurer and attorney general shall be elected at the presidential
+# elections for terms of four years each. The state auditor shall be elected
+# for a term of two years at the general election in the year 1948, and his
+# successors shall be elected for terms of four years." (Const. Art. IV, Sec.
+# 17). So five offices were elected in 2024, next on 2028-11-07, and the
+# Auditor in 2022 and 2026, next on 2030-11-05, both computed from RSMo
+# 115.121. Every one of the six terms begins "at 12:00 noon on the second
+# Monday in January next after" the election (RSMo 26.015 for the Governor
+# and Lieutenant Governor, 28.005 Secretary of State, 29.015 State Auditor,
+# 30.005 State Treasurer; 27.010 Attorney General, "next succeeding his or
+# her election"). Applied to the calendar that gives 2023-01-09, 2025-01-13,
+# 2027-01-11, 2029-01-08 and 2031-01-13; the 2025-01-13 start is also stated
+# by the Journal of the Senate, Third Day, "Monday, January 13, 2025"
+# (https://www.senate.mo.gov/25info/Journals/RDay03011390-101.pdf), which
+# records each officer's oath. Term limit: "No person shall be elected
+# governor or treasurer more than twice" (Art. IV, Sec. 17); none for the
+# other four.
+#
+# Left out because they are appointed:
+# - Heads of every executive department (agriculture, insurance, labor and
+#   industrial relations, revenue and the rest in Art. IV, Sec. 12): "The
+#   heads of all the executive departments shall be appointed by the
+#   governor, by and with the advice and consent of the senate." (Art. IV,
+#   Sec. 17,
+#   https://revisor.mo.gov/main/OneSection.aspx?section=IV++++17&bid=31831&constit=y).
+# - Commissioner of Education: "The board shall select and appoint a
+#   commissioner of education as its chief administrative officer" (Art. IX,
+#   Sec. 2(b),
+#   https://revisor.mo.gov/main/OneSection.aspx?section=IX++++2(b)&bid=31884&constit=y).
+# Art. IV, Sec. 12 names exactly six elected officers ("In addition to the
+# governor and lieutenant governor there shall be a state auditor, secretary
+# of state, attorney general, a state treasurer"), and Art. IV, Sec. 18 lists
+# the same six, so Missouri has no elected comptroller or land commissioner.
+state: MO
+
+offices:
+  # "The supreme executive power shall be vested in a governor" (Art. IV,
+  # Sec. 1). "The governor and lieutenant governor shall hold their offices
+  # for a term of four years beginning at 12:00 noon on the second Monday in
+  # January next after their election and until their successors are elected
+  # and qualified." (RSMo 26.015). Art. IV, Sec. 17 (quoted at the top).
+  #
+  # Open States lists Governor Mike Kehoe, 2025-01-13 to 2029-01-08 (checked
+  # 2026-12-04), which matches his term: "Mike Kehoe was sworn in as
+  # Missouri's 58th Governor on January 13, 2025." (https://governor.mo.gov/),
+  # and 2029-01-08 is computed from RSMo 26.015. The office was not on the
+  # 2026 ballot, so holders come from Open States.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://revisor.mo.gov/main/OneSection.aspx?section=IV++++17&bid=31831&constit=y
+      - https://revisor.mo.gov/main/OneSection.aspx?section=26.015
+      - https://revisor.mo.gov/main/OneSection.aspx?section=IV++++2&bid=31814&constit=y
+      - https://revisor.mo.gov/main/OneSection.aspx?section=115.343
+    actions:
+      # Loaded 2026-12-04: "Contact the Governor's Office ... please contact
+      # us using the form below".
+      - label: Contact the Governor's office
+        url: https://governor.mo.gov/contact-us/mo-governor
+
+  # "The Lieutenant Governor, like the Governor, holds office for a term of
+  # four years beginning at 12:00 noon on the second Monday in January
+  # following the election (RSMo 26.015). The Lt. Governor is elected during
+  # each Presidential election year." "The Lieutenant Governor is the only
+  # statewide elected official that is part of both the Executive and
+  # Legislative branches in Missouri." (https://ltgov.mo.gov/faqs/). Elected
+  # separately from the Governor (see the top).
+  #
+  # Open States lists Lieutenant Governor David Wasinger, 2025-01-13 to
+  # 2029-01-08 (checked 2026-12-04), which matches the Senate Journal's oath
+  # of 2025-01-13 and the term end computed from RSMo 26.015. Not on the 2026
+  # ballot, so holders come from Open States.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://revisor.mo.gov/main/OneSection.aspx?section=IV++++17&bid=31831&constit=y
+      - https://ltgov.mo.gov/faqs/
+      - https://revisor.mo.gov/main/OneSection.aspx?section=26.015
+    actions:
+      # Loaded 2026-12-04 (a contact form).
+      - label: Contact the Lieutenant Governor's office
+        url: https://ltgov.mo.gov/contact-us/
+
+  # "The secretary of state shall hold office for a term of four years
+  # beginning at 12:00 noon on the second Monday in January next after his or
+  # her election" (RSMo 28.005). The Secretary of State keeps the Great Seal
+  # and the register of the Governor's official acts, with duties "in
+  # relation to elections and corporations, as provided by law" (Art. IV,
+  # Sec. 14), and is the "chief state election official" (RSMo 115.136,
+  # quoted at the top), who convenes the Board of State Canvassers (RSMo
+  # 115.511).
+  #
+  # Curated: Open States' only Secretary of State file is Jay Ashcroft, whose
+  # role ended 2021-12-31 (checked 2026-12-04); it does not list Denny
+  # Hoskins in the office.
+  #
+  # No action link: the voter registration page the Senate links
+  # (https://www.sos.mo.gov/elections/goVoteMissouri/register.aspx) is on a
+  # host that answered robots.txt with HTTP 403 (Cloudflare challenge), so it
+  # was not opened (hand check).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://revisor.mo.gov/main/OneSection.aspx?section=IV++++17&bid=31831&constit=y
+      - https://revisor.mo.gov/main/OneSection.aspx?section=28.005
+      - https://revisor.mo.gov/main/OneSection.aspx?section=IV++++14&bid=31828&constit=y
+      - https://revisor.mo.gov/main/OneSection.aspx?section=115.136
+      - https://revisor.mo.gov/main/OneSection.aspx?section=115.511
+
+  # "The attorney general for the state of Missouri shall be elected at each
+  # general election at which a governor and other state officers are
+  # elected, and his or her term shall begin at 12:00 noon on the second
+  # Monday in January next succeeding his or her election, and shall continue
+  # for four years" (RSMo 27.010). "The Attorney General works to protect
+  # consumers and ensure a fair marketplace by enforcing Missouri's
+  # Merchandising Practices Act, as well as other laws."
+  # (https://ago.mo.gov/get-help/programs-services-from-a-z/consumer-complaints/).
+  # A vacancy is filled by the Governor, who "shall appoint some competent
+  # person to fill the same until the next regular election for attorney
+  # general" (RSMo 105.050); no Attorney General contest was on the 2026
+  # county ballots read, which fits that rule.
+  #
+  # Open States lists Attorney General Catherine Hanaway, 2025-09-08 to
+  # 2029-01-08 (checked 2026-12-04). Both dates match the official record:
+  # "Catherine L. Hanaway was sworn in as Missouri's 45th Attorney General on
+  # September 8, 2025." (https://ago.mo.gov/about-us/about-ag-hanaway/), and
+  # she serves until the next regular election for the office (RSMo
+  # 105.050), whose winner starts 2029-01-08, computed from RSMo 27.010. So
+  # holders come from Open States. (Her party rests only on a 2016 official
+  # primary ballot label, "GOVERNOR (REPUBLICAN)"; with the office from Open
+  # States, this file states no party for her.)
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://revisor.mo.gov/main/OneSection.aspx?section=27.010
+      - https://ago.mo.gov/get-help/programs-services-from-a-z/consumer-complaints/
+      - https://ago.mo.gov/divisions/consumer/
+    actions:
+      # Loaded 2026-12-04 with the title "Consumer Complaint - Missouri
+      # Attorney General".
+      - label: File a consumer complaint with the Attorney General
+        url: https://app.ago.mo.gov/app/consumercomplaint
+
+  # "The state treasurer shall hold office for a term of four years beginning
+  # at 12:00 noon on the second Monday in January next after his or her
+  # election" (RSMo 30.005). "The state treasurer is custodian of state funds
+  # and funds received from the United States government" (Art. IV, Sec. 15,
+  # as quoted on https://treasurer.mo.gov/content/about-the-office/). "The
+  # state treasurer is responsible for safe guarding and returning
+  # Missourians' Unclaimed Property." Two-term limit (Art. IV, Sec. 17,
+  # quoted at the top). Slug `treasurer`, titled as Missouri titles it.
+  #
+  # Curated: Open States has no State Treasurer for Missouri (checked
+  # 2026-12-04).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://revisor.mo.gov/main/OneSection.aspx?section=IV++++17&bid=31831&constit=y
+      - https://revisor.mo.gov/main/OneSection.aspx?section=30.005
+      - https://treasurer.mo.gov/content/about-the-office/
+    actions:
+      # Loaded 2026-12-04 with the title "Unclaimed Property: Missouri's
+      # Largest Lost and Found".
+      - label: Search Missouri unclaimed property
+        url: https://treasurer.mo.gov/UnclaimedProperty/en/
+
+  # "The state auditor shall hold office for a term of four years beginning
+  # at 12:00 noon on the second Monday in January next after his or her
+  # election" (RSMo 29.015), elected in midterm years (Art. IV, Sec. 17,
+  # quoted at the top). "The State Auditor's Office is Missouri's independent
+  # watchdog agency, charged with protecting taxpayer dollars from waste,
+  # fraud, and abuse" (https://auditor.mo.gov/AboutUs). On the 2026-11-03
+  # ballot: "STATE AUDITOR OF MISSOURI Vote For 1 ... REP SCOTT FITZPATRICK
+  # 15,113 ... DEM QUENTIN WILSON 80,866 ... LIB DUSTIN COFFELL 2,044"
+  # (Kansas City only).
+  #
+  # Curated: Open States has no State Auditor for Missouri (checked
+  # 2026-12-04).
+  - slug: auditor
+    title: State Auditor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://revisor.mo.gov/main/OneSection.aspx?section=IV++++17&bid=31831&constit=y
+      - https://revisor.mo.gov/main/OneSection.aspx?section=29.015
+      - https://auditor.mo.gov/AboutUs
+      - https://kceb.org/wp/wp-content/uploads/2026/11/2026-General-Election-Summary-OFFICIAL.pdf
+      - https://jcebmo.org/wp-content/uploads/ALL-Election-Summary-Official.pdf
+    actions:
+      # Loaded 2026-12-04 with the title "State Auditor's Whistleblower
+      # Hotline Online Reporting Form".
+      - label: Report government waste or fraud (State Auditor's Whistleblower Hotline)
+        url: https://auditor.mo.gov/WhistleblowerHotline/Form
+
+  # "The legislative power shall be vested in a senate and house of
+  # representatives to be styled 'The General Assembly of the State of
+  # Missouri.'" (Art. III, Sec. 1). "The senate shall consist of thirty-four
+  # members elected by the qualified voters of the senatorial districts for a
+  # term of four years." (Art. III, Sec. 5). Staggered: "the whole number of
+  # representatives and the senators from the districts having even numbers,
+  # who shall compose the first class, shall be elected, and two years
+  # thereafter the whole number of representatives and the senators from
+  # districts having odd numbers" (Art. III, Sec. 11). Even-numbered
+  # districts were on the 2026 ballot: the Secretary of State's certificate
+  # in the Journal of the Senate of 2025-01-08 lists senators "Elected
+  # November 5, 2024" for the odd districts and "Elected November 8, 2022"
+  # for the even ones, and the Senate's term-limits page
+  # (https://www.senate.mo.gov/Senators/TermLimits/) gives even-district
+  # senators "First Elected 2018" or "2022". No term-start day for
+  # legislators was found; the General Assembly "shall meet on the first
+  # Wednesday after the first Monday in January following each general
+  # election" (Art. III, Sec. 20), 2027-01-06, computed, when the newly
+  # elected senators take the oath. Districts 1-34, one senator each.
+  #
+  # On 2026-12-04 the Senate's member list
+  # (https://www.senate.mo.gov/senators/index) shows "Vacant District 10" and
+  # "Vacant District 18"; no official page read says why. Open States has no
+  # one in District 10 but still lists Cindy O'Laughlin in District 18 with
+  # no end date (checked 2026-12-04). Hand check.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://revisor.mo.gov/main/OneSection.aspx?section=III++++5&bid=36210&constit=y
+      - https://revisor.mo.gov/main/OneSection.aspx?section=III++++11&bid=31749&constit=y
+      - https://www.senate.mo.gov/25info/Journals/RDay0101081-80.pdf
+      - https://www.senate.mo.gov/Senators/TermLimits/
+      - https://www.senate.mo.gov/senators/index
+      - https://jcebmo.org/wp-content/uploads/ALL-Election-Summary-Official.pdf
+
+  # "The house of representatives shall consist of one hundred sixty-three
+  # members elected at each general election" (Art. III, Sec. 3). All seats
+  # are elected every two years (Art. III, Sec. 11, quoted above), and the
+  # members elected 2026-11-03 are seated 2027-01-06, computed from Art. III,
+  # Sec. 20. Districts 1-163, one member each. Term limit for both chambers:
+  # "No one shall be elected to serve more than eight years total in any one
+  # house of the General Assembly nor more than sixteen years total in both
+  # houses" (Art. III, Sec. 8).
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://revisor.mo.gov/main/OneSection.aspx?section=III++++3&bid=48869&constit=y
+      - https://revisor.mo.gov/main/OneSection.aspx?section=III++++11&bid=31749&constit=y
+
+holders:
+  # Term dates are computed from the second-Monday rule (RSMo 28.005, 29.015,
+  # 30.005; see the top), except where a quote below states them. The next
+  # election for the Secretary of State and Treasurer, 2028-11-07, is
+  # computed from Art. IV, Sec. 17 and RSMo 115.121. Ids are Open States'
+  # where it lists the person, in any folder (an id is the person).
+
+  # "Judge Thomas N. Chapman, of the Missouri Court of Appeals, Western
+  # District, administered the oath of office to Secretary of State-elect
+  # Denny Hoskins." (Journal of the Senate, Third Day, Monday, January 13,
+  # 2025). That states took_office_on and the term's start; he had not held
+  # the office before. The term's end, 2029-01-08, is computed from RSMo
+  # 28.005. Party: Jackson County's official 2024 general summary, "FOR
+  # SECRETARY OF STATE ... DENNY HOSKINS (REP) 93,924 50.12%" (Jackson County
+  # only). Open States id from its retired folder: a Republican Missouri
+  # senator (District 21) whose role ends 2025-01-07, six days before his
+  # oath as Secretary of State.
+  - id: 9f04b7ea-bd98-4f8e-ad76-8a5bf7b5917a
+    office: secretary-of-state
+    name: Denny Hoskins
+    party: Republican
+    took_office_on: 2025-01-13
+    terms:
+      - began_on: 2025-01-13
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.senate.mo.gov/25info/Journals/RDay03011390-101.pdf
+      - https://governor.mo.gov/news/official-statements
+      - https://jcebmo.org/wp-content/uploads/01-Official-Election_Summary-OU-11.05.24.pdf
+
+  # "Vivek Malek (vih-VAKE MA-lehk) (Republican), Missouri's 48th State
+  # Treasurer, was sworn into office on January 17, 2023, after appointment
+  # by Governor Michael Parson to fill the unexpired term of State Treasurer
+  # Scott Fitzpatrick ... Treasurer Malek was elected to a full term as State
+  # Treasurer in November 2024." That states took_office_on and his party.
+  # "Judge Thomas C. Clark II, of the Missouri Court of Appeals, Eastern
+  # District, administered the oath of office to State Treasurer-elect Vivek
+  # Malek." (Journal of the Senate, Monday, January 13, 2025) states the
+  # current term's start; its end, 2029-01-08, is computed from RSMo 30.005.
+  # Open States has no record of him in data/mo, so the id is new.
+  - id: ca5442d3-2db0-4d49-922f-33ee04624728
+    office: treasurer
+    name: Vivek Malek
+    party: Republican
+    took_office_on: 2023-01-17
+    terms:
+      - began_on: 2025-01-13
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://treasurer.mo.gov/content/about-the-office/treasurer_vivek_malek
+      - https://www.senate.mo.gov/25info/Journals/RDay03011390-101.pdf
+
+  # "Scott Fitzpatrick was sworn in as Missouri's 39th State Auditor on
+  # January 9th, 2023." (https://auditor.mo.gov/aboutus/auditor). "39 Scott
+  # Fitzpatrick 2023-Present" (the Auditor's history page). That states
+  # took_office_on and the term's start; its end, 2027-01-11, is computed
+  # from RSMo 29.015. Party: the official 2026 county abstracts, "REP SCOTT
+  # FITZPATRICK" (Kansas City) and "SCOTT FITZPATRICK (REP)" (Jackson
+  # County). Open States id from its retired folder: a Republican Missouri
+  # representative (District 158) whose role ends 2019-01-14; the Auditor's
+  # biography says he served in the House 2013-2019.
+  #
+  # No next election and no holder-elect: he was on the 2026-11-03 ballot,
+  # and the statewide winner is pending. The Secretary of State's results
+  # refuse tools, and the Board of State Canvassers' deadline is 2026-12-08
+  # (RSMo 115.511.2). Candidates on the official county abstracts: Scott
+  # Fitzpatrick (REP, incumbent), Quentin Wilson (DEM), Dustin Coffell (LIB).
+  # News reports him re-elected, which is not official. Once the Board's
+  # statement is read (hand check), add the winner's term, 2027-01-11 to
+  # 2031-01-13, computed from RSMo 29.015: as a second term on this row if
+  # he won, or as a new row if not.
+  - id: b97b03ba-eee1-4f52-8815-3d7e61dbbc22
+    office: auditor
+    name: Scott Fitzpatrick
+    party: Republican
+    took_office_on: 2023-01-09
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://auditor.mo.gov/aboutus/auditor
+      - https://auditor.mo.gov/AboutUs/Historical
+      - https://kceb.org/wp/wp-content/uploads/2026/11/2026-General-Election-Summary-OFFICIAL.pdf
+      - https://jcebmo.org/wp-content/uploads/ALL-Election-Summary-Official.pdf

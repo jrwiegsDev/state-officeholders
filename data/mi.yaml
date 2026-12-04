@@ -1,0 +1,296 @@
+# Michigan: its elected state offices.
+#
+# The constitution was read in the Legislative Service Bureau's PDF
+# (https://www.legislature.mi.gov/documents/publications/MIConstitution.pdf,
+# "Revised June 2025", linked from
+# https://www.legislature.mi.gov/Laws/Constitution) on 2026-12-04. The
+# Michigan Election Law, MCL chapter 168, was read in the full-chapter XML
+# (https://legislature.mi.gov/documents/mcl/Chapter%20168.xml); each section
+# is also a page at
+# https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-<n>. Holders and
+# offices were checked in the Michigan Manual 2025-2026, Chapter IV, "The
+# Executive Branch"
+# (https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%204.pdf),
+# which lists exactly four "ELECTED OFFICERS (Terms Expire January 1, 2027)"
+# (p. 367).
+#
+# Who runs elections: the elected Secretary of State. "The secretary of state
+# shall be the chief election officer of the state and shall have supervisory
+# control over local election officials" (MCL 168.21). An appointed director
+# of elections "shall be a nonmember secretary of the state board of
+# canvassers" (MCL 168.32(1)). Results are certified by the Board of State
+# Canvassers, "the 4 members appointed by the governor by and with the advice
+# and consent of the senate ... 2 members from each major political party"
+# (MCL 168.22(3)), which "shall determine which candidates for governor and
+# lieutenant governor have received the greatest number of votes and shall
+# declare such candidates to be duly elected" (MCL 168.61; MCL 168.77 for the
+# Secretary of State and Attorney General) and "shall complete the canvass
+# and announce the board's determination not later than the twentieth day
+# after the election" (MCL 168.842(1)): 2026-11-23, computed from that rule.
+#
+# No 2026 result is listed. www.michigan.gov (Governor, Lieutenant Governor,
+# Secretary of State, Attorney General, Board of State Canvassers, Bureau of
+# Elections) answers even robots.txt with HTTP 403 Akamai "Access Denied",
+# and the results site, mielections.us, did not answer, so no official 2026
+# result or certificate was read (hand check). The House and Senate journals
+# from 2026-11-04 to 2026-12-03 hold no canvass. All four executive offices
+# were open in 2026 (term limit, below), so every office changes holder at
+# noon on 2027-01-01; each stays with Open States, whose incumbents end on
+# that day, until the winners are read on an official page.
+#
+# Governor and Lieutenant Governor: a joint ticket in the general election
+# only. "In the general election one vote shall be cast jointly for the
+# candidates for governor and lieutenant governor nominated by the same
+# party." (Art. V, Sec. 21). The Governor is nominated at the August primary
+# and the Lieutenant Governor at the party's fall state convention, so the
+# running mate is not on the primary ballot.
+#
+# Ballot: parties nominate, two ways. The Governor by primary: "the qualified
+# and registered electors of each political party shall vote for party
+# candidates for the office of governor." (MCL 168.52). The other three at
+# party conventions: "The lieutenant governor, secretary of state and
+# attorney general shall be nominated by party conventions in a manner
+# prescribed by law." (Art. V, Sec. 21); "At its fall state convention, each
+# political party may nominate a candidate for each of the offices of
+# lieutenant governor, secretary of state and attorney general." (MCL
+# 168.72). Legislators by primary (MCL 168.162). "Major political party"
+# means "each of the 2 political parties whose candidate for the office of
+# secretary of state received the highest and second highest number of votes
+# at the immediately preceding general election in which a secretary of state
+# was elected" (MCL 168.16).
+#
+# Terms. "The governor, lieutenant governor, secretary of state and attorney
+# general shall be elected for four-year terms at the general election in
+# each alternate even-numbered year." (Art. V, Sec. 21). "The terms of office
+# of governor and lieutenant governor shall commence at 12 noon on January 1
+# next following the election, and shall continue until a successor is
+# elected and qualified." (MCL 168.63; the same words for the Secretary of
+# State and Attorney General, MCL 168.79). So current terms run 2023-01-01 to
+# 2027-01-01 and the next 2027-01-01 to 2031-01-01; the rule names the day.
+# The next election, 2030-11-05, is computed from MCL 168.60 and 168.76 ("in
+# 1964, 1966, and every fourth year thereafter") and MCL 168.641(1)(c) ("the
+# first Tuesday after the first Monday in November"). Term limit: "No person
+# shall be elected more than two times to each office of the executive branch
+# of government: governor, lieutenant governor, secretary of state or
+# attorney general." (Art. V, Sec. 30). All four holders were elected in 2018
+# and 2022.
+#
+# Left out because voters do not elect them:
+# - State Treasurer, appointed by the Governor: "When a single executive is
+#   the head of a principal department, unless elected or appointed as
+#   otherwise provided in this constitution, he shall be appointed by the
+#   governor by and with the advice and consent of the senate and he shall
+#   serve at the pleasure of the governor." (Art. V, Sec. 3). The Manual
+#   lists "APPOINTED OFFICERS State Treasurer Rachael Eubanks, East Lansing"
+#   (https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0367-P0375.pdf).
+# - Superintendent of Public Instruction, appointed by the elected State
+#   Board of Education: "The state board of education shall appoint a
+#   superintendent of public instruction whose term of office shall be
+#   determined by the board." (Art. VIII, Sec. 3).
+# - Other department heads (agriculture, insurance, labor and the rest):
+#   appointed under Art. V, Sec. 3; none is among the Manual's "ELECTED
+#   OFFICERS".
+# Everything else elected statewide is a board or court (State Board of
+# Education, the three university boards, the Supreme Court).
+state: MI
+
+offices:
+  # "The executive power is vested in the governor, who is responsible for
+  # the faithful execution of the laws of the state." (Manual pp. 359-360).
+  # Art. V, Sec. 21, MCL 168.63 and MCL 168.52 (quoted at the top).
+  # Nominated at the August primary.
+  #
+  # Open States lists Governor Gretchen Whitmer, 2019-01-01 to 2027-01-01
+  # (checked 2026-12-04), matching the Manual ("sworn in as the 49th governor
+  # of Michigan on January 1, 2019, and re-elected to serve a second term
+  # beginning on January 1, 2023") and MCL 168.63. So holders come from Open
+  # States. She was not on the 2026 ballot (Art. V, Sec. 30).
+  #
+  # The 2026 winner is pending a hand check: no official result was read (see
+  # the top). Open States has no successor, so once the Board of State
+  # Canvassers' determination is read, this office should turn `curated`,
+  # with Whitmer's row (id 9b425a88-36ae-439c-b2f9-8da167b9ff27, from her
+  # Open States file) ending 2027-01-01 and the winner's term running
+  # 2027-01-01 to 2031-01-01 (MCL 168.63).
+  #
+  # No action link: the Governor's site, www.michigan.gov/whitmer, refused
+  # (hand check).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.legislature.mi.gov/documents/publications/MIConstitution.pdf
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-63
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-52
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0367-P0375.pdf
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0359-P0360.pdf
+
+  # "The lieutenant governor shall be president of the senate, but shall
+  # have no vote, unless they be equally divided." (Art. V, Sec. 25). "The
+  # lieutenant governor serves as president of the Michigan senate, but may
+  # vote only in the case of a tie." (Manual pp. 359-360). Joint ticket in the
+  # general election only (Art. V, Sec. 21, quoted at the top). Nominated at
+  # the party's fall state convention (Art. V, Sec. 21; MCL 168.72), not in
+  # the primary. Term: MCL 168.63.
+  #
+  # Open States lists Lieutenant Governor Garlin Gilchrist II, 2019-01-01 to
+  # 2027-01-01 (checked 2026-12-04), matching the Manual ("sworn in as
+  # Michigan's 64th lieutenant governor on January 1, 2019, and re-elected to
+  # serve a second term beginning on January 1, 2023"). So holders come from
+  # Open States. He could not run again for this office (Art. V, Sec. 30).
+  #
+  # The 2026 winner is pending a hand check, as for the Governor. Once read,
+  # this office should turn `curated`, with Gilchrist's row (id
+  # e077b72e-8c9e-4506-a4b5-1fd83d6f6226, from his Open States file) ending
+  # 2027-01-01.
+  #
+  # No action link: www.michigan.gov/ltgov refused (hand check).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.legislature.mi.gov/documents/publications/MIConstitution.pdf
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-72
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-63
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0359-P0360.pdf
+
+  # "The secretary of state is the top driver and vehicle licensing official
+  # and chief election officer for the state's ten million residents."
+  # (Manual pp. 411-412). The chief election officer (MCL 168.21, quoted at
+  # the top). Nominated at the party's fall state convention (Art. V, Sec.
+  # 21; MCL 168.72). Term: "The terms of office of the secretary of state and
+  # attorney general shall commence at 12 noon on January 1 next following
+  # the election, and shall continue until a successor is elected and
+  # qualified." (MCL 168.79).
+  #
+  # Open States lists Secretary of State Jocelyn Benson, ending 2027-01-01,
+  # with no start date (checked 2026-12-04). The Manual: "sworn in as
+  # Michigan's 43rd secretary of state on January 1, 2019, and re-elected to
+  # serve a second term beginning on January 1, 2023." The term end is
+  # right, so holders come from Open States; its missing start date is all
+  # it lacks. She could not run again for this office (Art. V, Sec. 30).
+  #
+  # The 2026 winner is pending a hand check, as for the Governor. Once read,
+  # this office should turn `curated`, with Benson's row (id
+  # bcdc22e9-cca9-47d9-96a4-757fef25f866, from her Open States file),
+  # took_office_on 2019-01-01, ending 2027-01-01.
+  #
+  # No action link: the voter lookup (mvic.sos.state.mi.us) and online
+  # services (www.expresssos.com, which redirects to www.michigan.gov/sos)
+  # refused (hand check).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-79
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-21
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-72
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0411-P0412.pdf
+
+  # "The attorney general is a constitutional officer, the chief law
+  # enforcement officer of the state" (Manual p. 378). Art. V, Sec. 21
+  # (quoted at the top). Nominated at the party's fall state convention (Art.
+  # V, Sec. 21; MCL 168.72). Declared elected by the Board of State
+  # Canvassers (MCL 168.77). Term: MCL 168.79.
+  #
+  # Open States lists Attorney General Dana Nessel, 2019-01-01 to 2027-01-01
+  # (checked 2026-12-04). The Manual says only "Dana Nessel was sworn in as
+  # the 54th attorney general of Michigan in 2019"; 2019-01-01 agrees with
+  # MCL 168.79 (computed; hand check). So holders come from Open States. She
+  # could not run again (Art. V, Sec. 30).
+  #
+  # The 2026 winner is pending a hand check, as for the Governor. Once read,
+  # this office should turn `curated`, with Nessel's row (id
+  # d45a5608-2735-4ef3-883b-0ebdabed89e0, from her Open States file) ending
+  # 2027-01-01.
+  #
+  # No action link: www.michigan.gov/ag and www.ag.state.mi.us refused (hand
+  # check: consumer complaint page).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.legislature.mi.gov/documents/publications/MIConstitution.pdf
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-77
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-79
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0378-P0378.pdf
+
+  # "The senate shall consist of 38 members to be elected from single member
+  # districts at the same election as the governor for four-year terms
+  # concurrent with the term of office of the governor." (Art. IV, Sec. 2).
+  # "The term of office of state senator and representative shall commence at
+  # 12 noon on January 1 next following his election." (MCL 168.173). "the
+  # Michigan Senate is composed of 38 members ... Terms for senators begin on
+  # January 1 following the November general election." (Senate's general
+  # information page). All 38 seats were on the 2026 ballot ("in 1964, 1966
+  # and every fourth year thereafter", MCL 168.170), with no staggering, and
+  # the members elected 2026-11-03 take office 2027-01-01. Term limit: "A
+  # person may not be elected to the office of state representative or state
+  # senator for terms or partial terms that combined total more than 12
+  # years" (Art. IV, Sec. 54).
+  #
+  # District 35: the Manual 2025-2026 lists "Vacant State Senator" (p. 183)
+  # and the Senate's site has an "Interim District 35" office
+  # (https://senate.michigan.gov/senators/interim-district-35/). Open States
+  # lists Chedrick Greene in District 35 from 2026-05-21 (checked
+  # 2026-12-04), from Ballotpedia, Wikipedia and senatedems.com. Whether a
+  # special election filled the seat in 2026 was not researched (hand check).
+  #
+  # Open States writes all 38 districts as plain numbers, 1 to 38, so no
+  # district_names are needed.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.legislature.mi.gov/documents/publications/MIConstitution.pdf
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-173
+      - https://senate.michigan.gov/information/general-information/
+
+  # "The house of representatives shall consist of 110 members elected for
+  # two-year terms from single member districts" (Art. IV, Sec. 3). "The
+  # House of Representatives consists of 110 Members" (House FAQ).
+  # "Representatives are elected in even-numbered years to serve two-year
+  # terms, with their terms starting on January 1 of odd years." (Senate's
+  # general information page). The members elected 2026-11-03 take office at
+  # noon on 2027-01-01 (MCL 168.173). Open States writes all 110 districts as
+  # plain numbers, 1 to 110, so no district_names are needed.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.legislature.mi.gov/documents/publications/MIConstitution.pdf
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-173
+      - https://house.mi.gov/FAQ
+      - https://senate.michigan.gov/information/general-information/
