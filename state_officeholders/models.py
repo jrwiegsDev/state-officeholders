@@ -1,4 +1,4 @@
-"""The shape of a state file: its elected offices, and who holds the ones Open States lacks.
+"""The shape of a state file: its offices, the holders Open States lacks, and district names.
 
 Every file in data/ is read into a StateFile. A file that breaks a rule fails
 validation, and the error names the file, the field and the reason.
@@ -95,12 +95,29 @@ class Holder(Strict):
     sources: list[HttpsUrl] = Field(min_length=1)
 
 
+class DistrictName(Strict):
+    """How Open States names a district, and the map districts it stands for."""
+
+    # The district as Open States writes it, such as "First Essex".
+    name: Text
+    # The Census codes of the map districts it covers, as DoPolitics stores
+    # them: one for most, several for a district drawn over others (New
+    # Hampshire's floterial districts), none for a seat with no district.
+    codes: list[Text] = []
+    # Shown beside the person where a district's seats are named: "Seat A".
+    seat: Text | None = None
+    # Why a seat has no district on the map; needed when codes is empty.
+    note: Text | None = None
+
+
 class StateFile(Strict):
     """Everything in one state's file."""
 
     state: Postal
     offices: list[Office] = Field(min_length=1)
     holders: list[Holder] = []
+    # Districts whose names are not plain numbers, by map ("upper", "lower").
+    district_names: dict[Slug, list[DistrictName]] = {}
 
     @model_validator(mode="after")
     def check_across_fields(self) -> Self:
@@ -143,4 +160,25 @@ class StateFile(Strict):
             if count > seats:
                 where = f" district {district}" if district else ""
                 raise ValueError(f"{slug}{where}: {count} holders for {seats} seats")
+        return self
+
+    @model_validator(mode="after")
+    def check_district_names(self) -> Self:
+        """Check that each name belongs to a map in use and is listed once."""
+        maps = {office.districts for office in self.offices if office.districts}
+        for map_slug, entries in self.district_names.items():
+            if map_slug not in maps:
+                raise ValueError(f"no office here is elected from {map_slug}")
+
+            names = Counter(entry.name for entry in entries)
+            repeated = sorted(name for name, count in names.items() if count > 1)
+            if repeated:
+                listed = ", ".join(repeated)
+                raise ValueError(f"{map_slug} lists {listed} more than once")
+
+            for entry in entries:
+                if not entry.codes and entry.note is None:
+                    raise ValueError(f"{entry.name}: no district, so give a note")
+                if len(set(entry.codes)) != len(entry.codes):
+                    raise ValueError(f"{entry.name} lists a code more than once")
         return self

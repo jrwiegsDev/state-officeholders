@@ -24,6 +24,8 @@ What researching each state has taught so far: where facts are found, how sites 
 - **The secretary of state's list of elected officers** shows how many seats a commission has, even when no sentence states it (three Railroad Commissioners). (TX)
 - **An office's "About" page** says what it really does, which can differ from its name. (TX Railroad Commission)
 - **Some totals are never stated in one sentence.** The Texas candidate guide lists the Senate seats up in 2026, not the total. Look for the total in the constitution or the legislature's own site.
+- **The election code proves a partisan ballot when the election authority can't be read.** Illinois's Election Code, Article 7 (primaries): Sec. 7-1 covers "all elective State ... officers" nominated "by all political parties", and Sec. 7-56.1 names "State Senator and Representative in the General Assembly" among candidates on "the primary ballot". Reached from https://ilga.gov/Legislation/ILCS/Chapters, then Chapter 10 (Elections), Election Code, Article 7. (IL)
+- **Open States has gaps in statewide offices.** On 2026-12-03 it listed a current Secretary of State in only 26 states, and none for Illinois. An office whose holder Open States lacks is `holders_from: curated` and its holder is listed here. Check Open States' `executive/` folder for the state before choosing `openstates`. (IL; all states)
 
 ## How sites behave
 
@@ -34,6 +36,7 @@ What researching each state has taught so far: where facts are found, how sites 
 - **Some pages show their text only in a browser.** The Texas constitution on `statutes.capitol.texas.gov` returns only its menus to software. (TX)
 - **A research tool's error is not always the site's.** One tool reported a certificate error for `ilga.gov`, but the site loads normally; check with a plain request before listing a page as refused. (IL)
 - **Refusals can arrive as a normal page.** After many quick requests, a site may answer with a "Request Rejected" web page and a success status instead of the file. Pace requests (a second or more apart) and check that the answer is what was asked for. (Census, while loading district maps)
+- **Some sites ask for a delay between requests.** `ilga.gov`'s `robots.txt` sets `Crawl-delay: 10` for all tools and closes `/search`, so its pages are read ten seconds apart and found by following links. (IL)
 - **Sites refuse in different ways:** HTTP 402 or 403, an empty answer, or a page that never finishes. All go on the manual list with how they failed. (IL Secretary of State 403, Texas Attorney General 402)
 
 ## Edge cases the data has to capture
@@ -46,4 +49,5 @@ What researching each state has taught so far: where facts are found, how sites 
 - **Familiar titles that are appointed.** The Texas Secretary of State is the "chief election officer" but is not elected. (TX)
 - **Courts split by subject.** Texas has two courts of last resort: the Supreme Court for civil cases and the Court of Criminal Appeals for criminal cases, both elected statewide. (TX)
 - **New offices.** Arizona elects its first Lieutenant Governor in 2026, taking office in January 2027; an office can exist before anyone holds it. (AZ, from earlier research; to confirm when Arizona is researched)
+- **District names that are not plain numbers.** Open States usually writes a district as a number that matches the Census code once padded to three characters (`7` is `007`, `4A` is `04A`; the Census draws North Dakota's 4A/4B and South Dakota's 26A/B and 28A/B as their own districts). Five states need `district_names`: Massachusetts and Vermont (names such as "First Essex", "Addison-1"), New Hampshire (floterial districts drawn over several base districts), Idaho (seat letters: `10A` is district 10, Seat A) and Maine (two nonvoting tribal seats with no district). (All states, checked 2026-12-03)
 - **Districts made of whole counties.** Illinois's Judicial Districts are "composed of contiguous counties", with Cook County alone as the First, so the map can be built from county boundaries. (IL)

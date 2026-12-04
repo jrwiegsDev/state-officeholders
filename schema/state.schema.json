@@ -34,6 +34,57 @@
       "title": "Category",
       "type": "string"
     },
+    "DistrictName": {
+      "additionalProperties": false,
+      "description": "How Open States names a district, and the map districts it stands for.",
+      "properties": {
+        "name": {
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "codes": {
+          "default": [],
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Codes",
+          "type": "array"
+        },
+        "seat": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Seat"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "DistrictName",
+      "type": "object"
+    },
     "Holder": {
       "additionalProperties": false,
       "description": "A person holding an office whose holders are listed in this file.",
@@ -291,6 +342,19 @@
       },
       "title": "Holders",
       "type": "array"
+    },
+    "district_names": {
+      "default": {},
+      "patternProperties": {
+        "^[a-z][a-z0-9-]*$": {
+          "items": {
+            "$ref": "#/$defs/DistrictName"
+          },
+          "type": "array"
+        }
+      },
+      "title": "District Names",
+      "type": "object"
     }
   },
   "required": [

@@ -1,9 +1,8 @@
 # Illinois: its elected state offices.
 #
-# The executive offices and the Supreme Court come from the Illinois
-# Constitution, as published by the Legislative Reference Bureau. The State
-# Senate and State House are added once their partisan ballot is confirmed;
-# see research/manual-checks.md.
+# The offices, terms and districts come from the Illinois Constitution, as
+# published by the Legislative Reference Bureau; the partisan ballot for the
+# General Assembly comes from the Election Code.
 state: IL
 
 offices:
@@ -49,6 +48,9 @@ offices:
       - label: File a complaint with the Attorney General
         url: https://www.illinoisattorneygeneral.gov/File-A-Complaint/
 
+  # Open States lists no current Secretary of State for Illinois (checked
+  # 2026-12-03), so the holder is listed here once confirmed by hand; see
+  # research/manual-checks.md.
   - slug: secretary-of-state
     title: Secretary of State
     category: statewide
@@ -56,7 +58,7 @@ offices:
     partisan: true
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con5.htm
 
@@ -93,6 +95,43 @@ offices:
       # your organization."
       - label: Search ICash for unclaimed money
         url: https://icash.illinoistreasurer.gov/
+
+  # Art. IV, Sec. 1: a Senate and a House of Representatives, "elected by the
+  # electors from 59 Legislative Districts and 118 Representative Districts".
+  # Sec. 2(a): "One Senator shall be elected from each Legislative District",
+  # for terms of four, four and two years in a cycle around each
+  # redistricting, so term_years holds the usual four. Sec. 2(b): "one
+  # Representative shall be elected from each Representative District for a
+  # term of two years". Election Code, 10 ILCS 5/7-1: the nomination of "all
+  # elective State ... officers ... by all political parties" is made by
+  # primary under Article 7; 5/7-56.1 names "any candidate for State office,
+  # including State Senator and Representative in the General Assembly, whose
+  # name appeared upon the primary ballot".
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    partisan: true
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://lrb.ilga.gov/Commission/lrb/con4.htm
+      - https://ilga.gov/legislation/ILCS/details?MajorTopic=GOVERNMENT&Chapter=ELECTIONS&ActName=Election%20Code.&ActID=170&ChapterID=3&ChapAct=10%2BILCS%2B5%2F&SeqStart=35600000&SeqEnd=44200000
+
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    partisan: true
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://lrb.ilga.gov/Commission/lrb/con4.htm
+      - https://ilga.gov/legislation/ILCS/details?MajorTopic=GOVERNMENT&Chapter=ELECTIONS&ActName=Election%20Code.&ActID=170&ChapterID=3&ChapAct=10%2BILCS%2B5%2F&SeqStart=35600000&SeqEnd=44200000
 
   # Art. VI, Sec. 2: five Judicial Districts; "The First Judicial District
   # consists of Cook County." Sec. 3: "seven Judges. Three shall be selected
