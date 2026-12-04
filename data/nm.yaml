@@ -1,0 +1,632 @@
+# New Mexico: its elected state offices.
+#
+# The constitution was read in the New Mexico Compilation Commission's
+# NMOneSource, the official publisher, which serves the whole annotated
+# constitution as one text PDF
+# (https://nmonesource.com/nmos/c/en/5916/1/document.do), on 2026-12-04;
+# quotes cite article and section. The statutes (NMSA 1978) were read in the
+# same site's chapter PDFs: Chapter 1, Elections
+# (https://nmonesource.com/nmos/nmsa/en/4351/1/document.do), Chapter 2,
+# Legislative Branch (https://nmonesource.com/nmos/nmsa/en/4359/1/document.do)
+# and Chapter 8, Elected Officials
+# (https://nmonesource.com/nmos/nmsa/en/4354/1/document.do).
+#
+# The 2026 results come from the Secretary of State's results site
+# (https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY), whose
+# pages read "Official Results GENERAL 2026 November 3, 2026 Results last
+# updated: 11/24/2026 2:58 PM MT" and print party labels under each name.
+# Certification rests on the Secretary of State's release of 2026-11-24
+# (https://www.sos.nm.gov/2026/11/24/state-canvassing-board-certifies-2026-general-election-results/):
+# "New Mexico's State Canvassing Board met today in Santa Fe and unanimously
+# certified the results of the 2026 General Election." "During today's
+# meeting, the Board signed the Certificate of Canvass, making the results of
+# the 2026 General Election official." "No contests met the statutory
+# threshold for an automatic recount; therefore, no automatic recounts were
+# ordered, and the 2026 General Election is now officially complete." The
+# release links the results site: "The official certified results of the 2026
+# General Election are available on the Secretary of State's website." The
+# board "shall meet in the state capitol on the third Tuesday after each
+# statewide election" (NMSA 1-13-15(A)), which is 2026-11-24, computed. Hand
+# check: the signed Certificate of Canvass was not found on a readable page
+# (its file host answered robots.txt with HTTP 403). Earlier results and
+# parties come from the Secretary of State's Elections Database
+# (https://electionstats.sos.nm.gov/, 2000 to 2026), one page per contest.
+# New Mexico has no runoff.
+#
+# Who runs elections: the elected Secretary of State. "A. The secretary of
+# state is the chief election officer of the state." (NMSA 1-2-1(A)).
+# Statewide results are certified by the State Canvassing Board: the
+# Secretary of State "with the governor and chief justice, shall constitute
+# the state canvassing board which shall canvass and declare the result of
+# the election" (Const. Art. V, Sec. 2).
+#
+# Governor and Lieutenant Governor: separate contests in the primary, one
+# joint ticket in the general. "The governor and lieutenant governor shall be
+# elected jointly by the casting by each voter of a single vote applicable to
+# both offices." (Art. V, Sec. 1). The ballot order statute lists "(3) in a
+# major political party primary, governor; (4) in a major political party
+# primary, lieutenant governor; (5) in a general election, governor and
+# lieutenant governor as a ticket" (NMSA 1-10-8(B)).
+#
+# Ballot: parties nominate. "Any major political party in New Mexico ...
+# shall nominate its candidates, other than its presidential candidates, by
+# secret ballot at the next succeeding primary election" (NMSA 1-8-1(A)).
+# From 2026 the primary is semi-open: a voter who "has declined to designate
+# ... a party affiliation but who chooses to affiliate with a major political
+# party that is participating in a primary election may do so by requesting
+# the ballot of one of the parties" (NMSA 1-4-15(D)), still a party
+# nomination. A vacancy on a party's ticket after the primary is filled by
+# "the central committee of the state political party" for a state office
+# (NMSA 1-8-8(A)(1)). Party: the 2026 results label candidates "Democrat"
+# and "Republican"; the Elections Database prints "Democratic" for earlier
+# years, written below as Democrat.
+#
+# Terms. "The executive department shall consist of a governor, lieutenant
+# governor, secretary of state, state auditor, state treasurer, attorney
+# general and commissioner of public lands, who shall, unless otherwise
+# provided in the constitution of New Mexico, be elected for terms of four
+# years beginning on the first day of January next after their election."
+# (Art. V, Sec. 1). "The term of office of every state, county or district
+# officer, except those elected to fill vacancies, shall commence on the
+# first day of January next after the officer's election." (Art. XX, Sec.
+# 3(A)). Applied to the calendar that gives 2019-01-01, 2023-01-01,
+# 2027-01-01 and 2031-01-01. The 2026 proclamation lists all seven as
+# "FOUR-YEAR TERM"
+# (https://www.sos.nm.gov/wp-content/uploads/2026/04/2026-General-Election-Proclamation-English.pdf,
+# page 2). Term limit: "Such officers shall, after having served two terms in
+# a state office, be ineligible to hold that state office until one full term
+# has intervened." (Art. V, Sec. 1). The next regular election, 2030-11-05,
+# is computed from the four-year cycle (all seven were on the 2026-11-03
+# ballot) and the first Tuesday after the first Monday in November; the
+# statute naming the general election day was not found in the Chapter 1
+# text read.
+#
+# Left out because voters do not elect them:
+# - Public Regulation Commission, appointed since 2023-01-01: "B. Beginning
+#   January 1, 2023, the commission shall consist of three members. The
+#   governor shall nominate members from a list of qualified nominees
+#   submitted to the governor by the public regulation commission nominating
+#   committee, as provided by law, and by and with the consent of the senate
+#   shall appoint members ... Members so appointed shall serve six-year
+#   staggered terms" (Art. XI, Sec. 1(B), as amended November 3, 2020,
+#   https://nmonesource.com/nmos/c/en/5916/1/document.do).
+# - Secretary of Public Education (formerly the elected Superintendent of
+#   Public Instruction): "The department shall be a cabinet department headed
+#   by a secretary of public education who is a qualified, experienced
+#   educator who shall be appointed by the governor and confirmed by the
+#   senate." (Art. XII, Sec. 6(A)).
+# Art. V, Sec. 1 (above) names exactly seven executive officers, and the 2026
+# proclamation lists exactly those seven statewide offices.
+state: NM
+
+offices:
+  # Art. V, Sec. 1 (quoted at the top). "The executive branch is composed of
+  # the Governor and other statewide elected officials including the
+  # Lieutenant Governor (elected on the same ticket as the Governor), Attorney
+  # General, Secretary of State, State Auditor, State Treasurer, and
+  # Commissioner of Public Lands."
+  # (https://www.sos.nm.gov/about-new-mexico/nm-government/). Two-term limit
+  # (Art. V, Sec. 1).
+  #
+  # Curated, like the other six: Open States lists only four of New Mexico's
+  # seven executives (Governor, Lieutenant Governor, Attorney General and a
+  # stale Secretary of State, "secretary of state" ending 2025-01-06 with no
+  # start), has no State Auditor, State Treasurer or Commissioner of Public
+  # Lands, and lists no 2027 term for anyone (checked 2026-12-04). Every 2026
+  # race was certified on 2026-11-24 and the new terms begin 2027-01-01, so
+  # the certified winners are listed beside the holders they replace.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://nmonesource.com/nmos/c/en/5916/1/document.do
+      - https://www.sos.nm.gov/about-new-mexico/nm-government/
+      - https://www.sos.nm.gov/wp-content/uploads/2026/04/2026-General-Election-Proclamation-English.pdf
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+    actions:
+      # Loaded 2026-12-04 (HTTP 200) with the title "Need Assistance from the
+      # Governor - Office of the Governor - Michelle Lujan Grisham".
+      - label: Ask the Governor's office for help with a state agency
+        url: https://www.governor.state.nm.us/contact-the-governor/need-assistance-from-the-governor/
+
+  # "The governor and lieutenant governor shall be elected jointly by the
+  # casting by each voter of a single vote applicable to both offices." (Art.
+  # V, Sec. 1). "Lieutenant Governor Howie C. Morales fulfills his
+  # constitutional and statutory duties by serving as President of the New
+  # Mexico Senate; by serving as Acting Governor when Governor Michelle Lujan
+  # Grisham is out of the state; by providing constituent services"
+  # (https://www.ltgov.nm.gov/about-the-lt-governor/duties-of-the-lt-gov).
+  # "By New Mexico State Statute, Lieutenant Governor Morales serves as the
+  # Ombudsman for New Mexico." (same page).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://nmonesource.com/nmos/c/en/5916/1/document.do
+      - https://www.ltgov.nm.gov/about-the-lt-governor/duties-of-the-lt-gov
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+    actions:
+      # Loaded 2026-12-04 (HTTP 200) with the title "Contact the Lt. Governor
+      # | Office of the Lt. Governor - Howie Morales".
+      - label: Contact the Lieutenant Governor's office (ombudsman help)
+        url: https://www.ltgov.nm.gov/contact-form-lt-gov
+
+  # "A. The secretary of state is the chief election officer of the state."
+  # (NMSA 1-2-1). "Probably the most visible of these is the role as the
+  # state's chief election officer. ... the Secretary oversees the entire
+  # election process, which includes maintaining a computerized listing of
+  # the state's registered voters, testing and evaluating voting machines and
+  # certifying precinct boundary maps."
+  # (https://www.sos.nm.gov/about-new-mexico/nm-government/secretary-of-state-duties/).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://nmonesource.com/nmos/nmsa/en/4351/1/document.do
+      - https://www.sos.nm.gov/about-new-mexico/nm-government/secretary-of-state-duties/
+      - https://nmonesource.com/nmos/c/en/5916/1/document.do
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+    actions:
+      # A plain request loops on "?AspxAutoDetectCookieSupport=1"; read in a
+      # rendered page on 2026-12-04, it loaded (HTTP 200) with "My
+      # Registration Information ... Voter Registration Search".
+      - label: Check your voter registration, polling place and sample ballot
+        url: https://voterportal.servis.sos.state.nm.us/WhereToVote.aspx
+
+  # "The executive department shall consist of ... attorney general ..."
+  # (Art. V, Sec. 1). "the attorney general shall: A. prosecute and defend
+  # all causes in the supreme court and court of appeals in which the state
+  # is a party or interested; ... D. give his opinion in writing upon any
+  # question of law submitted to him by the legislature ..." (NMSA 8-5-2).
+  #
+  # No action link: www.nmag.gov answered robots.txt with HTTP 403 and a
+  # Cloudflare "Just a moment..." page (hand check: consumer complaint page).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://nmonesource.com/nmos/c/en/5916/1/document.do
+      - https://nmonesource.com/nmos/nmsa/en/4354/1/document.do
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+
+  # "The New Mexico Office of the State Auditor is a constitutionally
+  # established executive office with an elected State Auditor eligible to
+  # serve up to two four-year terms." (https://www.osa.nm.gov/about-the-osa/).
+  # "The executive department shall consist of ... state auditor ..." (Art.
+  # V, Sec. 1). Slug `auditor`, titled as New Mexico titles it. The office's
+  # "Report Fraud" portal (https://nmosa.caseiq.app/portal) has a robots.txt
+  # of "User-agent: * / Disallow: /", so it was not opened (hand check).
+  - slug: auditor
+    title: State Auditor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.osa.nm.gov/about-the-osa/
+      - https://nmonesource.com/nmos/c/en/5916/1/document.do
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+    actions:
+      # Loaded 2026-12-04 (HTTP 200) with the title "Audit Report Search".
+      - label: Look up audit reports for a state or local government agency
+        url: https://osaconnect.osa.nm.gov/auditReportSearch.html
+
+  # "The state treasurer shall receive and keep all money of the state except
+  # when otherwise specially provided; disburse the public money upon
+  # warrants drawn according to law and not otherwise" (NMSA 8-6-3). "The
+  # Office of the New Mexico State Treasurer (STO) manages the State's
+  # Finances through 4 divisions: Budget & Finance, Cash Management,
+  # Investments, and Programs & Outreach." (https://www.nmsto.gov/divisions).
+  # Unclaimed property is not on the Treasurer's site, so no such action.
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://nmonesource.com/nmos/nmsa/en/4354/1/document.do
+      - https://www.nmsto.gov/divisions
+      - https://nmonesource.com/nmos/c/en/5916/1/document.do
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+    actions:
+      # Loaded 2026-12-04 (HTTP 200) with the title "New Mexico State
+      # Treasurer's Office | Contact".
+      - label: Contact the State Treasurer's Office
+        url: https://www.nmsto.gov/contact
+
+  # "The executive department shall consist of ... commissioner of public
+  # lands ..." (Art. V, Sec. 1). "The Land Office is open for business, and
+  # our purpose is funding public education and other public institutions.
+  # Commissioner Garcia Richard is tasked with overseeing 9 million surface
+  # acres and 13 million mineral acres." (https://www.nmstatelands.org/).
+  # Slug `land-commissioner`, as for Texas (state trust land and oil and gas
+  # leasing), titled as New Mexico titles it.
+  - slug: land-commissioner
+    title: Commissioner of Public Lands
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://nmonesource.com/nmos/c/en/5916/1/document.do
+      - https://www.nmstatelands.org/
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+    actions:
+      # Loaded 2026-12-04 (HTTP 200) with the title "Outdoor Recreation | NM
+      # State Land Office": "Recreational users of state trust lands must
+      # have a recreational access permit to access these lands. You can
+      # apply for the annual permit below, pay the $35 fee".
+      - label: Apply for a state trust land recreational access permit
+        url: https://www.nmstatelands.org/outdoorrecreation/
+
+  # "B. The senate shall be composed of no more than forty-two members elected
+  # from single-member districts." (Art. IV, Sec. 3). The 2021 Senate
+  # Redistricting Act draws 42 districts, numbered 1-42 (NMSA 2-8F-7 to
+  # 2-8F-48), and "Senators shall be elected from the districts described in
+  # the 2021 Senate Redistricting Act at the 2024 and subsequent general
+  # elections." (NMSA 2-8F-49). Four-year terms ("those senators from all
+  # other counties for the terms of four years", Art. IV, Sec. 4; the same
+  # section's 1960 six-year transition text no longer applies). All 42 seats
+  # are elected together in presidential years, so the next regular election
+  # is 2028-11-07, computed. One seat was on the 2026 ballot: "ONE MEMBER OF
+  # THE STATE SENATE District 33 TO FILL THE REMAINING TWO YEARS OF A
+  # FOUR-YEAR TERM" (2026 proclamation, page 2). The official results' Lincoln
+  # County page, which shows the district-wide total ("Precincts Fully: 59 /
+  # 59"), gives Rex A. Wilson (Republican) 5,138 and William Neil Griffin
+  # (Democrat) 2,472; Open States already lists Rex Wilson (Republican) in
+  # District 33 from 2026-01-12. "There are currently 26 Democrats, 16
+  # Republicans, and Others in the Senate."
+  # (https://www.nmlegis.gov/Members/Political_Composition). Open States has
+  # a member for each of the 42 districts, written as plain numbers (checked
+  # 2026-12-04).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://nmonesource.com/nmos/c/en/5916/1/document.do
+      - https://nmonesource.com/nmos/nmsa/en/4359/1/document.do
+      - https://www.nmlegis.gov/Members/Political_Composition
+      - https://www.sos.nm.gov/wp-content/uploads/2026/04/2026-General-Election-Proclamation-English.pdf
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=CTYALL&map=CTY&cty=26&name=Lincoln
+
+  # "C. The house of representatives shall be composed of no more than seventy
+  # members elected from single-member districts." (Art. IV, Sec. 3).
+  # "members of the house of representatives for a term of two years" (Art.
+  # IV, Sec. 4). The 2026 proclamation: "SEVENTY MEMBERS OF THE STATE HOUSE OF
+  # REPRESENTATIVES Districts 1-70 TWO-YEAR TERM". All 70 were on the
+  # 2026-11-03 ballot ("State Representative DISTRICT 21 ... ROBERT L MASON
+  # Republican 2,871 DEBRA MARIE SARINANA Democrat 5,413", official results).
+  # The members elected then take office 2027-01-01, computed from Art. XX,
+  # Sec. 3(A) ("every state, county or district officer ... shall commence on
+  # the first day of January next after the officer's election"); that it
+  # covers legislators is a reading, not stated in words on any page read. The
+  # session opens 2027-01-19 ("2027 ... January 19 Opening day (noon)",
+  # https://www.nmlegis.gov/Publications/Session_Dates.pdf).
+  #
+  # Possible vacancy: on 2026-12-04 the Legislature's page read "There are
+  # currently 44 Democrats, 25 Republicans, and Others in the House of
+  # Representatives", which is 69 of 70, with the "Others" count blank; one
+  # seat may be vacant or held by a member of no party (not resolved). Open
+  # States lists only 67 sitting members: none for Districts 37, 41 and 64,
+  # whose members it has moved to retired/ (Susan Herrera, District 41, ended
+  # 2026-07-29; Joanne Ferrary, District 37, ended 2026-08-12; Andi Reeb,
+  # District 64, ended 2026-10-21) with no successor (checked 2026-12-04).
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://nmonesource.com/nmos/c/en/5916/1/document.do
+      - https://www.sos.nm.gov/wp-content/uploads/2026/04/2026-General-Election-Proclamation-English.pdf
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+      - https://www.nmlegis.gov/Members/Political_Composition
+
+holders:
+  # Term dates are computed from Art. V, Sec. 1 ("terms of four years
+  # beginning on the first day of January next after their election"; see the
+  # top), except where a quote below states them: current terms run
+  # 2023-01-01 to 2027-01-01, and the terms won on 2026-11-03 run 2027-01-01
+  # to 2031-01-01. Every 2026 result was certified by the State Canvassing
+  # Board on 2026-11-24 (release quoted at the top). The next election,
+  # 2030-11-05, is computed from the four-year cycle (see the top). Every
+  # office went to the Democratic candidate. Ids are Open States' where it
+  # lists the person, in any folder (an id is the person); the others are
+  # new.
+
+  # "As of Jan. 1, 2019, Lujan Grisham is the 32nd governor of New Mexico and
+  # began serving her 2nd term in office on January 1, 2023." That states
+  # took_office_on and the current term's start; its end, 2027-01-01, is
+  # computed from Art. V, Sec. 1, and Open States also ends it 2027-01-01.
+  # 2022 results: "Michelle Lujan Grisham and Howie C. Morales | Democratic |
+  # 370,168 (winner)". Term-limited (two terms, Art. V, Sec. 1), so no next
+  # election. Open States id from its executive folder.
+  - id: cb607080-ff7b-48c8-acf4-0180e6e2f999
+    office: governor
+    name: Michelle Lujan Grisham
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.sos.nm.gov/about-new-mexico/nm-government/governor/
+      - https://electionstats.sos.nm.gov/contest/11090
+
+  # Open seat. 2026 results: "Governor and Lieutenant Governor ... GREGGORY D
+  # HULL AND DAVID M GALLEGOS Republican 309,547 DEB HAALAND AND STEPHANIE
+  # GARCIA RICHARD Democrat 416,455 total votes 726,002". 2026 Democratic
+  # primary: "Deb Haaland | Democratic | 158,713 (winner)". Certified
+  # 2026-11-24. took_office_on and the term, 2027-01-01 to 2031-01-01, are
+  # computed from Art. V, Sec. 1. Eligible for a second term. Open States has
+  # no record of her in data/nm, so the id is new.
+  - id: 3137d35d-c489-4535-be35-0919aef881eb
+    office: governor
+    name: Deb Haaland
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+      - https://electionstats.sos.nm.gov/contest/17642
+      - https://www.sos.nm.gov/2026/11/24/state-canvassing-board-certifies-2026-general-election-results/
+
+  # "As New Mexico's Lieutenant Governor since 2019, Howie Morales been an
+  # outspoken leader for students, educators, and classrooms". Elected with
+  # Lujan Grisham in 2018 ("Michelle Lujan Grisham and Howie C. Morales |
+  # Democratic | 398,368 (winner)") and 2022 ("... | Democratic | 370,168
+  # (winner)"). took_office_on, 2019-01-01, and the current term, 2023-01-01
+  # to 2027-01-01, are computed from Art. V, Sec. 1; Open States also has
+  # 2019-01-01 to 2027-01-01. Term-limited (two terms, Art. V, Sec. 1), so no
+  # next election. Open States id from its executive folder.
+  - id: 56e025c5-7367-4e17-98eb-d7a5cf0b5688
+    office: lieutenant-governor
+    name: Howie C. Morales
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.ltgov.nm.gov/about-the-lt-governor
+      - https://electionstats.sos.nm.gov/contest/8445
+      - https://electionstats.sos.nm.gov/contest/11090
+
+  # Now the Commissioner of Public Lands (listed under that office too). 2026
+  # results: "DEB HAALAND AND STEPHANIE GARCIA RICHARD Democrat 416,455".
+  # Certified 2026-11-24. took_office_on and the term, 2027-01-01 to
+  # 2031-01-01, are computed from Art. V, Sec. 1. She was not the primary
+  # winner: Secretary of State Maggie Toulouse Oliver won the 2026 Democratic
+  # primary for Lieutenant Governor ("Maggie Toulouse Oliver | Democratic |
+  # 169,930" against "Harold James Pope, Jr ... 42,515"), and the Secretary
+  # of State's general-election candidate list shows her as "Withdrawn". The
+  # vacancy on the ticket is filled by the party's state central committee
+  # (NMSA 1-8-8(A)(1)); no official page read gives the withdrawal's date or
+  # reason, or the committee's filing (hand check).
+  # Same id as her Commissioner of Public Lands row: an id is the person.
+  # Open States id from its retired folder (a former House member, District
+  # 43, whose role ends 2018-12-31).
+  - id: 4b67dfdb-879f-43b0-8e06-3a24d53bbcc6
+    office: lieutenant-governor
+    name: Stephanie Garcia Richard
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+      - https://electionstats.sos.nm.gov/contest/17644
+      - https://www.sos.nm.gov/2026/11/24/state-canvassing-board-certifies-2026-general-election-results/
+
+  # "2016 – 2018 Maggie Toulouse Oliver (Elected and took office December 9,
+  # 2016 after 4:00 p.m.) Democrat ... 4 years 2023 – 2026 Maggie Toulouse
+  # Oliver Democrat" (Past Secretaries of State). That states took_office_on:
+  # she won the 2016 election to fill a vacancy and took office under the
+  # rule then in force (today's Art. XX, Sec. 3(B) starts such winners on
+  # January 1). 2022 results: "Maggie Toulouse Oliver | Democratic | 384,526
+  # (winner)". The current term's dates are computed from Art. V, Sec. 1.
+  # Open States has her with a stale role ("secretary of state", ending
+  # 2025-01-06, no start). Term-limited, so no next election. Open States id
+  # from its executive folder.
+  - id: f28f6559-556c-4c2e-a023-08b9df9f1d71
+    office: secretary-of-state
+    name: Maggie Toulouse Oliver
+    party: Democrat
+    took_office_on: 2016-12-09
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.sos.nm.gov/about-new-mexico/nm-government/past-secretaries-of-state/
+      - https://electionstats.sos.nm.gov/contest/11091
+
+  # Open seat. 2026 results: "Secretary of State ... AMANDA LÓPEZ ASKIN
+  # Democrat 436,913 RAMONA L GOOLSBY Republican 280,074 total votes
+  # 716,987". Certified 2026-11-24. took_office_on and the term, 2027-01-01
+  # to 2031-01-01, are computed from Art. V, Sec. 1. Name: the certified
+  # results print it in capitals with the accent; the Elections Database's
+  # primary page prints "Amanda Lopez Askin". The mixed-case spelling with
+  # the accent follows the canvass; confirm it from her office's own page
+  # after 2027-01-01. Open States has no record of her in data/nm, so the id
+  # is new.
+  - id: 41c6ebf3-748d-4312-9937-d6a90e779862
+    office: secretary-of-state
+    name: Amanda López Askin
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+      - https://www.sos.nm.gov/2026/11/24/state-canvassing-board-certifies-2026-general-election-results/
+
+  # Re-elected, so his row lists both terms. 2022 results: "Raul Torrez |
+  # Democratic | 388,592 (winner); Jeremy Michael Gay | Republican |
+  # 314,023". The 2018 winner was Hector Balderas (contest 8443), so his
+  # stretch began with the 2022 win; took_office_on, 2023-01-01, and all term
+  # dates are computed from Art. V, Sec. 1, and Open States also has
+  # 2023-01-01 to 2027-01-01. 2026 results: "Attorney General ... RAUL TORREZ
+  # Democrat 454,231 SAMUEL ISAIAH KANE SR Republican 266,487 total votes
+  # 720,718". Certified 2026-11-24. This is his second consecutive term, so
+  # he cannot run for the office in 2030 (Art. V, Sec. 1), and no next
+  # election is given. Name as the results write it (Open States: "Raúl
+  # Torrez"). Open States id from its executive folder.
+  - id: d52c0e56-76f1-4b81-a62c-2a3dd7abcc4e
+    office: attorney-general
+    name: Raul Torrez
+    party: Democrat
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    sources:
+      - https://electionstats.sos.nm.gov/contest/11089
+      - https://electionstats.sos.nm.gov/contest/8443
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+      - https://www.sos.nm.gov/2026/11/24/state-canvassing-board-certifies-2026-general-election-results/
+
+  # Re-elected, so his row lists both terms. "As a professional engineer and
+  # longtime public servant, State Auditor Joseph M. Maestas has a long track
+  # record of solving problems and challenging the status quo." 2022
+  # results: "Joseph M. Maestas | Democratic | 399,810 (winner); Travis
+  # Steven Sanchez | Libertarian | 245,725". The 2018 winner was Brian Colón
+  # (contest 8453), so his stretch began with the 2022 win; took_office_on,
+  # 2023-01-01, and all term dates are computed from Art. V, Sec. 1. 2026
+  # results: "State Auditor ... JOSHUA JAMES RYAN LAWRENCE Republican 281,442
+  # JOSEPH M MAESTAS Democrat 431,664 total votes 713,106". Certified
+  # 2026-11-24. Second consecutive term, so no next election (Art. V, Sec.
+  # 1). Open States has no record of him in data/nm, so the id is new.
+  - id: 5aa71f33-2e6f-46b8-a3d0-82c5f9831017
+    office: auditor
+    name: Joseph M. Maestas
+    party: Democrat
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    sources:
+      - https://www.osa.nm.gov/about-the-osa/nm-state-auditor-bio/
+      - https://electionstats.sos.nm.gov/contest/11083
+      - https://electionstats.sos.nm.gov/contest/8453
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+      - https://www.sos.nm.gov/2026/11/24/state-canvassing-board-certifies-2026-general-election-results/
+
+  # Re-elected, so her row lists both terms. "The Honorable Laura M. Montoya
+  # ... New Mexico State Treasurer". 2022 results: "Laura M. Montoya |
+  # Democratic | 370,089 (winner); Harry B. Montoya | Republican | 326,224".
+  # The 2018 winner was Tim Eichenberg (contest 8454), so her stretch began
+  # with the 2022 win; took_office_on, 2023-01-01, and all term dates are
+  # computed from Art. V, Sec. 1. 2026 results: "State Treasurer ... JAMES F
+  # ELLISON Republican 287,071 LAURA M MONTOYA Democrat 427,064 total votes
+  # 714,135". Certified 2026-11-24. Second consecutive term, so no next
+  # election (Art. V, Sec. 1). Open States has no record of her in data/nm,
+  # so the id is new.
+  - id: 049cf4a3-35a8-4418-bba1-cd27cc5a3b69
+    office: treasurer
+    name: Laura M. Montoya
+    party: Democrat
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    sources:
+      - https://www.nmsto.gov/about
+      - https://electionstats.sos.nm.gov/contest/11092
+      - https://electionstats.sos.nm.gov/contest/8454
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+      - https://www.sos.nm.gov/2026/11/24/state-canvassing-board-certifies-2026-general-election-results/
+
+  # "She served as Chair of the House Education Committee for two years
+  # before being elected Land Commissioner in 2018." 2018 general (contest
+  # 8444) and 2022 results: "Stephanie Garcia Richard | Democratic | 379,621
+  # (winner)". took_office_on, 2019-01-01, and the current term, 2023-01-01
+  # to 2027-01-01, are computed from Art. V, Sec. 1. Term-limited here (two
+  # terms, Art. V, Sec. 1), so no next election; she becomes Lieutenant
+  # Governor on 2027-01-01 (listed under that office, same id). Open States
+  # id from its retired folder.
+  - id: 4b67dfdb-879f-43b0-8e06-3a24d53bbcc6
+    office: land-commissioner
+    name: Stephanie Garcia Richard
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.nmstatelands.org/commissioner-stephanie-garcia-richard/
+      - https://electionstats.sos.nm.gov/contest/11084
+      - https://electionstats.sos.nm.gov/contest/8444
+
+  # Open seat. 2026 results: "Commissioner of Public Lands ... MICHAEL JACK
+  # PERRY Republican 281,111 JUAN DE JESUS SANCHEZ III Democrat 434,168 total
+  # votes 715,279". Certified 2026-11-24. took_office_on and the term,
+  # 2027-01-01 to 2031-01-01, are computed from Art. V, Sec. 1. Name: official
+  # pages print "JUAN DE JESUS SANCHEZ III" and "Juan De Jesus Sanchez Iii",
+  # and none gives mixed case; confirm from the Land Office after he takes
+  # office. Open States has no record of him in data/nm, so the id is new.
+  - id: 5965dd21-c998-4420-b110-4cf5f47a9d10
+    office: land-commissioner
+    name: Juan De Jesus Sanchez III
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY
+      - https://www.sos.nm.gov/2026/11/24/state-canvassing-board-certifies-2026-general-election-results/

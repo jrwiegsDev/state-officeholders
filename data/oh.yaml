@@ -1,0 +1,454 @@
+# Ohio: its elected state offices.
+#
+# Most of Ohio's official hosts are closed to tools, so neither the
+# constitution's executive article (Art. III, Secs. 1, 1a, 2) nor the election
+# code was read. codes.ohio.gov (the Constitution and Revised Code) says
+# "User-agent: *" / "Disallow: /"; www.legislature.ohio.gov, www.ohiosenate.gov
+# and www.ohiohouse.gov answer robots.txt with HTTP 403; www.ohiosos.gov and
+# every other Secretary of State host but the results site answer with HTTP
+# 403 and a "Website Maintenance" security-check page; www.ohioauditor.gov
+# disallows all tools; governor.ohio.gov and ohio.gov answer every path with an
+# HTTP 404 CloudFront error page (all hand checks, 2026-12-04). The facts below
+# come instead from the Legislative Service Commission (LSC), the legislature's
+# nonpartisan staff agency, read on 2026-12-04:
+# - "A Guidebook for Ohio Legislators - 2025"
+#   (https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf),
+#   whose Appendix B reprints Art. II, Sec. 2 but not Art. III, Secs. 1, 1a or
+#   2;
+# - the Members Brief "Post-Election Day Activities" (Volume 136, February 18,
+#   2026,
+#   https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/post-election-day-activities.pdf);
+# - the budget Greenbooks for H.B. 96 as enacted
+#   (https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-<aud|sos|gov>-greenbook-as-enacted-136th-general-assembly.pdf).
+#
+# Who runs elections: the elected Secretary of State. "The Secretary of State
+# (SOS) supervises the administration of election laws and the 88 county
+# boards of elections. The SOS also chairs the five-member Ohio Ballot Board,
+# which approves statewide ballot language" (SOS Greenbook, p. 1).
+#
+# The 2026 results are not certified on any page read, so no winner is listed.
+# The Secretary of State's results site, "Ohio Decides - Election Night
+# Reporting" (https://liveresults.ohiosos.gov/), says: "Results are unofficial
+# until the Secretary of State certifies the results of the election. The
+# official canvass is completed approximately three weeks after the conclusion
+# of the election". Its XML feed
+# (https://liveresults.ohiosos.gov/Api/v1/download?filename=VSSC1622XmlFileBlob)
+# still carries the election-night count: `GeneratedDate="2026-11-13T09:43:04Z"
+# ... Status="UnofficialComplete"`. The Secretary of State's own official
+# canvass, if published, is on the closed www.ohiosos.gov (hand check). For the
+# six executive offices the formal declaration comes later still: in the
+# "First week of January after the election", "The Senate President canvasses
+# the abstracts of the votes and declares the results of elections for
+# Governor, Lieutenant Governor, Secretary of State, Auditor of State,
+# Treasurer of State, and Attorney General. The Secretary of State issues the
+# winning candidates their certificates of election and the Governor issues
+# them commissions." (R.C. 3505.34, as cited by the LSC brief, pp. 2-3). "If a
+# statewide election is decided by a margin of 0.25% or less, the Secretary of
+# State must order an automatic recount." (same brief, p. 2). Every executive
+# seat was open in 2026: no 2023-2027 holder ran for his own office.
+#
+# Governor and Lieutenant Governor: a joint ticket, in the primary as well as
+# the general. "The executive branch of Ohio's state government includes six
+# elected officials: the Governor and Lieutenant Governor (elected as a team),
+# the Attorney General, the Secretary of State, the Auditor of State, and the
+# Treasurer of State." (Guidebook, Ch. 10, p. 112). The Franklin County Board
+# of Elections' "May 5, 2026 Primary Election Certified Candidates Rev.
+# 04/20/2026"
+# (https://vote.franklincountyohio.gov/getmedia/1f02bc0e-e7d0-4c2b-a160-121c77de01c5/2026-Primary-Certified-Candidates-10)
+# lists pairs: "Vivek Ramaswamy and Robert A. McColley Republican GOVERNOR AND
+# LIEUTENANT GOVERNOR Full Term". The general-election feed reports one
+# contest, "Governor and Lieutenant Governor".
+#
+# Ballot: parties nominate, by party primary. The Franklin list above names
+# each party's primary candidates for every state office separately, and the
+# Secretary of State's general-election feed marks the contests
+# `"isPartisan":true`. The primary statutes (R.C. Chapter 3513) were not read
+# (codes.ohio.gov disallowed); the method rests on the county board's
+# certified primary list.
+#
+# Party: the Franklin County Board of Elections' "ROSTER OF ELECTED OFFICIALS
+# IN FRANKLIN COUNTY", "Revision Date: 8/17/2026"
+# (https://vote.franklincountyohio.gov/candidates/elected-officials), which
+# prints "(R)" beside each executive, and the Cuyahoga County Board of
+# Elections' "2026 Elected Officials List" (xlsx, revised 2026-09-22,
+# https://boe.cuyahogacounty.gov/docs/default-source/boe/candidates-page/master-elected-officials-list.xlsx?sfvrsn=b324beb0_59),
+# whose "Party" column reads "Republican". The Cuyahoga list still names Dave
+# Yost as Attorney General, which is stale (see the Attorney General).
+#
+# Terms. "All are elected in even-numbered, nonpresidential election years to
+# serve four-year terms." (Guidebook, Ch. 10, p. 112). The constitution's
+# start day (Art. III, Sec. 2) could not be read, so every executive term date
+# is computed: the Cuyahoga list gives "Term Ending" 2027-01-10 (Excel serial
+# 46397) for all six executives, so the next term begins 2027-01-11, the day
+# after, which is also the second Monday of January 2027; the Treasurer
+# "became Ohio's 49th Treasurer of State on January 14, 2019"
+# (https://tos.ohio.gov/bio/), also a second Monday. On that pattern the
+# current terms run 2023-01-09 to 2027-01-11 and the terms won in 2026 run
+# 2027-01-11 to 2031-01-13. The next election, 2030-11-05, is computed from
+# the Guidebook's sentence and the first-Tuesday-after-the-first-Monday rule,
+# whose constitutional text (Art. XVII, Sec. 1) was not read. Executive term
+# limits (Art. III, Sec. 2) were not read.
+#
+# Left out because they are appointed:
+# - Superintendent of Public Instruction: "The Superintendent of Public
+#   Instruction, however, is appointed by and is under the policy supervision
+#   of the State Board of Education." (Guidebook, Ch. 10, p. 112).
+# - Chancellor of Higher Education and Adjutant General: "appointed by the
+#   Governor" (same page). The other departments are headed by directors: "The
+#   Governor supervises these departments and agencies and appoints department
+#   directors" (same page).
+# The Guidebook lists exactly six elected executives, and the Secretary of
+# State's 2026 "Statewide Offices" tab lists exactly five contests (Governor
+# and Lieutenant Governor jointly, Attorney General, Auditor of State,
+# Secretary of State, Treasurer of State), so Ohio has no elected comptroller,
+# insurance, labor, agriculture or land commissioner.
+state: OH
+
+offices:
+  # "The executive branch of Ohio's state government includes six elected
+  # officials: the Governor and Lieutenant Governor (elected as a team) ...
+  # All are elected in even-numbered, nonpresidential election years to serve
+  # four-year terms." (Guidebook, Ch. 10, p. 112). "The Office of the
+  # Governor oversees the operations of state government; the Governor is the
+  # chief executive officer of the state, elected to a four-year term." (GOV
+  # Greenbook). Cuyahoga list: "Ohio | Governor | Governor | Mike | DeWine |
+  # [Term Ending] 46397 (= 2027-01-10) | Republican".
+  #
+  # Open States lists Governor Mike DeWine, 2019-01-14 to 2027-01-11
+  # (checked 2026-12-04), which agrees with the current term's computed end
+  # (see the top). So holders come from Open States. DeWine was not on the
+  # 2026 ballot; the seat was open.
+  #
+  # No winner is listed for 2026: the result waits on the Secretary of
+  # State's certified canvass and the Senate President's declaration in the
+  # first week of January (R.C. 3505.34, per LSC; see the top). Open States
+  # has no successor, so once the winner is declared on a readable official
+  # page this office should turn `curated`, with DeWine's row (id
+  # 37478cd9-ed21-43f7-b2cc-578df43ad32d, from his Open States file) ending
+  # 2027-01-11 and the winner's term 2027-01-11 to 2031-01-13.
+  #
+  # No action link: governor.ohio.gov answers every path with an HTTP 404
+  # CloudFront error page (hand check for https://governor.ohio.gov/contact).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
+      - https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-gov-greenbook-as-enacted-136th-general-assembly.pdf
+      - https://liveresults.ohiosos.gov/Api/v1/Contest/getTabs
+      - https://boe.cuyahogacounty.gov/docs/default-source/boe/candidates-page/master-elected-officials-list.xlsx?sfvrsn=b324beb0_59
+
+  # "the Governor and Lieutenant Governor (elected as a team)" (Guidebook,
+  # Ch. 10, p. 112), paired in the primary as well (Franklin certified
+  # primary list, quoted at the top). "In the case of the death, conviction
+  # on impeachment, resignation, or removal, of the governor, the lieutenant
+  # governor shall succeed to the office of governor." (Const. Art. III, Sec.
+  # 15, as reprinted by LSC in the Guidebook's Appendix B). The vacancy rule
+  # (Art. III, Sec. 17a) was not read.
+  #
+  # Open States lists Lieutenant Governor Jim Tressel, appointed mid-term,
+  # 2025-02-14 to 2027-01-11 (checked 2026-12-04); the end agrees with the
+  # current term's computed end. So holders come from Open States. Franklin
+  # roster: "LIEUTANANT GOVERNOR Office next on ballot 2026 (R) Jim Tressel";
+  # Cuyahoga list: "Ohio | Lieutenant Governor | Lieutenant Governor | Jim |
+  # Tressel | 46397 | Republican". He was not on the 2026 ballot.
+  #
+  # No winner is listed for 2026: it runs with the Governor and waits on the
+  # same certified canvass and Senate President's declaration (R.C. 3505.34).
+  # When declared, curate this office with Tressel's row (id
+  # 6aef5093-5720-48fd-9997-e4f5451014b4, from his Open States file) ending
+  # 2027-01-11.
+  #
+  # No action link: the Lieutenant Governor's page is on governor.ohio.gov
+  # (hand check).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
+      - https://vote.franklincountyohio.gov/getmedia/1f02bc0e-e7d0-4c2b-a160-121c77de01c5/2026-Primary-Certified-Candidates-10
+      - https://vote.franklincountyohio.gov/candidates/elected-officials
+
+  # "the Attorney General ... All are elected in even-numbered,
+  # nonpresidential election years to serve four-year terms." (Guidebook,
+  # Ch. 10, p. 112). "The Attorney General's term increased from two to four
+  # years in 1954." (https://www.ohioattorneygeneral.gov/About-AG/History).
+  # "Led by the state's chief law officer, the Attorney General's Office
+  # (AGO)" has "more than 30 sections and special divisions"
+  # (https://www.ohioattorneygeneral.gov/About-AG).
+  #
+  # Curated: Open States still lists Dave Yost, 2019-01-14 to 2027-01-11
+  # (checked 2026-12-04), but Yost resigned and Andy Wilson has served since
+  # 2026-06-08 (see Holders).
+  #
+  # No winner is listed for 2026: the result waits on the Secretary of
+  # State's certified canvass and the Senate President's declaration
+  # (R.C. 3505.34). Wilson was not a candidate.
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
+      - https://www.ohioattorneygeneral.gov/About-AG/History
+      - https://www.ohioattorneygeneral.gov/About-AG
+    actions:
+      # Loaded 2026-12-04 (HTTP 200): "If you have a complaint regarding a
+      # consumer transaction ... you can file a complaint online or call
+      # 1-800-282-0515." "The Consumer Protection Section of the Ohio Attorney
+      # General's Office provides an informal and voluntary process to
+      # resolve disputes between consumers and businesses."
+      - label: File a consumer complaint with the Attorney General
+        url: https://www.ohioattorneygeneral.gov/SpecialPages/File-Complaints
+
+  # "the Secretary of State ... All are elected in even-numbered,
+  # nonpresidential election years to serve four-year terms." (Guidebook,
+  # Ch. 10, p. 112). "The Secretary of State (SOS) supervises the
+  # administration of election laws and the 88 county boards of elections."
+  # (SOS Greenbook). "Within 10 days after receiving the abstracts from the
+  # boards, the Secretary of State canvasses them and declares the results of
+  # the statewide elections" (LSC brief).
+  #
+  # Open States lists Secretary of State Frank LaRose with no start date and
+  # an end of 2027-01-11 (checked 2026-12-04), which agrees with the current
+  # term's computed end. So holders come from Open States. Franklin roster:
+  # "SECRETARY OF STATE Office next on ballot 2026 (R) Frank LaRose". He ran
+  # for Auditor of State in 2026, not for this office; the seat was open.
+  #
+  # No winner is listed for 2026: the result waits on the certified canvass
+  # and the Senate President's declaration (R.C. 3505.34). When declared,
+  # curate this office with LaRose's row (id
+  # eaeed96a-2f5c-43f2-aef4-fa3432d33451, from his executive file; Open
+  # States also has a retired record for him as a former senator,
+  # 56038e50-...) ending 2027-01-11.
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
+      - https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-sos-greenbook-as-enacted-136th-general-assembly.pdf
+      - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/post-election-day-activities.pdf
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, "Ohio Decides - Election Night
+      # Reporting"). The voter registration lookup (voterlookup.ohiosos.gov)
+      # and every www.ohiosos.gov page refuse tools (hand check).
+      - label: See election results from the Secretary of State
+        url: https://liveresults.ohiosos.gov/
+
+  # "The Auditor of State (AOS) is an elected official responsible for
+  # auditing all public offices in Ohio. This includes state departments,
+  # commissions, and offices of the state's political subdivisions, such as
+  # cities and villages, counties and townships, schools and universities,
+  # and libraries." (AUD Greenbook). Four-year term (Guidebook, Ch. 10, p.
+  # 112). Title as the Guidebook writes it.
+  #
+  # Curated: Open States has no Auditor of State (checked 2026-12-04).
+  #
+  # No winner is listed for 2026: the result waits on the Secretary of
+  # State's certified canvass and the Senate President's declaration
+  # (R.C. 3505.34). The seat was open; Keith Faber ran for Attorney General.
+  #
+  # No action link: www.ohioauditor.gov disallows all tools in robots.txt
+  # (hand check for its fraud-reporting page).
+  - slug: auditor
+    title: Auditor of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
+      - https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-aud-greenbook-as-enacted-136th-general-assembly.pdf
+
+  # The Treasurer "serves as the chief investment officer for the state's
+  # investment and debt portfolios, oversees the daily cash flows of state
+  # monies, and serves as custodian of certain funds and investment assets
+  # outside the state treasury." (https://tos.ohio.gov/bio/). Four-year term
+  # (Guidebook, Ch. 10, p. 112). Ohio's unclaimed funds are not the
+  # Treasurer's.
+  #
+  # Curated: Open States has no Treasurer of State (checked 2026-12-04).
+  #
+  # No winner is listed for 2026: the result waits on the Secretary of
+  # State's certified canvass and the Senate President's declaration
+  # (R.C. 3505.34). The seat was open; Robert Sprague ran for Secretary of
+  # State.
+  - slug: treasurer
+    title: Treasurer of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
+      - https://tos.ohio.gov/bio/
+    actions:
+      # Loaded 2026-12-04 (HTTP 200): "specialized, tax-advantaged savings
+      # accounts to assist Ohioans on their homebuying journey" with
+      # "above-market interest rates".
+      - label: Learn how to open an Ohio Homebuyer Plus savings account
+        url: https://tos.ohio.gov/homebuyerplus/
+
+  # "The Senate has 33 members called Senators; the House has 99 members
+  # called Representatives. One Senator is elected from each Senate district,
+  # and one Representative is elected from each House district." (Guidebook,
+  # Ch. 2, p. 17). "Senators shall be elected by the electors of the
+  # respective Senate districts; their terms of office shall commence on the
+  # first day of January next after their election." (Art. II, Sec. 2, as
+  # reprinted in the Guidebook's Appendix B). Four-year terms, staggered:
+  # "Senators from even-numbered districts are up for election at the same
+  # time. Senators from odd-numbered districts are up for election two years
+  # later." (Guidebook, p. 17). The Secretary of State's 2026 contest list has
+  # exactly the 17 odd-numbered districts ("State Senator - District 01, ...
+  # District 03, ... State Senator - District 33"), so their new terms begin
+  # 2027-01-01 and the 16 even-numbered districts are next elected in 2028.
+  # Members "formally take office when the General Assembly convenes on the
+  # first Monday in January in each odd-numbered year" (Guidebook, Ch. 4, p.
+  # 35): 2027-01-04, computed from that rule. Term limit: "No person shall
+  # hold the office of State Senator for a period longer than two successive
+  # terms of four years." (Art. II, Sec. 2). Open States writes the districts
+  # as plain numbers, 1 to 33 (checked 2026-12-04; it listed no current
+  # member for District 13 that day), so no district_names are needed.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
+      - https://liveresults.ohiosos.gov/Api/v1/Contest/getContestList
+
+  # "Representatives shall be elected biennially by the electors of the
+  # respective House of Representatives districts; their term of office shall
+  # commence on the first day of January next thereafter and continue two
+  # years." (Art. II, Sec. 2, as reprinted in the Guidebook's Appendix B). So
+  # the members elected 2026-11-03 begin their terms 2027-01-01 and take
+  # office at the convening on 2027-01-04 (computed; see the Senate). The
+  # Secretary of State's 2026 contest list has 99 contests, "District 01" to
+  # "District 99". Term limit: four successive two-year terms (Art. II, Sec.
+  # 2). Open States writes the districts as plain numbers, 1 to 99 (checked
+  # 2026-12-04; it listed no current member for District 89 that day), so no
+  # district_names are needed.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
+      - https://liveresults.ohiosos.gov/Api/v1/Contest/getContestList
+
+holders:
+  # Term dates are computed (see the top): current terms run 2023-01-09 to
+  # 2027-01-11, from the Cuyahoga list's "Term Ending" 2027-01-10 and the
+  # second-Monday pattern of the Treasurer's stated 2019-01-14 start; the
+  # constitution's own rule (Art. III, Sec. 2) could not be read. No 2026
+  # winner is listed: none is certified on a readable official page, and the
+  # Senate President declares these offices only in the first week of January
+  # (R.C. 3505.34). None of these holders ran for his own office in 2026, so
+  # none has a next election here. Ids are Open States' where it lists the
+  # person, in any folder (an id is the person).
+
+  # "Andy Wilson began serving as Ohio's 52nd attorney general today ...
+  # Wilson was sworn in over the weekend at the Clark County Common Pleas
+  # Court ... Wilson was tapped for the position by Gov. Mike DeWine after
+  # former Attorney General Dave Yost resigned" (Attorney General's release
+  # dated 6/8/2026). That states took_office_on and the start of his own
+  # term, 2026-06-08. The same release says "Over the next seven months";
+  # the term's end, 2027-01-11, is computed (see the top). Yost's statement
+  # of 5/11/2026: "Ohio Attorney Dave Yost today issued the following
+  # statement regarding the appointment of Andy Wilson as Ohio's 52 nd
+  # Attorney General". Party: Franklin roster, "ATTORNEY GENERAL Office next
+  # on ballot 2026 (R) Andy Wilson". He was not on the 2026 ballot. Open
+  # States has no record of him in data/oh (executive, legislature or
+  # retired), so the id is new.
+  - id: 1c10b786-8d31-4a4e-b007-4dad80ea64f0
+    office: attorney-general
+    name: Andy Wilson
+    party: Republican
+    took_office_on: 2026-06-08
+    terms:
+      - began_on: 2026-06-08
+        ends_on: 2027-01-11
+    sources:
+      - https://www.ohioattorneygeneral.gov/Media/News-Releases/June-2026/Andy-Wilson-Begins-Tenure-as-Ohio-Attorney-General
+      - https://www.ohioattorneygeneral.gov/Media/News-Releases/May-2026/Statement-from-AG-Yost-on-Appointment-of-Andy-Wils
+      - https://vote.franklincountyohio.gov/candidates/elected-officials
+
+  # Franklin roster: "AUDITOR OF STATE Office next on ballot 2026 (R) Keith
+  # Faber". took_office_on is left out: no readable official page gives it
+  # (www.ohioauditor.gov disallows tools; hand check). His current term,
+  # 2023-01-09 to 2027-01-11, is computed (see the top). He ran for Attorney
+  # General in 2026 ("\"primaryCandidate\":\"Keith Faber\" ...
+  # \"candidateParty\":\"R\"", Secretary of State's Attorney General contest),
+  # not for Auditor, so no next election. Party: Franklin roster "(R)" and his
+  # 2026 ballot label "R". Open States id from its retired folder: a
+  # Republican Ohio representative (District 84, ending 2018-12-31) and
+  # senator (District 12, 2011-01-01 to 2016-12-31).
+  - id: 63a89a83-73a0-410a-a3b9-8417d678f5f3
+    office: auditor
+    name: Keith Faber
+    party: Republican
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://vote.franklincountyohio.gov/candidates/elected-officials
+      - https://liveresults.ohiosos.gov/Api/v1/Contest/GetContestDetailsObject?contestName=Attorney%20General&contestObjectId=_55A742EA548509A3E0633390EE0AE290
+
+  # "Robert Sprague became Ohio's 49th Treasurer of State on January 14,
+  # 2019." (https://tos.ohio.gov/bio/). That states took_office_on. History
+  # page: "Robert Sprague 2019-Present". His current term, 2023-01-09 to
+  # 2027-01-11, is computed (see the top). Franklin roster: "TREASURER OF
+  # STATE Office next on ballot 2026 (R) Robert Sprague". He ran for
+  # Secretary of State in 2026, not for Treasurer, so no next election.
+  # Party: Franklin roster "(R)" and his 2026 ballot label "R". Open States
+  # lists him twice in its retired folder, both as a Republican
+  # representative for District 83: "Robert Sprague" (c4629acf-..., District
+  # 76 2011-2012 and District 83 2013-2016) and "Robert Cole Sprague"
+  # (District 83, ending 2018-12-31, "following his appointment in February
+  # 2011"). The id is the later record's, whose role ends just before his
+  # first day as Treasurer.
+  - id: 4fbaa37f-90f2-49fb-aab5-35166f6a5cdc
+    office: treasurer
+    name: Robert Sprague
+    party: Republican
+    took_office_on: 2019-01-14
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://tos.ohio.gov/bio/
+      - https://tos.ohio.gov/history/
+      - https://vote.franklincountyohio.gov/candidates/elected-officials

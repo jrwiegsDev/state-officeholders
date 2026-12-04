@@ -1,0 +1,618 @@
+# North Carolina: its elected state offices.
+#
+# The constitution was read on the General Assembly's site, as one HTML page
+# (https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html,
+# linked from https://www.ncleg.gov/Laws/Constitution, last saved 2026-06-10)
+# and one article per page (https://www.ncleg.gov/Laws/Constitution/Article3).
+# The General Statutes were read one section per page
+# (https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_<n>/GS_<section>.html),
+# on 2026-12-04.
+#
+# Results come from the State Board of Elections' results site, er.ncsbe.gov,
+# which loads plain JSON text files from its own host: statewide totals with
+# each candidate's party code at
+# https://er.ncsbe.gov/enr/<yyyymmdd>/data/results_0.txt (every election back
+# to 2002). The files carry no "official" flag; certification comes from the
+# State Board's press releases. The 2024 results were certified on
+# 2024-11-26: "The bipartisan State Board voted 5–0 to canvass the votes cast
+# in all ballot items within the jurisdiction of the State Board, including
+# the presidential contest ... except for contests under recount", none of
+# them a Council of State race
+# (https://www.ncsbe.gov/news/press-releases/2024/11/26/state-board-unanimously-certifies-2024-general-election).
+# The 2026 results were certified on 2026-11-24: "The bipartisan State Board
+# voted 5–0 to canvass the votes cast in all ballot items within the
+# jurisdiction of the State Board and authenticate the count in every ballot
+# item, except for contests still under recount. Those contests include: N.C.
+# District Attorney, District 21 (Anson, Richmond, and Scotland counties)
+# N.C. House District 62 (Guilford County)"
+# (https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections).
+# A "Supplemental canvass of November 3, 2026, general election" is on the
+# State Board's agenda for 2026-12-04
+# (https://www.ncsbe.gov/news/press-releases/2026/12/01/state-board-meeting-dec-4-2026);
+# no result of it was posted when read.
+#
+# No statewide executive office was on the 2026-11-03 ballot. The 2026
+# results define a "COUNCIL OF STATE" office group
+# (https://er.ncsbe.gov/enr/20261103/data/office.txt), but the statewide
+# results file has no contest in it, so there are no holders-elect for any
+# office below except the legislature, whose holders come from Open States.
+#
+# Who runs elections: the State Board of Elections, five members appointed by
+# the elected State Auditor, and its appointed Executive Director. "The State
+# Auditor shall appoint the members of the State Board and likewise shall
+# appoint their successors at the expiration of each four-year term. Not
+# more than three members of the State Board shall be members of the same
+# political party." (G.S. 163-19(b)). "The Executive Director shall be the
+# chief State elections official." (G.S. 163-27(d)). The elected Secretary of
+# State has no election role. Open States still lists Karen Brinson Bell as
+# "chief election officer", with an end date of 2025-05-15 and no successor;
+# the office is appointed ("The State Board then appointed Sam Hayes as the
+# state agency's executive director, beginning May 15.", State Board release
+# of 2025-05-07), so it is left out.
+#
+# Governor and Lieutenant Governor: elected separately. "The Governor and
+# Lieutenant Governor shall be elected by the qualified voters of the State
+# in 1972 and every four years thereafter" (Const. Art. III, Sec. 2(1)) names
+# no joint vote, and the 2024 results list "NC GOVERNOR (VOTE FOR 1)" and "NC
+# LIEUTENANT GOVERNOR (VOTE FOR 1)" as two contests with different
+# candidates.
+#
+# Ballot: parties nominate, by primary. "there shall be held in all election
+# precincts within the territory for which the officers are to be elected a
+# primary election for the purpose of nominating candidates for each
+# political party in the State for those offices." (G.S. 163-1(b)).
+# "nominations in primary elections shall be determined by a substantial
+# plurality of the votes cast" (30% of the total), and if no one reaches it
+# the runner-up may "request a second primary" (G.S. 163-111(a), (b)(1)).
+# Party: the results print "DEM", "REP" and "LIB" beside each candidate,
+# written below as Democrat and Republican.
+#
+# Terms. Ten statewide executives, the Council of State: "A Secretary of
+# State, an Auditor, a Treasurer, a Superintendent of Public Instruction, an
+# Attorney General, a Commissioner of Agriculture, a Commissioner of Labor,
+# and a Commissioner of Insurance shall be elected by the qualified voters of
+# the State in 1972 and every four years thereafter, at the same time and
+# places as members of the General Assembly are elected." (Art. III, Sec.
+# 7(1)), plus the Governor and Lieutenant Governor (Art. III, Sec. 2(1)).
+# "The Council of State shall consist of the officers whose offices are
+# established by this Article." (Art. III, Sec. 8). For all ten: "Their term
+# of office shall be four years and shall commence on the first day of
+# January next after their election and continue until their successors are
+# elected and qualified." (Art. III, Secs. 2(1) and 7(1)). G.S. 163-1(a)
+# gives each "Four years, from first day of January next after election".
+# So current terms run 2025-01-01 to 2029-01-01, computed from that rule,
+# and the next election, 2028-11-07, is computed from G.S. 163-1(a):
+# "Tuesday next after the first Monday in November 1968 and every four years
+# thereafter". Term limit: "No person elected to the office of Governor or
+# Lieutenant Governor shall be eligible for election to more than two
+# consecutive terms of the same office." (Art. III, Sec. 2(2)). None for the
+# other eight ("Secretary of State 4 years; No term limit", and the same for
+# the other seven, https://www.ncsbe.gov/candidates/terms-office).
+#
+# Vacancies: the Governor appoints for the eight Art. III, Sec. 7 offices,
+# and "Every such vacancy shall be filled by election at the first election
+# for members of the General Assembly that occurs more than 60 days after the
+# vacancy has taken place" (Art. III, Sec. 7(3)). No vacancy or appointment
+# since January 2025 was found: each office's own site names the person
+# elected in 2024, and the Governor's press releases through 2026-12-02 list
+# no appointment to a Council of State office.
+#
+# Left out because they are appointed:
+# - State Board of Elections and its Executive Director (above).
+# - State Controller: "The State Controller ... shall be appointed by the
+#   Governor subject to confirmation by the General Assembly. The term of
+#   office of the State Controller shall be for seven years" (G.S.
+#   143B-426.37(b),
+#   https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143B/GS_143B-426.37.html).
+# - Other department heads (Revenue, Transportation, Health and Human
+#   Services, Commerce and the rest): the Governor "shall nominate and by and
+#   with the advice and consent of a majority of the Senators appoint all
+#   officers whose appointments are not otherwise provided for" (Art. III,
+#   Sec. 5(8)).
+state: NC
+
+offices:
+  # "The executive power of the State shall be vested in the Governor." (Art.
+  # III, Sec. 1). Art. III, Sec. 2(1) and G.S. 163-1(a) (quoted at the top).
+  # "Governor 4 years; limited to two consecutive terms" (State Board, Terms
+  # of Office).
+  #
+  # Open States lists Governor Josh Stein, 2025-01-01 to 2029-01-01 (checked
+  # 2026-12-04), which matches his term: "Today in the Old Senate Chambers at
+  # the historic Capitol in downtown Raleigh, Josh Stein took the oath of
+  # office to become North Carolina's 76th Governor." (Governor's release of
+  # "Wednesday, January 1, 2025",
+  # https://governor.nc.gov/news/press-releases/2025/01/01/josh-stein-sworn-north-carolinas-76th-governor),
+  # and 2029-01-01 is computed from Art. III, Sec. 2(1). The office was not
+  # on the 2026 ballot, so holders come from Open States.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-1.html
+      - https://www.ncsbe.gov/candidates/terms-office
+    actions:
+      # Loaded 2026-12-04 ("Contact Governor Josh Stein").
+      - label: Contact Governor Stein
+        url: https://governor.nc.gov/contact
+
+  # "The Lieutenant Governor shall be President of the Senate, but shall have
+  # no vote unless the Senate is equally divided. He shall perform such
+  # additional duties as the General Assembly or the Governor may assign to
+  # him." (Art. III, Sec. 6). "By virtue of the office (Ex officio), the
+  # lieutenant governor is a member of the Council of State, the North
+  # Carolina Board of Education, and the North Carolina Board of Community
+  # Colleges." (https://ltgov.nc.gov/about-lt-governors-office). Elected
+  # separately from the Governor (see the top); two consecutive terms at most
+  # (Art. III, Sec. 2(2)).
+  #
+  # Open States lists Lieutenant Governor Rachel Hunt, 2025-01-01 to
+  # 2029-01-01 (checked 2026-12-04), which matches the term computed from
+  # Art. III, Sec. 2(1) ("The current Lieutenant Governor is Rachel Hunt.",
+  # same page). Not on the 2026 ballot, so holders come from Open States.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://ltgov.nc.gov/about-lt-governors-office
+    actions:
+      # Loaded 2026-12-04. Its constituent services team helps residents "in
+      # any matter regarding a state agency".
+      - label: Ask the Lieutenant Governor's office for help with a state agency
+        url: https://ltgov.nc.gov/contact/constituent-services
+
+  # Art. III, Sec. 7(1) (quoted at the top). "The Attorney General is elected
+  # by the people of North Carolina to head the Department of Justice."
+  # (https://ncdoj.gov/about-ncdoj/duties-and-responsibilities/). No term
+  # limit.
+  #
+  # Open States lists Attorney General Jeff Jackson, 2025-01-01 to 2029-01-01
+  # (checked 2026-12-04), which matches his term: "Wednesday, Jan. 1, 2025
+  # RALEIGH – Today, Attorney General Jeff Jackson took the oath of office to
+  # become North Carolina's Attorney General"
+  # (https://ncdoj.gov/attorney-general-jeff-jackson-is-sworn-in-as-north-carolinas-attorney-general/),
+  # and 2029-01-01 is computed from Art. III, Sec. 7(1). Not on the 2026
+  # ballot, so holders come from Open States.
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://ncdoj.gov/about-ncdoj/duties-and-responsibilities/
+    actions:
+      # Loaded 2026-12-04 ("General Consumer Complaint. File a Consumer
+      # Complaint at NC DOJ.").
+      - label: File a consumer complaint with the Attorney General
+        url: https://ncdoj.gov/file-a-complaint/consumer-complaint/
+
+  # Art. III, Sec. 7(1) (quoted at the top). Not the election chief (see the
+  # top): the Department registers businesses ("handles the creation of new
+  # companies and maintains corporate documents"), regulates securities and
+  # oversees charitable solicitation and lobbying
+  # (https://www.sosnc.gov/about).
+  #
+  # Curated: Open States has no North Carolina Secretary of State (checked
+  # 2026-12-04).
+  #
+  # No action link: the business search
+  # (https://www.sosnc.gov/online_services/search/by_title/search_Business_Registration)
+  # answered with HTTP 403 and a Cloudflare challenge, so it is unconfirmed
+  # (hand check).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://www.sosnc.gov/about
+
+  # Art. III, Sec. 7(1) (quoted at the top). "Our mission is to preserve,
+  # protect and sustain the state's pension and healthcare plans, generate
+  # investment returns in excess of comparable public pensions ... assure the
+  # financially sound issuance of debt for state and local governments"
+  # (https://www.nctreasurer.gov/). Slug `treasurer`, titled as North
+  # Carolina titles it.
+  #
+  # Curated: Open States has no North Carolina Treasurer (checked
+  # 2026-12-04).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://www.nctreasurer.gov/
+    actions:
+      # The Treasurer's "Unclaimed Property (NCCash)" link goes to
+      # www.nccash.com, which redirects (301) here; loaded 2026-12-04 with
+      # the title "NCCASH": "Are you owed any of the almost $1.7 billion in
+      # the unclaimed property fund?"
+      - label: Search for unclaimed property (NCCash)
+        url: https://www.nccash.gov/
+
+  # Art. III, Sec. 7(1) (quoted at the top). "The North Carolina Office of
+  # the State Auditor (OSA) is your fiscal watchdog. We audit more than $100
+  # billion in state assets and liabilities each year"
+  # (https://www.auditor.nc.gov/about-office-state-auditor). Since 2025 the
+  # State Auditor also appoints the State Board of Elections (G.S.
+  # 163-19(b), quoted at the top).
+  #
+  # Curated: Open States has no North Carolina State Auditor (checked
+  # 2026-12-04).
+  - slug: auditor
+    title: State Auditor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://www.auditor.nc.gov/about-office-state-auditor
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-19.html
+    actions:
+      # Loaded 2026-12-04; it links an online form and gives a toll-free
+      # number.
+      - label: Report fraud, waste or abuse to the State Auditor's Tipline
+        url: https://www.auditor.nc.gov/tipline
+
+  # Art. III, Sec. 7(1) (quoted at the top). "The Superintendent of Public
+  # Instruction shall be the secretary and chief administrative officer of
+  # the State Board of Education." (Art. IX, Sec. 4(2)). "the North Carolina
+  # Superintendent of Public Instruction, is the elected head of the North
+  # Carolina Department of Public Instruction and oversees the public school
+  # systems of the state." (https://www.dpi.nc.gov/about-dpi). Partisan: the
+  # 2024 results list "Maurice (Mo) Green DEM" and "Michele Morrow REP".
+  #
+  # Curated: Open States has no North Carolina Superintendent (checked
+  # 2026-12-04).
+  - slug: superintendent-of-public-instruction
+    title: Superintendent of Public Instruction
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://www.dpi.nc.gov/about-dpi
+      - https://er.ncsbe.gov/enr/20241105/data/results_0.txt
+    actions:
+      # Loaded 2026-12-04.
+      - label: Look up your school's report card
+        url: https://www.dpi.nc.gov/data-reports/school-report-cards
+
+  # Art. III, Sec. 7(1) (quoted at the top). "The Commissioner is in charge
+  # of the N.C. Department of Agriculture and Consumer Services, consisting
+  # of 20 divisions and more than 2,000 employees."
+  # (https://www.ncagr.gov/about-ncdacs/commissioner-agriculture/role-commissioner).
+  #
+  # Curated: Open States has no North Carolina Commissioner of Agriculture
+  # (checked 2026-12-04).
+  - slug: agriculture-commissioner
+    title: Commissioner of Agriculture
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://www.ncagr.gov/about-ncdacs/commissioner-agriculture/role-commissioner
+    actions:
+      # Loaded 2026-12-04.
+      - label: Report a problem with fuel quality, a gas pump or a scale
+        url: https://www.ncagr.gov/divisions/standards/standards-complaints-requests
+
+  # Art. III, Sec. 7(1) (quoted at the top). "The North Carolina Department
+  # of Insurance protects consumers and serves the public by regulating the
+  # insurance industry, licensing insurance professionals, investigating
+  # insurance fraud and helping North Carolinians understand their insurance
+  # coverage." (https://www.ncdoi.gov/about-doi).
+  #
+  # Curated: Open States has no North Carolina Commissioner of Insurance
+  # (checked 2026-12-04).
+  - slug: insurance-commissioner
+    title: Commissioner of Insurance
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://www.ncdoi.gov/about-doi
+    actions:
+      # Loaded 2026-12-04.
+      - label: Get help or file an insurance complaint
+        url: https://www.ncdoi.gov/consumers/assistance-or-file-complaint
+
+  # Art. III, Sec. 7(1) (quoted at the top). "The Standards and Inspections
+  # Division comprises five bureaus of the N.C. Department of Labor: Boiler
+  # Safety; Elevator and Amusement Device; Retaliatory Employment
+  # Discrimination; Mine and Quarry; and Wage and Hour."
+  # (https://www.labor.nc.gov/about-ncdol/divisions/standards-and-inspections-division).
+  #
+  # Curated: Open States has no North Carolina Commissioner of Labor (checked
+  # 2026-12-04).
+  - slug: labor-commissioner
+    title: Commissioner of Labor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://www.labor.nc.gov/about-ncdol/divisions/standards-and-inspections-division
+    actions:
+      # Loaded 2026-12-04 ("Safety and Health Complaint or Concern ... Filing
+      # a Complaint with the OSH Division").
+      - label: File a workplace safety and health complaint
+        url: https://www.labor.nc.gov/safety-and-health/safety-and-health-complaint-or-concern
+      # Loaded 2026-12-04 ("How and Where to File a Wage Complaint"); it
+      # sends some complaints to the U.S. Department of Labor.
+      - label: How and where to file a wage complaint
+        url: https://www.labor.nc.gov/workplace-rights/employee-rights-regarding-time-worked-and-wages-earned/how-and-where-file-wage-complaint
+
+  # "The legislative power of the State shall be vested in the General
+  # Assembly, which shall consist of a Senate and a House of
+  # Representatives." (Art. II, Sec. 1). "The Senate shall be composed of 50
+  # Senators, biennially chosen by ballot." (Art. II, Sec. 2). "senatorial
+  # districts are established and seats in the Senate are apportioned among
+  # those districts so that each district elects one senator" (G.S. 120-1).
+  # "The election for members of the General Assembly shall be held for the
+  # respective districts in 1972 and every two years thereafter" (Art. II,
+  # Sec. 8), so every seat is elected every even year, with no staggering.
+  # "The term of office of Senators and Representatives shall commence on the
+  # first day of January next after their election." (Art. II, Sec. 9), so
+  # the members elected 2026-11-03 take office 2027-01-01, computed from that
+  # rule. "North Carolina State Senator 2 years; no term limit" (State Board,
+  # Terms of Office). The 2026 results list 50 NC Senate contests, all "VOTE
+  # FOR 1"; all were certified on 2026-11-24 (see the top). Districts 1-50,
+  # one senator each, written by Open States as plain numbers (checked
+  # 2026-12-04). The plan is S.L. 2023-146 (Senate Bill 758); the statutes
+  # divide counties by voting district and census block, so districts follow
+  # the official map, not county lines.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_120/GS_120-1.html
+      - https://www.ncsbe.gov/candidates/terms-office
+
+  # "The House of Representatives shall be composed of 120 Representatives,
+  # biennially chosen by ballot." (Art. II, Sec. 4). "the State of North
+  # Carolina shall be divided into the following districts with each district
+  # electing one Representative" (G.S. 120-2). Two-year terms beginning
+  # 2027-01-01 for the members elected 2026-11-03, computed from Art. II,
+  # Sec. 9 (quoted above). "North Carolina State Representative 2 years; no
+  # term limit" (State Board, Terms of Office). The 2026 results list 120 NC
+  # House contests, all "VOTE FOR 1". Districts 1-120, one member each,
+  # written by Open States as plain numbers (checked 2026-12-04). The plan is
+  # S.L. 2023-149 (House Bill 898).
+  #
+  # House District 62 (Guilford) was excepted from the 2026-11-24
+  # certification for a recount: "Shelly Headen (DEM) 21,426, John M. Blust
+  # (REP) 21,157" in the State Board's results. The supplemental canvass was
+  # set for 2026-12-04, with no result posted when read. Open States lists
+  # the incumbent, John Blust, in District 62 (checked 2026-12-04).
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_120/GS_120-2.html
+      - https://www.ncsbe.gov/candidates/terms-office
+      - https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections
+
+holders:
+  # Every term below runs 2025-01-01 to 2029-01-01, computed from Art. III,
+  # Sec. 7(1) ("shall commence on the first day of January next after their
+  # election"; see the top), except where a quote below states a date. No
+  # Council of State office was on the 2026-11-03 ballot, so there are no
+  # holders-elect. The next election, 2028-11-07, is computed from G.S.
+  # 163-1(a); none of these offices has a term limit. Parties come from the
+  # State Board's 2024 statewide results
+  # (https://er.ncsbe.gov/enr/20241105/data/results_0.txt), certified
+  # 2024-11-26 (see the top). Ids: none of these seven is in Open States'
+  # executive, legislature or retired folders for North Carolina (checked
+  # by name 2026-12-04), so each id is new.
+
+  # "In 1996, Secretary of State Elaine F. Marshall became the first woman
+  # ever elected to a statewide, executive branch office in North Carolina."
+  # (https://www.sosnc.gov/about). took_office_on, 1997-01-01, is computed
+  # from that 1996 election and Art. III, Sec. 7(1) ("shall commence on the
+  # first day of January next after their election"). The State Board's
+  # results show her winning every Secretary of State race from 2004 to 2024
+  # (2004 "Elaine F. Marshall DEM 1911585", then 2008, 2012, 2016, 2020 and
+  # 2024); its archive starts at 2002, so the 2000 race was not read, and the
+  # unbroken stretch since 1997 rests on it (hand check). "Secretary of State
+  # Elaine Marshall presided over the ceremony for the transfer of the Great
+  # Seal of the State" (Governor's release of 2025-01-01). 2024 results: "NC
+  # SECRETARY OF STATE (VOTE FOR 1)" ... "Elaine Marshall" ... "DEM". The
+  # name is written as her office writes it.
+  - id: bca451d0-37b5-4339-bec0-9d0ca3ccf552
+    office: secretary-of-state
+    name: Elaine F. Marshall
+    party: Democrat
+    took_office_on: 1997-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.sosnc.gov/about
+      - https://www.sosnc.gov/
+      - https://er.ncsbe.gov/enr/20241105/data/results_0.txt
+      - https://governor.nc.gov/news/press-releases/2025/01/01/josh-stein-sworn-north-carolinas-76th-governor
+
+  # "Treasurer Bradford B. Briner was sworn in on January 1, 2025." and
+  # "2025 - Current: Bradford B. Briner" (the Treasurer's history page). That
+  # states took_office_on and the term's start. 2024 results: "NC TREASURER
+  # (VOTE FOR 1)" ... "Brad Briner" ... "REP". The name is written as his
+  # office writes it; the ballot printed "Brad Briner".
+  - id: 911f24a0-d0aa-420c-b229-8ee8d66041c7
+    office: treasurer
+    name: Bradford B. Briner
+    party: Republican
+    took_office_on: 2025-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.nctreasurer.gov/about/learn-about-department
+      - https://www.nctreasurer.gov/about/history-north-carolina-treasurers
+      - https://er.ncsbe.gov/enr/20241105/data/results_0.txt
+
+  # "On January 1, 2025, Dave Boliek became the 21st State Auditor of North
+  # Carolina." That states took_office_on and the term's start. 2024
+  # results: "NC AUDITOR (VOTE FOR 1)" ... "Dave Boliek" ... "REP".
+  - id: 9c51e877-c031-41ac-b9c7-46070fe8dcff
+    office: auditor
+    name: Dave Boliek
+    party: Republican
+    took_office_on: 2025-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.auditor.nc.gov/about/state-auditor-dave-boliek
+      - https://er.ncsbe.gov/enr/20241105/data/results_0.txt
+
+  # "Wednesday, January 1, 2025 ... Maurice "Mo" Green was sworn in as North
+  # Carolina's new Superintendent of Public Instruction today" (DPI release).
+  # That states took_office_on and the term's start. 2024 results: "NC
+  # SUPERINTENDENT OF PUBLIC INSTRUCTION (VOTE FOR 1)" ... "Maurice (Mo)
+  # Green" ... "DEM". The name is written as DPI writes it.
+  - id: 3f91ca97-f860-4ce7-9336-bf187a9a12c5
+    office: superintendent-of-public-instruction
+    name: Maurice "Mo" Green
+    party: Democrat
+    took_office_on: 2025-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.dpi.nc.gov/news/press-releases/2025/01/01/maurice-mo-green-sworn-north-carolina-superintendent-public-instruction
+      - https://www.dpi.nc.gov/about-dpi
+      - https://er.ncsbe.gov/enr/20241105/data/results_0.txt
+
+  # "N.C. Agriculture Commissioner Steve Troxler ... Since taking office in
+  # 2005, Troxler has focused on developing new markets for N.C. farm
+  # products" (the commissioner's page). took_office_on is left out: the page
+  # gives only the year, and the 2004 race was close ("Steve Troxler REP
+  # 1666197", "Britt Cobb DEM 1663910",
+  # https://er.ncsbe.gov/enr/20041102/data/results_0.txt), so 2005-01-01
+  # cannot be assumed; officers serve "until their successors are elected and
+  # qualified" (Art. III, Sec. 7(1)). Hand check. He has won every race since
+  # (2008, 2012, 2016, 2020 and 2024 in the same files). 2024 results: "NC
+  # COMMISSIONER OF AGRICULTURE (VOTE FOR 1)" ... "Steve Troxler" ... "REP".
+  - id: 79a933c9-98fe-4016-9e02-93983647744c
+    office: agriculture-commissioner
+    name: Steve Troxler
+    party: Republican
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.ncagr.gov/about-ncdacs/commissioner-agriculture
+      - https://er.ncsbe.gov/enr/20241105/data/results_0.txt
+      - https://er.ncsbe.gov/enr/20041102/data/results_0.txt
+
+  # "Mike Causey was elected to the office of Commissioner of Insurance in
+  # 2016, becoming the first Republican Insurance Commissioner of North
+  # Carolina. He was reelected for a second term in 2020 and a third term in
+  # 2024." took_office_on, 2017-01-01, is computed from that 2016 election
+  # and Art. III, Sec. 7(1) ("shall commence on the first day of January next
+  # after their election"). 2016 results: "Mike Causey REP 2270841" over
+  # "Wayne Goodwin DEM 2234953"
+  # (https://er.ncsbe.gov/enr/20161108/data/results_0.txt). 2024 results: "NC
+  # COMMISSIONER OF INSURANCE (VOTE FOR 1)" ... "Mike Causey" ... "REP".
+  - id: 2e47cfda-1d23-4678-b9fa-9c265167fe03
+    office: insurance-commissioner
+    name: Mike Causey
+    party: Republican
+    took_office_on: 2017-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.ncdoi.gov/about-doi/leadership/mike-causey
+      - https://er.ncsbe.gov/enr/20241105/data/results_0.txt
+      - https://er.ncsbe.gov/enr/20161108/data/results_0.txt
+
+  # "On January 2, 2025, Luke Farley was sworn in as North Carolina's 20th
+  # Commissioner of Labor." That states took_office_on. The term itself began
+  # 2025-01-01 under Art. III, Sec. 7(1), a day before his oath; the row's
+  # term begins on his own first day in it, 2025-01-02, since a term here
+  # counts the days the person serves. Its end, 2029-01-01, is computed from
+  # the same rule. 2024 results: "NC COMMISSIONER OF LABOR (VOTE FOR 1)" ...
+  # "Luke Farley" ... "REP".
+  - id: 543f37b7-3ea2-4cbf-b83b-f3feccb424be
+    office: labor-commissioner
+    name: Luke Farley
+    party: Republican
+    took_office_on: 2025-01-02
+    terms:
+      - began_on: 2025-01-02
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.labor.nc.gov/about-ncdol/meet-labor-commissioner-luke-farley
+      - https://er.ncsbe.gov/enr/20241105/data/results_0.txt

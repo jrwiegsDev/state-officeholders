@@ -1,0 +1,353 @@
+# New York: its elected state offices.
+#
+# The constitution and the consolidated laws were read on the Senate's site,
+# one section per page (https://www.nysenate.gov/legislation/laws/CNS/A<article>S<section>
+# for the constitution and https://www.nysenate.gov/legislation/laws/<code>/<section>
+# for statutes: ELN Election Law, PBO Public Officers Law, EXC Executive
+# Law), on 2026-12-04. Each page says "Viewing most recent revision (from
+# <date>)".
+#
+# Who runs elections: the State Board of Elections, four commissioners
+# appointed by the Governor on the parties' and legislative leaders'
+# recommendations. "There is hereby created within the executive department
+# a New York state board of elections ... composed of four commissioners
+# appointed by the governor" (Election Law 3-100(1)). The same board
+# certifies statewide results: "The state board of elections shall be the
+# state board of canvassers." (Election Law 9-216(1)). "The state board of
+# canvassers shall meet on or before the fifteenth day ... of December next
+# after each general election" (Election Law 9-216(2)), so on or before
+# 2026-12-15.
+#
+# The 2026 results are NOT certified on any page that could be read. Every
+# State Board of Elections host (www.elections.ny.gov, elections.ny.gov,
+# nyenr.elections.ny.gov, publicreporting.elections.ny.gov) answered even
+# robots.txt with HTTP 403 and a Cloudflare "Just a moment..." challenge, so
+# nothing on them was fetched; the statewide count and the State Board of
+# Canvassers' certification are hand checks. The New York City Board of
+# Elections posts its own certified canvass ("Statement and Return Report
+# for Certification ... General Election 2026 - 11/03/2026", certified "on
+# Tuesday, December 1, 2026"; https://www.vote.nyc/page/election-results-summary),
+# but it covers 5 of 62 counties, so it names the candidates and their party
+# lines, not the statewide winners. So no 2026 winner and no new term is
+# listed; the NYC counts are in comments, and the winners are added once
+# the State Board of Canvassers' certification is read. In the vote.nyc
+# addresses below, the spaces in the file names are written %20.
+#
+# Governor and Lieutenant Governor: a joint ticket. "They shall be chosen
+# jointly, by the casting by each voter of a single vote applicable to both
+# offices" (Const. Art. IV, Sec. 1). Parties designate them as a pair too:
+# "A designation for the offices of governor and lieutenant governor, shall
+# be made jointly by a single majority vote of such committee." (Election
+# Law 6-104(1)).
+#
+# Ballot: parties nominate. "Party designation of a candidate for nomination
+# for any office to be filled by the voters of the entire state shall be
+# made by the state committee." (Election Law 6-104(1)). "All other party
+# nominations of candidates for offices to be filled at a general election,
+# except as provided for herein, shall be made at the primary election."
+# (6-110). The primary is closed, for "enrolled members of a party"
+# (1-104(9)), and held "on the fourth Tuesday in June" (8-100(1)(a)).
+# Fusion: "When the same person has been nominated for an office to be
+# filled at the election by more than one party, the voting machine shall be
+# so adjusted that his or her name shall appear in each row or column
+# containing generally the names of candidates for other offices nominated
+# by any such party." (Election Law 7-104(4)(b)). A holder's party below is
+# the main party line on a certified county canvass; the other lines are
+# named in the holder's comment.
+#
+# Terms: four years for all four executives. "The executive power shall be
+# vested in the governor, who shall hold office for four years; the
+# lieutenant-governor shall be chosen at the same time, and for the same
+# term. The governor and lieutenant-governor shall be chosen at the general
+# election held in the year nineteen hundred thirty-eight, and each fourth
+# year thereafter." (Art. IV, Sec. 1). "The comptroller and attorney-general
+# shall be chosen at the same general election as the governor and hold
+# office for the same term" (Art. V, Sec. 1). No sentence read says in so
+# many words that these terms begin on January 1. The dates are computed
+# from "The political year and legislative term shall begin on the first
+# day of January" (Art. XIII, Sec. 4) with the four-year term, backed by the
+# Governor's 2023 oath page dated "January 1, 2023": current terms run
+# 2023-01-01 to 2027-01-01, and the terms won on 2026-11-03 run 2027-01-01
+# to 2031-01-01. The next statewide election, 2030-11-05, is computed from
+# "The general election shall be held annually on the Tuesday next
+# succeeding the first Monday in November." (Election Law 8-100(1)(c)) and
+# Art. IV, Sec. 1. No term limit appears in the sections read (Art. IV,
+# Secs. 1-6; Art. V, Sec. 1).
+#
+# Left out because voters do not elect them:
+# - Secretary of State, appointed: "The head of the department shall be the
+#   secretary of state who shall be appointed by the governor by and with
+#   the advice and consent of the senate and hold office until the end of
+#   the term of the governor by whom he was appointed" (Executive Law 90,
+#   https://www.nysenate.gov/legislation/laws/EXC/90). The State Board of
+#   Elections, not the Secretary, runs elections.
+# - Commissioner of Education, appointed by the Board of Regents: "The head
+#   of the department of education shall be The Regents of the University of
+#   the State of New York, who shall appoint and at pleasure remove a
+#   commissioner of education" (Art. V, Sec. 4). The Regents are chosen by
+#   the Legislature: "Each regent shall be elected by the legislature by
+#   concurrent resolution" (Education Law 202(1)).
+# - Commissioner of Agriculture and Markets, appointed: "the commissioner of
+#   agriculture and markets, who shall be appointed by the governor, by and
+#   with the advice and consent of the senate" (Agriculture and Markets Law
+#   5).
+# - No elected Treasurer: the Commissioner of Taxation and Finance heads
+#   that department (Tax Law 170) and, like every head not named in the
+#   constitution, is appointed by the Governor with Senate consent (Art. V,
+#   Sec. 4).
+# - Superintendent of Financial Services (insurance), appointed: "the
+#   superintendent of financial services, who shall be appointed by the
+#   governor, by and with the advice and consent of the senate" (Financial
+#   Services Law 202(a)).
+# - Commissioner of Labor, appointed: "The commissioner of labor shall be
+#   appointed by the governor, by and with the advice and consent of the
+#   senate" (Labor Law 10).
+# Art. V, Sec. 1 names the Comptroller and Attorney General as the only
+# elected department heads; every other head is appointed (Art. V, Sec. 4).
+state: NY
+
+offices:
+  # "The executive power shall be vested in the governor, who shall hold
+  # office for four years ... They shall be chosen jointly, by the casting by
+  # each voter of a single vote applicable to both offices" (Art. IV, Sec. 1).
+  # The Governor "shall take care that the laws are faithfully executed"
+  # (Art. IV, Sec. 3). Terms and ballot as at the top.
+  #
+  # Governor, Lieutenant Governor and Attorney General come from Open States,
+  # which lists Kathy Hochul (governor), 2021-08-24 to 2027-01-01, Antonio
+  # Delgado (lt_governor), 2022-05-25 to 2027-01-01, and Letitia James
+  # (attorney general), 2019-01-01 to 2027-01-01, all "Democratic" (checked
+  # 2026-12-04). Those starts agree with the official pages read ("At a
+  # procedural ceremony at midnight on Tuesday, August 24, 2021, Kathy Hochul
+  # was sworn in"; Delgado "will be sworn in as Lieutenant Governor on
+  # Wednesday, May 25" (2022-05-23 release); James "Since taking office in
+  # 2019"), and the ends match the next term's start, 2027-01-01, computed
+  # from Art. XIII, Sec. 4.
+  # No 2026 winner is certified, so no successor is due yet; once the State
+  # Board of Canvassers certifies, any office whose new term Open States
+  # lacks before 2027-01-01 must be curated with both holders.
+  #
+  # 2026 results, NYC only (5 of 62 counties, not a statewide result):
+  # "Kathy C. Hochul / Adrienne E. Adams (Democratic) 1,375,913; Bruce A.
+  # Blakeman / Todd Hood (Republican) 452,161; (Conservative) 29,209; Kathy
+  # C. Hochul / Adrienne E. Adams (Working Families) 221,580; Bruce A.
+  # Blakeman / Todd Hood (Vote Affordable) 10,061 ... certify this statement
+  # to be correct ... on Tuesday, December 1, 2026."
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.nysenate.gov/legislation/laws/CNS/A4S1
+      - https://www.nysenate.gov/legislation/laws/CNS/A4S3
+      - https://www.nysenate.gov/legislation/laws/CNS/A13S4
+      - https://www.nysenate.gov/legislation/laws/ELN/6-104
+      - https://www.nysenate.gov/legislation/laws/ELN/7-104
+      - https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00000500000Citywide%20Governor%20Lieutenant%20Governor%20Citywide%20Recap.csv
+    actions:
+      # Answered HTTP 200 on 2026-12-04, titled "Send a Message to the
+      # Governor".
+      - label: Send a message to the Governor
+        url: https://www.governor.ny.gov/content/governor-contact-form
+
+  # "the lieutenant-governor shall be chosen at the same time, and for the
+  # same term." (Art. IV, Sec. 1). "The lieutenant-governor shall be the
+  # president of the senate but shall have only a casting vote therein. ...
+  # No election of a lieutenant-governor shall be had in any event except at
+  # the time of electing a governor." (Art. IV, Sec. 6). "In case of the
+  # removal of the governor from office or of his or her death or
+  # resignation, the lieutenant-governor shall become governor for the
+  # remainder of the term." (Art. IV, Sec. 5). A vacancy is filled by the
+  # Governor's appointment: "if the office be elective, the governor shall
+  # appoint a person to execute the duties thereof" (Public Officers Law
+  # 43), as with Delgado in 2022. From Open States (see the Governor).
+  #
+  # Delgado was not on the 2026 ballot: Hochul's 2026 running mate on every
+  # line was Adrienne E. Adams ("Kathy C. Hochul / Adrienne E. Adams
+  # (Democratic)"), and Blakeman's was Todd Hood ("Bruce A. Blakeman / Todd
+  # Hood (Republican)"). So the office changes hands on 2027-01-01 whichever
+  # ticket won; the successor is added once the State Board certifies.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.nysenate.gov/legislation/laws/CNS/A4S1
+      - https://www.nysenate.gov/legislation/laws/CNS/A4S5
+      - https://www.nysenate.gov/legislation/laws/CNS/A4S6
+      - https://www.nysenate.gov/legislation/laws/PBO/43
+      - https://www.governor.ny.gov/lt-governor-antonio-delgado
+    actions:
+      # The Lieutenant Governor's page has no action of its own; its
+      # "Contact" link goes to the Governor's form (answered HTTP 200 on
+      # 2026-12-04, titled "Send a Message to the Governor").
+      - label: Contact the Governor's office (the Lieutenant Governor's page links the same form)
+        url: https://www.governor.ny.gov/content/governor-contact-form
+
+  # "The comptroller and attorney-general shall be chosen at the same general
+  # election as the governor and hold office for the same term ... No
+  # election of a comptroller or an attorney-general shall be had except at
+  # the time of electing a governor." (Art. V, Sec. 1). The Comptroller heads
+  # the Department of Audit and Control (Art. V, Sec. 4). "As New York's
+  # chief fiscal officer, State Comptroller DiNapoli's responsibilities
+  # include: Providing independent fiscal oversight on State, New York City
+  # and local finances." (https://www.osc.ny.gov/about/about-comptrollers-office).
+  # A vacancy is filled as the Legislature provides; DiNapoli was first
+  # chosen that way (see his row).
+  #
+  # Curated: Open States has no Comptroller for New York (checked
+  # 2026-12-04).
+  - slug: comptroller
+    title: Comptroller
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.nysenate.gov/legislation/laws/CNS/A5S1
+      - https://www.nysenate.gov/legislation/laws/CNS/A5S4
+      - https://www.osc.ny.gov/about/about-comptrollers-office
+      - https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00000600000Citywide%20State%20Comptroller%20Citywide%20Recap.csv
+    actions:
+      # ouf.osc.ny.gov's robots.txt disallows only /mor and /docs/. The search
+      # page answered HTTP 200 on 2026-12-04, titled "NY Unclaimed Property";
+      # its body is drawn by script. "Every day, the State Comptroller
+      # returns over $2 million to entitled owners."
+      # (https://www.osc.ny.gov/unclaimed-funds).
+      - label: Search for unclaimed funds
+        url: https://ouf.osc.ny.gov/app/claim-search
+
+  # "The comptroller and attorney-general shall be chosen at the same general
+  # election as the governor and hold office for the same term" (Art. V,
+  # Sec. 1). The Attorney General heads the Department of Law (Art. V, Sec.
+  # 4). "Letitia is the chief lawyer and law enforcement officer of the state
+  # of New York." (https://ag.ny.gov/). From Open States (see the Governor).
+  #
+  # 2026 results, NYC only: "Letitia A. James (Democratic) 1,332,648;
+  # Saritha Komatireddy (Republican) 461,204; Saritha Komatireddy
+  # (Conservative) 36,731; Letitia A. James (Working Families) 233,917".
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.nysenate.gov/legislation/laws/CNS/A5S1
+      - https://www.nysenate.gov/legislation/laws/CNS/A5S4
+      - https://ag.ny.gov/
+      - https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00000700000Citywide%20Attorney%20General%20Citywide%20Recap.csv
+    actions:
+      # Answered HTTP 200 on 2026-12-04, titled "File a complaint | New York
+      # Attorney General".
+      - label: File a complaint with the Attorney General
+        url: https://ag.ny.gov/file-complaint
+
+  # "The Constitution authorizes a Senate of varying number, currently 63
+  # members, and an Assembly of 150 members, who are elected from districts
+  # throughout the State for two-year terms." (https://www.nysenate.gov/about).
+  # The constitution's base number is 50: "The senate shall consist of fifty
+  # members, except as hereinafter provided." (Art. III, Sec. 2); Art. III,
+  # Secs. 2 and 4 let it grow at reapportionment. 63 single-member districts,
+  # all elected every even year, with no staggering, so every seat was on the
+  # 2026-11-03 ballot. Members elected then begin their terms on 2027-01-01,
+  # computed from "The political year and legislative term shall begin on the
+  # first day of January" (Art. XIII, Sec. 4); the Legislature first meets
+  # 2027-01-06, computed from "the legislature shall, every year, assemble on
+  # the first Wednesday after the first Monday in January" (same section).
+  # The map is LATFOR's 2022 Senate map (https://latfor.state.ny.us/maps/).
+  #
+  # Open States lists 62 current senators, written as plain numbers "1" to
+  # "63", with none in District 12, so no district_names are needed (checked
+  # 2026-12-04).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.nysenate.gov/about
+      - https://www.nysenate.gov/legislation/laws/CNS/A3S2
+      - https://www.nysenate.gov/legislation/laws/CNS/A13S4
+
+  # "The assembly shall consist of one hundred and fifty members. The
+  # assembly members elected in the year one thousand nine hundred and
+  # thirty-eight, and their successors, shall be chosen for two years." (Art.
+  # III, Sec. 2). "The members of the assembly shall be chosen by single
+  # districts" (Art. III, Sec. 5). Terms begin 2027-01-01, as for the Senate
+  # (Art. XIII, Sec. 4). The map is LATFOR's 2024 Assembly map
+  # (https://latfor.state.ny.us/maps/). The Assembly's member list
+  # (https://nyassembly.gov/mem/) ends with "Andrew M. Molitor District 150".
+  # The title is the ballot's: "Member of the Assembly 74th Assembly
+  # District" (NYC Board of Elections, 2026-02-03 special election).
+  #
+  # Open States lists 150 current members, one in each district, written as
+  # plain numbers "1" to "150", so no district_names are needed (checked
+  # 2026-12-04).
+  - slug: state-house
+    title: Member of the Assembly
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.nysenate.gov/legislation/laws/CNS/A3S2
+      - https://www.nysenate.gov/legislation/laws/CNS/A3S5
+      - https://www.nysenate.gov/legislation/laws/CNS/A13S4
+      - https://nyassembly.gov/mem/
+
+holders:
+  # The current term, 2023-01-01 to 2027-01-01, is computed from Art. XIII,
+  # Sec. 4 and the four-year term (see the top). No 2026 winner or new term
+  # is listed, since no statewide result is certified on a readable page.
+
+  # "Tom was elected State Comptroller on February 7, 2007, by a bipartisan
+  # majority of the State Legislature. He was elected Comptroller by New
+  # York's voters in 2010, 2014, 2018, 2022 and 2026."
+  # (https://www.osc.ny.gov/about/comptroller-biography). took_office_on is
+  # the day the Legislature elected him; the page gives no separate
+  # swearing-in day. Elected in 2022, so his current term is 2023-01-01 to
+  # 2027-01-01 (computed, see the top).
+  #
+  # The biography's "2026" is his own office's statement, not the State
+  # Board of Canvassers' certification, so his 2027-01-01 to 2031-01-01 term
+  # (computed) is added once the State Board certifies, and no next election
+  # is given until then. 2026 results, NYC only: "Thomas P. DiNapoli
+  # (Democratic) 1,370,638; Joseph Hernandez (Republican) 400,230; Joseph
+  # Hernandez (Conservative) 31,952; Thomas P. DiNapoli (Working Families)
+  # 239,719", certified by the NYC board on 2026-12-01.
+  #
+  # Party: Democratic, his main line on the certified NYC canvass ("Thomas P.
+  # DiNapoli (Democratic)"); he also ran on the Working Families line. Name
+  # as his office writes it. Open States has no record of him in data/ny
+  # (executive, legislature or retired), so the id is new.
+  - id: d531d973-1cae-4cd6-b88e-85c5273885fb
+    office: comptroller
+    name: Thomas P. DiNapoli
+    party: Democrat
+    took_office_on: 2007-02-07
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.osc.ny.gov/about/comptroller-biography
+      - https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00000600000Citywide%20State%20Comptroller%20Citywide%20Recap.csv

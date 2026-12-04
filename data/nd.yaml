@@ -1,0 +1,745 @@
+# North Dakota: its elected state offices.
+#
+# The constitution was read in the Legislative Council's article PDFs
+# (https://ndlegis.gov/constit/a01.pdf to a16.pdf, linked from
+# https://ndlegis.gov/constitution) and the North Dakota Century Code
+# (N.D.C.C.) in its one-PDF-per-chapter edition
+# (https://ndlegis.gov/cencode/t<title>c<chapter>.pdf), on 2026-12-04. The
+# chapter PDFs carry no history notes; the session law behind a section was
+# found through each session's "Century Code Sections Affected" table.
+#
+# Holder histories come from the North Dakota Blue Book 2025-2027, published
+# by the Secretary of State, which links "an online version ... on the Dakota
+# Horizons website provided by North Dakota State Archives"
+# (https://www.sos.nd.gov/about-office/north-dakota-blue-book). That copy,
+# on digitalhorizonsonline.org, is taken as official because the Secretary
+# of State links it as the online edition. Chapter 11 has a page per elected
+# officer ("Party Affiliation Republican", "Summary of Duties") and a
+# "Chronology of Elective State Officers Since Statehood" (pages 308-327).
+#
+# The 2026 results come from the Secretary of State's Election Night
+# Reporting site (https://resultsnd.sos.nd.gov/#election=348), linked from
+# https://www.sos.nd.gov/elections/election-results as "Find official 2026
+# General Election results here." Its data were read from the JSON API it
+# calls
+# (https://api.resultsnd.sos.nd.gov/Contest/GetContestSearchList?cid=north-dakota&electionID=348),
+# which says "isOfficial":true and "lastUpdated":"2026-11-27T06:00:13Z"; the
+# rendered page is headed "Official Results". Party codes: "REP" =
+# "Republican", "DEM" = "Democratic-NPL", "NON" = "Nonpartisan". The 2024 and
+# 2022 results are on the older site
+# (https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY,
+# "Official 2024 General Election Results"; the same with
+# &eid=vxUYQ0lrpP4., "Official 2022 General Election Results").
+# Certification: "The State Canvassing Board certified the 2026 General
+# Election results today, making them official for state, judicial, and
+# legislative contests." (Secretary of State release dated "Wednesday,
+# November 18, 2026",
+# https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results).
+# No statewide race came near a recount. Plurality wins, with no runoff:
+# "The candidate to be elected for each office receiving the highest number
+# of votes must be duly elected to the office" (16.1-15-42).
+#
+# Who runs elections: the elected Secretary of State. "The secretary of
+# state is, ex officio, supervisor of elections ... The secretary of state
+# shall supervise the conduct of elections" (16.1-01-01(1)). Results are
+# certified by the State Canvassing Board: "The clerk of the supreme court,
+# the secretary of state, the state treasurer, and the chairman, or
+# chairman's designee, of the state committee of the two political parties
+# which cast the highest vote for governor at the last general election ...
+# shall constitute the state canvassing board" (16.1-15-33), meeting "Not
+# later than seventeen days next following a primary, general, or special
+# election" (16.1-15-35).
+#
+# Governor and Lieutenant Governor: a joint ticket, in the primary as well as
+# the general. "The governor and the lieutenant governor must be elected on
+# a joint ballot. Each vote cast for a candidate for governor is deemed cast
+# also for the candidate for lieutenant governor running jointly with the
+# candidate for governor." (Const. Art. V, Sec. 3). The party primary ballot
+# lists "governor and lieutenant governor" as one office (16.1-11-26(3)), and
+# a nominating petition "for the office of governor or lieutenant governor
+# ... must contain the names and other required information of candidates
+# for both those offices" (16.1-12-02(4)).
+#
+# Ballot: parties nominate, for every office here but the Superintendent of
+# Public Instruction. "On the second Tuesday in June of every general
+# election year, a primary election must be held for the nomination of
+# candidates for ... elected state officials" (16.1-11-01). "Candidates who
+# receive the highest number of votes within their political party
+# designation at the June 9, 2026, Primary Election will automatically be
+# placed on the November 3, 2026, General Election ballot" (SOS, "Running for
+# Statewide Office - 2026 Election Cycle"). North Dakota has no voter
+# registration, so any voter may vote one party's column, but the primary
+# still nominates per party. The Superintendent is nonpartisan (see that
+# office). Party: the results print "Republican" (2022, 2024) or "REP" =
+# "Republican" (2026), and the Blue Book writes "Party Affiliation
+# Republican"; written below as Republican. The Democratic party is
+# "Democratic-NPL" on official results; no executive holder belongs to it.
+#
+# Terms. "Terms of office of the elected officials except the public service
+# commissioners are four years, except that in 2004 the agriculture
+# commissioner, attorney general, secretary of state, and tax commissioner
+# are elected to a term of two years. ... The terms of the governor and
+# lieutenant governor begin on December fifteenth following their election."
+# (Art. V, Sec. 5). That one two-year term put the Secretary of State,
+# Attorney General, Agriculture Commissioner and Tax Commissioner on the
+# midterm cycle (2022, 2026, 2030) and left the Governor, Lieutenant
+# Governor, Auditor, Treasurer, Insurance Commissioner and Superintendent on
+# the presidential cycle (2024, 2028). Start days:
+# - Governor and Lieutenant Governor: December 15 (Art. V, Sec. 5).
+# - The other eight, since 2023: "The agriculture commissioner, attorney
+#   general, auditor, insurance commissioner, public service commissioners,
+#   secretary of state, superintendent of public instruction, tax
+#   commissioner, and treasurer shall qualify on the first day of December
+#   next succeeding their election and shall enter upon the discharge of the
+#   duties of their respective offices." (44-01-03.1,
+#   https://ndlegis.gov/cencode/t44c01.pdf), created by 2023 House Bill 1235,
+#   "Approved April 6, 2023" (2023 Session Laws, ch. 393), in force from
+#   2023-08-01. Before it, "all state and district officers shall qualify on
+#   the first day of January next succeeding their election" (44-01-03). The
+#   SOS candidate page states the rule office by office: "4-year term of
+#   office beginning at December 1st following the election"
+#   (https://www.sos.nd.gov/elections/candidate/become-candidate/state-legislative-judicial).
+# So the 2023 terms began 2023-01-01 under the old rule and ended 2026-12-01,
+# a month short, and the 2026 winners began their new terms on 2026-12-01,
+# three days before this file was written: there is no January 2027
+# turnover. The 2024 terms began 2024-12-01. All December 1 dates are
+# computed from 44-01-03.1; no page read gives an oath day for 2024 or 2026.
+# Next elections, computed from "All elective state ... officers ... must be
+# elected at the general election next preceding the expiration of the term
+# of each such officer" (16.1-13-02), held "on the first Tuesday after the
+# first Monday in November of each even-numbered year" (16.1-13-01):
+# 2028-11-07 for the presidential-cycle offices, 2030-11-05 for the midterm
+# ones. Term limit: "An individual shall not be elected to the office of
+# governor more than twice." (Art. XV, Sec. 2, adopted 2022). None for the
+# other executives.
+#
+# Left out because it is appointed:
+# - Labor Commissioner: "The governor shall appoint a labor commissioner to
+#   administer the department of labor and human rights. The labor
+#   commissioner shall serve at the pleasure of the governor." (34-05-01.2,
+#   https://ndlegis.gov/cencode/t34c05.pdf). Blue Book: "Beginning January 1,
+#   1999, the Governor appoints the Labor Commissioner" (page 319).
+# The three Public Service Commissioners are elected statewide but belong to
+# a later pass. Art. V, Sec. 2 lists every elected executive ("a governor,
+# lieutenant governor, agriculture commissioner, attorney general, auditor,
+# insurance commissioner, three public service commissioners, secretary of
+# state, superintendent of public instruction, tax commissioner, and
+# treasurer"), so North Dakota has no elected land commissioner or
+# comptroller.
+state: ND
+
+offices:
+  # "The executive power is vested in the governor, who shall reside in the
+  # state capital and shall hold the office for the term of four years
+  # beginning in the year 2000, and until a successor is elected and
+  # qualified." (Art. V, Sec. 1). Term start and joint ticket (Art. V, Secs.
+  # 3 and 5, quoted at the top). "PARTISAN OFFICES GOVERNOR & LT. GOVERNOR
+  # ... the term of office for governor and lieutenant governor begins on
+  # December 15 following the election." (SOS statewide guide).
+  #
+  # Open States lists Governor Kelly Armstrong, 2024-12-15 to 2028-12-15
+  # (checked 2026-12-04). Both dates match the official record: "Kelly
+  # Armstrong took office as the 34th governor of North Dakota on Dec. 15,
+  # 2024" (https://www.governor.nd.gov/governor-kelly-armstrong), and
+  # 2028-12-15 is computed from Art. V, Sec. 5. Not on the 2026 ballot, so
+  # holders come from Open States. 2024 results: "Governor and Lt. Governor
+  # ... Kelly Armstrong and Michelle Strinden Republican 247,056 68.26%". In
+  # his first term (two-election limit, Art. XV, Sec. 2).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://ndlegis.gov/constit/a05.pdf
+      - https://www.sos.nd.gov/sites/www/files/documents/elections/candidate-guides/running-statewide-office.pdf
+      - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+    actions:
+      # The Governor's /contact page redirects here; loaded 2026-12-04 with a
+      # form in an iframe and "Phone: 701.328.2200".
+      - label: Contact the Governor's office
+        url: https://www.governor.nd.gov/contact-us
+
+  # "The governor and the lieutenant governor must be elected on a joint
+  # ballot." (Art. V, Sec. 3). "The lieutenant governor shall serve as
+  # president of the senate. If the senate is equally divided on a question,
+  # the lieutenant governor may vote on procedural matters and on substantive
+  # matters if the lieutenant governor's vote would be decisive." (Art. V,
+  # Sec. 12). Succeeds to the governorship in a vacancy (Art. V, Sec. 11).
+  #
+  # Open States lists Lieutenant Governor Michelle Strinden, 2024-12-15 to
+  # 2028-12-15 (checked 2026-12-04). Both dates match: "Michelle Strinden was
+  # sworn in as the 40th lieutenant governor of North Dakota on December 15,
+  # 2024." (https://www.governor.nd.gov/lt-governor-michelle-strinden), and
+  # 2028-12-15 is computed from Art. V, Sec. 5. Blue Book chronology:
+  # "Michelle Strinden (R) (1969- ) ... 2024-present Elected 2024" (page 311,
+  # https://digitalhorizonsonline.org/digital/collection/ndbb/id/26107). Not
+  # on the 2026 ballot, so holders come from Open States.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://ndlegis.gov/constit/a05.pdf
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26088
+    actions:
+      # The office's page is on the Governor's site, and no separate contact
+      # page for the Lieutenant Governor was found; the Governor's contact
+      # page (loaded 2026-12-04) serves both offices.
+      - label: Contact the Governor's and Lieutenant Governor's office
+        url: https://www.governor.nd.gov/contact-us
+
+  # "The powers and duties of the agriculture commissioner, attorney general,
+  # auditor, insurance commissioner, public service commissioners, secretary
+  # of state, superintendent of public instruction, tax commissioner, and
+  # treasurer must be prescribed by law." (Art. V, Sec. 2). The chief
+  # election officer (16.1-01-01(1), quoted at the top); the Blue Book calls
+  # the office "the state's Chief Election Officer" (page 293). Start day,
+  # 44-01-03.1 (quoted at the top). "2026 Contests: U.S. House of
+  # Representatives, Secretary of State, Attorney General, Ag Commissioner,
+  # Tax Commissioner, Public Service Commissioner, odd numbered legislative
+  # districts" (SOS filing sheet).
+  #
+  # Curated: Open States lists Michael Howe, 2023-01-01 to 2027-01-01
+  # (checked 2026-12-04), but his term ended 2026-12-01 and his new one began
+  # that day, which Open States does not list.
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://ndlegis.gov/constit/a05.pdf
+      - https://ndlegis.gov/cencode/t44c01.pdf
+      - https://www.sos.nd.gov/sites/www/files/documents/elections/candidate-filing-2026.pdf
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26089
+    actions:
+      # The "My Voting Information" button on the SOS Voter page
+      # (https://www.sos.nd.gov/elections/voter). Loaded 2026-12-04: "My
+      # Voting Information", "My Polling Place", "Track My Ballot".
+      - label: Find your polling place, sample ballot and absentee ballot status
+        url: https://vip.sos.nd.gov/WhereToVote.aspx?tab=AddressandVotingTimes&ptlPKID=7&ptlhPKID=50
+
+  # "The attorney general must be licensed to practice law in this state."
+  # (Art. V, Sec. 4). "Attorney General ... Must be licensed to practice law
+  # in North Dakota Term 4-year term of office beginning at December 1st
+  # following the election" (SOS candidate page).
+  #
+  # Curated: Open States lists Drew Wrigley, 2022-02-09 to 2027-01-01
+  # (checked 2026-12-04), but his term ended 2026-12-01 and his new one began
+  # that day, which Open States does not list.
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://ndlegis.gov/constit/a05.pdf
+      - https://www.sos.nd.gov/elections/candidate/become-candidate/state-legislative-judicial
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26091
+    actions:
+      # Loaded 2026-12-04: "you can file a complaint with the Consumer
+      # Protection Division ... If the complaint falls within our authority,
+      # we will try to mediate a resolution."
+      - label: File a consumer complaint with the Attorney General
+        url: https://attorneygeneral.nd.gov/consumer-resources/consumer-complaints/
+
+  # Elected under Art. V, Sec. 2 (quoted at the top); duties in N.D.C.C. ch.
+  # 54-10. "State law requires an audit of every state entity every two to
+  # four years" (https://www.nd.gov/auditor/about-us). 2024 results: "State
+  # Auditor ... Joshua C Gallion Republican 241,270". Start day,
+  # 44-01-03.1.
+  #
+  # Curated: Open States has no State Auditor (checked 2026-12-04).
+  - slug: auditor
+    title: State Auditor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://ndlegis.gov/constit/a05.pdf
+      - https://www.nd.gov/auditor/about-us
+      - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+    actions:
+      # Loaded 2026-12-04: "Do you have an idea for an audit topic?"
+      - label: Suggest a topic for a state audit
+        url: https://www.nd.gov/auditor/contact-us/audit-topic-survey
+
+  # "The Office of North Dakota State Treasurer was established under Article
+  # V, section 2, of the North Dakota State Constitution . The Treasurer is
+  # elected by the people of North Dakota to serve a four-year term."
+  # (https://www.treasurer.nd.gov/about-office-state-treasurer). Sits on the
+  # State Canvassing Board (16.1-15-33). 2024 results: "State Treasurer ...
+  # Thomas Beadle Republican 303,730 98.08%". Start day, 44-01-03.1.
+  #
+  # Curated: Open States has no State Treasurer (checked 2026-12-04).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.treasurer.nd.gov/about-office-state-treasurer
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26092
+      - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+    actions:
+      # Loaded 2026-12-04: "The Office of State Treasurer is responsible for
+      # the following distributions to political subdivisions." No
+      # unclaimed-property link: no page read says the Treasurer runs that
+      # program.
+      - label: See the tax revenue the Treasurer distributes to local governments
+        url: https://www.treasurer.nd.gov/state-revenue-distributions
+
+  # Elected under Art. V, Sec. 2 (quoted at the top). The Blue Book calls the
+  # department the "Insurance & Securities Department". 2024 results:
+  # "Insurance Commissioner ... Jon Godfread Republican 302,532 98.24%".
+  # Start day, 44-01-03.1.
+  #
+  # Curated: Open States has no Insurance Commissioner (checked 2026-12-04).
+  - slug: insurance-commissioner
+    title: Insurance Commissioner
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://ndlegis.gov/constit/a05.pdf
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26093
+      - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+    actions:
+      # Loaded 2026-12-04: "please do not use the online complaint database,
+      # as it is for complaints only".
+      - label: File a complaint about an insurance company or agent
+        url: https://www.insurance.nd.gov/consumers/complaints
+
+  # Elected under Art. V, Sec. 2 (quoted at the top). "Agriculture
+  # Commissioner ... Term 4-year term of office beginning at December 1st
+  # following the election" (SOS candidate page). Runs the Department of
+  # Agriculture and sits on the Industrial Commission and State Water
+  # Commission (Blue Book officer page).
+  #
+  # Curated: Open States has no Agriculture Commissioner (checked
+  # 2026-12-04).
+  - slug: agriculture-commissioner
+    title: Agriculture Commissioner
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://ndlegis.gov/constit/a05.pdf
+      - https://www.sos.nd.gov/elections/candidate/become-candidate/state-legislative-judicial
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26094
+    actions:
+      # Loaded 2026-12-04: "Report a Suspect Ash Tree ... Emerald ash borer
+      # has been detected in LaMoure, Cass and Burleigh counties".
+      - label: Report a suspect emerald ash borer tree
+        url: https://www.ndda.nd.gov/reab
+
+  # Elected under Art. V, Sec. 2 (quoted at the top). "By constitutional
+  # amendment adopted June 28, 1939, the Tax Commissioner became an elective
+  # office with a term of four years. ... In 1987 the Tax Commissioner was
+  # removed from the no-party ballot (S.L. 1987 Ch. 253) (N.D.C.C.
+  # 16.1-11-08)." (Tax Department chronology). New slug: no other state in
+  # the repo elects a tax commissioner.
+  #
+  # Curated: Open States has no Tax Commissioner (checked 2026-12-04).
+  - slug: tax-commissioner
+    title: Tax Commissioner
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://ndlegis.gov/constit/a05.pdf
+      - https://www.tax.nd.gov/news/tax-legislative-changes/chronology-tax-commissioners
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26098
+    actions:
+      # Loaded 2026-12-04: "Use Where's My Refund to check the status of your
+      # North Dakota Individual Income Tax refund".
+      - label: Check the status of your North Dakota income tax refund
+        url: https://www.tax.nd.gov/wheres-my-refund
+
+  # "The qualified electors of this state shall elect a superintendent of
+  # public instruction at the appropriate general election." (15.1-02-01).
+  # Nonpartisan: "No reference may be made to a party ballot or to the party
+  # affiliation of a candidate in a petition and affidavit filed by or on
+  # behalf of a candidate for nomination in the primary election to ... the
+  # office of judge of the supreme court, judge of the district court, or
+  # superintendent of public instruction." (16.1-11-08); "The names of all
+  # candidates for any of the offices mentioned in section 16.1-11-08 must be
+  # placed on the ballot without party designation." (16.1-11-24); "Partisan
+  # nominations may not be made for any of the offices mentioned in section
+  # 16.1-11-08." (16.1-11-37), where the top two ("twice the number of
+  # available positions") advance from the primary. "NON-PARTISAN OFFICES
+  # SUPERINTENDENT OF PUBLIC INSTRUCTION ... The 4-year terms of office for
+  # Superintendent of Public Instruction begins on December 1st following
+  # the election." (SOS statewide guide). On the presidential cycle; the 2026
+  # race was for the two years left of the 2024-2028 term ("Superintendent of
+  # Public Instruction (unexpired 2-year term)", SOS filing sheet).
+  #
+  # Curated: Open States has no Superintendent (checked 2026-12-04).
+  - slug: superintendent-of-public-instruction
+    title: Superintendent of Public Instruction
+    category: statewide
+    seats: 1
+    ballot: nonpartisan
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://ndlegis.gov/cencode/t15-1c02.pdf
+      - https://ndlegis.gov/cencode/t16-1c11.pdf
+      - https://www.sos.nd.gov/sites/www/files/documents/elections/candidate-guides/running-statewide-office.pdf
+      - https://www.nd.gov/dpi/state-superintendent
+    actions:
+      # The complaint form loaded 2026-12-04.
+      - label: File a complaint with the Department of Public Instruction
+        url: https://www.nd.gov/dpi/complaint
+
+  # "Senators and representatives must be elected for terms of four years."
+  # (Art. IV, Sec. 4). "The terms of members of the legislative assembly
+  # begin on the first day of December following their election." (Art. IV,
+  # Sec. 7). "Each legislative district is entitled to one senator and two
+  # representatives." (54-03-01.14). "The Legislative Assembly consists of
+  # two chambers, the North Dakota House of Representatives, with 94
+  # representatives, and the North Dakota Senate, with 47 senators."
+  # (https://www.nd.gov/government/state-government). 47 single-member
+  # districts, numbered 1 to 47 (https://ndlegis.gov/districts/2025-2032).
+  # Staggered by district number: odd districts in 2022 and 2026, even
+  # districts in 2024 and 2028 (54-03-01.15). The 2026 ballot elected the
+  # Senate and House in all 24 odd districts (official results). The members
+  # elected 2026-11-03 took office 2026-12-01 (Art. IV, Sec. 7; "LEGISLATIVE
+  # ORGANIZATIONAL SESSION ... FIRST DAY - TUESDAY, DECEMBER 1, 2026",
+  # Legislative Council agenda). Term limit: eight cumulative years in each
+  # chamber, counted from 2023 (Art. XV, Sec. 1).
+  #
+  # Holders from Open States, although it still carries the 2024-2026
+  # members: its North Dakota legislators were last updated 2026-11-05
+  # ("People legislators update nd 2026-11-05-00-29"; sparse clone of
+  # openstates/people, commit dc7154a, 2026-12-04), with no end dates and no
+  # role starting 2026-12-01, while the new members took office that day.
+  # Decided 2026-12-04 (as for New Hampshire): keep Open States for now; if
+  # it has not listed the new members by mid-December 2026, curate both
+  # chambers from the Legislative Assembly's rosters. Open States writes the districts "1" to "47", which the Census
+  # codes 001 to 047 (2024 Gazetteer), so no district_names are needed.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://ndlegis.gov/constit/a04.pdf
+      - https://ndlegis.gov/cencode/t54c03.pdf
+      - https://www.nd.gov/government/state-government
+      - https://ndlegis.gov/districts/2025-2032
+
+  # "A senator and at least two representatives must be apportioned to each
+  # senatorial district and be elected at large or from subdistricts from
+  # those districts." (Art. IV, Sec. 2). Every district elects two
+  # representatives at large on one "Vote for 2" contest (2026 results:
+  # "State Representative District 01 ... voteFor 2"), except District 4,
+  # whose two come from one-seat subdistricts 4A and 4B. The printed
+  # 54-03-01.14 (2021 plan) still says "Districts 4 and 9 are divided into
+  # subdistricts", with 9A and 9B, but the current court-ordered map
+  # ("LEGISLATIVE DISTRICTS EFFECTIVE JANUARY 2024", Legislative Council
+  # "2025-2032" list and "final-court-ordered-map-shape-files.zip") draws
+  # District 9 whole, the SOS population table lists "4A 8,350 ... 4B 8,119
+  # ... 9 17,339", and the 2026 ballot elected District 9's two
+  # representatives at large ("State Representative District 09", vote for
+  # 2). Terms as for the Senate (Art. IV, Secs. 4 and 7). Besides the odd
+  # districts, the 2026 ballot filled three House seats for the two years
+  # left of their terms after appointments (44-02-03.1(4)(a)): "State
+  # Representative Unexpired 2-Year Term District 20", "District 26" and
+  # "District 42". House District 41 qualified for a demand recount (SOS
+  # release of 2026-11-18); no release read says whether one was held.
+  #
+  # Holders from Open States, with the same lag as the Senate (no role
+  # starting 2026-12-01). Open States writes the House districts "1" to "47"
+  # with "4A" and "4B" in place of "4", and a plain "9" (two members), as the
+  # court-ordered map does. The Census 2024 Gazetteer
+  # (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_sldl_national.zip)
+  # draws North Dakota's House districts as 001 to 047 without 004, plus 04A
+  # ("State House District 4A") and 04B, and a single 009: one to one with
+  # Open States' names once padded to three characters, so no district_names
+  # are needed (as for Minnesota's "8A").
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 2
+    districts: lower
+    seats_by_district:
+      "4A": 1
+      "4B": 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://ndlegis.gov/constit/a04.pdf
+      - https://www.sos.nd.gov/sites/www/files/documents/elections/leg-stats-petit-sign-req.pdf
+      - https://ndlegis.gov/assembly/70-2027/regular/members/members-by-district
+      - https://ndlegis.gov/districts/2025-2032
+
+holders:
+  # Term dates are computed from N.D.C.C. 44-01-03.1 ("shall qualify on the
+  # first day of December next succeeding their election"; see the top), and
+  # pre-2023 first days from 44-01-03 ("the first day of January next
+  # succeeding their election"), except where a quote below states them.
+  # Presidential-cycle offices: current terms 2024-12-01 to 2028-12-01, next
+  # election 2028-11-07. Midterm-cycle offices: every incumbent was
+  # re-elected on 2026-11-03 (certified by the State Canvassing Board on
+  # 2026-11-18, release quoted at the top), so each row lists the shortened
+  # term, 2023-01-01 to 2026-12-01, and the new one, 2026-12-01 to
+  # 2030-12-01, already running; next election 2030-11-05. Next elections
+  # are computed from 16.1-13-01 and 16.1-13-02. Ids are Open States' where
+  # it lists the person, in any folder (an id is the person); otherwise new.
+
+  # "Joshua C. Gallion was elected on November 8, 2016 to serve as North
+  # Dakota's 17 th State Auditor." Blue Book chronology: "Joshua C. Gallion
+  # ... 2017-present Elected 2016, 2020, 2024" (page 313). took_office_on,
+  # 2017-01-01, is computed from 44-01-03, the January 1 rule then in force.
+  # 2024 results: "State Auditor ... Joshua C Gallion Republican 241,270
+  # 68.74%". Party: Blue Book and results. Open States has no record of him
+  # in data/nd (executive, legislature, retired), so the id is new.
+  - id: 3921657c-6c20-480b-8aa8-36ef98539be4
+    office: auditor
+    name: Joshua C. Gallion
+    party: Republican
+    took_office_on: 2017-01-01
+    terms:
+      - began_on: 2024-12-01
+        ends_on: 2028-12-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.nd.gov/auditor/about-joshua-c-gallion
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26109
+      - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+
+  # "Treasurer Thomas Beadle was elected in 2020 to serve as North Dakota's
+  # 34th State Treasurer." Blue Book chronology: "Thomas Beadle (R) (1987- )
+  # ... 2021-present Elected 2020, 2024" (page 315). took_office_on,
+  # 2021-01-01, is computed from 44-01-03, then in force. 2024 results:
+  # "State Treasurer ... Thomas Beadle Republican 303,730 98.08%". Party:
+  # Blue Book and results. Open States id from its retired folder: a
+  # Republican North Dakota representative (District 27) whose role ends
+  # 2020-11-30, a month before his computed first day as Treasurer.
+  - id: 7a8fb7b0-ce2e-4d5a-aea6-6a88ae915482
+    office: treasurer
+    name: Thomas Beadle
+    party: Republican
+    took_office_on: 2021-01-01
+    terms:
+      - began_on: 2024-12-01
+        ends_on: 2028-12-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.treasurer.nd.gov/meet-treasurer-0
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26111
+      - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+
+  # "Jon Godfread has served as North Dakota's 22nd Insurance Commissioner
+  # since his election in 2016 and re-elections in 2020 and 2024." Blue Book
+  # chronology: "Jon Godfread (R) (1982- ) ... 2017-present Elected in 2016,
+  # 2020, 2024" (page 318). took_office_on, 2017-01-01, is computed from
+  # 44-01-03, then in force. 2024 results: "Insurance Commissioner ... Jon
+  # Godfread Republican 302,532 98.24%". Party: Blue Book and results. Open
+  # States has no record of him in data/nd, so the id is new.
+  - id: e88e0e6c-ceed-4766-ad9f-9dcecb2328cf
+    office: insurance-commissioner
+    name: Jon Godfread
+    party: Republican
+    took_office_on: 2017-01-01
+    terms:
+      - began_on: 2024-12-01
+        ends_on: 2028-12-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.insurance.nd.gov/about-us/commissioner-jon-godfread
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26114
+      - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+
+  # Kirsten Baesler won the 2024-2028 term ("Elected 2012, 2016, 2020,
+  # 2024", Blue Book page 321) and left for the U.S. Department of Education
+  # (nominated February 2025, Blue Book page 303). "Bachmeier was appointed
+  # superintendent by Gov. Kelly Armstrong on Oct. 21, 2025. He took office
+  # Nov. 24, 2025." That states took_office_on and the first term's start,
+  # his own first day in Baesler's term. An appointment lasts "until the
+  # first general election that occurs at least ninety-five days after the
+  # vacancy ... and thereafter until the appointee's successor by election is
+  # qualified" (44-02-08), so his appointed stretch ended when the 2026
+  # winner qualified on 2026-12-01 (computed from 44-01-03.1). He won that
+  # race: "Superintendent of Public Instruction Unexpired 2-Year Term ...
+  # Levi Bachmeier, partyID NON, isWinner true; total 128,085 (Tracy Layne
+  # Foss 74,974)". Certified 2026-11-18. The elected term, 2026-12-01 to
+  # 2028-12-01, is computed from 44-01-03.1 (the end of the 2024-2028 term).
+  # Nonpartisan office, so no party. Open States has no record of him in
+  # data/nd, so the id is new.
+  - id: 04e59677-f016-4f2e-a9e3-6a55a95da16f
+    office: superintendent-of-public-instruction
+    name: Levi Bachmeier
+    took_office_on: 2025-11-24
+    terms:
+      - began_on: 2025-11-24
+        ends_on: 2026-12-01
+      - began_on: 2026-12-01
+        ends_on: 2028-12-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.nd.gov/dpi/state-superintendent
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26099
+      - https://api.resultsnd.sos.nd.gov/Contest/GetContestSearchList?cid=north-dakota&electionID=348
+      - https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results
+
+  # "Michael and his wife, Katie, married a year before he became North
+  # Dakota's 15 th Secretary of State on January 1, 2023." That states
+  # took_office_on and the first term's start. 2022 results: "Secretary of
+  # State Michael Howe Republican 147,816 63.22%". 2026 results: "Secretary
+  # of State ... Michael Howe, partyID REP, isWinner true; total 144,207
+  # (Ryan Braunberger DEM 88,161)". Certified 2026-11-18. Both term ends and
+  # the new term's start are computed from 44-01-03.1. Party: results. Open
+  # States id from its executive folder (the same record carries his House
+  # role, District 22).
+  - id: 31c83885-ce7e-4b8f-ac6d-bf310c12acb8
+    office: secretary-of-state
+    name: Michael Howe
+    party: Republican
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2026-12-01
+      - began_on: 2026-12-01
+        ends_on: 2030-12-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.sos.nd.gov/about-office
+      - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY&eid=vxUYQ0lrpP4.
+      - https://api.resultsnd.sos.nd.gov/Contest/GetContestSearchList?cid=north-dakota&electionID=348
+      - https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results
+
+  # "Drew H. Wrigley was appointed as the state's 30 th Attorney General by
+  # Governor Doug Burgum, to serve the remainder of the term of office after
+  # the unexpected death of Wayne Stenehjem. Attorney General Wrigley was
+  # sworn in on February 9, 2022." That states took_office_on, which Open
+  # States also uses; the Blue Book chronology says "Appointed February 8,
+  # 2022" (page 317). 2022 results: "Attorney General Drew Wrigley Republican
+  # 166,517 70.95%", so the first term listed, 2023-01-01 to 2026-12-01, is
+  # computed from 44-01-03 and 44-01-03.1. 2026 results: "Attorney General
+  # ... Drew Wrigley, partyID REP, isWinner true; total 148,603 (Tim Lamb DEM
+  # 83,925)". Certified 2026-11-18. The new term is computed from
+  # 44-01-03.1. Party: results. Name as his office writes it. Open States id
+  # from its executive folder.
+  - id: b86dfdcd-93e3-40d8-929f-47f1c86813e3
+    office: attorney-general
+    name: Drew H. Wrigley
+    party: Republican
+    took_office_on: 2022-02-09
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2026-12-01
+      - began_on: 2026-12-01
+        ends_on: 2030-12-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://attorneygeneral.nd.gov/attorney-general-drew-h-wrigley/
+      - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY&eid=vxUYQ0lrpP4.
+      - https://api.resultsnd.sos.nd.gov/Contest/GetContestSearchList?cid=north-dakota&electionID=348
+      - https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results
+
+  # Blue Book chronology: "Roger Johnson (D) ... Elected 1996, 2000, 2004,
+  # 2006; resigned April 4, 2009 ... Doug Goehring (R) (1965- ) ...
+  # 2009-present Appointed April 6, 2009; elected 2010, 2014, 2018, 2022"
+  # (page 319). took_office_on is the appointment day; no oath day was found.
+  # "Doug Goehring has been North Dakota Agriculture Commissioner since
+  # 2009." The first term listed, 2023-01-01 to 2026-12-01, is computed from
+  # 44-01-03 (for his 2022 election) and 44-01-03.1. 2026 results:
+  # "Agriculture Commissioner ... Doug Goehring, partyID REP, isWinner true;
+  # total 146,547 (Vern Thompson DEM 86,810)". Certified 2026-11-18. The new
+  # term is computed from 44-01-03.1. Party: Blue Book and results. Open
+  # States has no record of him in data/nd, so the id is new.
+  - id: c308ef37-59ed-4263-aef0-884e28be080f
+    office: agriculture-commissioner
+    name: Doug Goehring
+    party: Republican
+    took_office_on: 2009-04-06
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2026-12-01
+      - began_on: 2026-12-01
+        ends_on: 2030-12-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26115
+      - https://www.ndda.nd.gov/divisions/office-agriculture-commissioner
+      - https://api.resultsnd.sos.nd.gov/Contest/GetContestSearchList?cid=north-dakota&electionID=348
+      - https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results
+
+  # "Brian Kroshus (R) (1963- ) Appointed January 4, 2022 by Governor Doug
+  # Burgum to fill Ryan Rauschenberger's term; Elected 2022" (Tax Department
+  # chronology). The Blue Book chronology also says "Appointed January 4,
+  # 2022", Rauschenberger "Resigned January 3, 2022", and Kroshus "resigned
+  # January 4, 2022, to fill Tax" Commissioner from the Public Service
+  # Commission (page 326). took_office_on is that appointment day; the Blue
+  # Book biography (page 302) says instead "appointed Tax Commissioner in
+  # December 2021", which the two chronologies contradict. 2022 results:
+  # "Tax Commissioner Brian Kroshus Republican 191,278 98.05%", so the first
+  # term listed, 2023-01-01 to 2026-12-01, is computed from 44-01-03 and
+  # 44-01-03.1. 2026 results: "Tax Commissioner ... Brian Kroshus, partyID
+  # REP, isWinner true; total 145,806 (Mark Nelson DEM 82,619)". Certified
+  # 2026-11-18. The new term is computed from 44-01-03.1. Party:
+  # chronology and results. Open States has no record of him in data/nd, so
+  # the id is new.
+  - id: ed555c1e-7af7-4c1a-8984-5ca5837f9ad2
+    office: tax-commissioner
+    name: Brian Kroshus
+    party: Republican
+    took_office_on: 2022-01-04
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2026-12-01
+      - began_on: 2026-12-01
+        ends_on: 2030-12-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.tax.nd.gov/news/tax-legislative-changes/chronology-tax-commissioners
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26122
+      - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY&eid=vxUYQ0lrpP4.
+      - https://api.resultsnd.sos.nd.gov/Contest/GetContestSearchList?cid=north-dakota&electionID=348
+      - https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results
