@@ -11,6 +11,9 @@ offices:
   # elected by the electors of the State." Sec. 2: they "shall hold office for
   # four years". Sec. 4: one joint vote for Governor and Lieutenant Governor
   # "nominated by the same political party or petition".
+  # Curated: Open States ends JB Pritzker's term with no successor, and on
+  # 2027-01-04, where the rule gives 2027-01-11 (see holders; checked
+  # 2026-12-04).
   - slug: governor
     title: Governor
     category: statewide
@@ -18,10 +21,12 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con5.htm
 
+  # Curated: Open States ends Juliana Stratton's term on 2027-01-11 with no
+  # successor (checked 2026-12-04).
   - slug: lieutenant-governor
     title: Lieutenant Governor
     category: statewide
@@ -29,10 +34,12 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con5.htm
 
+  # Curated: Open States ends Kwame Raoul's term on 2027-01-11 with no
+  # successor (checked 2026-12-04).
   - slug: attorney-general
     title: Attorney General
     category: statewide
@@ -40,7 +47,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con5.htm
       - https://www.illinoisattorneygeneral.gov/
@@ -153,6 +160,89 @@ offices:
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con6.htm
       - https://www.illinoiscourts.gov/courts/supreme-court/
+
+holders:
+  # Term dates: the State of Illinois portal states the rule for Governor and
+  # Lieutenant Governor, "Inauguration takes place on the second Monday in
+  # January following a gubernatorial election in November. A single term
+  # ends four years later."
+  # (https://www.illinois.gov/government/executive-branch.html, read
+  # 2026-12-04). The second Monday of January 2027 is 2027-01-11. The 2023
+  # terms all began Monday 2023-01-09, the second Monday, as the rule gives.
+  # The constitution (Art. V, Sec. 2) could not be re-read: every ilga.gov
+  # host answered robots.txt with HTTP 403 on 2026-12-04 (hand check).
+  #
+  # Party is left out of all three rows: no official page that could be read
+  # states it. The Governor's page only implies his ("the highest vote share
+  # for any Democratic governor"), and the canvass is unreadable (below).
+  #
+  # The 2026 results, for all three offices: no certified result is on file
+  # here, and no official count either. The only official statewide canvass is
+  # the State Board of Elections' (https://www.elections.il.gov/), whose
+  # robots.txt is "Disallow: /", and the Secretary of State's site gave no
+  # robots.txt answer, so neither was read. No official date for the canvass
+  # was found; it is a hand check, to be read after 2026-12-04. No winner is
+  # listed until certified, so each office shows no one once its term ends.
+
+  # Governor. "Governor JB Pritzker is Illinois' 43rd Governor, elected in
+  # 2018 and reelected in 2022". "Gov. Pritzker Embarks on Second Term ...
+  # Press Release - Monday, January 09, 2023" and "as I start a second term as
+  # your Governor". took_office_on, 2019-01-14, is computed from "Inauguration
+  # takes place on the second Monday in January following a gubernatorial
+  # election in November" (illinois.gov), applied to January 2019; Executive
+  # Order 2019-1 is "Issued by Governor: January 15, 2019". The term's end,
+  # 2027-01-11, is computed from the same rule.
+  - id: 3a64de3a-70eb-4048-b124-84828b6f6c14
+    office: governor
+    name: JB Pritzker
+    took_office_on: 2019-01-14
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://gov.illinois.gov/about/the-governor.html
+      - https://gov.illinois.gov/newsroom/press-release.25879.html
+      - https://www.illinois.gov/government/executive-branch.html
+      - https://www.illinois.gov/government/executive-orders/executive-order.executive-order-number-1.2019.html
+
+  # Lieutenant Governor. "Juliana Stratton proudly serves as the 48th
+  # Lieutenant Governor of Illinois" and "Prior to her election in 2018, she
+  # represented the 5th District in the Illinois House of Representatives."
+  # "Lt. Gov. Stratton Shares Message of Strength and Resilience as Second Term
+  # Begins ... Monday, January 9th, 2023 ... to be sworn in for a second term
+  # as the Lieutenant Governor". took_office_on, 2019-01-14, and the term's
+  # end, 2027-01-11, are computed from "The lieutenant governor of Illinois
+  # serves four-year terms. Inauguration takes place on the second Monday in
+  # January following a gubernatorial election." (illinois.gov).
+  - id: 9e139cf7-9397-4737-95c6-a5245f39fd53
+    office: lieutenant-governor
+    name: Juliana Stratton
+    took_office_on: 2019-01-14
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://ltgov.illinois.gov/about.html
+      - https://gov.illinois.gov/newsroom/press-release.25879.html
+      - https://www.illinois.gov/government/executive-branch.html
+
+  # Attorney General. "He was sworn in as Illinois' 42nd Attorney General in
+  # 2019 and took the oath to serve a second term on January 9, 2023." No
+  # took_office_on: the biography gives only the year, and no page read
+  # states the start rule for this office. The term's end, 2027-01-11, is
+  # computed from the second-Monday rule above, which illinois.gov states for
+  # the Governor and Lieutenant Governor; it matches Open States' date and his
+  # 2023 oath on a second Monday. Art. V, Sec. 2's sentence for this office
+  # is a hand check.
+  - id: 6d3615e1-2fd9-4170-bb47-673d9f5f2f35
+    office: attorney-general
+    name: Kwame Raoul
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://illinoisattorneygeneral.gov/about/biography/
+      - https://www.illinois.gov/government/executive-branch.html
 
 # Official contacts that take the place of Open States'.
 contacts:
