@@ -1,0 +1,313 @@
+# New Jersey: its elected state offices.
+#
+# The constitution was read on the legislature's single page,
+# https://www.njleg.state.nj.us/constitution, headed "New Jersey State
+# Constitution 1947 (Updated Through Amendments Adopted in November, 2021)",
+# on 2026-12-04. No later amendment affecting the Governor, Lieutenant
+# Governor or legislature was found, though none was looked for in detail.
+# The election statutes (Title 19) were read on the Department of State's
+# pages, https://www.nj.gov/state/dos-statutes-elections-19-<nn>-<nn>.shtml.
+#
+# Results come from the Division of Elections' "Official List" PDFs, linked
+# from https://www.nj.gov/state/elections/election-information-<year>.shtml.
+# They print "(w)" beside each winner and "*" beside incumbents. Nothing in
+# this file was on the 2026-11-03 ballot. The Board of State Canvassers'
+# notice for its 2026-12-02 meeting
+# (https://www.nj.gov/state/assets/pdf/meeting-notice/njelections/njelections-bosc-2026-1202-meeting-notice.pdf):
+# "The Board will take formal action to officially certify the results of the
+# November 3, 2026, General Election for the Office of United States Senate
+# and for the twelve offices of the Office of United States House of
+# Representatives." The 2026 page's only official general results (outside
+# HTML comments) are for U.S. Senate and House, and no State Senate or
+# General Assembly contest, regular or vacancy, appears. So no office here
+# changes hands in January 2027, and no holder-elect is listed.
+#
+# Who runs elections: the Secretary of State, who is appointed. "The
+# Secretary of State is designated the chief State election official"
+# (N.J.S.A. 19:31-6a). Today the Lieutenant Governor holds that post.
+# Results are certified by the Board of State Canvassers, the Governor as
+# chair and four legislators the Governor appoints; "In the absence of the
+# Governor, the Secretary of State shall serve as the chairman of the board"
+# (N.J.S.A. 19:6-27). It meets "no later than the 30th day after the day of
+# election" (N.J.S.A. 19:21-1(a)).
+#
+# Governor and Lieutenant Governor: a joint ticket in the general election,
+# the running mate chosen after the primary. "The Governor and Lieutenant
+# Governor shall be elected conjointly and for concurrent terms by the
+# legally qualified voters of this State, and the manner of election shall
+# require each voter to cast a single vote for both offices. The candidate of
+# each political party for election to the office of Lieutenant Governor
+# shall be selected by the candidate of that party nominated for election to
+# the office of Governor." (Const. Art. V, Sec. I, para. 4). The running mate
+# is named "within 30 days following the certification of the candidate for
+# election to the office of Governor" (N.J.S.A. 19:3-2.1). "The joint
+# candidates receiving the greatest number of votes shall be elected" (Art.
+# V, Sec. I, para. 4).
+#
+# Ballot: parties nominate, in closed primaries. "Candidates to be voted for
+# at the primary election for the general election shall be nominated
+# exclusively by the members of the same political party by petition in the
+# manner herein provided." (N.J.S.A. 19:23-5). "No voter ... may vote in a
+# primary election of a political party unless the voter was deemed to be a
+# member of that party on the 55th day next preceding such primary
+# election." (N.J.S.A. 19:23-45; new voters and those who have never voted
+# in a primary are excepted). Party: the official results print
+# "Democratic" and "Republican", written below as Democrat.
+#
+# Elections and terms. "General elections shall be held annually on the
+# first Tuesday after the first Monday in November ... The Governor,
+# Lieutenant Governor, and members of the Legislature shall be chosen at
+# general elections." (Art. II, Sec. I, para. 1). "The term of office of the
+# Governor and of the Lieutenant Governor shall be four years, beginning at
+# noon of the third Tuesday in January next following their election, and
+# ending at noon of the third Tuesday in January four years thereafter. No
+# person who has been elected Governor for two successive terms, including an
+# unexpired term, shall again be eligible for that office until the third
+# Tuesday in January of the fourth year following the expiration of the
+# second successive term." (Art. V, Sec. I, para. 5). Elected in odd years:
+# the current term began 2026-01-20 (stated; see the holders) and ends
+# 2030-01-15, computed from para. 5. The next election, 2029-11-06, is
+# computed from Art. II, Sec. I, para. 1. The limit in para. 5 names only
+# the Governor.
+#
+# Left out because voters do not elect them:
+# - Secretary of State and Attorney General, appointed: "The Secretary of
+#   State and the Attorney General shall be nominated and appointed by the
+#   Governor with the advice and consent of the Senate to serve during the
+#   term of office of the Governor, except the Governor may appoint the
+#   Lieutenant Governor to serve as Secretary of State without the advice and
+#   consent of the Senate." (Art. V, Sec. IV, para. 3). Held now by
+#   "Shirley U. Emehelu, Lieutenant Governor and Secretary of State"
+#   (https://www.nj.gov/state/) and "Jennifer Davenport, Attorney General"
+#   (https://www.nj.gov/governor/admin/cabinet/).
+# - State Treasurer, Comptroller, and the agriculture, banking and insurance,
+#   education and labor heads, appointed cabinet officers: heads of principal
+#   departments "shall be nominated and appointed by the Governor, with the
+#   advice and consent of the Senate, to serve at the pleasure of the Governor
+#   during the Governor's term of office" (Art. V, Sec. IV, para. 2). "Aaron
+#   Binder is currently serving as New Jersey State Treasurer. He was
+#   appointed by Governor Mikie Sherrill" (https://www.nj.gov/treasury/).
+# - State Auditor, chosen by the legislature: "The State Auditor shall be
+#   appointed by the Senate and General Assembly in joint meeting for a term
+#   of five years" (Art. VII, Sec. I, para. 6). "Neither the Legislature nor
+#   either house thereof shall elect or appoint any executive, administrative
+#   or judicial officer except the State Auditor." (Art. IV, Sec. V, para. 5).
+# The constitution names only the Governor, Lieutenant Governor and
+# legislators as chosen at general elections (Art. II, Sec. I, para. 1), so
+# New Jersey has no other elected statewide executive.
+state: NJ
+
+offices:
+  # "The executive power shall be vested in a Governor." (Art. V, Sec. I,
+  # para. 1). Joint ticket and terms quoted at the top. 2025 results:
+  # "Official List 12/03/2025 ... Candidates for Governor For GENERAL
+  # ELECTION 11/04/2025 Election ... MIKIE SHERRILL (w) ... Democratic ...
+  # Total 1,896,610".
+  #
+  # Curated, like the Lieutenant Governor: Open States lists Sherrill, but
+  # ends her term 2030-01-20, while the constitution gives noon on the third
+  # Tuesday in January, 2030-01-15 (Art. V, Sec. I, para. 5; checked
+  # 2026-12-04).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.njleg.state.nj.us/constitution
+      - https://www.nj.gov/state/dos-statutes-elections-19-20-29.shtml
+      - https://www.nj.gov/state/elections/assets/pdf/election-results/2025/2025-official-general-results-governor.pdf
+    actions:
+      # Loaded 2026-12-04: "Subscribe to the Governor's Press List to receive
+      # important updates directly from the New Jersey Governor's Office". It
+      # links an outside signup form at app.e2ma.net, which was not fetched.
+      # The Governor's "Contact Us" form
+      # (https://www-njlib.nj.gov/GOV_TRANS_APPLICANTS/BTCustomServlet) would
+      # be the better link, but its host refused (hand check).
+      - label: Subscribe to the Governor's press list
+        url: https://www.nj.gov/governor/news/presslist/
+
+  # Joint ticket (Art. V, Sec. I, para. 4, quoted at the top). "The Governor
+  # shall appoint the Lieutenant Governor to serve as the head of a principal
+  # department or other executive or administrative agency of State
+  # government, or delegate to the Lieutenant Governor duties of the office
+  # of Governor, or both. The Governor shall not appoint the Lieutenant
+  # Governor to serve as Attorney General." (Art. V, Sec. I, para. 10(b)).
+  # Vacancy: "In the event of a vacancy in the office of Lieutenant Governor
+  # ... the Governor shall appoint a Lieutenant Governor within forty-five
+  # days of the occurrence of the vacancy to fill the unexpired term." (Art.
+  # V, Sec. I, para. 9). 2025 candidates: "Candidates for Governor and
+  # Lieutenant Governor For GENERAL ELECTION 11/04/2025 Election ...
+  # Governor MIKIE SHERRILL ... Democratic ... Lieutenant Governor DALE G.
+  # CALDWELL".
+  #
+  # Former holder, not listed: Dale G. Caldwell, elected with Sherrill in
+  # 2025, was Lieutenant Governor from 2026-01-20 until he resigned on
+  # 2026-09-25 at the Governor's request ("Yesterday, I called for Lieutenant
+  # Governor Dale Caldwell to resign ... He submitted his resignation to me
+  # this afternoon, which I accepted.", Governor's statement dated
+  # 2026-09-25, https://www.nj.gov/governor/news/2026/approved/20260925b.shtml).
+  # Open States has his role with those dates (ocd-person/45caac41-...). The
+  # office was vacant from 2026-09-25 to 2026-11-09, when the Governor
+  # appointed Emehelu, on the 45th day (computed).
+  #
+  # Curated: Open States has no record of Emehelu (no file in data/nj, and a
+  # code search for "Emehelu" found nothing; checked 2026-12-04).
+  #
+  # No action link. The current Lieutenant Governor is also Secretary of
+  # State and so the chief election official, but that is her appointment
+  # (para. 10(b) leaves the department to the Governor), not a duty of the
+  # office, so the Division of Elections' polling-place page is not given as
+  # the office's action (as for Kansas's Lieutenant Governor and Commerce).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.njleg.state.nj.us/constitution
+      - https://www.nj.gov/state/dos-statutes-elections-19-01-09.shtml
+      - https://www.nj.gov/state/elections/assets/pdf/election-results/2025/2025-official-general-candidates-governor-ltgovernor.pdf
+
+  # "The Senate shall be composed of forty senators" (Art. IV, Sec. II, para.
+  # 1). "Legislators are elected from 40 legislative districts of
+  # substantially equal population. The voters in each district elect one
+  # Senator and two members of the General Assembly."
+  # (https://www.njleg.state.nj.us/our-legislature). "Each senator shall be
+  # elected for a term beginning at noon of the second Tuesday in January
+  # next following his election and ending at noon of the second Tuesday in
+  # January four years thereafter, except that each senator, to be elected
+  # for a term beginning in January of the second year following the year in
+  # which a decennial census of the United States is taken, shall be elected
+  # for a term of two years." (Art. IV, Sec. II, para. 2). So the terms run
+  # 2-4-4 around each census, and term_years holds the usual four, as for
+  # Illinois: the 2021 election gave 2022-2024, 2023 gave 2024-01-09 to
+  # 2028-01-11 (the current term, computed from para. 2), 2027 gives
+  # 2028-2032 and 2031 gives 2032-2034. All 40 seats are elected together in
+  # odd years, not staggered; the next election is 2027-11-02, computed from
+  # Art. II, Sec. I, para. 1. 2023 results: "Candidates for State Senate For
+  # GENERAL ELECTION 11/07/2023 Election, * denotes incumbent ... First
+  # Legislative District: ATLANTIC (part) - CAPE MAY - CUMBERLAND (part)
+  # Counties MICHAEL L. TESTA JR. (w) * ... Republican". Vacancies are filled
+  # by the party's county committee within 35 days, then by election for the
+  # rest of the term at the next general election at least 51 days out, but
+  # not at the last general election of the term (Art. IV, Sec. IV, para. 1).
+  # The roster showed no vacancy on 2026-12-04.
+  #
+  # Open States lists 40 current senators, one in each district, written as
+  # plain numbers "1" to "40" (25 Democratic, 15 Republican, matching the
+  # roster), so no district_names are needed (checked 2026-12-04).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.njleg.state.nj.us/constitution
+      - https://www.njleg.state.nj.us/our-legislature
+      - https://www.nj.gov/state/elections/assets/pdf/election-results/2023/2023-official-general-results-state-senate.pdf
+
+  # "The General Assembly shall be composed of eighty members" (Art. IV, Sec.
+  # II, para. 3). "Two members of the General Assembly shall be elected by
+  # the legally qualified voters of each Assembly district for terms
+  # beginning at noon of the second Tuesday in January next following their
+  # election and ending at noon of the second Tuesday in January two years
+  # thereafter." (Art. IV, Sec. II, para. 4). The Assembly districts are the
+  # 40 Senate districts. Both seats in a district are filled in one
+  # two-winner contest with no seat letters or numbers, so `seats: 2` and no
+  # seats_by_district (unlike Idaho's Seat A and Seat B). 2025 results:
+  # "Candidates for General Assembly For GENERAL ELECTION 11/04/2025
+  # Election ... First Legislative District: ATLANTIC (part) - CAPE MAY -
+  # CUMBERLAND (part) Counties ERIK K. SIMONSEN (w) * (bracketed with ANTWAN
+  # L. MCCLELLAN)", with 80 winners, two per district. The current term began
+  # 2026-01-13 and ends 2028-01-11, both computed from para. 4; the next
+  # election is 2027-11-02, computed from Art. II, Sec. I, para. 1.
+  #
+  # Open States lists 80 current members, two in each district, written as
+  # plain numbers "1" to "40" (57 Democratic, 23 Republican, matching the
+  # roster), so no district_names are needed (checked 2026-12-04).
+  - slug: state-house
+    title: Member of the General Assembly
+    category: legislature
+    seats: 2
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.njleg.state.nj.us/constitution
+      - https://www.njleg.state.nj.us/our-legislature
+      - https://www.nj.gov/state/elections/assets/pdf/election-results/2025/2025-official-general-results-general-assembly.pdf
+
+holders:
+  # The current term runs 2026-01-20 to 2030-01-15: the start is stated
+  # below, the end computed from Art. V, Sec. I, para. 5 ("ending at noon of
+  # the third Tuesday in January four years thereafter"; see the top). No
+  # office here was on the 2026-11-03 ballot, so no holder-elect is listed.
+  # Ids are Open States' where it lists the person, in any folder (an id is
+  # the person).
+
+  # "He was appointed by Governor Mikie Sherrill and began his service in her
+  # cabinet when she assumed office on January 20, 2026." (Treasury home
+  # page). "Posted on 01/20/2026 ... Governor Mikie Sherrill today hit the
+  # ground running on her first day in office ... At the swearing in ceremony
+  # in Newark, she signed two executive orders". Those state took_office_on
+  # and the term's start. "Mikie Sherrill is proud to serve as New Jersey's
+  # 57th governor." 2025 results: "MIKIE SHERRILL (w) ... Democratic ...
+  # Total 1,896,610; JACK CIATTARELLI ... Republican ... Total 1,417,705".
+  # Party: that ballot label, "Democratic". She is in her first term, so the
+  # next election, 2029-11-06, is computed from Art. II, Sec. I, para. 1.
+  # Open States id from its executive folder (which ends her term
+  # 2030-01-20).
+  - id: d0bf3dce-c5b7-4f9f-a4e2-9637582299ac
+    office: governor
+    name: Mikie Sherrill
+    party: Democrat
+    took_office_on: 2026-01-20
+    terms:
+      - began_on: 2026-01-20
+        ends_on: 2030-01-15
+    next_election: 2029-11-06
+    next_election_kind: contested
+    sources:
+      - https://www.nj.gov/treasury/
+      - https://www.nj.gov/governor/news/2026/approved/20260120b.shtml
+      - https://www.nj.gov/state/elections/assets/pdf/election-results/2025/2025-official-general-results-governor.pdf
+      - https://www.nj.gov/governor/
+
+  # "Governor Mikie Sherrill today appointed Shirley U. Emehelu as New
+  # Jersey's next Lieutenant Governor and Secretary of State. ... Emehelu
+  # assumed office as Lieutenant Governor and Secretary of State on Monday,
+  # November 9." (release of 2026-11-09). That states took_office_on and her
+  # term's start: she was appointed "to fill the unexpired term" (Art. V,
+  # Sec. I, para. 9), which ends 2030-01-15, computed from para. 5. "Shirley
+  # U. Emehelu serves as New Jersey's fifth Lieutenant Governor and Secretary
+  # of State." The Governor's statement of 2026-09-25 named her "Acting
+  # Secretary of State" the day Caldwell resigned. Party left out: she has
+  # never been on a state ballot read, and no official page read states one
+  # (hand check). No next election is given: she was appointed, not elected,
+  # and the office's next holder is the running mate a governor nominee picks
+  # for 2029-11-06 (as for Iowa's appointed Lieutenant Governor). Open States
+  # has no record of her, so the id is new.
+  - id: 3a7e1dce-69ea-4443-930f-344bb0925ce4
+    office: lieutenant-governor
+    name: Shirley U. Emehelu
+    took_office_on: 2026-11-09
+    terms:
+      - began_on: 2026-11-09
+        ends_on: 2030-01-15
+    sources:
+      - https://www.nj.gov/governor/news/2026/approved/20261109a.shtml
+      - https://www.nj.gov/governor/admin/ltgovernor/
+      - https://www.nj.gov/governor/news/2026/approved/20260925b.shtml
