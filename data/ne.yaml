@@ -1,0 +1,527 @@
+# Nebraska: its elected state offices.
+#
+# The constitution was read on the Legislature's full-text page
+# (https://nebraskalegislature.gov/laws/display-fullconst.php?print=false),
+# sections numbered "IV-1." and so on, with annotations, and the statutes one
+# page per section
+# (https://nebraskalegislature.gov/laws/statutes.php?statute=<section>), on
+# 2026-12-04. Holder histories and parties come from the Nebraska Blue Book
+# 2024-2025, published by the Legislature
+# (https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf).
+#
+# The 2026 results come from "THE NEBRASKA BOARD OF STATE CANVASSERS OFFICIAL
+# REPORT GENERAL ELECTION NOVEMBER 3, 2026"
+# (https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf),
+# linked from https://sos.nebraska.gov/elections under "Where can I find the
+# official certified 2026 General election results? General Election
+# Official Results". The Board met on 2026-11-30: "Members of the Nebraska
+# Board of State Canvassers will convene on November 30, 2026, to canvass and
+# certify the results of the 2026 General Election." (Secretary of State's
+# release of November 24, 2026,
+# https://sos.nebraska.gov/sites/default/files/doc/news-releases/Board%20of%20State%20Canvassers%20to%20certify%20general%20election%20results.pdf).
+# That is the fourth Monday after the election, as 32-1037 requires. The
+# report, posted as the official certified results, is taken as
+# certification; it carries no signed certificate or certification date in
+# its text (page 3 is a plain list of the five members). Winners carry a
+# check mark ("Jim Pillen✓"). Every statewide margin is over 9 points, so no
+# automatic recount is possible. No runoffs: the executives go by plurality
+# (Art. IV, Sec. 4).
+#
+# The Legislature also canvasses the executive races. "The returns of every
+# election for the officers of the executive department shall be ...
+# directed to the Speaker of the Legislature, who shall immediately after the
+# organization of the Legislature, and before proceeding to other business,
+# open and publish the same ... The person having the highest number of votes
+# for each of said offices shall be declared duly elected" (Art. IV, Sec. 4;
+# also 32-1039). The Legislature convenes on 2027-01-06 (Art. III, Sec. 10:
+# "commencing at 10 a.m. on the first Wednesday after the first Monday in
+# January of each year"), so its formal declaration comes the day before the
+# new executive terms begin, as in Iowa and Maine. The 2027 rows below rest
+# on the Board's report.
+#
+# Who runs elections: the elected Secretary of State. "In addition to any
+# other duties prescribed by law, the Secretary of State shall: (1) Supervise
+# the conduct of primary and general elections in this state" (32-202).
+# Results are canvassed by the Board of State Canvassers: "There shall be a
+# board of state canvassers consisting of the Governor, Secretary of State,
+# Auditor of Public Accounts, State Treasurer, and Attorney General. The
+# board of state canvassers shall meet ... on the fourth Monday after each
+# statewide primary and general election" (32-1037).
+#
+# Governor and Lieutenant Governor: a joint ticket in the general election
+# only. "Each candidate for Governor shall select a person to be the
+# candidate for Lieutenant Governor on the general election ballot. In the
+# general election one vote shall be cast jointly for the candidates for
+# Governor and Lieutenant Governor." (Art. IV, Sec. 1). The running mate is
+# named after the primary: "The candidate for Governor of each political
+# party receiving the highest number of votes in the primary election shall
+# select a candidate for Lieutenant Governor of the same political party by
+# filing an affidavit ... on or before September 1" (32-619.01). The 2026
+# primary had no Lieutenant Governor line.
+#
+# Ballot: parties nominate. "Such officers shall be elected on the partisan
+# ballot." (32-507; 32-506 says the same for the Governor and Lieutenant
+# Governor). "The name of the person receiving the highest number of votes at
+# a primary election as the candidate of a political party for an office
+# shall be placed on the official ballot" (32-815(2)). Parties may let
+# nonpartisan voters into their primary (32-702.01), which does not change
+# the ballot type. Party: the canvass prints "(Republican)" and the Blue Book
+# "Political Party: Republican".
+#
+# Terms. "The Governor, Lieutenant Governor, Attorney General, Secretary of
+# State, Auditor of Public Accounts, and State Treasurer shall be chosen at
+# the general election held in November 1974, and in each alternate
+# even-numbered year thereafter, for a term of four years" (Art. IV, Sec. 1).
+# "Unless otherwise provided by this Constitution or by law the terms of all
+# elected officers shall begin on the first Thursday after the first Tuesday
+# in January next succeeding their election." (Art. XVII, Sec. 5). The 2026
+# canvass states the next start for every executive: "Term Start: January 7,
+# 2027." (page 17). Current terms began 2023-01-05 ("Governor Jim Pillen was
+# sworn in as Nebraska's 41st Governor on January 5, 2023."). The terms won
+# in 2026 end 2031-01-09, computed from Art. XVII, Sec. 5. Caution: the
+# literal rule misfires when January 1 is a Tuesday. For 2019 it gives
+# 2019-01-03, but "Secretary Evnen, was sworn in as the 27th Secretary of
+# State of Nebraska, on January 10, 2019", so no start date is computed here
+# for such a year (2031 is not one: January 1, 2031 is a Wednesday). The next
+# election, 2030-11-05, is computed from 32-506 and 32-507 ("elected at the
+# statewide general election in 1994 and each four years thereafter") and
+# Art. XVII, Sec. 4 ("the Tuesday succeeding the first Monday of November").
+# Term limits: the Governor is "ineligible to the office of Governor for four
+# years next after the expiration of two consecutive terms for which he or
+# she was elected" (Art. IV, Sec. 1); the Treasurer "shall be ineligible to
+# the office of treasurer, for two years next after the expiration of two
+# consecutive terms for which he was elected" (Art. IV, Sec. 3). None for the
+# other four.
+#
+# Left out because voters do not elect them:
+# - Every other department head (Agriculture, Insurance, Labor, the Tax
+#   Commissioner): "The heads of all executive departments established by
+#   law, other than those to be elected as provided herein, shall be
+#   appointed by the Governor, with the consent of a majority of all members
+#   elected to the Legislature" (Art. IV, Sec. 1).
+# - Commissioner of Education: "The State Board of Education shall appoint
+#   and fix the compensation of the Commissioner of Education" (Art. VII,
+#   Sec. 4).
+# - Commissioner of Public Lands and Buildings: abolished ("Amendment
+#   abolishing office of Commissioner of Public Lands and Buildings was
+#   properly submitted and adopted. Swanson v. State, 132 Neb. 82, 271 N.W.
+#   264 (1937)", annotation to Art. IV, Sec. 1).
+# - Speaker of the Legislature: chosen by the members (Art. III, Sec. 10).
+# Art. IV, Sec. 1 names exactly six elected executives: "The executive
+# officers of the state shall be the Governor, Lieutenant Governor, Secretary
+# of State, Auditor of Public Accounts, State Treasurer, Attorney General".
+state: NE
+
+offices:
+  # "The supreme executive power of the state is vested in the governor."
+  # (Blue Book, PDF page 416). Art. IV, Sec. 1, 32-506 and Art. XVII, Sec. 5
+  # (quoted at the top). Canvass page 17: "Term Length: Four years. ...
+  # Elected per Office: Top vote-getter along with their respective
+  # Lieutenant Governor. Term Start: January 7, 2027."
+  #
+  # Curated, like the other five: Open States lists the Governor, Lieutenant
+  # Governor, Attorney General and Secretary of State, all ending 2027-01-07
+  # with no 2027 terms (the Secretary of State with no start date), and has
+  # no State Treasurer or Auditor of Public Accounts (checked 2026-12-04).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://nebraskalegislature.gov/laws/display-fullconst.php?print=false
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=32-506
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+    actions:
+      # Loaded 2026-12-04: "Contact the Governor", phone 402-471-2244.
+      - label: Contact the Governor's office
+        url: https://governor.nebraska.gov/contact-governor
+
+  # Joint ticket in the general only; named by the governor nominee by
+  # September 1 (Art. IV, Sec. 1 and 32-619.01, quoted at the top). "By law,
+  # the lieutenant governor: presides over the Legislature; acts as governor
+  # when the governor is out of the state or incapacitated ..." and
+  # "Nebraska's lieutenant governor also serves as director of homeland
+  # security for the state" (Blue Book, PDF page 420). "The Lieutenant
+  # Governor shall preside, but shall vote only when the Legislature is
+  # equally divided." (Art. III, Sec. 10). No term limit.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://nebraskalegislature.gov/laws/display-fullconst.php?print=false
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=32-619.01
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+    actions:
+      # Loaded 2026-12-04 with the title "Write the Lieutenant Governor".
+      - label: Write the Lieutenant Governor
+        url: https://ltgov.nebraska.gov/write-lieutenant-governor
+
+  # "The State Treasurer, Auditor of Public Accounts, Secretary of State, and
+  # Attorney General shall be elected at the statewide general election in
+  # 1994 and each four years thereafter. Such officers shall serve for terms
+  # of four years ... Such officers shall be elected on the partisan ballot."
+  # (32-507). The chief election officer (32-202, quoted at the top). "The
+  # secretary of state has responsibilities over the following areas:
+  # elections, business registrations, occupational licensing, state rules
+  # and regulations, records management, international relations and youth
+  # civics programs." (https://sos.nebraska.gov/about-office). Open seat in
+  # 2026.
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=32-507
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=32-202
+      - https://sos.nebraska.gov/about-office
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+    actions:
+      # Linked from the Secretary of State's menu as "Voter Information
+      # Lookup"; loaded 2026-12-04 with the title "Nebraska Voter
+      # Information Lookup".
+      - label: Look up your voter registration and polling place
+        url: https://www.votercheck.necvr.ne.gov/VoterView/
+
+  # 32-507 (quoted above). "The office is headed by the Nebraska Attorney
+  # General, an independently-elected constitutional officer"
+  # (https://ago.nebraska.gov/about), which describes the office as the
+  # "State's law firm" and lists "Prosecute consumer fraud and deceptive
+  # trade practices, and protect Nebraskans from fraudulent business
+  # activities and scams". No term limit.
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=32-507
+      - https://ago.nebraska.gov/about
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+    actions:
+      # The "File a Report" page loaded 2026-12-04 and links "File a
+      # Consumer Complaint" and "Report a Scam".
+      - label: File a consumer complaint or report a scam
+        url: https://protectthegoodlife.nebraska.gov/file-report
+
+  # "Candidates for State Treasurer shall meet the qualifications found in
+  # Article IV, section 3, of the Constitution of Nebraska. Such officers
+  # shall be elected on the partisan ballot." (32-507). Term limit (Art. IV,
+  # Sec. 3, quoted at the top). Vacancies are filled by the Governor (Art.
+  # IV, Sec. 11). "The Nebraska State Treasurer serves as the state's chief
+  # financial officer and is responsible for the safekeeping and management
+  # of Nebraska's public funds." (https://treasurer.nebraska.gov/).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=32-507
+      - https://nebraskalegislature.gov/laws/display-fullconst.php?print=false
+      - https://treasurer.nebraska.gov/
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+    actions:
+      # Drawn by script; read in a rendered page on 2026-12-04: "Search for
+      # Unclaimed Property ... To begin your search, enter your last name, or
+      # the name of your business."
+      - label: Search for unclaimed property
+        url: https://nebraskalostcash.nebraska.gov/app/claim-search
+
+  # 32-507 (quoted above). "As one of five elected constitutional officers,
+  # the State Auditor provides an independent and objective assessment of the
+  # State of Nebraska's governmental operations."
+  # (https://auditors.nebraska.gov/About_Us/AboutAuditor.html). The page says
+  # five, though Art. IV, Sec. 1 has six elected executives. No term limit.
+  - slug: auditor
+    title: Auditor of Public Accounts
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=32-507
+      - https://auditors.nebraska.gov/About_Us/AboutAuditor.html
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+    actions:
+      # Loaded 2026-12-04: "call the Nebraska Auditor of Public Accounts'
+      # office Hotline at 1-800-842-8348 or complete the form below to send
+      # an anonymous email."
+      - label: Report fraud, waste or abuse in government
+        url: https://auditors.nebraska.gov/About_Us/SAE_E-Mail.html
+
+  # One chamber: "The legislative authority of the state shall be vested in a
+  # Legislature consisting of one chamber." (Art. III, Sec. 1). "The 49
+  # legislators, called state senators, serve four-year terms." (Blue Book,
+  # PDF page 54). "The State of Nebraska is divided into forty-nine
+  # legislative districts ... The members of the Legislature from the
+  # even-numbered districts shall be elected for terms of four years at the
+  # statewide general election in 1994 and each four years thereafter. The
+  # members of the Legislature from the odd-numbered districts shall be
+  # elected for terms of four years at the statewide general election in 1996
+  # and each four years thereafter. ... The members of the Legislature shall
+  # be elected on the nonpartisan ballot." (32-508). "One member of the
+  # Legislature shall be elected from each such district" (Art. III, Sec. 5).
+  # The Legislature's senator list shows 49 names, districts 1-49.
+  #
+  # Ballot: nonpartisan. "Each member shall be nominated and elected in a
+  # nonpartisan manner and without any indication on the ballot that he or
+  # she is affiliated with or endorsed by any political party or
+  # organization." (Art. III, Sec. 7). The top two from the primary go on
+  # (32-814(2), "the names of the two persons who received the highest number
+  # of votes in the primary election"). No official page read gives a
+  # member's party, so none is recorded; Open States writes every member's
+  # party as "Nonpartisan".
+  #
+  # Slug `legislature`, since neither state-senate nor state-house fits a
+  # one-chamber legislature. `districts: upper`: the Census files Nebraska's
+  # legislative districts as upper-chamber districts, coded 001-049, and
+  # Open States writes them "1" to "49" (checked 2026-12-04), which match
+  # once padded to three characters, so no district_names are needed. Open
+  # States writes each member's role as `type: legislature`, not `upper` or
+  # `lower`; DoPolitics's loader sends those roles to the state's one
+  # legislature office on the `upper` map (confirmed 2026-12-04).
+  #
+  # On the 2026 ballot (State_Level_Contests_PR26.xlsx and the canvass): the
+  # 24 even-numbered districts, for four-year terms, and District 41, an odd
+  # district, for a two-year half term after a vacancy ("For Member of the
+  # Legislature | District 41 | LD0041 | Nonpartisan | 2 Year Term"; 32-566).
+  # The 2026 winners take office 2027-01-06, stated: "Term Start: January 6,
+  # 2027." (canvass, page 25). Term limit: two consecutive terms (Art. III,
+  # Sec. 12). Proposed Amendment No. 1 of 2026 (LR19CA), to allow three
+  # consecutive terms, was rejected: For 136,941, Against 598,518 (canvass,
+  # page 83).
+  - slug: legislature
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: nonpartisan
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://nebraskalegislature.gov/laws/display-fullconst.php?print=false
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=32-508
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=32-814
+      - https://nebraskalegislature.gov/senators/senator_list.php
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+
+holders:
+  # Current terms run 2023-01-05 to 2027-01-07; the terms won on 2026-11-03
+  # run 2027-01-07 (stated: "Term Start: January 7, 2027.", canvass page 17)
+  # to 2031-01-09 (computed from Art. XVII, Sec. 5). The 2026 results are
+  # taken as certified from the Board of State Canvassers' Official Report
+  # (met 2026-11-30); the Legislature formally declares the winners on
+  # 2027-01-06 (Art. IV, Sec. 4; see the top). The next election, 2030-11-05,
+  # is computed (see the top). Ids are Open States' where it lists the
+  # person, in any folder (an id is the person); others are new.
+
+  # Re-elected, so his row lists both terms. "Governor Jim Pillen was sworn
+  # in as Nebraska's 41st Governor on January 5, 2023." That states
+  # took_office_on and the current term's start. 2022 results: "Jim Pillen &
+  # Joe Kelly (Republican) ... Total 398,334" (page 13). 2026 results: "Jim
+  # Pillen✓ and Joe Kelly✓ (Republican) ... Total 385,502" (page 18), against
+  # Lynne Walz and Ben Steffen (Democratic) 328,306. Party: canvass label
+  # "(Republican)". The 2027-2031 term is his second consecutive elected
+  # term, so he cannot run in 2030 (Art. IV, Sec. 1, quoted at the top), and
+  # no next election is given. Open States id from its executive folder.
+  - id: c67c3ac8-3260-44d7-b419-3d8210c4f0bd
+    office: governor
+    name: Jim Pillen
+    party: Republican
+    took_office_on: 2023-01-05
+    terms:
+      - began_on: 2023-01-05
+        ends_on: 2027-01-07
+      - began_on: 2027-01-07
+        ends_on: 2031-01-09
+    sources:
+      - https://governor.nebraska.gov/about-governor-jim-pillen
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2022/2022%20General%20Canvass%20Book.pdf
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+      - https://sos.nebraska.gov/elections
+
+  # Re-elected on the joint ticket, so his row lists both terms. "Lieutenant
+  # Governor Joe Kelly was sworn in as Nebraska's 42nd Lieutenant Governor on
+  # January 5, 2023." That states took_office_on and the current term's
+  # start. 2026 results: "Jim Pillen✓ and Joe Kelly✓ (Republican) ... Total
+  # 385,502" (page 18). Party: Blue Book, "Joe Kelly ... Elected Lieutenant
+  # Governor: 2022 Political Party: Republican" (PDF page 421). No term
+  # limit. Open States id from its executive folder.
+  - id: 74c5deca-9550-45e2-a5dc-c3386623edef
+    office: lieutenant-governor
+    name: Joe Kelly
+    party: Republican
+    took_office_on: 2023-01-05
+    terms:
+      - began_on: 2023-01-05
+        ends_on: 2027-01-07
+      - began_on: 2027-01-07
+        ends_on: 2031-01-09
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://ltgov.nebraska.gov/about-lt-governor-joe-kelly
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+
+  # "Secretary Evnen, was sworn in as the 27th Secretary of State of
+  # Nebraska, on January 10, 2019." That states took_office_on. Blue Book:
+  # "Elected Secretary of State: 2018; re-elected 2022 Political Party:
+  # Republican" (PDF page 425). His current term's start, 2023-01-05, is
+  # computed from Art. XVII, Sec. 5 and matches the Governor's stated 2023
+  # start; Open States gives no start and ends the term 2027-01-07. He did
+  # not run in 2026: "This is the final statewide election canvass book I
+  # will present as Nebraska's Secretary of State." (canvass, page 2). Name as
+  # the Blue Book and the notes give it ("Bob Evnen" in releases and the 2022
+  # canvass; Open States "Robert Evnen"). Open States id from its executive
+  # folder.
+  - id: ecaf1ef5-c273-497b-8c05-74d0edc97e27
+    office: secretary-of-state
+    name: Robert B. Evnen
+    party: Republican
+    took_office_on: 2019-01-10
+    terms:
+      - began_on: 2023-01-05
+        ends_on: 2027-01-07
+    sources:
+      - https://sos.nebraska.gov/secretary-state-robert-evnen
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+
+  # Open seat. 2026 results: "Secretary of State: Scott Petersen✓
+  # (Republican) Total 403,134"; Sarah J. Slattery (Democratic) 308,544; Paul
+  # Rumbaugh (Nebraska Working People) 23,614; Bob Krist (America First)
+  # 19,674 (page 20). took_office_on and the term's start are stated
+  # ("Term Start: January 7, 2027.", page 17); the end, 2031-01-09, is
+  # computed from Art. XVII, Sec. 5. Party: canvass label "(Republican)".
+  # Open States has no record of him in data/ne, so the id is new.
+  - id: 926bc8df-53f0-4c34-8f8c-0b3997f3dab6
+    office: secretary-of-state
+    name: Scott Petersen
+    party: Republican
+    took_office_on: 2027-01-07
+    terms:
+      - began_on: 2027-01-07
+        ends_on: 2031-01-09
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+      - https://sos.nebraska.gov/elections
+
+  # Re-elected, so his row lists both terms. took_office_on, 2023-01-05, is
+  # computed from Art. XVII, Sec. 5; no page states his oath day. The Blue
+  # Book agrees on the year ("Douglas J. Peterson (R) 2015-2023 Mike Hilgers
+  # (R) 2023", PDF pages 436-437), as does Open States (his District 21
+  # legislature role ends 2023-01-04, his attorney general role starts
+  # 2023-01-05). Conflict: the Attorney General's own page says he "became
+  # Nebraska's 33rd Attorney General in 2022", which probably means elected
+  # in 2022 ("Attorney General: Mike Hilgers (Republican) ... Total 434,671",
+  # 2022 canvass, page 17). 2026 results: "Attorney General: Mike Hilgers✓
+  # (Republican) ... Total 416,670"; Jocelyn Brasher (Democratic) 330,924
+  # (page 23). Party: Blue Book, "Elected Attorney General: 2022 Political
+  # Party: Republican". No term limit. Open States id from its executive
+  # folder.
+  - id: 3eafc2ab-5448-40ac-9d5f-b317abdbc747
+    office: attorney-general
+    name: Mike Hilgers
+    party: Republican
+    took_office_on: 2023-01-05
+    terms:
+      - began_on: 2023-01-05
+        ends_on: 2027-01-07
+      - began_on: 2027-01-07
+        ends_on: 2031-01-09
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2022/2022%20General%20Canvass%20Book.pdf
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+
+  # Appointed to a vacancy and then elected to a full term, so his row lists
+  # both terms. "Today, Governor Jim Pillen announced his appointment of Joey
+  # Spellerberg to the position of state treasurer. Spellerberg fills a
+  # vacancy due to the departure of Tom Briese" (Governor's release, November
+  # 3, 2025). "Today former Fremont Mayor Joey Spellerberg was sworn in as
+  # Nebraska's 47th State Treasurer ... Spellerberg replaces former Treasurer
+  # Tom Briese, who resigned from the position earlier this week."
+  # (Treasurer's release, November 06, 2025). "Joey Spellerberg was sworn in
+  # as Nebraska's 47th State Treasurer on Nov. 6, 2025. He was elected to his
+  # first full term on Nov. 3, 2026." That states took_office_on and his
+  # first term's start: his own first day in the rest of Briese's 2023-2027
+  # term. 2026 results: "State Treasurer: Joey Spellerberg✓ (Republican) ...
+  # Total 433,312"; Daniel Ebers (Democratic) 312,366 (page 22). Party:
+  # canvass label "(Republican)". The two-term limit counts terms "for which
+  # he was elected" (Art. IV, Sec. 3), so he may run in 2030. Open States
+  # has no record of him in data/ne (Briese is in its retired folder), so
+  # the id is new.
+  - id: 5764fb4d-32a5-4357-bb7a-783c550a81ca
+    office: treasurer
+    name: Joey Spellerberg
+    party: Republican
+    took_office_on: 2025-11-06
+    terms:
+      - began_on: 2025-11-06
+        ends_on: 2027-01-07
+      - began_on: 2027-01-07
+        ends_on: 2031-01-09
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://treasurer.nebraska.gov/about-the-treasurer.aspx
+      - https://governor.nebraska.gov/gov-pillen-appoints-joey-spellerberg-state-treasurer-thanks-tom-briese-service
+      - https://treasurer.nebraska.gov/news/default.aspx?story=627
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+
+  # Re-elected, so his row lists both terms. "Mike Foley was sworn in as the
+  # Nebraska State Auditor in 2023. Mr. Foley had been serving as the
+  # Lieutenant Governor since 2015". took_office_on, the first day of his
+  # current stretch, 2023-01-05, is computed from Art. XVII, Sec. 5 (the page
+  # gives only the year). He was also Auditor from 2007 to 2015 (Blue Book:
+  # "Elected Auditor of Public Accounts: 2006; re-elected 2010; 2022
+  # Political Party: Republican ... Charlie Janssen (R) 2015-2023 Mike Foley
+  # (R) 2023", PDF pages 433-434). 2026 results: "Auditor of Public Accounts:
+  # Mike Foley✓ (Republican) ... John Knight (America First) Total 505,803
+  # 174,995" (page 24). No term limit. Open States has no record of him in
+  # data/ne, so the id is new.
+  - id: 5497dfdf-6123-4a43-a61c-c908b62acd70
+    office: auditor
+    name: Mike Foley
+    party: Republican
+    took_office_on: 2023-01-05
+    terms:
+      - began_on: 2023-01-05
+        ends_on: 2027-01-07
+      - began_on: 2027-01-07
+        ends_on: 2031-01-09
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://auditors.nebraska.gov/About_Us/AboutAuditor.html
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf

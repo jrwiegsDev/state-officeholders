@@ -1,0 +1,481 @@
+# Montana: its elected state offices.
+#
+# The constitution and the Montana Code Annotated (MCA 2025) were read on the
+# Legislative Services Division's site, one page per section
+# (https://mca.legmt.gov/bills/mca/title_0000/article_00N0/part_0010/section_00S0/0000-00N0-0010-00S0.html
+# for the constitution,
+# https://mca.legmt.gov/bills/mca/title_TTT0/chapter_CCC0/part_PPP0/section_SSS0/TTT0-CCC0-PPP0-SSS0.html
+# for statutes), on 2026-12-04.
+#
+# Who runs elections: the elected Secretary of State. "The secretary of state
+# is the chief election officer of this state" (MCA 13-1-201). Statewide
+# results are determined by the Board of State Canvassers: "Within 27 days
+# after the election, or sooner if the returns are all received, the state
+# auditor, superintendent of public instruction, and attorney general shall
+# meet as a board of state canvassers in the office of the secretary of state
+# and determine the vote." (MCA 13-15-502). The Secretary of State is not a
+# member; the office serves as the board's secretary. For 2026 that deadline
+# was 2026-11-30, computed from that rule.
+#
+# The 2026 election had no statewide executive office on the ballot. The
+# Secretary of State's results site (https://electionresults.mt.gov/,
+# "Results last updated: 11/20/2026 9:40:17 AM MT") lists only "Federal",
+# "Public Service Commissioner", "State Supreme Court", "District Court
+# Judge", "State Senate", "State House" and "Ballot Issues", and its
+# "Statewide Export" (headed "2026 Unofficial General Election Results ...
+# Precincts 728 of 728 Reporting") has no executive contest. So no office
+# here changes hands in January 2027 and no holder-elect is listed. The
+# site never says "official"; the Board of State Canvassers' certification
+# and the official canvass are on sosmt.gov, which answered HTTP 403
+# (Cloudflare "Firewall Event Triggered"), so they are hand checks. Three
+# ballot measures (CI-132, CI-133, I-194) passed on the unofficial count;
+# their texts are on the same closed host, so whether any changes how an
+# office here is chosen or filled is an open question (hand check).
+#
+# Governor and Lieutenant Governor: a joint ticket, in the primary as well as
+# the general. "Each candidate for governor shall file jointly with a
+# candidate for lieutenant governor in primary elections, or so otherwise
+# comply with nomination procedures provided by law that the offices of
+# governor and lieutenant governor are voted upon together in primary and
+# general elections." (Const. Art. VI, Sec. 2(2)). "Each candidate for
+# governor shall file a joint declaration for nomination with a candidate for
+# lieutenant governor." (MCA 13-10-201(1)). The 2024 county results print one
+# contest, "GOVERNOR & LT. GOVERNOR ... REP GIANFORTE/JURAS".
+#
+# Ballot: parties nominate, by an open party primary in which the voter picks
+# one party's ballot. "The declaration, when filed, is conclusive evidence
+# that the elector is a candidate for nomination by the elector's party. For
+# a partisan election, an elector may not file a declaration for more than
+# one party's nomination." (MCA 13-10-201(5)). "there must be separate
+# ballots for each political party entitled to participate" (13-10-209(1)(a));
+# "At a primary election, the elector shall cast votes on only one of the
+# party ballots" (13-10-301(2)). Ranked-choice voting is barred: "may not use
+# a ranked-choice voting method to determine the election or nomination of a
+# candidate to a local, state, or federal office" (13-1-125(1)). The board
+# "shall declare nominated or elected the individual having the highest
+# number of votes cast for each office" (13-15-507). Party: Lewis and Clark
+# County's "Summary Results Report OFFICIAL RESULTS General Election November
+# 5, 2024"
+# (https://www.lccountymt.gov/files/assets/county/v/1/treasurer-clerk-and-recorder/documents/elections/new-folder/2024-general-official-results.pdf)
+# prints "REP" and "DEM" beside names, written below as Republican. It is a
+# scan with no text layer, read by OCR on 2026-12-04, and covers one county
+# only; a statewide official canvass with party labels is a hand check
+# (sosmt.gov refused).
+#
+# Terms. "(1) The executive branch includes a governor, lieutenant governor,
+# secretary of state, attorney general, superintendent of public instruction,
+# and auditor. (2) Each holds office for a term of four years which begins on
+# the first Monday of January next succeeding election, and until a successor
+# is elected and qualified." (Art. VI, Sec. 1). All six are elected together
+# in presidential years ("shall be elected by the qualified electors at a
+# general election provided by law", Art. VI, Sec. 2), at the general election
+# on "the first Tuesday after the first Monday in November" (MCA 13-1-104).
+# Applied to the calendar that gives terms beginning 2021-01-04, 2025-01-06
+# and 2029-01-01; the 2021-01-04 and 2025-01-06 starts are also stated by the
+# Governor's oath releases (below). 2029-01-01 is New Year's Day: the
+# constitution's rule still gives that date, Open States ends the current
+# terms on it, and no statute moving it was found (open question). The next
+# election, 2028-11-07, is computed from MCA 13-1-104 and the term ending
+# 2029-01-01. Term limit: no person may be certified or printed on the ballot
+# who at the end of the current term "will have served ... 8 or more years in
+# any 16-year period as governor, lieutenant governor, secretary of state,
+# state auditor, attorney general, or superintendent of public instruction"
+# (Art. IV, Sec. 8(1)(a)), counting terms from January 1 to December 31 (MCA
+# 13-10-201(9)(a)). So the four in office since 2021 (Gianforte, Juras,
+# Jacobsen, Knudsen) cannot be on the 2028 ballot for the same office; the
+# two in office since 2025 (Brown, Hedalen) can. Vacancies: a vacant
+# Lieutenant Governor is filled by the Governor "for the remainder of the
+# term"; the other four are filled by the Governor "until the next general
+# election" (Art. VI, Sec. 6). The Governor's news feed
+# (https://news.mt.gov/Governors-Office/articles.json, 1,602 items) has no
+# appointment to any of the six offices since 2025-01-06.
+#
+# Left out because they are appointed:
+# - The heads of every executive department (treasury, agriculture, labor,
+#   lands and the rest): the constitution elects exactly the six officers
+#   above (Art. VI, Sec. 1) and puts every other executive office into "not
+#   more than 20 principal departments" (Art. VI, Sec. 7,
+#   https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0070/0000-0060-0010-0070.html),
+#   each "headed by a single executive appointed by the governor subject to
+#   confirmation by the senate to hold office until the end of the
+#   governor's term" (Art. VI, Sec. 8(1)). So Montana has no elected
+#   treasurer, comptroller, agriculture, labor or land commissioner;
+#   insurance and securities regulation sit with the elected State Auditor.
+# - The Commissioner of Political Practices: not on the Art. VI, Sec. 1 list,
+#   so not chosen by voters (created at MCA 2-15-411).
+# Left out for the courts pass: the Clerk of the Supreme Court, though it is
+# elected statewide. "There must be a clerk of the supreme court who must be
+# elected by the electors at large of the state and hold office for the term
+# of 6 years from the first Monday of January following the clerk's
+# election." (MCA 3-2-401,
+# https://mca.legmt.gov/bills/mca/title_0030/chapter_0020/part_0040/section_0010/0030-0020-0040-0010.html).
+# It is a court office outside the executive article, and its holder was not
+# researched.
+state: MT
+
+offices:
+  # "The executive power is vested in the governor who shall see that the
+  # laws are faithfully executed." (Art. VI, Sec. 4). Art. VI, Secs. 1-2
+  # and the joint ticket (Art. VI, Sec. 2(2)), quoted at the top.
+  #
+  # Open States lists Governor Greg Gianforte, 2021-01-04 to 2029-01-01
+  # (checked 2026-12-04). Both dates match the official record: "Governor
+  # Greg Gianforte this morning took the oath of office as the 25th governor
+  # of the state of Montana." (news.mt.gov release dated January 04 2021), "On
+  # the steps of the Montana State Capitol, Governor Greg Gianforte today was
+  # sworn in for his second term" (release dated January 06 2025), and
+  # 2029-01-01 is computed from Art. VI, Sec. 1(2). The office was not on the
+  # 2026 ballot, so holders come from Open States. Party, for the record:
+  # "Reelected in November 2024, Governor Gianforte is the first Republican to
+  # take office for a second term since 1996." (https://governor.mt.gov/About/index),
+  # and the 2024 county results print "REP GIANFORTE/JURAS". He is
+  # term-limited (Art. IV, Sec. 8(1)(a)), so the 2028 race will be an open
+  # seat.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0010/0000-0060-0010-0010.html
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0020/0000-0060-0010-0020.html
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0040/0000-0060-0010-0040.html
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0040/part_0010/section_0080/0000-0040-0010-0080.html
+    actions:
+      # Loaded 2026-12-04: "Provides a variety of ways to contact the
+      # Governor's office" (/Contact/index redirects to /Contact/).
+      - label: Contact the Governor's office or request assistance
+        url: https://governor.mt.gov/Contact/index
+
+  # "The lieutenant governor shall perform the duties provided by law and
+  # those delegated to him by the governor" (Art. VI, Sec. 4(2)); the same in
+  # MCA 2-15-302(2). Serves as acting governor when the Governor is absent
+  # from the state more than 45 consecutive days or asks in writing (Art. VI,
+  # Sec. 14(2)). Joint ticket (Art. VI, Sec. 2(2), quoted at the top). The
+  # office has no site of its own; its page is
+  # https://governor.mt.gov/About/LieutenantGovernor.
+  #
+  # Open States lists Lieutenant Governor Kristen Juras, 2021-01-04 to
+  # 2029-01-01 (checked 2026-12-04). Both dates match: "Montana Supreme Court
+  # Justice Jim Rice administered the oath of office to Juras." (release dated
+  # January 04 2021), "Chief Justice Cory Swanson administered the oath of
+  # office to Lieutenant Governor Kristen Juras" (release dated January 06
+  # 2025), and 2029-01-01 is computed from Art. VI, Sec. 1(2). Still in
+  # office: "Lieutenant Governor Kristen Juras today issued Executive Order
+  # 11-2026" (October 09 2026). Not on the 2026 ballot, so holders come from
+  # Open States. Term-limited (Art. IV, Sec. 8(1)(a)).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0020/0000-0060-0010-0020.html
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0040/0000-0060-0010-0040.html
+      - https://governor.mt.gov/About/LieutenantGovernor
+    actions:
+      # The Lieutenant Governor "leads the governor's Red Tape Relief Task
+      # Force to cut unnecessary, burdensome regulations" (office page).
+      # Loaded 2026-12-04: "Information on how you can help cut red tape in
+      # Montana".
+      - label: Suggest a state regulation to cut (Red Tape Relief)
+        url: https://governor.mt.gov/Contact/RedTapeRelief
+
+  # "The secretary of state shall maintain official records of the executive
+  # branch and of the acts of the legislature, as provided by law" (Art. VI,
+  # Sec. 4(3)). The chief election officer (MCA 13-1-201, quoted at the top),
+  # and records business filings such as articles of incorporation and
+  # trademarks (MCA 2-15-401(1)(d), (k)). The office's own site, sosmt.gov,
+  # refused (hand check: its description of the office).
+  #
+  # Curated: Open States' Secretary of State file for Christi Jacobsen has one
+  # role with only "end_date: '2025-01-06'" (checked 2026-12-04), so it shows
+  # her out of office, though she was sworn in for a second term that day.
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0010/0000-0060-0010-0010.html
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0040/0000-0060-0010-0040.html
+      - https://mca.legmt.gov/bills/mca/title_0130/chapter_0010/part_0020/section_0010/0130-0010-0020-0010.html
+    actions:
+      # Loaded 2026-12-04 with "Voter Information Lookup ... First Name ...
+      # Last Name ... Date of Birth" (prodvoterportal.mt.gov and
+      # app.mt.gov/voterinfo/ redirect here).
+      - label: Look up your voter registration and polling place
+        url: https://voterportal.mt.gov/WhereToVote.aspx
+
+  # "The attorney general is the legal officer of the state and shall have
+  # the duties and powers provided by law." (Art. VI, Sec. 4). Sits on the
+  # Board of State Canvassers (MCA 13-15-502).
+  #
+  # Open States lists Attorney General Austin Knudsen, 2021-01-04 to
+  # 2029-01-01 (checked 2026-12-04). The current term's start is stated:
+  # "Chief Justice Cory Swanson administered the oath of office to ...
+  # Attorney General Austin Knudsen" (release dated January 06 2025). His
+  # first day, 2021-01-04, and the term's end, 2029-01-01, are computed from
+  # Art. VI, Sec. 1(2) ("begins on the first Monday of January next
+  # succeeding election"), and both agree with Open States; that he was first
+  # elected in 2020 rests on Lewis and Clark County's 2020 summary, marked
+  # "UNOFFICIAL RESULTS" ("REP AUSTIN KNUDSEN"). Latest official mention as
+  # Attorney General read: "Governor Greg Gianforte and Attorney General
+  # Austin Knudsen today announced the state will investigate" (February 11
+  # 2026). Not on the 2026 ballot, so holders come from Open States.
+  # Term-limited (Art. IV, Sec. 8(1)(a)). Party, for the record: 2024 county
+  # results "REP AUSTIN KNUDSEN".
+  #
+  # No action link: dojmt.gov answered HTTP 403 (Cloudflare "Just a
+  # moment..." challenge), so the office's own description and its consumer
+  # complaint page are hand checks, as is his first day.
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0010/0000-0060-0010-0010.html
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0040/0000-0060-0010-0040.html
+      - https://news.mt.gov/Governors-Office/Gianforte_Sworn_in_For_Second_Term
+
+  # The office is the Commissioner of Securities and Insurance: Montana's
+  # elected State Auditor does not audit state agencies. "The state auditor
+  # shall be ex officio the commissioner of insurance of this state." (MCA
+  # 2-15-1903). "There is an office of securities commissioner, and the state
+  # auditor of Montana is hereby made and constituted ex officio securities
+  # commissioner." (MCA 2-15-1901). The Auditor "serves as Montana's
+  # Commissioner of Securities and Insurance, overseeing a state criminal
+  # justice agency tasked with protecting Montana's insurance and securities
+  # consumers." (https://csimt.gov/meet-commissioner-brown/). The office
+  # writes its name "The Office of the Montana State Auditor, Commissioner of
+  # Securities and Insurance". Sits on the Land Board and the Board of State
+  # Canvassers (MCA 13-15-502). Slug `auditor`.
+  #
+  # Curated: Open States has no State Auditor for Montana (checked
+  # 2026-12-04).
+  - slug: auditor
+    title: State Auditor (Commissioner of Securities and Insurance)
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0010/0000-0060-0010-0010.html
+      - https://mca.legmt.gov/bills/mca/title_0020/chapter_0150/part_0190/section_0030/0020-0150-0190-0030.html
+      - https://mca.legmt.gov/bills/mca/title_0020/chapter_0150/part_0190/section_0010/0020-0150-0190-0010.html
+      - https://csimt.gov/meet-commissioner-brown/
+    actions:
+      # "CSI handles most insurance problems involving home, business, auto,
+      # health, life, etc." Loaded 2026-12-04: "FILE A COMPLAINT OR REPORT
+      # FRAUD".
+      - label: File an insurance or securities complaint, or report fraud
+        url: https://csimt.gov/file-a-complaint/
+
+  # "Montana demonstrates the high value it places on educating children by
+  # electing a State Superintendent for K–12 public education who is
+  # accountable directly to Montana citizens." "By law, the State
+  # Superintendent has general supervision of K–12 public schools and
+  # districts. The State Superintendent also serves as a member of the Land
+  # Board, the State Library Commission, and as an ex-officio non-voting
+  # member of the Board of Public Education and the Board of Regents for the
+  # University System." (https://opi.mt.gov/Superintendent/Office/index).
+  # Partisan and party-nominated like the other five (2024 county results:
+  # "REP SUSIE HEDALEN", "DEM SHANNON O'BRIEN"). Sits on the Board of State
+  # Canvassers (MCA 13-15-502).
+  #
+  # Curated: Open States has no Superintendent of Public Instruction for
+  # Montana (checked 2026-12-04).
+  - slug: superintendent-of-public-instruction
+    title: Superintendent of Public Instruction
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0010/0000-0060-0010-0010.html
+      - https://opi.mt.gov/Superintendent/Office/index
+    actions:
+      # Linked from OPI's licensure page
+      # (https://opi.mt.gov/Educator-Effectiveness/Educator-Licensure/index)
+      # as "Educator Credential Lookup Guest Link". Loaded 2026-12-04 as
+      # "Public | Search | TeachMT Licensure ... Montana Office of Public
+      # Instruction", with First Name, Last Name and SEID fields.
+      - label: Look up a Montana educator's license
+        url: https://teachmontana.com/public/search
+
+  # "The legislative power is vested in a legislature consisting of a senate
+  # and a house of representatives." (Art. V, Sec. 1). The size is set by law
+  # within limits: "the senate shall not have more than 50 or fewer than 40
+  # members" (Art. V, Sec. 2); no statute stating 50 was found, so the count
+  # is the Senate's own: "The Senate is made up of 50 members elected to
+  # 4-year terms. Montanans elect half of the 50 members every 2 years."
+  # (https://www.legmt.gov/senate/). "A member of the house of
+  # representatives shall be elected for a term of two years and a member of
+  # the senate for a term of four years each to begin on a date provided by
+  # law. One-half of the senators shall be elected every two years." (Art. V,
+  # Sec. 3). "Each senate district shall be composed of two adjoining house
+  # districts, and shall elect one senator." (Art. V, Sec. 14(1)), so the
+  # districts are numbered 1-50 with one seat each. Term limit: 8 years in any
+  # 16 (Art. IV, Sec. 8(1)(b)-(c)).
+  #
+  # The 2026 ballot carried 25 Senate seats, read from the results site's
+  # "Legislative Export" (unofficial; none marked unexpired): Districts 1, 4,
+  # 6, 8, 9, 10, 11, 12, 14, 18, 19, 22, 23, 25, 28, 29, 31, 32, 34, 41, 42,
+  # 43, 48, 49 and 50. The other 25 are taken to be the half next elected
+  # 2028-11-07, as the complement of that list, not from a page of 2024
+  # results. Seating: "The term of service begins on the first Monday of
+  # January following the election. If a senator is elected to fill a
+  # vacancy, the term of service begins on the day after the election." (MCA
+  # 5-2-102), so the members elected 2026-11-03 begin 2027-01-04, computed
+  # from that rule. The Legislature's draft 2027 session calendar marks "4 LEG
+  # DAY 1" in January
+  # (https://static.legmt.gov/Sessions/70th/2027-Draft-Session-Calendar.pdf),
+  # and its data feed (https://bearbeta.legmt.gov/legislators/v1/sessions)
+  # gives the 70th Legislature "startDate":"2027-01-04". Open States writes
+  # each district as a plain number ("7"), with a current member in all 50
+  # (checked 2026-12-04).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.legmt.gov/senate/
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0050/part_0010/section_0030/0000-0050-0010-0030.html
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0050/part_0010/section_0140/0000-0050-0010-0140.html
+      - https://mca.legmt.gov/bills/mca/title_0050/chapter_0020/part_0010/section_0020/0050-0020-0010-0020.html
+      - https://electionresults.mt.gov/
+
+  # "The House is made up of 100 members elected to 2-year terms. Montanans
+  # elect all 100 members every 2 years." (https://www.legmt.gov/house/).
+  # "The state shall be divided into as many districts as there are members
+  # of the house, and each district shall elect one representative." (Art. V,
+  # Sec. 14(1)), so the districts are numbered 1-100 with one seat each. All
+  # 100 were on the 2026 ballot (100 "STATE REPRESENTATIVE DISTRICT" contests
+  # in the Legislative Export), and the members elected then begin 2027-01-04,
+  # computed from MCA 5-2-102 (quoted above). Open States writes each district
+  # as a plain number, with a current member in all 100 (checked 2026-12-04).
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.legmt.gov/house/
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0050/part_0010/section_0030/0000-0050-0010-0030.html
+      - https://mca.legmt.gov/bills/mca/title_0000/article_0050/part_0010/section_0140/0000-0050-0010-0140.html
+      - https://mca.legmt.gov/bills/mca/title_0050/chapter_0020/part_0010/section_0020/0050-0020-0010-0020.html
+
+holders:
+  # Current terms run 2025-01-06 to 2029-01-01. The start is stated by the
+  # Governor's oath release of 2025-01-06: "Chief Justice Cory Swanson
+  # administered the oath of office to Lieutenant Governor Kristen Juras,
+  # State Auditor James Brown, Superintendent Susie Hedalen, Attorney General
+  # Austin Knudsen, and Secretary of State Christi Jacobsen, before swearing
+  # in Gianforte for a second term." The end is computed from Art. VI, Sec.
+  # 1(2) ("begins on the first Monday of January next succeeding election";
+  # see the top). No office here was on the 2026 ballot, so there are no
+  # holders-elect. The next election, 2028-11-07, is computed from MCA
+  # 13-1-104. Ids are Open States' where it lists the person, in any folder
+  # (an id is the person).
+
+  # Sworn in for a second term on 2025-01-06 (release quoted above). Also
+  # "Election Night Results Reporting is a free service provided by the
+  # Office of Montana Secretary of State Christi Jacobsen" (results site,
+  # read 2026-12-04). took_office_on, 2021-01-04, is computed from Art. VI,
+  # Sec. 1(2) ("begins on the first Monday of January next succeeding
+  # election") for a first election in 2020; that she won in 2020 rests on
+  # Lewis and Clark County's 2020 summary, marked "UNOFFICIAL RESULTS" ("REP
+  # CHRISTI JACOBSEN"). No official page stating her first day was read
+  # (sosmt.gov refused; hand check). Party: 2024 county results, "SECRETARY
+  # OF STATE ... REP CHRISTI JACOBSEN 23,002 55.15%" (Lewis and Clark County
+  # only; read by OCR). Term-limited (Art. IV, Sec. 8(1)(a)), so no next
+  # election. Open States id from its executive folder (the stale record
+  # described at the office).
+  - id: 9539fe67-8a54-46b1-ac08-c5c6c9ca7fef
+    office: secretary-of-state
+    name: Christi Jacobsen
+    party: Republican
+    took_office_on: 2021-01-04
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2029-01-01
+    sources:
+      - https://news.mt.gov/Governors-Office/Gianforte_Sworn_in_For_Second_Term
+      - https://electionresults.mt.gov/
+      - https://www.lccountymt.gov/files/assets/county/v/1/treasurer-clerk-and-recorder/documents/elections/new-folder/2024-general-official-results.pdf
+
+  # "On November 5th, 2024, James Brown was elected as the Treasure State's
+  # 18th State Auditor, prevailing by a 22-point margin." (his office's page).
+  # Sworn in 2025-01-06 (release quoted above), which states took_office_on
+  # and the term's start. Still in office: "State Auditor James Brown has
+  # helped to secure more than $443,000 in restitution" (November 23, 2026).
+  # Party: 2024 county results, "STATE AUDITOR ... REP JAMES BROWN 53.49%
+  # 21,997" (Lewis and Clark County only; read by OCR). In office since 2025,
+  # so eligible in 2028. Open States has no record of him in data/mt, so the
+  # id is new.
+  - id: 602d891e-57e2-4f0b-a28b-2c9782ebc6a7
+    office: auditor
+    name: James Brown
+    party: Republican
+    took_office_on: 2025-01-06
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://news.mt.gov/Governors-Office/Gianforte_Sworn_in_For_Second_Term
+      - https://csimt.gov/meet-commissioner-brown/
+      - https://news.mt.gov/State-Auditor-Office/Auditor-James-Brown-Helps-Secure-More-Than-443K-in-Restitution-for-Montana-Victims-of-Securities-Fraud-in-Q3-of-2026
+      - https://www.lccountymt.gov/files/assets/county/v/1/treasurer-clerk-and-recorder/documents/elections/new-folder/2024-general-official-results.pdf
+
+  # "Susie Hedalen was administered the oath of office today by Chief Justice
+  # of the Montana Supreme Court Cory Swanson, becoming Montana's new
+  # Superintendent for the Office of Public Instruction (OPI)." (release dated
+  # January 06 2025). That states took_office_on and the term's start. Still
+  # in office: "Office of Public Instruction Susie Hedalen, State
+  # Superintendent" (https://opi.mt.gov/, read 2026-12-04). Party: 2024
+  # county results, "STATE SUPT OF PUB INSTR ... REP SUSIE HEDALEN 51.97%
+  # 21,448" (Lewis and Clark County only; read by OCR). In office since 2025,
+  # so eligible in 2028. Open States has no record of her in data/mt, so the
+  # id is new.
+  - id: 7c25fd04-d030-444a-a9f3-6edfc29f73c4
+    office: superintendent-of-public-instruction
+    name: Susie Hedalen
+    party: Republican
+    took_office_on: 2025-01-06
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://news.mt.gov/Office-of-Public-Instruction/Susie-Hedalen-New-Superintendent-of-Public-Instruction
+      - https://opi.mt.gov/
+      - https://www.lccountymt.gov/files/assets/county/v/1/treasurer-clerk-and-recorder/documents/elections/new-folder/2024-general-official-results.pdf

@@ -1,0 +1,462 @@
+# Nevada: its elected state offices.
+#
+# The constitution was read on the Legislature's single-page HTML
+# (https://www.leg.state.nv.us/Const/NvConst.html) and the Nevada Revised
+# Statutes one chapter per page
+# (https://www.leg.state.nv.us/NRS/NRS-<chapter>.html, "[Rev. 4/15/2026
+# ...--2025]"), on 2026-12-04. The Legislative Counsel Bureau's Research
+# Division publications were read on www.leg.state.nv.us: "State of Nevada
+# Major Elected Officers, January 2025"
+# (https://www.leg.state.nv.us/Division/Research/Documents/MajorElectedOfficers.pdf),
+# "The 2025-2026 Guide to the Nevada Legislature"
+# (https://www.leg.state.nv.us/Division/Research/Documents/GuideToTheLegislature2025-2026.pdf)
+# and "2026 General Election: Nevada Legislative Candidates" (July 2026,
+# https://www.leg.state.nv.us/Division/Research/Documents/CandidatesList_2026General.pdf).
+#
+# Who runs elections: the elected Secretary of State. "The Secretary of
+# State shall serve as the Chief Officer of Elections for this State."
+# (NRS 293.124(1)). Counties run the voting and canvass their own returns;
+# the statewide canvass is by the Supreme Court: "On the fourth Tuesday of
+# November after each general election, the justices of the Supreme Court,
+# or a majority thereof, shall meet with the Secretary of State, and shall
+# open and canvass the vote for ... state officers who are elected statewide
+# or by district" and "The Governor shall issue certificates of election to
+# and commission the persons having the highest number of votes" (NRS
+# 293.395(2), (3); Const. Art. 5, Sec. 4). That canvass was due 2026-11-24,
+# computed from the fourth-Tuesday rule.
+#
+# No 2026 statewide result is listed. The Secretary of State (www.nvsos.gov),
+# its statewide results site (silverstateelection.nv.gov) and the Supreme
+# Court (nvcourts.gov) refuse tools behind Incapsula and Cloudflare, so the
+# canvass and the winners are hand checks. The Governor's newsroom (latest
+# item 2026-11-19) and proclamations list (latest 2026-11-11) carry no
+# canvass or election proclamation. The official canvasses that were read,
+# Clark County's "2026 General Election Official Results Updated 11/13/26
+# 01:39 PM" (https://elections.clarkcountynv.gov/ElectionResults_NV/EnrEng/EnrMain)
+# and Washoe County's "FINAL OFFICIAL RESULTS" dated 11/13/2026
+# (https://www.washoecounty.gov/voters/results/datafiles/Washoe2026GENERALSummaryFinal.pdf),
+# count only those two counties, so no winner is named from them. All six
+# executive offices were on the 2026-11-03 ballot, and every current term
+# ends 2027-01-04 (below). The State Treasurer and the Attorney General
+# change holder whatever the result: Conine and Ford were term-limited
+# ("State Treasurer Conine TERM LIMITED Nevada Const. Art.5, §19(2)" and
+# "Attorney General Ford TERM LIMITED", Clark County's "All Offices Up for
+# Election in 2026" list).
+#
+# Governor and Lieutenant Governor: elected separately. The Lieutenant
+# Governor "shall be elected at the same time and places and in the same
+# manner as the Governor" (Const. Art. 5, Sec. 17), but both county
+# canvasses read print GOVERNOR and LIEUTENANT GOVERNOR as two contests with
+# different candidates and totals. Not a joint ticket.
+#
+# Ballot: parties nominate, in closed primaries. "Candidates for partisan
+# office of a major political party and candidates for nonpartisan office
+# must be nominated at the primary election." (NRS 293.175(2)). "There must
+# be a separate primary ballot for each major political party." and "A
+# registered voter may cast a primary ballot for a major political party at
+# a primary election only if the registered voter designated on his or her
+# application to register to vote an affiliation with that major political
+# party." (NRS 293.257(1), (3)). The open top-five primary of 2024 State
+# Question No. 3 is not in the current NRS (293.175 and 293.257 still read as
+# above in the 2025 revision). Every statewide ballot also carries a "None
+# of these candidates" line, which never wins: "Only votes cast for the named
+# candidates shall be counted in determining nomination or election to any
+# statewide office" (NRS 293.269(2)). Party: the LCB's "Major Elected
+# Officers, January 2025" prints "(R)" and "(D)", written below as
+# Republican and Democrat.
+#
+# Terms. Each of the six executives "shall be chosen at the general election
+# of 1866, and every 4th year thereafter, and shall hold office for the term
+# of 4 years from the time of his or her installment and until his or her
+# successor shall be qualified" (NRS 223.020 Governor, 224.020 Lieutenant
+# Governor, 225.020 Secretary of State, 226.020 Treasurer, 227.020
+# Controller, 228.020 Attorney General). "A general election must be held
+# throughout the State on the first Tuesday after the first Monday of
+# November in each even-numbered year." (NRS 293.12755). So the next regular
+# election is 2030-11-05, computed from those rules. No fixed day starts the
+# term in the constitution ("Four Years from the time of his installation",
+# Art. 5, Sec. 2). For the Governor: "The Governor shall take and subscribe
+# to the official oath before the Chief Justice or one of the associate
+# justices of the Supreme Court on the 1st Monday of January next succeeding
+# his or her election." (NRS 223.030). For all officers, terms "begin from
+# the time of their qualification", which must come "prior to the Tuesday
+# after the first Monday in January ensuing their election" (NRS 282.010(2),
+# (4)). Clark County's Election Department states the first-Monday rule for
+# each of the other five ("The Secretary of State takes office on the first
+# Monday of January next following his or her election. (Nevada Const. Art.
+# 5, §19(1); NRS 223.030)", the same for Treasurer, Controller and Attorney
+# General; "takes the official oath of office on the first Monday of January"
+# for the Lieutenant Governor;
+# https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/state).
+# Applied to the calendar that gives 2019-01-07, 2023-01-02, 2027-01-04 and
+# 2031-01-06. The Controller's own page confirms 2023-01-02 ("took office as
+# Nevada's 23rd state Controller on Jan. 2, 2023"), and Washoe County's
+# officials page (https://www.washoecounty.gov/voters/electeds/index.php)
+# gives "Term End: 1/4/2027" for all six. Washoe's "Term Start: 1/6/2023"
+# conflicts with the Controller's own date and is not used. Term limits: "no
+# person may be elected to any of them more than twice, or more than once if
+# he has previously held the office by election or appointment" (Art. 5,
+# Sec. 19(2), Secretary of State, Treasurer, Controller, Attorney General);
+# the Governor likewise "more than twice" (Art. 5, Sec. 3), and the
+# Lieutenant Governor's "eligibility, shall also be the same" (Sec. 17).
+#
+# Left out because it is appointed:
+# - Superintendent of Public Instruction: "The Superintendent of Public
+#   Instruction: 1. Is appointed by the Governor from a list of three
+#   candidates submitted by the State Board and serves at the pleasure of the
+#   Governor." (NRS 385.150, https://www.leg.state.nv.us/NRS/NRS-385.html).
+#   The constitution leaves the method to the Legislature (Art. 11, Sec. 1).
+# Art. 5 creates exactly six elected executives (the Governor, the Lieutenant
+# Governor, and "A Secretary of State, a Treasurer, a Controller, and an
+# Attorney General", Sec. 19(1)), and Clark County's 2026 list has exactly
+# these six under "STATEWIDE PARTISAN OFFICES", so Nevada has no elected
+# auditor, insurance, labor, agriculture or land commissioner.
+state: NV
+
+offices:
+  # "The supreme executive power of this State, shall be vested in a Chief
+  # Magistrate who shall be Governor of the State of Nevada." (Art. 5, Sec.
+  # 1). NRS 223.020 and 223.030 (quoted at the top). Two-term limit (Art. 5,
+  # Sec. 3).
+  #
+  # Open States lists Governor Joe Lombardo, 2023-01-02 to 2027-01-04
+  # (checked 2026-12-04), matching the first-Monday rule (NRS 223.030) and
+  # Washoe's "Term End: 1/4/2027". So holders come from Open States.
+  #
+  # The 2026 winner is pending a hand check: the Supreme Court's canvass was
+  # not read (see the top). Lombardo was on the ballot. Open States has no
+  # successor, so once the canvass is read, this office should turn
+  # `curated`: Lombardo's row (id d2c166cc-f53f-491d-9c4a-6c3fc68274fe, from
+  # his Open States file), took_office_on 2023-01-02, with a second term
+  # 2027-01-04 to 2031-01-06 if re-elected, or ending 2027-01-04 with the
+  # winner's row beginning that day (NRS 223.030, computed).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.leg.state.nv.us/Const/NvConst.html
+      - https://www.leg.state.nv.us/NRS/NRS-223.html
+      - https://www.leg.state.nv.us/NRS/NRS-293.html
+      - https://www.gov.nv.gov/about/governor-joe-lombardo/
+    actions:
+      # Loaded 2026-12-04 (HTTP 200): "Contacting the Governor ... Share Your
+      # Thoughts with the Governor".
+      - label: Contact the Governor's office
+        url: https://www.gov.nv.gov/constituent-services/contacting-the-governor/
+
+  # "A Lieutenant Governor shall be elected at the same time and places and
+  # in the same manner as the Governor and his term of Office, and his
+  # eligibility, shall also be the same. He shall be President of the Senate,
+  # but shall only have a casting vote therein." (Art. 5, Sec. 17). Acting
+  # Governor when the Governor's office is vacant or the Governor is absent
+  # (Sec. 18). Elected separately from the Governor (see the top). Term: NRS
+  # 224.020; "The Lieutenant Governor takes the official oath of office on
+  # the first Monday of January next following his or her election." (Clark
+  # County).
+  #
+  # Open States lists Lieutenant Governor Stavros Anthony, 2023-01-02 to
+  # 2027-01-04 (checked 2026-12-04), matching the first-Monday rule and the
+  # LCB Guide ("Lieutenant Governor and President of the Senate Stavros
+  # Anthony (R) 2023–current"). So holders come from Open States.
+  #
+  # The 2026 winner is pending a hand check, as for the Governor. Anthony was
+  # on the ballot. Once read, this office should turn `curated`, with
+  # Anthony's row (id e730bc7c-c97e-4428-8bc7-f1e9708cb878, from his Open
+  # States file), took_office_on 2023-01-02, re-elected or ending 2027-01-04.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.leg.state.nv.us/Const/NvConst.html
+      - https://www.leg.state.nv.us/NRS/NRS-224.html
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/state
+      - https://www.ltgov.nv.gov/about/about-the-office-of-the-lieutenant-governor/
+    actions:
+      # Loaded 2026-12-04 (HTTP 200): "Contact the Lieutenant Governor's
+      # Northern Nevada Office ... Southern Nevada Office".
+      - label: Contact the Lieutenant Governor's office
+        url: https://www.ltgov.nv.gov/contacting-the-lieutenant-governor/
+
+  # "A Secretary of State, a Treasurer, a Controller, and an Attorney
+  # General, shall be elected at the same time and places, and in the same
+  # manner as the Governor. The term of office of each shall be the same as
+  # is prescribed for the Governor." (Art. 5, Sec. 19(1)). The Chief Officer
+  # of Elections (NRS 293.124(1), quoted at the top), and keeper of "a true
+  # record of the Official Acts of the Legislative and Executive Departments"
+  # (Art. 5, Sec. 20). Term: NRS 225.020.
+  #
+  # Open States lists Secretary of State Francisco V. Aguilar, ending
+  # 2027-01-04, with no start date (checked 2026-12-04). The term end is
+  # right (first-Monday rule; Washoe: "Term Start: 1/6/2023 Term End:
+  # 1/4/2027"), so holders come from Open States; its missing start date is
+  # all it lacks. When Aguilar first took office is not stated on any page
+  # read (the office's site refuses; hand check).
+  #
+  # The 2026 winner is pending a hand check, as for the Governor. Aguilar was
+  # on the ballot. Once read, this office should turn `curated`, with
+  # Aguilar's row (id b71b3b3a-2122-43ec-a5e8-1ac394f13cf0, from his Open
+  # States file), re-elected or ending 2027-01-04.
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.leg.state.nv.us/Const/NvConst.html
+      - https://www.leg.state.nv.us/NRS/NRS-293.html
+      - https://www.leg.state.nv.us/NRS/NRS-225.html
+    actions:
+      # Linked from Clark County's 2026 general election page. Redirected to
+      # its login page and loaded 2026-12-04: "Welcome to Nevada's Mail
+      # Ballot Tracking System!" ("The Nevada Secretary of State's Office is
+      # providing this ballot tracking tool."). The voter-registration lookup
+      # on www.nvsos.gov refused (hand check).
+      - label: Track your mail ballot
+        url: https://myballot.nv.gov/
+
+  # Art. 5, Sec. 19(1) (quoted above). "The State Treasurer shall be chosen
+  # at the general election of 1866, and every 4th year thereafter, and shall
+  # hold office for the term of 4 years from the time of his or her
+  # installment" (NRS 226.020(2)). The State Treasurer "Shall receive and
+  # keep all money of the State which is not expressly required by law to be
+  # received and kept by some other person" and "Shall serve as the
+  # Administrator of Unclaimed Property" (NRS 226.110(1)(a), (l)).
+  #
+  # Curated: Open States has no State Treasurer for Nevada (checked
+  # 2026-12-04).
+  #
+  # No action link: www.nevadatreasurer.gov answered robots.txt with an F5
+  # bot challenge, so the unclaimed property search is a hand check.
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.leg.state.nv.us/Const/NvConst.html
+      - https://www.leg.state.nv.us/NRS/NRS-226.html
+      - https://www.leg.state.nv.us/Division/Research/Documents/MajorElectedOfficers.pdf
+
+  # Art. 5, Sec. 19(1) (quoted above). "The State Controller is one of the
+  # six Constitutional Officers of the State and is elected to a four-year
+  # term." "The Controller is the Chief Fiscal Officer (CFO) of the state and
+  # is responsible for administering the state's accounting system,
+  # registering vendors, settling all claims against the state and
+  # collecting debts owed to the state." (https://www.controller.nv.gov/about/).
+  # Term: NRS 227.020. Slug `comptroller`, titled as Nevada titles it.
+  #
+  # Curated: Open States has no State Controller for Nevada (checked
+  # 2026-12-04).
+  - slug: comptroller
+    title: State Controller
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.leg.state.nv.us/Const/NvConst.html
+      - https://www.leg.state.nv.us/NRS/NRS-227.html
+      - https://www.controller.nv.gov/about/
+    actions:
+      # Loaded 2026-12-04 (HTTP 200): "Online Payment Portal ... a fast,
+      # secure, convenient and efficient method for debtors to make payments
+      # to the State".
+      - label: Pay a debt owed to the State of Nevada
+        url: https://www.controller.nv.gov/debt-collection/how-to-pay/
+
+  # Art. 5, Sec. 19(1) (quoted above). "The Attorney General shall be chosen
+  # at the general election of 1866, and every 4th year thereafter, and shall
+  # hold office for the term of 4 years from the time of his or her
+  # installment" (NRS 228.020(2)). "The Nevada Attorney General's Office
+  # serves as the top law enforcement office for the State of Nevada"
+  # (https://ag.nv.gov/).
+  #
+  # Open States lists Attorney General Aaron D. Ford, 2019-01-07 to
+  # 2027-01-04 (checked 2026-12-04), matching his page ("took office on
+  # January 7, 2019") and the first-Monday rule. So holders come from Open
+  # States. Ford was term-limited (Clark County list, quoted at the top) and
+  # ran for Governor in 2026, so this office changes holder on 2027-01-04.
+  #
+  # The 2026 winner is pending a hand check, as for the Governor. Once read,
+  # this office should turn `curated`, with Ford's row (id
+  # 05db3ab9-9801-410f-9d35-2f184df77f8e, from his Open States file),
+  # took_office_on 2019-01-07, ending 2027-01-04, and the winner's term
+  # 2027-01-04 to 2031-01-06 (computed). One candidate, Nicole J. Cannizzaro,
+  # is in Open States' legislature folder (id
+  # d2ca0a59-3bf1-4e1c-b4d7-9da33a4c5152).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.leg.state.nv.us/Const/NvConst.html
+      - https://www.leg.state.nv.us/NRS/NRS-228.html
+      - https://ag.nv.gov/About/AG_Aaron_Ford/
+    actions:
+      # Loaded 2026-12-04 (HTTP 200): "The Constituent Services Unit fields
+      # complaints to ensure each one is reviewed by the appropriate division
+      # with the Attorney General's Office."
+      - label: File a complaint with the Attorney General
+        url: https://ag.nv.gov/Complaints/CSU_Complaints___FAQ/
+
+  # "Since 1983, the Nevada Legislature has had 63 members: 21 in the Senate
+  # and 42 in the Assembly." "Members of the Senate are elected to four-year
+  # terms, with 10 Senators being elected at one general election and the
+  # other 11 at the next." (Guide 2025-2026). "Senators shall be chosen at
+  # the same time and places as members of the Assembly by the qualified
+  # electors of their respective districts, and their term of Office shall be
+  # four years from the day next after their election." (Art. 4, Sec. 4(1)).
+  # On the 2026-11-03 ballot: districts 2, 8, 9, 10, 12, 13, 14, 16, 17, 20
+  # and 21 (LCB candidates list, "compiled from the Nevada Secretary of
+  # State's 2026 General Election Statewide Certified List of Candidates");
+  # the Legislature's current Senate page
+  # (https://www.leg.state.nv.us/App/Legislator/A/Senate/Current) agrees,
+  # showing "Term Ends: 2030" for exactly those 11 and "Term Ends: 2028" for
+  # the rest. The terms won there began 2026-11-04, computed from "the day
+  # next after their election". Members are seated when the 84th Session
+  # begins on 2027-02-01 ("The 84th Session will begin on February 1, 2027",
+  # NELIS). Term limit: 12 years (Art. 4, Sec. 4(2)).
+  #
+  # District 6 is vacant: Senator Nicole Cannizzaro "resigned from the Senate
+  # on November 20th, 2026" (current Senate page; no reason given). Open
+  # States still lists her in District 6 with no end date (checked
+  # 2026-12-04); its last Nevada legislators update was 2026-11-19, the day
+  # before she resigned. How the seat is filled was not researched.
+  #
+  # Open States writes all 21 districts as plain numbers, 1 to 21, so no
+  # district_names are needed.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.leg.state.nv.us/Division/Research/Documents/GuideToTheLegislature2025-2026.pdf
+      - https://www.leg.state.nv.us/Const/NvConst.html
+      - https://www.leg.state.nv.us/Division/Research/Documents/CandidatesList_2026General.pdf
+      - https://www.leg.state.nv.us/App/Legislator/A/Senate/Current
+
+  # "The members of the Assembly shall be chosen biennially by the qualified
+  # electors of their respective districts, on the Tuesday next after the
+  # first Monday in November and their term of Office shall be two years from
+  # the day next after their election." (Art. 4, Sec. 3(1)). "All 42 members
+  # of the Assembly are elected to two-year terms at the general election
+  # held in November of even-numbered years." (Guide 2025-2026). The members
+  # elected 2026-11-03 began their terms 2026-11-04, computed from that rule
+  # ("Their terms of office begin on the day following the general
+  # election", 2025 Legislative Manual, Ch. III). Single-member districts,
+  # two nested in each Senate district. Term limit: 12 years (Art. 4, Sec.
+  # 3(2)). The chamber is the Assembly; the title follows the Legislature's
+  # own "Assemblymember".
+  #
+  # District 3 is vacant: "Assemblymember Selena Torres-Fossett resigned from
+  # the Assembly on November 16th, 2026" (current Assembly page,
+  # https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current); she was
+  # on the 2026 ballot for District 3 as the incumbent (LCB candidates list).
+  # Open States still lists her, as Selena Torres, in District 3 from
+  # 2018-11-07 with no end date (checked 2026-12-04), though its last Nevada
+  # legislators update, 2026-11-19, came after she resigned. How the seat is
+  # filled was not researched.
+  #
+  # Open States writes all 42 districts as plain numbers, 1 to 42, so no
+  # district_names are needed.
+  - slug: state-house
+    title: Member of the Assembly
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.leg.state.nv.us/Const/NvConst.html
+      - https://www.leg.state.nv.us/Division/Research/Documents/GuideToTheLegislature2025-2026.pdf
+      - https://leg.state.nv.us/Division/Research/Documents/2025LegManual_Ch3.pdf
+      - https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current
+
+holders:
+  # Current terms run 2023-01-02 to 2027-01-04, computed from the
+  # first-Monday rule (Clark County's statement of it, and NRS 282.010; see
+  # the top) except where a quote below states a date; Washoe's officials
+  # page gives the 2027-01-04 end. Neither row has a successor: the 2026
+  # results for both offices are pending the Supreme Court's canvass (hand
+  # check). Once it is read, add each winner's row with the term 2027-01-04
+  # to 2031-01-06 (computed from the same rule). Ids are Open States' where
+  # it lists the person, in any folder (an id is the person).
+
+  # "STATE TREASURER Zach Conine (D) nevadatreasurer.gov" (LCB, "Major
+  # Elected Officers, January 2025"). Washoe: "STATE TREASURER 4 Year Term
+  # ZACH CONINE (D) Elected Term Start: 1/6/2023 Term End: 1/4/2027" (the
+  # start is not used; see the top). Term-limited ("State Treasurer Conine
+  # TERM LIMITED Nevada Const. Art.5, §19(2) Zach DEM 4", Clark County's 2026
+  # list), so no next election, and the office changes holder on
+  # 2027-01-04. took_office_on, 2019-01-07, is computed from the first-Monday
+  # rule for a first term won in 2018: being term-limited under Art. 5, Sec.
+  # 19(2) means two elections, and the Political History of Nevada (12th ed.,
+  # 2016, https://www.leg.state.nv.us/Division/Research/Publications/PHoN/PHoN.pdf)
+  # has his predecessor Dan Schwartz taking office "in January 2015". No
+  # official page read states his first day (the Treasurer's site refuses;
+  # hand check). Party: LCB and Clark County ("DEM"). Open States has no
+  # record of him in data/nv, so the id is new.
+  - id: e52a46a9-3dfa-4610-98a6-7285900855bf
+    office: treasurer
+    name: Zach Conine
+    party: Democrat
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+    sources:
+      - https://www.leg.state.nv.us/Division/Research/Documents/MajorElectedOfficers.pdf
+      - https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:3ed65e70-a9c1-4933-8e51-ffd768802ea2/original/as/officesup-all-2026.pdf
+      - https://www.washoecounty.gov/voters/electeds/index.php
+      - https://www.leg.state.nv.us/Division/Research/Publications/PHoN/PHoN.pdf
+
+  # "Andy Matthews took office as Nevada's 23rd state Controller on Jan. 2,
+  # 2023." (his office's home page). That states took_office_on and the
+  # current term's start, matching the first-Monday rule; the end,
+  # 2027-01-04, is computed from that rule, and Washoe agrees ("Term End:
+  # 1/4/2027"). "STATE CONTROLLER Andy Matthews (R)" (LCB). He was on the
+  # 2026 ballot; the result is pending (see above). Party: LCB, "(R)". Open
+  # States id from its retired folder: a Republican Nevada Assembly member
+  # (District 37) whose role ends 2022-11-09, before his first day as
+  # Controller.
+  - id: bbf6f3fd-1d49-482f-a406-98f9efc8561c
+    office: comptroller
+    name: Andy Matthews
+    party: Republican
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+    sources:
+      - https://www.controller.nv.gov/
+      - https://www.leg.state.nv.us/Division/Research/Documents/MajorElectedOfficers.pdf
+      - https://www.washoecounty.gov/voters/electeds/index.php

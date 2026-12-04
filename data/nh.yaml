@@ -1,0 +1,727 @@
+# New Hampshire: its elected state offices.
+#
+# Every New Hampshire executive-branch host is closed to tools: robots.txt
+# answered HTTP 403 with an Akamai "Access Denied" page at www.sos.nh.gov,
+# www.governor.nh.gov, www.nh.gov (which hosts the constitution),
+# www.council.nh.gov, www.treasury.nh.gov, www.doj.nh.gov and
+# www.courts.nh.gov, and sos.nh.gov answered HTTP 503 (all about 22:10 UTC
+# 2026-12-04). So the constitution, the 2026 election results and the
+# Governor's own pages are hand checks. Everything below comes from the
+# legislature's host, gc.nh.gov, read on 2026-12-04: the statutes (RSA), one
+# page per section or a merged chapter page
+# (https://gc.nh.gov/rsa/html/<title>/<chapter>/<chapter>-mrg.htm); the House
+# Record (journals and calendars, PDFs served from
+# https://gc.nh.gov/house/calendars_journals/viewer.aspx?fileName=...); the
+# "New Legislator Orientation Manual" ("Printed Fall 2026"); and the House
+# Clerk's "NEW HAMPSHIRE UPDATE, 2027-2028 Session December 2, 2026"
+# (https://gc.nh.gov/house/aboutthehouse/RDSE.pdf).
+#
+# Who runs elections: the Secretary of State, who is chosen by the
+# legislature, not by voters. "The secretary of state shall be the chief
+# election officer for the state." (RSA 652:23).
+#
+# Offices elected by voters: "At every state general election, the following
+# officers shall be elected for 2-year terms except as otherwise provided: I.
+# The governor by the voters of the state; II. One executive councilor by the
+# voters in each executive councilor district; III. One state senator by the
+# voters in each senatorial district; IV. The number of state representatives
+# to which a district is entitled by the voters in such state representative
+# district" (RSA 653:1). So the Governor is the only executive elected
+# statewide, every even year for two years. There is no Lieutenant Governor.
+# The Executive Council is elected by district and is not listed here.
+#
+# Ballot: parties nominate, by state primary ("\"State primary election\"
+# shall mean an election to nominate a candidate for federal, state, or
+# county office or to choose a delegate to a state party convention.", RSA
+# 652:5), or a candidate files nomination papers ("As an alternative to
+# nomination by party primary, a candidate may have his or her name placed on
+# the ballot for the state general election by submitting the requisite
+# number of nomination papers.", RSA 655:40). Elected by plurality, with no
+# runoff: the 2024 canvass declares the Governor elected "having a
+# plurality". From 2028 the state primary moves from "the second Tuesday in
+# September" to "the second Tuesday in June of every even-numbered year" (RSA
+# 653:8, as amended by 2026, 44:1, effective 2028-01-01).
+#
+# Election day: "The state general election shall be held on the first
+# Tuesday following the first Monday in November of every even-numbered
+# year." (RSA 653:7). The next is 2028-11-07, computed from that rule.
+#
+# 2026 results: pending. The Secretary of State's results are on
+# www.sos.nh.gov (closed), and the Governor's returns are laid before the
+# legislature in joint convention on convening day, as in 2025: "In
+# accordance with Article 42, Part 2 of the New Hampshire Constitution, David
+# M. Scanlan, Secretary of State, appeared before the Joint Convention and
+# presented the return votes for Governor" (House Journal No. 2, 2025-01-08).
+# Convening day 2027 is "the first Wednesday following the first Tuesday in
+# January (January 6, 2027)" (House Calendar No. 1, 2026-11-25). News
+# reports Governor Kelly Ayotte re-elected; that is not an official source,
+# so no 2027 term is listed.
+#
+# Left out because voters do not elect them:
+# - Secretary of State and State Treasurer, elected by the legislature: "The
+#   House and Senate then meet in joint session and elect the Secretary of
+#   State and the State Treasurer." (Orientation Manual p. 2). "Motion was
+#   adopted and David M. Scanlan was declared the duly elected Secretary of
+#   State for the 2025-2026 biennium." and "Motion was adopted and Monica
+#   Mezzapelle was declared the duly elected State Treasurer for the
+#   2025-2026 biennium." (House Journal No. 1, 2024-12-04,
+#   https://gc.nh.gov/house/calendars_journals/viewer.aspx?fileName=journals%5C2025%5CHJ%2001%20December%204%2C%202024.pdf).
+#   The 2026-12-02 joint convention's choices are not yet posted.
+# - Attorney General, appointed: "The attorney general shall be appointed as
+#   provided by the constitution. He shall serve for a term of 4 years." (RSA
+#   21-M:3, I, https://gc.nh.gov/rsa/html/I/21-M/21-M-3.htm).
+# Open States lists the Secretary of State (David M. Scanlan, role ended
+# 2025-01-06) and the Attorney General (John Formella, role ended
+# 2025-03-31) as executives; both are out of scope here.
+state: NH
+
+offices:
+  # RSA 653:1 (quoted at the top): the Governor is elected by the voters of
+  # the state for a two-year term. "State officers-elect shall assume office
+  # on the date set by the New Hampshire Constitution." (RSA 653:10). The
+  # constitution could not be read (www.nh.gov is closed), so the day a term
+  # begins and any term limit are hand checks. In 2025 the returns were
+  # canvassed on convening day (2025-01-08) and the oath given the next day:
+  # "The Honorable Gordon J. MacDonald, Chief Justice of the New Hampshire
+  # Supreme Court administered the oath of office to Governor Kelly Ayotte."
+  # (House Journal No. 3, 2025-01-09).
+  #
+  # Holders from Open States, which lists Kelly Ayotte (Republican) from
+  # 2025-01-09 to 2027-01-06 (checked 2026-12-04, file
+  # Kelly-Ayotte-3eabef50-....yml). Its start date matches the 2025 oath; no
+  # official page read contradicts its end date. Two hand checks are pending:
+  # the term end (2027-01-06 is convening day; by the 2025 pattern the next
+  # oath would come a day later, but the constitution's rule is unread) and
+  # the 2026 result (canvassed 2027-01-06). Open States lists no next term,
+  # so once the result is confirmed this office becomes curated, with
+  # Ayotte's row (Open States id 3eabef50-7d86-44cf-87db-8c549d2d21bd) given
+  # her current term and, if re-elected, the new one.
+  #
+  # No action link: the Governor's contact page is on www.governor.nh.gov
+  # (HTTP 403, Akamai; hand check).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://gc.nh.gov/rsa/html/LXIII/653/653-mrg.htm
+      - https://gc.nh.gov/rsa/html/LXIII/652/652-mrg.htm
+      - https://gc.nh.gov/rsa/html/LXIII/655/655-mrg.htm
+      - https://gc.nh.gov/house/calendars_journals/viewer.aspx?fileName=journals%5C2025%5CHJ%2002%20January%208%2C%202025.pdf
+      - https://gc.nh.gov/house/calendars_journals/viewer.aspx?fileName=journals%5C2025%5CHJ%2003%20January%209%2C%202025.pdf
+
+  # "The state is divided into 24 districts for the choosing of state
+  # senators, each of which may elect one senator." (RSA 662:3). RSA 653:1
+  # (quoted at the top): two-year terms, every seat every even year, with no
+  # staggering. "On Organization Day, the members of the Senate are sworn in
+  # by the Governor in the presence of the Executive Council and their terms
+  # as Senators officially begin." (Orientation Manual p. 5). "Your term of
+  # office as a legislator officially begins when you are sworn in on
+  # Organization Day and runs until 12:01 a.m. on the first Wednesday in
+  # December, two years later." (p. 2). "In accordance with Part 2, Article 3
+  # of the New Hampshire State Constitution, Organization Day will be held
+  # Wednesday December 2, 2026 at 10:00 a.m." (House Calendar No. 1). So the
+  # members elected 2026-11-03 took office 2026-12-02 and serve to
+  # 2028-12-06, computed from the Manual's rule.
+  #
+  # Holders from Open States for now, although it still carries the
+  # 2024-2026 members: its New Hampshire legislators were last updated
+  # 2026-10-22 ("People legislators update nh 2026-10-22-00-19"; latest
+  # commit touching them 2026-10-29), with no end dates and no role starting
+  # 2026-12-02, while the new legislature was sworn in on 2026-12-02. Decided
+  # 2026-12-04: keep Open States for now; if it has not listed the new
+  # members by mid-December 2026, curate both chambers from the
+  # legislature's rosters on gc.nh.gov. Open States writes the districts "1" to "24", which the Census
+  # codes 001 to 024 (2024 Gazetteer), so no district_names are needed.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://gc.nh.gov/rsa/html/LXIII/662/662-3.htm
+      - https://gc.nh.gov/rsa/html/LXIII/653/653-mrg.htm
+      - https://gc.nh.gov/orientation/documents/handbooks/New%20Legislator%20Orientation%20Manual.pdf
+      - https://gc.nh.gov/house/calendars_journals/viewer.aspx?fileName=calendars%5C2027%5CHC%201.pdf
+
+  # "The state is divided into districts for the choosing of state
+  # representatives, each of which may elect the number of representatives
+  # set forth opposite the district, as follows:" (RSA 662:5, as amended
+  # 2022, 9:1). It lists 203 districts, numbered within each of the ten
+  # counties, electing 1 to 10 members each at large (Rockingham 13, Derry:
+  # 10), 400 seats in all; the Organization Day roll call of 2024-12-04 lists
+  # the same districts and counts ("CALL OF THE ROLL BELKNAP COUNTY (18) Dist.
+  # No. 1 (1) Tom Ploszaj, r ... Dist. No. 5 (4) Steven T Bogert, r; Mike
+  # Bordes, r; Sherri Minor, r; Charlie St. Clair, d", House Journal No. 1).
+  # No seat letters or positions. So seats: 1 for the 100 single-member
+  # districts, and seats_by_district for the other 103, by district as Open
+  # States writes it ("<County> <N>", county in full, "Coos" without the
+  # accent). 39 of the districts (58 seats) are floterial, drawn over whole
+  # base districts in the same county; see district_names below. Terms as for
+  # the Senate (RSA 653:1; Orientation Manual p. 2): the members elected
+  # 2026-11-03 took office 2026-12-02 and serve to 2028-12-06, computed. The
+  # Clerk's update counts "TOTAL D: 286 TOTAL R: 99 TOTAL I: 1 ... Currently
+  # Qualified: 386 Vacancies: Not Sworn: 14" (RDSE.pdf, 2026-12-02).
+  #
+  # Holders from Open States for now, with the same lag as the Senate: its
+  # current roles are all for the 2024-2026 term (382 of 400 seats; none in
+  # Cheshire 1, Coos 6, Grafton 9 or Rockingham 22) and none starts
+  # 2026-12-02. The same decision as the Senate applies.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    seats_by_district:
+      "Belknap 2": 2
+      "Belknap 5": 4
+      "Belknap 6": 4
+      "Belknap 7": 3
+      "Belknap 8": 2
+      "Carroll 1": 3
+      "Carroll 2": 2
+      "Carroll 3": 2
+      "Carroll 4": 2
+      "Carroll 6": 2
+      "Carroll 8": 2
+      "Cheshire 6": 2
+      "Cheshire 10": 2
+      "Cheshire 15": 2
+      "Cheshire 18": 2
+      "Coos 1": 2
+      "Coos 5": 2
+      "Grafton 1": 3
+      "Grafton 5": 2
+      "Grafton 8": 3
+      "Grafton 12": 4
+      "Hillsborough 1": 4
+      "Hillsborough 2": 7
+      "Hillsborough 3": 3
+      "Hillsborough 4": 3
+      "Hillsborough 5": 3
+      "Hillsborough 6": 3
+      "Hillsborough 7": 3
+      "Hillsborough 8": 3
+      "Hillsborough 9": 3
+      "Hillsborough 10": 3
+      "Hillsborough 11": 3
+      "Hillsborough 12": 8
+      "Hillsborough 13": 6
+      "Hillsborough 14": 2
+      "Hillsborough 15": 2
+      "Hillsborough 16": 2
+      "Hillsborough 17": 2
+      "Hillsborough 18": 2
+      "Hillsborough 19": 2
+      "Hillsborough 20": 2
+      "Hillsborough 21": 2
+      "Hillsborough 22": 2
+      "Hillsborough 23": 2
+      "Hillsborough 24": 2
+      "Hillsborough 25": 2
+      "Hillsborough 26": 2
+      "Hillsborough 28": 2
+      "Hillsborough 29": 4
+      "Hillsborough 30": 3
+      "Hillsborough 32": 3
+      "Hillsborough 33": 2
+      "Hillsborough 34": 3
+      "Hillsborough 35": 2
+      "Hillsborough 36": 2
+      "Hillsborough 38": 2
+      "Hillsborough 39": 2
+      "Hillsborough 40": 4
+      "Hillsborough 41": 3
+      "Hillsborough 42": 3
+      "Hillsborough 43": 4
+      "Hillsborough 44": 2
+      "Merrimack 3": 2
+      "Merrimack 4": 2
+      "Merrimack 5": 2
+      "Merrimack 7": 2
+      "Merrimack 8": 3
+      "Merrimack 9": 4
+      "Merrimack 10": 4
+      "Merrimack 12": 2
+      "Merrimack 13": 2
+      "Merrimack 27": 2
+      "Rockingham 1": 3
+      "Rockingham 2": 3
+      "Rockingham 4": 3
+      "Rockingham 5": 2
+      "Rockingham 9": 2
+      "Rockingham 10": 3
+      "Rockingham 11": 4
+      "Rockingham 12": 2
+      "Rockingham 13": 10
+      "Rockingham 14": 2
+      "Rockingham 15": 2
+      "Rockingham 16": 7
+      "Rockingham 17": 4
+      "Rockingham 18": 2
+      "Rockingham 20": 3
+      "Rockingham 24": 2
+      "Rockingham 25": 9
+      "Rockingham 29": 4
+      "Rockingham 30": 2
+      "Rockingham 31": 2
+      "Strafford 1": 2
+      "Strafford 2": 3
+      "Strafford 4": 3
+      "Strafford 10": 4
+      "Strafford 11": 3
+      "Strafford 12": 4
+      "Strafford 19": 3
+      "Strafford 21": 3
+      "Sullivan 3": 3
+      "Sullivan 6": 3
+      "Sullivan 8": 2
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://gc.nh.gov/rsa/html/LXIII/662/662-5.htm
+      - https://gc.nh.gov/rsa/html/LXIII/653/653-mrg.htm
+      - https://gc.nh.gov/orientation/documents/handbooks/New%20Legislator%20Orientation%20Manual.pdf
+      - https://gc.nh.gov/house/calendars_journals/viewer.aspx?fileName=journals%5C2025%5CHJ%2001%20December%204%2C%202024.pdf
+      - https://gc.nh.gov/house/calendars_journals/viewer.aspx?fileName=calendars%5C2027%5CHC%201.pdf
+      - https://gc.nh.gov/house/aboutthehouse/RDSE.pdf
+
+# Districts Open States writes as names. Its New Hampshire files (sparse
+# clone of openstates/people, commit dc7154a, 2026-12-04) write every House
+# district as "<County> <N>" ("Belknap 5", "Rockingham 30"). Each is matched
+# to the Census Bureau's 2024 Gazetteer file for state legislative districts
+# (lower)
+# (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_sldl_national.zip),
+# which draws New Hampshire's 164 base districts ("State House District
+# Belknap 01") and no floterial districts, plus "33ZZZ State House Districts
+# not defined", which no name uses. The 164 Census districts match RSA 662:5's
+# 164 base districts one to one. Codes are the GEOID without the state's
+# "33": a county digit (0 Belknap to 9 Sullivan, in alphabetical order) and
+# the two-digit district number, so "Hillsborough 12" is 512. Each of the 39
+# floterial districts lists the codes of every base district it covers,
+# worked out from RSA 662:5's town lists: each covers whole base districts in
+# its county, no base district is under two floterials, and no floterial is
+# drawn over another ("Belknap 8" covers Belknap 3 and 4: Belmont,
+# Sanbornton, Tilton). Four districts had no current Open States holder on
+# 2026-12-04, so they are spelled as Open States' retired files write them:
+# Cheshire 1 (Dylan Germana, ending 2026-02-11), Coos 6 (Mike Murphy, ending
+# 2026-06-03), Grafton 9 (Thomas Oppel, ending 2026-08-03) and Rockingham 22
+# (Kate Murray, ending 2026-08-03).
+district_names:
+  lower:
+    - name: Belknap 1
+      codes: ["001"]
+    - name: Belknap 2
+      codes: ["002"]
+    - name: Belknap 3
+      codes: ["003"]
+    - name: Belknap 4
+      codes: ["004"]
+    - name: Belknap 5
+      codes: ["005"]
+    - name: Belknap 6
+      codes: ["006"]
+    - name: Belknap 7
+      codes: ["007"]
+    - name: Belknap 8
+      codes: ["003", "004"]
+    - name: Carroll 1
+      codes: ["101"]
+    - name: Carroll 2
+      codes: ["102"]
+    - name: Carroll 3
+      codes: ["103"]
+    - name: Carroll 4
+      codes: ["104"]
+    - name: Carroll 5
+      codes: ["105"]
+    - name: Carroll 6
+      codes: ["106"]
+    - name: Carroll 7
+      codes: ["105", "106"]
+    - name: Carroll 8
+      codes: ["103", "104"]
+    - name: Cheshire 1
+      codes: ["201"]
+    - name: Cheshire 2
+      codes: ["202"]
+    - name: Cheshire 3
+      codes: ["203"]
+    - name: Cheshire 4
+      codes: ["204"]
+    - name: Cheshire 5
+      codes: ["205"]
+    - name: Cheshire 6
+      codes: ["206"]
+    - name: Cheshire 7
+      codes: ["207"]
+    - name: Cheshire 8
+      codes: ["208"]
+    - name: Cheshire 9
+      codes: ["209"]
+    - name: Cheshire 10
+      codes: ["210"]
+    - name: Cheshire 11
+      codes: ["211"]
+    - name: Cheshire 12
+      codes: ["212"]
+    - name: Cheshire 13
+      codes: ["213"]
+    - name: Cheshire 14
+      codes: ["214"]
+    - name: Cheshire 15
+      codes: ["201", "202", "203", "204", "205", "206"]
+    - name: Cheshire 16
+      codes: ["207", "208", "209"]
+    - name: Cheshire 17
+      codes: ["210", "211", "212"]
+    - name: Cheshire 18
+      codes: ["213", "214"]
+    - name: Coos 1
+      codes: ["301"]
+    - name: Coos 2
+      codes: ["302"]
+    - name: Coos 3
+      codes: ["303"]
+    - name: Coos 4
+      codes: ["304"]
+    - name: Coos 5
+      codes: ["305"]
+    - name: Coos 6
+      codes: ["306"]
+    - name: Coos 7
+      codes: ["304", "305"]
+    - name: Grafton 1
+      codes: ["401"]
+    - name: Grafton 2
+      codes: ["402"]
+    - name: Grafton 3
+      codes: ["403"]
+    - name: Grafton 4
+      codes: ["404"]
+    - name: Grafton 5
+      codes: ["405"]
+    - name: Grafton 6
+      codes: ["406"]
+    - name: Grafton 7
+      codes: ["407"]
+    - name: Grafton 8
+      codes: ["408"]
+    - name: Grafton 9
+      codes: ["409"]
+    - name: Grafton 10
+      codes: ["410"]
+    - name: Grafton 11
+      codes: ["411"]
+    - name: Grafton 12
+      codes: ["412"]
+    - name: Grafton 13
+      codes: ["413"]
+    - name: Grafton 14
+      codes: ["414"]
+    - name: Grafton 15
+      codes: ["415"]
+    - name: Grafton 16
+      codes: ["416"]
+    - name: Grafton 17
+      codes: ["413", "414", "415"]
+    - name: Grafton 18
+      codes: ["409", "410", "411", "416"]
+    - name: Hillsborough 1
+      codes: ["501"]
+    - name: Hillsborough 2
+      codes: ["502"]
+    - name: Hillsborough 3
+      codes: ["503"]
+    - name: Hillsborough 4
+      codes: ["504"]
+    - name: Hillsborough 5
+      codes: ["505"]
+    - name: Hillsborough 6
+      codes: ["506"]
+    - name: Hillsborough 7
+      codes: ["507"]
+    - name: Hillsborough 8
+      codes: ["508"]
+    - name: Hillsborough 9
+      codes: ["509"]
+    - name: Hillsborough 10
+      codes: ["510"]
+    - name: Hillsborough 11
+      codes: ["511"]
+    - name: Hillsborough 12
+      codes: ["512"]
+    - name: Hillsborough 13
+      codes: ["513"]
+    - name: Hillsborough 14
+      codes: ["514"]
+    - name: Hillsborough 15
+      codes: ["515"]
+    - name: Hillsborough 16
+      codes: ["516"]
+    - name: Hillsborough 17
+      codes: ["517"]
+    - name: Hillsborough 18
+      codes: ["518"]
+    - name: Hillsborough 19
+      codes: ["519"]
+    - name: Hillsborough 20
+      codes: ["520"]
+    - name: Hillsborough 21
+      codes: ["521"]
+    - name: Hillsborough 22
+      codes: ["522"]
+    - name: Hillsborough 23
+      codes: ["523"]
+    - name: Hillsborough 24
+      codes: ["524"]
+    - name: Hillsborough 25
+      codes: ["525"]
+    - name: Hillsborough 26
+      codes: ["526"]
+    - name: Hillsborough 27
+      codes: ["527"]
+    - name: Hillsborough 28
+      codes: ["528"]
+    - name: Hillsborough 29
+      codes: ["529"]
+    - name: Hillsborough 30
+      codes: ["530"]
+    - name: Hillsborough 31
+      codes: ["531"]
+    - name: Hillsborough 32
+      codes: ["532"]
+    - name: Hillsborough 33
+      codes: ["533"]
+    - name: Hillsborough 34
+      codes: ["534"]
+    - name: Hillsborough 35
+      codes: ["535"]
+    - name: Hillsborough 36
+      codes: ["536"]
+    - name: Hillsborough 37
+      codes: ["534", "543"]
+    - name: Hillsborough 38
+      codes: ["513", "514"]
+    - name: Hillsborough 39
+      codes: ["515", "516", "520"]
+    - name: Hillsborough 40
+      codes: ["518", "519", "521", "522", "523"]
+    - name: Hillsborough 41
+      codes: ["517", "524", "525", "526"]
+    - name: Hillsborough 42
+      codes: ["542"]
+    - name: Hillsborough 43
+      codes: ["543"]
+    - name: Hillsborough 44
+      codes: ["528", "529"]
+    - name: Hillsborough 45
+      codes: ["535", "536"]
+    - name: Merrimack 1
+      codes: ["601"]
+    - name: Merrimack 2
+      codes: ["602"]
+    - name: Merrimack 3
+      codes: ["603"]
+    - name: Merrimack 4
+      codes: ["604"]
+    - name: Merrimack 5
+      codes: ["605"]
+    - name: Merrimack 6
+      codes: ["606"]
+    - name: Merrimack 7
+      codes: ["607"]
+    - name: Merrimack 8
+      codes: ["608"]
+    - name: Merrimack 9
+      codes: ["609"]
+    - name: Merrimack 10
+      codes: ["610"]
+    - name: Merrimack 11
+      codes: ["611"]
+    - name: Merrimack 12
+      codes: ["612"]
+    - name: Merrimack 13
+      codes: ["613"]
+    - name: Merrimack 14
+      codes: ["614"]
+    - name: Merrimack 15
+      codes: ["615"]
+    - name: Merrimack 16
+      codes: ["616"]
+    - name: Merrimack 17
+      codes: ["617"]
+    - name: Merrimack 18
+      codes: ["618"]
+    - name: Merrimack 19
+      codes: ["619"]
+    - name: Merrimack 20
+      codes: ["620"]
+    - name: Merrimack 21
+      codes: ["621"]
+    - name: Merrimack 22
+      codes: ["622"]
+    - name: Merrimack 23
+      codes: ["623"]
+    - name: Merrimack 24
+      codes: ["624"]
+    - name: Merrimack 25
+      codes: ["602", "603"]
+    - name: Merrimack 26
+      codes: ["601", "604", "605"]
+    - name: Merrimack 27
+      codes: ["610", "611", "614"]
+    - name: Merrimack 28
+      codes: ["615", "616", "617"]
+    - name: Merrimack 29
+      codes: ["618", "623", "624"]
+    - name: Merrimack 30
+      codes: ["619", "620", "621", "622"]
+    - name: Rockingham 1
+      codes: ["701"]
+    - name: Rockingham 2
+      codes: ["702"]
+    - name: Rockingham 3
+      codes: ["703"]
+    - name: Rockingham 4
+      codes: ["704"]
+    - name: Rockingham 5
+      codes: ["705"]
+    - name: Rockingham 6
+      codes: ["706"]
+    - name: Rockingham 7
+      codes: ["707"]
+    - name: Rockingham 8
+      codes: ["708"]
+    - name: Rockingham 9
+      codes: ["709"]
+    - name: Rockingham 10
+      codes: ["710"]
+    - name: Rockingham 11
+      codes: ["711"]
+    - name: Rockingham 12
+      codes: ["712"]
+    - name: Rockingham 13
+      codes: ["713"]
+    - name: Rockingham 14
+      codes: ["714"]
+    - name: Rockingham 15
+      codes: ["715"]
+    - name: Rockingham 16
+      codes: ["716"]
+    - name: Rockingham 17
+      codes: ["717"]
+    - name: Rockingham 18
+      codes: ["718"]
+    - name: Rockingham 19
+      codes: ["719"]
+    - name: Rockingham 20
+      codes: ["720"]
+    - name: Rockingham 21
+      codes: ["721"]
+    - name: Rockingham 22
+      codes: ["722"]
+    - name: Rockingham 23
+      codes: ["723"]
+    - name: Rockingham 24
+      codes: ["724"]
+    - name: Rockingham 25
+      codes: ["725"]
+    - name: Rockingham 26
+      codes: ["726"]
+    - name: Rockingham 27
+      codes: ["727"]
+    - name: Rockingham 28
+      codes: ["728"]
+    - name: Rockingham 29
+      codes: ["729"]
+    - name: Rockingham 30
+      codes: ["730"]
+    - name: Rockingham 31
+      codes: ["702", "703"]
+    - name: Rockingham 32
+      codes: ["706", "707", "708"]
+    - name: Rockingham 33
+      codes: ["710", "711", "712"]
+    - name: Rockingham 34
+      codes: ["714", "715"]
+    - name: Rockingham 35
+      codes: ["716", "717"]
+    - name: Rockingham 36
+      codes: ["719", "720"]
+    - name: Rockingham 37
+      codes: ["721", "722"]
+    - name: Rockingham 38
+      codes: ["723", "724"]
+    - name: Rockingham 39
+      codes: ["726", "727", "728"]
+    - name: Rockingham 40
+      codes: ["729", "730"]
+    - name: Strafford 1
+      codes: ["801"]
+    - name: Strafford 2
+      codes: ["802"]
+    - name: Strafford 3
+      codes: ["803"]
+    - name: Strafford 4
+      codes: ["804"]
+    - name: Strafford 5
+      codes: ["805"]
+    - name: Strafford 6
+      codes: ["806"]
+    - name: Strafford 7
+      codes: ["807"]
+    - name: Strafford 8
+      codes: ["808"]
+    - name: Strafford 9
+      codes: ["809"]
+    - name: Strafford 10
+      codes: ["810"]
+    - name: Strafford 11
+      codes: ["811"]
+    - name: Strafford 12
+      codes: ["812"]
+    - name: Strafford 13
+      codes: ["813"]
+    - name: Strafford 14
+      codes: ["814"]
+    - name: Strafford 15
+      codes: ["815"]
+    - name: Strafford 16
+      codes: ["816"]
+    - name: Strafford 17
+      codes: ["817"]
+    - name: Strafford 18
+      codes: ["803", "804"]
+    - name: Strafford 19
+      codes: ["805", "806", "807", "808", "809"]
+    - name: Strafford 20
+      codes: ["810", "811"]
+    - name: Strafford 21
+      codes: ["813", "814", "815", "816", "817"]
+    - name: Sullivan 1
+      codes: ["901"]
+    - name: Sullivan 2
+      codes: ["902"]
+    - name: Sullivan 3
+      codes: ["903"]
+    - name: Sullivan 4
+      codes: ["904"]
+    - name: Sullivan 5
+      codes: ["905"]
+    - name: Sullivan 6
+      codes: ["906"]
+    - name: Sullivan 7
+      codes: ["902", "903"]
+    - name: Sullivan 8
+      codes: ["904", "905", "906"]
