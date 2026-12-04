@@ -221,7 +221,7 @@ holders:
   # end, 2027-01-11, are computed from "The lieutenant governor of Illinois
   # serves four-year terms. Inauguration takes place on the second Monday in
   # January following a gubernatorial election." (illinois.gov).
-  - id: 9e139cf7-9397-4737-95c6-a5245f39fd53
+  - id: c8b35f07-1a0b-4019-b476-9fa032494c5e
     office: lieutenant-governor
     name: Juliana Stratton
     party: Democrat
@@ -243,7 +243,7 @@ holders:
   # the Governor and Lieutenant Governor; it matches Open States' date and his
   # 2023 oath on a second Monday. Art. V, Sec. 2's sentence for this office
   # is a hand check.
-  - id: 6d3615e1-2fd9-4170-bb47-673d9f5f2f35
+  - id: 65ee6848-68bd-430d-890c-a121fb6e8577
     office: attorney-general
     name: Kwame Raoul
     party: Democrat

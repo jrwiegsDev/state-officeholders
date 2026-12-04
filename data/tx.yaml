@@ -196,7 +196,7 @@ holders:
   # regular term of an elective state, district, county, or precinct office
   # begins on January 1 of the year following the general election for state
   # and county officers." He was not on the 2026 ballot for this office.
-  - id: e2470c74-696c-418d-bf00-12a915635b0d
+  - id: 1c1b6320-5ed6-4739-9f53-389b724b0305
     office: attorney-general
     name: Ken Paxton
     party: Republican
@@ -229,7 +229,7 @@ holders:
   # and Gov't Code 301.001 ("The legislature shall convene ... on the second
   # Tuesday in January of each odd-numbered year"): 2027-01-12, then the next
   # Tuesday. "As soon thereafter as practicable" means the day may be later.
-  - id: 49580670-e2bc-41f7-9763-3fd2d0727452
+  - id: d73f10ee-69f2-4ca8-ac00-405c453a62d7
     office: governor
     name: Greg Abbott
     party: Republican
@@ -258,7 +258,7 @@ holders:
   # Art. IV, Sec. 16(a), "chosen at every election for Governor by the same
   # voters, in the same manner, continue in office for the same time", with
   # the Governor's dates above; no page read states his 2023 swearing-in.
-  - id: 402fa244-6986-4a4a-9377-749f1b329c01
+  - id: 22c1bff3-e936-4398-8d7c-95233e85b5c5
     office: lieutenant-governor
     name: Dan Patrick
     party: Republican
