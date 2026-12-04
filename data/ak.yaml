@@ -118,7 +118,7 @@ holders:
   # "Dunleavy was first elected Governor in 2018 and then again in 2022,
   # making him the first Republican Governor in Alaska to win re-election
   # since 1978." took_office_on is computed from Art. III, Sec. 4 for 2018.
-  - id: 2510050a-11b8-4c2f-9fde-f15e67f49d37
+  - id: 80f0f5f8-976d-427b-b980-ce3a23a23e84
     office: governor
     name: Mike Dunleavy
     party: Republican
@@ -132,7 +132,7 @@ holders:
 
   # Candidate list: "Jonathan S. "JKT" Kreiss-Tomkins / Zac Johnson ...
   # Registered Democrat / Nonpartisan".
-  - id: bd92a83a-b5ce-4dcd-99f1-057330b31456
+  - id: 8d0e5fc5-f11a-4c7a-a708-c5db6a96644d
     office: governor
     name: Jonathan S. "JKT" Kreiss-Tomkins
     party: Democrat
@@ -147,7 +147,7 @@ holders:
   # "Today Lt. Gov. Nancy Dahlstrom announced that the Division of Elections
   # will certify Treg Taylor's nomination" (2026-09-04). Her party and the
   # date she first took office are not on an official page read yet.
-  - id: 877b2058-8de6-4c99-96c9-024ec1a860b6
+  - id: 6b940121-937e-47ba-916a-626b67fe54f4
     office: lieutenant-governor
     name: Nancy Dahlstrom
     terms:

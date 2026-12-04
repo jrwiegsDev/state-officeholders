@@ -274,7 +274,7 @@ holders:
   # 2031-01-07, both computed from Art. III, Sec. 24 ("begin on the first
   # Tuesday in January next after their election") and Sec. 21 ("shall be
   # 4 years"). next_election is computed from Art. V, Sec. 1.
-  - id: 3ff90ac3-ed96-44fe-abc8-022f70373b49
+  - id: d1ed8b9a-53e1-4cd6-b1b2-ef6632fbde5d
     office: attorney-general
     name: Kathy Jennings
     party: Democrat
