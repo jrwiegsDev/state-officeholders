@@ -137,3 +137,85 @@ def test_a_retention_vote_needs_its_date():
     retained = holder(next_election_kind="retention")
 
     assert "needs a date" in refusal(state([office()], [retained]))
+
+
+def house(**changes):
+    """A state house elected by district, its holders from Open States."""
+    house_fields = {
+        "slug": "state-house",
+        "title": "State Representative",
+        "category": "legislature",
+        "districts": "lower",
+        "holders_from": "openstates",
+        "term_years": 2,
+    }
+    return office(**(house_fields | changes))
+
+
+def with_names(district_names, offices=None):
+    """A state file with a house and the given district names."""
+    data = state(offices if offices is not None else [house()])
+    data["district_names"] = district_names
+    return data
+
+
+def test_district_names_say_which_map_districts_a_name_stands_for():
+    names = {
+        "lower": [
+            {"name": "First Essex", "codes": ["D01"]},
+            # A floterial district sits over several base districts.
+            {"name": "Belknap 7", "codes": ["001", "002"]},
+            {"name": "10A", "codes": ["010"], "seat": "Seat A"},
+        ]
+    }
+
+    loaded = StateFile.model_validate(with_names(names))
+
+    essex, floterial, seat_a = loaded.district_names["lower"]
+    assert essex.codes == ["D01"]
+    assert floterial.codes == ["001", "002"]
+    assert seat_a.seat == "Seat A"
+
+
+def test_a_file_needs_no_district_names():
+    assert StateFile.model_validate(state([house()])).district_names == {}
+
+
+def test_district_names_need_an_office_elected_from_that_map():
+    names = {"upper": [{"name": "First Essex", "codes": ["D01"]}]}
+
+    assert "no office here is elected from upper" in refusal(with_names(names))
+
+
+def test_a_name_is_listed_once_per_map():
+    names = {
+        "lower": [
+            {"name": "First Essex", "codes": ["D01"]},
+            {"name": "First Essex", "codes": ["D02"]},
+        ]
+    }
+
+    assert "lower lists First Essex more than once" in refusal(with_names(names))
+
+
+def test_a_seat_with_no_district_says_why():
+    names = {"lower": [{"name": "Passamaquoddy Tribe", "codes": []}]}
+
+    assert "Passamaquoddy Tribe: no district, so give a note" in refusal(
+        with_names(names)
+    )
+
+
+def test_a_seat_with_no_district_and_a_note_loads():
+    note = "A nonvoting tribal seat, not elected from a district on the map."
+    names = {"lower": [{"name": "Passamaquoddy Tribe", "codes": [], "note": note}]}
+
+    loaded = StateFile.model_validate(with_names(names))
+
+    assert loaded.district_names["lower"][0].note == note
+
+
+def test_a_name_lists_each_code_once():
+    names = {"lower": [{"name": "Belknap 7", "codes": ["001", "001"]}]}
+
+    assert "Belknap 7 lists a code more than once" in refusal(with_names(names))
