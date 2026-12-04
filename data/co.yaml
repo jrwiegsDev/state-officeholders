@@ -1,0 +1,430 @@
+# Colorado: its elected state offices.
+#
+# The constitution and the Election Code were read in the Office of
+# Legislative Legal Services' PDFs, which the Secretary of State's "Election
+# Laws, Rules, & Resources" page links: the constitution at
+# https://olls.info/crs/crs2026-title-00.pdf and Title 1 (Elections) at
+# https://olls.info/crs/crs2026-title-01.pdf, both on 2026-12-04. The
+# legislature's own constitution page links only to LexisNexis, which asked
+# for a CAPTCHA. The 2026 results come from the Secretary of State's certified
+# statewide abstract, a scanned PDF read page by page in a rendered page on
+# 2026-12-04; its page 1 is the certificate, signed "this twenty seventh day
+# of November 2026".
+#
+# Who runs elections: the elected Secretary of State. "In Colorado, the
+# secretary of state is the chief state election official and, in that
+# capacity, is charged by HAVA and existing state statutory provisions with
+# responsibility for supervising the conduct of elections" (C.R.S.
+# 1-1.5-101(1)(h)).
+#
+# Governor and Lieutenant Governor are one joint ticket: "The governor and
+# the lieutenant governor shall be chosen jointly by the casting by each voter
+# of a single vote applicable to both offices." (Const. Art. IV, Sec. 3). A
+# major party's Lieutenant Governor is not on its primary ballot: "The
+# nomination of a major political party for lieutenant governor shall be made
+# by the party's candidate for governor." (C.R.S. 1-4-502(3)(a)).
+#
+# Ballot: parties nominate. "a primary election shall be held on the last
+# Tuesday in June of even - numbered years to nominate candidates of political
+# parties to be voted for at the succeeding general election." (C.R.S.
+# 1-4-101(1)). Unaffiliated voters may vote in one major party's primary
+# ("Major parties are required to allow unaffiliated voters to vote in their
+# primary election.",
+# https://www.coloradosos.gov/pubs/elections/FAQs/primaryElectionsFAQ.html),
+# but the primary still nominates each party's candidates, so it is not
+# top-two. Party labels: the abstract prints "(DEM)" and "(REP)", and the 2024
+# biennial abstract maps them: "DEM | Democratic", "REP | Republican"
+# (https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf,
+# PDF page 5); written below as Democrat and Republican.
+#
+# Terms, Art. IV, Sec. 1(1): the five executives each "hold his office for the
+# term of four years, commencing on the second Tuesday of January in the year
+# 1967, and each fourth year thereafter." Applied to the calendar that gives
+# 2019-01-08, 2023-01-10, 2027-01-12 and 2031-01-14; each of those dates below
+# is computed from that rule, and no page read states the 2027 inauguration
+# date. Art. IV, Sec. 1(2): no executive "shall serve more than two
+# consecutive terms in such office"; all five 2023-2027 holders were in their
+# second term, so every executive office was open in 2026. The next regular
+# election, 2030-11-05, is computed from C.R.S. 1-4-204 ("At the general
+# election in 1982 and every fourth year thereafter") and C.R.S. 1-4-201 ("on
+# the Tuesday succeeding the first Monday of November in every even - numbered
+# year").
+#
+# Left out because they are appointed:
+# - State Auditor: "The general assembly, by a majority vote of the members
+#   elected to and serving in each house, shall appoint, without regard to
+#   political affiliation, a state auditor ... to serve for a term of five
+#   years" (Art. V, Sec. 49(1)); the elected auditor's section, Art. IV, Sec.
+#   21, is repealed.
+# - Commissioner of Education (the old Superintendent of Public Instruction):
+#   "commissioner of education shall be appointed by the board of education"
+#   (Art. IX, Sec. 1(2)).
+# - Insurance Commissioner, Commissioner of Agriculture and the State Land
+#   Board: none is among the five elected executives (Art. IV, Sec. 1(1);
+#   C.R.S. 1-4-204) or on the Secretary of State's 2026 offices list; the
+#   general rule is that "The governor shall nominate, and, by and with the
+#   consent of the senate, appoint all officers whose offices are established
+#   by this constitution, or which may be created by law, and whose
+#   appointment or election is not otherwise provided for" (Art. IV, Sec.
+#   6(1)). The statutes that create each of them were not read.
+state: CO
+
+offices:
+  # Art. IV, Sec. 1(1): "The executive department shall include the governor,
+  # lieutenant governor, secretary of state, state treasurer, and attorney
+  # general". C.R.S. 1-4-204: "At the general election in 1982 and every
+  # fourth year thereafter, the following state officers shall be elected: One
+  # governor, one lieutenant governor, one secretary of state, one state
+  # treasurer, and one attorney general." The 2026 offices list: "Governor/Lt.
+  # Governor | Statewide | 4 Years".
+  #
+  # Curated: Open States lists Polis, Primavera, Griswold and Weiser with
+  # terms from 2023-01-10 to 2027-01-12 and no one after them, and has no
+  # State Treasurer (checked 2026-12-04). Every 2026 race was certified on
+  # 2026-11-27 and the new terms begin 2027-01-12, so all five offices are
+  # curated here, with the certified winners listed beside the holders they
+  # replace.
+  #
+  # "The supreme executive power of the state shall be vested in the
+  # governor, who shall take care that the laws be faithfully executed." (Art.
+  # IV, Sec. 2). No action link: governor.colorado.gov timed out and
+  # www.colorado.gov/governor/ answered HTTP 403 (hand check).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://olls.info/crs/crs2026-title-00.pdf
+      - https://www.coloradosos.gov/pubs/elections/vote/officeUpForElection.html
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+
+  # Elected jointly with the Governor: "The lieutenant governor shall be
+  # elected jointly with the governor." (C.R.S. 1-4-204). If the office of
+  # governor becomes vacant "the lieutenant governor shall take the oath of
+  # office and shall become governor" (Art. IV, Sec. 13(1)). No action link:
+  # ltgovernor.colorado.gov refused (hand check).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://olls.info/crs/crs2026-title-00.pdf
+      - https://olls.info/crs/crs2026-title-01.pdf
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+
+  # The offices list: "Secretary of State | Statewide | 4 Years". The chief
+  # state election official (C.R.S. 1-1.5-101(1)(h), quoted at the top).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://olls.info/crs/crs2026-title-00.pdf
+      - https://www.coloradosos.gov/pubs/elections/vote/officeUpForElection.html
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+    actions:
+      # Loaded 2026-12-04 with the title "Go Vote Colorado - Colorado
+      # Secretary of State" and the links "Find my registration", "Check my
+      # mail ballot status" and "Cure my ballot".
+      - label: Register to vote or check your voter record
+        url: https://www.coloradosos.gov/voter/pages/pub/home.xhtml
+
+  # The offices list: "State Treasurer | Statewide | 4 Years". The Treasurer
+  # runs unclaimed property: "The Colorado State Treasurer currently maintains
+  # a list of over 16.5 million names of individuals as well as businesses for
+  # whom property is available." The Treasury's own site
+  # (treasury.colorado.gov) refused (hand check).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://olls.info/crs/crs2026-title-00.pdf
+      - https://www.coloradosos.gov/pubs/elections/vote/officeUpForElection.html
+      - https://unclaimedproperty.colorado.gov/
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+    actions:
+      # Loaded 2026-12-04 in a rendered page with "Search for Unclaimed
+      # Property" and a "Name or Business Name" field.
+      - label: Search for unclaimed property
+        url: https://unclaimedproperty.colorado.gov/app/claim-search
+
+  # The offices list: "Attorney General | Statewide | 4 Years". The
+  # Attorney General's Consumer Protection Section "investigates and
+  # prosecutes violations of Colorado's consumer protection laws"
+  # (https://stopfraudcolorado.gov/about-us/). coag.gov answers tools with a
+  # bot challenge (hand check).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://olls.info/crs/crs2026-title-00.pdf
+      - https://www.coloradosos.gov/pubs/elections/vote/officeUpForElection.html
+      - https://www.coloradosos.gov/pubs/elections/Candidates/qualifications.html
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+    actions:
+      # Loaded 2026-12-04. Stop Fraud Colorado is provided by the Attorney
+      # General's Office "to help educate Coloradans on how to protect
+      # themselves from scams and fraud, and to report consumer
+      # protection-related issues to the attorney general."
+      - label: Learn about scams and report fraud to the Attorney General
+        url: https://stopfraudcolorado.gov/
+
+  # "The Colorado Senate is comprised of 35 Senators who are elected to
+  # four-year terms." "The Colorado House of Representatives is comprised of
+  # 65 Representatives. Representatives are elected every two years from the
+  # district in which they live". Art. V, Sec. 3(1): "Senators shall be
+  # elected for the term of four years and representatives for the term of two
+  # years." Art. V, Sec. 45: "one to be elected from each senatorial and each
+  # representative district", so every district has one seat and is named by
+  # a plain number. The Senate is staggered: the 2026 ballot carried half the
+  # seats plus four half-terms (SD 17, 21, 29, 31: "*These offices on ballot
+  # in 2026 due to vacancies; election to fill the remainder of 2025-2029
+  # term."). C.R.S. 1-4-502(1) names "member of the general assembly" among
+  # the offices nominated by party primary or assembly.
+  #
+  # Seating: "The term of service of the members of the general assembly
+  # shall begin on the convening of the first regular session of the general
+  # assembly next after their election." (Art. V, Sec. 7). The legislature's
+  # home page: "The First Regular Session of the Seventy-sixth General
+  # Assembly will convene on January 11, 2027." That day is a Monday, while
+  # Art. V, Sec. 7 says "no later than the second Wednesday of January" and
+  # past sessions convened on Wednesdays; which is right is an open question.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://content.leg.colorado.gov/agencies/senate
+      - https://olls.info/crs/crs2026-title-00.pdf
+      - https://www.coloradosos.gov/pubs/elections/vote/officeUpForElection.html
+      - https://leg.colorado.gov/
+
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://content.leg.colorado.gov/agencies/house-of-representatives
+      - https://olls.info/crs/crs2026-title-00.pdf
+      - https://leg.colorado.gov/
+
+holders:
+  # Every date below is computed from Art. IV, Sec. 1(1) ("commencing on the
+  # second Tuesday of January in the year 1967, and each fourth year
+  # thereafter"; see the top). The current holders' terms run 2023-01-10 to
+  # 2027-01-12. Each first took office 2019-01-08: the Secretary of State's
+  # directories show each with "2019-2023" (2018 abstract) and "2023-2027"
+  # (2022 abstract and 2024 biennial abstract), an unbroken stretch, and the
+  # day is computed from the same rule. Their party is the directories' "DEM".
+  # All five are term-limited (Art. IV, Sec. 1(2)), so none has a next
+  # election in the office.
+  #
+  # The winners are from the certified statewide abstract ("I, Jena Griswold,
+  # Secretary of State of the State of Colorado, certify that the county
+  # abstracts of votes cast submitted in the State of Colorado have been
+  # compiled and totaled.", signed 2026-11-27), with the party label it
+  # prints. Their terms run 2027-01-12 to 2031-01-14, and the next election,
+  # 2030-11-05, is computed from C.R.S. 1-4-204 and 1-4-201 (see the top);
+  # each may seek a second term.
+
+  # 2022 directory: "Governor ... Jared Polis | DEM | Boulder | State |
+  # 2023-2027"; 2018 directory: "Jared Polis | DEM | Boulder | State |
+  # 2019-2023". Dates computed from Art. IV, Sec. 1(1).
+  - id: abb86eb0-a596-4bb3-a3b9-9b14871d78cd
+    office: governor
+    name: Jared Polis
+    party: Democrat
+    took_office_on: 2019-01-08
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2027-01-12
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/Abstract/2022/directory/governor.html
+      - https://www.coloradosos.gov/pubs/elections/Results/Abstract/2018/directory/governor.html
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+
+  # Now the Attorney General (listed under that office too). PDF page 6:
+  # "Governor/Lieutenant Governor: Victor Marx / George Washington Markert
+  # (REP) 890,538 33.21%; Phil Weiser / Lesley Dahlkemper (DEM) 1,639,208
+  # 61.13%". took_office_on and both term dates computed from Art. IV, Sec.
+  # 1(1).
+  # Same id as Weiser's row for the office held now: an id is the person.
+  - id: 3f540f43-11d2-459a-9845-8f64114e8c6c
+    office: governor
+    name: Phil Weiser
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+        ends_on: 2031-01-14
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+
+  # 2022 directory: "Lieutenant Governor ... Dianne Primavera | DEM | State |
+  # 2023-2027"; 2018 directory: "Dianne Primavera | DEM | Broomfield | State |
+  # 2019-2023". Dates computed from Art. IV, Sec. 1(1).
+  - id: a88d5ca7-3df0-4072-8b79-2c709eeda2da
+    office: lieutenant-governor
+    name: Dianne Primavera
+    party: Democrat
+    took_office_on: 2019-01-08
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2027-01-12
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/Abstract/2022/directory/governor.html
+      - https://www.coloradosos.gov/pubs/elections/Results/Abstract/2018/directory/governor.html
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+
+  # PDF page 6: "Phil Weiser / Lesley Dahlkemper (DEM) 1,639,208 61.13%".
+  # Dates computed from Art. IV, Sec. 1(1).
+  - id: ee1993ef-4d0d-44b4-b662-88e7afddf87c
+    office: lieutenant-governor
+    name: Lesley Dahlkemper
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+        ends_on: 2031-01-14
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+
+  # "Jena Marie Griswold is Colorado's 39th Secretary of State. She was first
+  # elected in 2018 as the youngest elected Secretary of State in the United
+  # States. She was reelected to the office in 2022." 2022 directory:
+  # "Secretary of State ... Jena Griswold | DEM | State | 2023-2027". She is
+  # the Attorney General-elect (listed under that office too). Dates
+  # computed from Art. IV, Sec. 1(1).
+  - id: 222ad78d-4e4f-42a3-9646-e29c2cd03743
+    office: secretary-of-state
+    name: Jena Griswold
+    party: Democrat
+    took_office_on: 2019-01-08
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2027-01-12
+    sources:
+      - https://www.coloradosos.gov/pubs/info_center/biography.html
+      - https://www.coloradosos.gov/pubs/elections/Results/Abstract/2022/directory/secretary.html
+
+  # PDF page 6: "Secretary of State: Amanda Gonzalez (DEM) 1,600,313 60.21%;
+  # James Wiley (REP) 975,549 36.70%". Dates computed from Art. IV, Sec. 1(1).
+  - id: 83d0207b-25cb-4f21-b40d-e4e15ddaeee7
+    office: secretary-of-state
+    name: Amanda Gonzalez
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+        ends_on: 2031-01-14
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+
+  # "STATE TREASURER DAVE YOUNG WELCOMES YOU TO THE GREAT COLORADO PAYBACK!"
+  # (read in a rendered page). 2022 directory: "State Treasurer ... Dave Young
+  # | DEM | Greeley | State | 2023-2027"; 2018 directory: "Dave Young | DEM |
+  # Greeley | State | 2019-2023". Dates computed from Art. IV, Sec. 1(1).
+  - id: 13213326-145c-423d-b773-334613154ffc
+    office: treasurer
+    name: Dave Young
+    party: Democrat
+    took_office_on: 2019-01-08
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2027-01-12
+    sources:
+      - https://unclaimedproperty.colorado.gov/
+      - https://www.coloradosos.gov/pubs/elections/Results/Abstract/2022/directory/treasurer.html
+      - https://www.coloradosos.gov/pubs/elections/Results/Abstract/2018/directory/treasurer.html
+
+  # PDF page 6: "State Treasurer: Jeff Bridges (DEM) 1,553,308 58.85%; Kevin
+  # Grantham (REP) 1,016,653 38.52%". Dates computed from Art. IV, Sec. 1(1).
+  - id: db067928-0880-48a5-a568-803ea543004c
+    office: treasurer
+    name: Jeff Bridges
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+        ends_on: 2031-01-14
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+
+  # 2022 directory: "Attorney General ... Phil Weiser | DEM | Denver | State |
+  # 2023-2027"; 2018 directory: "Phil Weiser | DEM | Denver | State |
+  # 2019-2023". He is the Governor-elect (listed under that office too).
+  # Dates computed from Art. IV, Sec. 1(1).
+  - id: 3f540f43-11d2-459a-9845-8f64114e8c6c
+    office: attorney-general
+    name: Phil Weiser
+    party: Democrat
+    took_office_on: 2019-01-08
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2027-01-12
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/Abstract/2022/directory/attorneyGeneral.html
+      - https://www.coloradosos.gov/pubs/elections/Results/Abstract/2018/directory/attorneyGeneral.html
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+
+  # PDF page 7: "Attorney General: Michael J. Allen (REP) 1,083,814 40.97%;
+  # Jena Griswold (DEM) 1,561,708 59.03%". Dates computed from Art. IV, Sec.
+  # 1(1).
+  # Same id as Griswold's row for the office held now: an id is the person.
+  - id: 222ad78d-4e4f-42a3-9646-e29c2cd03743
+    office: attorney-general
+    name: Jena Griswold
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+        ends_on: 2031-01-14
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html

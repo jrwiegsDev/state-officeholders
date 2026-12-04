@@ -1,0 +1,408 @@
+# Arizona: its elected state offices.
+#
+# Every Secretary of State host (azsos.gov, my.arizona.vote, arizona.vote and
+# others) and azed.gov and asmi.az.gov answer even robots.txt with HTTP 403
+# (a Cloudflare challenge), so none of their pages was read. The facts below
+# come from the Constitution on azleg.gov (Art. V, Sec. 1), the Citizens
+# Clean Elections Commission (a state agency) and its 2026 general election
+# Voter Education Guide, the Secretary of State's statewide results site
+# (hosted by its vendor at app.enhancedvoting.com, linked by Clean Elections
+# as "Statewide Results"), and the Governor's, Attorney General's and
+# Treasurer's own sites, all read 2026-12-04.
+#
+# Who runs elections: the elected Secretary of State. "The Arizona Secretary
+# of State acts as the Chief Election Officer." (Voter Education Guide, PDF
+# p. 17). The state canvass: "November 23, 2026: State Canvass of Election -
+# The Secretary of State, the Governor, and the Chief Justice of the Supreme
+# Court." (https://www.azcleanelections.gov/state-general-results)
+#
+# Governor and Lieutenant Governor: one joint ticket, first used in 2026.
+# Art. V, Sec. 1(C): "each nominee for the office of governor shall name a
+# lieutenant governor nominee and shall run on a ticket as a joint candidate
+# in the general election with that nominee for the office of lieutenant
+# governor", and "a single vote for a nominee for governor shall constitute
+# a vote for that nominee's ticket, including the nominee for lieutenant
+# governor."
+#
+# Terms, Art. V, Sec. 1(A): "The executive department shall consist of the
+# governor, lieutenant governor, secretary of state, attorney general, state
+# treasurer and superintendent of public instruction, each of whom shall
+# hold office for four years beginning on the first Monday of January, 1971
+# next after the regular general election in 1970." Applied to the calendar
+# that gives 2023-01-02, 2027-01-04 and 2031-01-06; each of those dates below
+# is computed from that rule. The rule does not cover the State Mine
+# Inspector (Art. XIX, not read), so that office's term dates are unknown.
+#
+# Ballot: party primaries nominate. "A primary election serves to narrow down
+# each recognized political party's candidates. The candidates that win the
+# nomination in the primary election advance to the general election."
+# (https://www.azcleanelections.gov/how-to-vote/primary-election)
+#
+# Certification: the results site is headed "2026 General Election November
+# 3, 2026 OFFICIAL RESULTS Last Updated Monday, November 23, 2026 at 4:14:34
+# PM", the state canvass date, with every statewide contest at "Localities
+# reporting 15/15". The holders-elect below are taken as certified on that
+# header; the signed canvass on azsos.gov is a hand check.
+#
+# Appointed offices left out: none confirmed. Arizona elects no auditor,
+# comptroller, insurance, agriculture or land commissioner (Clean Elections'
+# list of offices voters choose names none of them), but no page read says
+# those posts are appointed. The Corporation Commission, which is elected,
+# is left for a later pass: its sitting members and term dates are not read.
+state: AZ
+
+offices:
+  # Open States lists Governor Hobbs, Secretary of State Fontes and Attorney
+  # General Mayes with terms ending 2027-01-04 and no one after (checked
+  # 2026-12-04). All three were re-elected and certified for terms beginning
+  # 2027-01-04, so those offices are curated here. Open States has no
+  # Lieutenant Governor, Treasurer, Superintendent or Mine Inspector, so
+  # those are curated too.
+
+  # Clean Elections: "The governor is elected by a popular vote to a
+  # four-year term. The governor may not serve more than two terms,
+  # consecutively."
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.azleg.gov/const/5/1.htm
+      - https://www.azcleanelections.gov/how-government-works/arizona-governor
+      - https://www.azcleanelections.gov/how-to-vote/primary-election
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, heading "Assistance Request"). The
+      # office "is best able to assist people with issuing involving state
+      # agencies."
+      - label: Ask the Governor's office for help with a state agency
+        url: https://azgovernor.gov/office-arizona-governor/form/assistance-request
+
+  # A new office. Clean Elections: "The first time voters will be choosing an
+  # Arizona Lieutenant Governor will be in 2026. This new official position
+  # for the state was created as a result of Proposition 131". Guide, PDF
+  # p. 17: "LIEUTENANT GOVERNOR (VOTE JOINTLY WITH GOVERNOR): 4 YEAR TERM".
+  # Open States has no holder: the office has none before its first term
+  # begins on 2027-01-04 (computed from Art. V, Sec. 1(A)), which is not a
+  # vacancy. No office site exists yet, so no action link.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.azleg.gov/const/5/1.htm
+      - https://www.azcleanelections.gov/how-government-works/lieutenant-governor
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+
+  # Guide, PDF p. 17: "SECRETARY OF STATE (VOTE FOR 1): 4 YEAR TERM ... The
+  # Arizona Secretary of State acts as the Chief Election Officer." No action
+  # link: the Voter Information Portal (my.arizona.vote) answers robots.txt
+  # with HTTP 403, so it was not opened (hand check).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.azleg.gov/const/5/1.htm
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+
+  # Clean Elections: "The Attorney General is elected to a four-year term but
+  # cannot serve more than two consecutive terms."
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.azleg.gov/const/5/1.htm
+      - https://www.azcleanelections.gov/how-government-works/arizona-state-attorney-general
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, title "File a Consumer Complaint |
+      # Attorney General's Office").
+      - label: File a consumer complaint with the Attorney General
+        url: https://www.azag.gov/complaints/consumer
+
+  # Clean Elections: "The state treasurer is elected during midterm elections
+  # to a four-year term." The Treasurer is the state's "chief banker and
+  # investment officer" (aztreasury.gov). Open States has no holder.
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.azleg.gov/const/5/1.htm
+      - https://www.azcleanelections.gov/how-government-works/arizona-state-treasurer
+      - https://www.aztreasury.gov/
+    actions:
+      # Loaded 2026-12-04 (HTTP 200; "Brought to you by the Arizona
+      # Financial Literacy Task Force").
+      - label: Financial education resources from the Treasurer
+        url: https://www.aztreasury.gov/financial-education
+
+  # Clean Elections: "In Arizona, voters elect a Superintendent of Public
+  # Instruction during midterm election years. Superintendents of Public
+  # instruction are limited to two consecutive terms." The 2026 nominees ran
+  # under party labels after party primaries. Open States has no holder. No
+  # action link: azed.gov answers robots.txt with HTTP 403 (hand check).
+  - slug: superintendent-of-public-instruction
+    title: Superintendent of Public Instruction
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.azleg.gov/const/5/1.htm
+      - https://www.azcleanelections.gov/how-government-works/arizona-state-superintendent
+
+  # Guide, PDF p. 18: "STATE MINE INSPECTOR (VOTE FOR 1): 4 YEAR TERM ... The
+  # Arizona Mine Inspector is in charge of inspecting the safety and
+  # conditions of mines in the state". Clean Elections: the Mine Inspector
+  # "can serve up to four consecutive terms." The office is in Const. Art.
+  # XIX, not read, so its term dates are unknown. Open States has no holder.
+  # No action link: asmi.az.gov answers robots.txt with HTTP 403.
+  - slug: mine-inspector
+    title: State Mine Inspector
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+      - https://www.azcleanelections.gov/how-government-works/mine-inspector
+
+  # Clean Elections: "Arizona has 30 legislative districts. ... Each district
+  # elects one senator and two representatives." The Senate is "made up of
+  # 30 Senators, one from each of Arizona's 30 legislative districts. They
+  # serve two years terms". Guide, PDF p. 18: "STATE SENATOR (VOTE FOR NOT
+  # MORE THAN 1): 2 YEAR TERM". The results list "State Senator - District
+  # No. 1" through No. 30 with each candidate's party. The day members take
+  # their seats is not read (Art. IV, Part 2; hand check).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.azcleanelections.gov/how-government-works/arizona-state-senators-and-representatives
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+      - https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection
+
+  # The House is "made up of 60 Representatives, two from each of Arizona's
+  # 30 legislative districts". Guide, PDF p. 19: "STATE HOUSE OF
+  # REPRESENTATIVES (VOTE FOR NOT MORE THAN 2): 2 YEAR TERM". The two are
+  # elected together ("State Representative - District No. 1 Vote for 2"),
+  # with no seat letters or positions.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 2
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.azcleanelections.gov/how-government-works/arizona-state-senators-and-representatives
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+      - https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection
+
+holders:
+  # Every term date below is computed from Art. V, Sec. 1(A) (see the top):
+  # current terms 2023-01-02 to 2027-01-04, next terms 2027-01-04 to
+  # 2031-01-06. Winners are from the results site's "OFFICIAL RESULTS"
+  # header, last updated 2026-11-23 (see the top), with the party it prints.
+  # A re-elected holder keeps one row, dated to the term now running.
+
+  # "Sworn in January 2, 2023 Arizona's 24th Governor" (azgovernor.gov).
+  # Results: "Katie Hobbs (DEM) / John Giles (PND) Democratic 55.63%
+  # 1,434,824; Andy Biggs (REP) / Sine Kerr (REP) Republican 42.43%
+  # 1,094,393". Re-elected 2026 (certified); next term begins 2027-01-04,
+  # ends 2031-01-06, both computed from Art. V, Sec. 1(A)'s "four years
+  # beginning on the first Monday of January".
+  - id: 089ad9a4-f728-47f6-afce-bb587f27ecab
+    office: governor
+    name: Katie Hobbs
+    party: Democrat
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://azgovernor.gov/governor/meet-governor-katie-hobbs
+      - https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection
+
+  # The first Lieutenant Governor. Art. V, Sec. 1(C): "For any winning
+  # candidate for governor at the general election, that winning candidate's
+  # joint candidate for lieutenant governor is the winning candidate for
+  # lieutenant governor." Results: "Katie Hobbs (DEM) / John Giles (PND)
+  # Democratic 55.63% 1,434,824". Party: the results print "(PND)", and the
+  # guide (PDF p. 22) reads "John Giles (Hobbs) Party: Independent", so he is
+  # written Independent. Term 2027-01-04 to 2031-01-06, computed from Art. V,
+  # Sec. 1(A)'s "four years beginning on the first Monday of January".
+  - id: 8bbb4cb8-b12d-462f-8f81-781de6ee4239
+    office: lieutenant-governor
+    name: John Giles
+    party: Independent
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+      - https://www.azleg.gov/const/5/1.htm
+
+  # Guide, PDF p. 24 (the candidate's own statement): "Adrian Fontes Party:
+  # Democratic ... In 2022, Adrian Fontes was elected Arizona's 21st
+  # Secretary of State. ... Since January 2023, Secretary Fontes has
+  # strengthened election integrity". took_office_on is computed from that
+  # and Art. V, Sec. 1(A)'s "first Monday of January". Results: "Adrian
+  # Fontes Democratic 54.88% 1,402,340; Alexander Kolodin Republican 43.56%
+  # 1,113,173". Re-elected 2026 (certified); next term begins 2027-01-04,
+  # ends 2031-01-06, both computed from Art. V, Sec. 1(A)'s "four years
+  # beginning on the first Monday of January".
+  - id: 2304f99e-ca6d-4a33-b702-8082eabdfbaf
+    office: secretary-of-state
+    name: Adrian Fontes
+    party: Democrat
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+      - https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection
+
+  # "She is honored to serve as Arizona's 27th Attorney General" (azag.gov);
+  # no page read gives the day she took office, so it is left out. Guide,
+  # PDF p. 26: "Kris Mayes Party: Democratic". Results: "Kris Mayes
+  # Democratic 55.49% 1,414,242; Warren Petersen Republican 44.43%
+  # 1,132,437". Re-elected 2026 (certified); next term begins 2027-01-04,
+  # ends 2031-01-06, both computed from Art. V, Sec. 1(A)'s "four years
+  # beginning on the first Monday of January".
+  - id: 2e5f827a-4a3d-4000-8b02-a427536d9048
+    office: attorney-general
+    name: Kris Mayes
+    party: Democrat
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://www.azag.gov/kris-mayes
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+      - https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection
+
+  # "The Honorable Kimberly Yee serves as the 36th Treasurer of Arizona. ...
+  # since she took office in January 2019." (aztreasury.gov). took_office_on
+  # is computed from that and Art. V, Sec. 1(A)'s "first Monday of January".
+  # Guide, PDF p. 28: "Kimberly Yee Party: Republican" (she ran for
+  # Superintendent in 2026 and lost, so she holds no office after this term).
+  - id: e455e667-60d8-441c-b495-f5a8695fdde8
+    office: treasurer
+    name: Kimberly Yee
+    party: Republican
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+    sources:
+      - https://www.aztreasury.gov/
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+
+  # Results: "State Treasurer ... Nick Mansour Democratic 53.86% 1,360,017;
+  # Elijah Norton Republican 46.05% 1,162,900". Term 2027-01-04 to
+  # 2031-01-06, computed from Art. V, Sec. 1(A)'s "four years beginning on
+  # the first Monday of January".
+  - id: 79e34d32-8974-4109-bb66-d09e32778df6
+    office: treasurer
+    name: Nick Mansour
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection
+
+  # "Tom Horne, State Superintendent of Public Instruction" (azed.gov, read
+  # in batch 1 before its robots.txt was known to answer HTTP 403; not
+  # re-read). The name needs a hand check, and so do his party and the date
+  # he took office, which no official page read gives. The term dates are
+  # the office's, computed from Art. V, Sec. 1(A).
+  - id: 14b8b5c9-7bc0-4a7c-a621-13fd99b63484
+    office: superintendent-of-public-instruction
+    name: Tom Horne
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+    sources:
+      - https://www.azed.gov/
+
+  # Results: "Superintendent of Public Instruction ... Teresa Leyba Ruiz
+  # Democratic 53.22% 1,346,133; Kimberly Yee Republican 46.66% 1,180,320".
+  # Term 2027-01-04 to 2031-01-06, computed from Art. V, Sec. 1(A)'s "four
+  # years beginning on the first Monday of January".
+  - id: 81ab39c3-7ea3-495e-bdeb-955e274301bd
+    office: superintendent-of-public-instruction
+    name: Teresa Leyba Ruiz
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection
+
+  # Governor's release, "September 12, 2025 ... Today, Governor Katie Hobbs
+  # appointed Walter Lesley "Les" Presmyk to serve as the State Mine
+  # Inspector. ... Governor Hobbs' appointment comes after the resignation of
+  # Paul Marsh on August 15th." took_office_on is the appointment date; no
+  # swearing-in date was found. He serves the rest of Marsh's term, whose
+  # dates are in Art. XIX (not read), so they are left out. Guide, PDF p. 29:
+  # "Walter "Les" Presmyk Party: Republican". His name is written as the
+  # guide and results print it.
+  #
+  # Left out: Brian Matlock (Democratic), who won the 2026 race ("Brian
+  # Matlock Democratic 52.73% 1,314,969; Walter "Les" Presmyk Republican
+  # 47.16% 1,175,949"). The day his term begins is in Art. XIX, not read, so
+  # he is listed once it is known (hand check).
+  - id: 35d33565-7334-4a19-b4da-1c99e82bd0a7
+    office: mine-inspector
+    name: Walter "Les" Presmyk
+    party: Republican
+    took_office_on: 2025-09-12
+    sources:
+      - https://azgovernor.gov/office-arizona-governor/news/2025/09/governor-katie-hobbs-appoints-les-presmyk-serve-state-mine
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
