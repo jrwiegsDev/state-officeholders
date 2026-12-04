@@ -1,0 +1,252 @@
+# Maine: its elected state offices.
+#
+# The constitution was read in the Legislature's PDF "CONSTITUTION OF THE
+# STATE OF MAINE (Arranged by the Chief Justice ... with 2024 Rearrangement
+# Notes)"
+# (https://legislature.maine.gov/ros/LawsOfMaine/Content/documents/2024%20Constitution%20of%20Maine.pdf,
+# linked from the legislature's home page) on 2026-12-04; every "Art." quote
+# below is from it. The Maine Revised Statutes were read one page per section
+# at https://legislature.maine.gov/statutes/<title>/title<title>sec<section>.html
+# ("Data for this page extracted on 10/05/2026"). The 133rd Legislature's
+# first-day papers are the House Calendar for 2026-12-02
+# (https://legislature.maine.gov/house/HouseActivities/HouseCalendarDetails/699)
+# and the Senate Advance Journal and Calendar for 2026-12-02
+# (https://legislature.maine.gov/uploads/visual_edit/s-20261202.pdf, with four
+# supplements, linked from https://legislature.maine.gov/133rd-senate-calendars).
+#
+# Every page on www.maine.gov (the Governor, the Secretary of State and its
+# election results, the Attorney General, the Treasurer, the State Auditor) is
+# closed to tools: its robots.txt answered HTTP 403 from CloudFront ("Request
+# blocked") twice on 2026-12-04. So no 2026 result for Governor was read, and
+# no executive office has an action link (hand check).
+#
+# Who runs elections: the Secretary of State, Shenna Bellows, who is chosen by
+# the Legislature, not by voters (see the left-out offices below). The
+# Legislators' Handbook for the 133rd says the Secretary of State is required
+# "to administer state election laws" (https://legislature.maine.gov/doc/12851,
+# p. 79). Her certificates to the 133rd Legislature are signed "I, Shenna
+# Bellows, Secretary of State". The legislative rolls came from the Secretary
+# of State "in accordance with the tabulation submitted to the Governor on
+# November 23, 2026" (Senate Advance Journal 2026-12-02, S.C. 1). The
+# Governor's election is declared by the Legislature: "The Secretary of State
+# for the time being shall, on the first Wednesday after the first Tuesday of
+# January then next, lay the lists ... before the Senate and House of
+# Representatives to be by them examined ... and in case of a choice by
+# plurality of all of the votes returned they shall declare and publish the
+# same" (Art. V, Part First, Sec. 3). For the 2026 election that is
+# 2027-01-06, computed from that rule.
+#
+# Only one executive office is elected statewide: the Governor. There is no
+# Lieutenant Governor. When the governorship falls vacant, "the President of
+# the Senate shall assume the office of Governor" (Art. V, Part First, Sec.
+# 14).
+#
+# Ballot: parties nominate. "A party's nomination of a candidate must be made
+# by primary election, as provided in this Article." (21-A MRSA §331(1),
+# https://legislature.maine.gov/statutes/21-A/title21-Asec331.html). The
+# primaries are semi-open: "A registered voter not enrolled in a political
+# party may participate ... in a party's primary election without enrolling
+# in that political party." (21-A §341,
+# https://legislature.maine.gov/statutes/21-A/title21-Asec341.html). They are
+# ranked-choice: "'Elections determined by ranked-choice voting' means any of
+# the following elections in which 3 or more candidates have qualified ...: A.
+# Primary elections for the offices of United States Senator, United States
+# Representative to Congress, Governor, State Senator and State
+# Representative; B. General and special elections for the offices of United
+# States Senator and United States Representative to Congress" (21-A
+# §1(27-C), https://legislature.maine.gov/statutes/21-A/title21-Asec1.html).
+# The general election for these state offices is not on that list and is
+# decided by plurality (Art. IV, Part First, Sec. 5; Part Second, Sec. 5;
+# Art. V, Part First, Sec. 3). Each party still nominates its own candidate,
+# so `party-nominated`.
+#
+# Terms:
+# - Governor: "The Governor shall be elected by the qualified electors, and
+#   shall hold the office for 4 years from the first Wednesday after the first
+#   Tuesday of January next following the election and until the successor to
+#   the Governor has been duly elected and qualified. The person who has
+#   served 2 consecutive popular elective 4-year terms of office as Governor
+#   shall be ineligible to succeed himself or herself." (Art. V, Part First,
+#   Sec. 2). That gives 2023-01-04, 2027-01-06 and 2031-01-08, computed from
+#   that rule.
+# - Legislators: the House members "hold their office 2 years from the day
+#   next preceding the first Wednesday in December following the general
+#   election" (Art. IV, Part First, Sec. 2), and senators are "elected at the
+#   same time and for the same term as Representatives" (Art. IV, Part Second,
+#   Sec. 1). So the terms of those elected in 2026 began 2026-12-01, computed
+#   from that rule; they were sworn in when the Legislature convened on
+#   2026-12-02.
+# - Election day: "the election of Governor shall be on the Tuesday following
+#   the first Monday of November every 4 years", and legislators are elected
+#   "biennially forever" (Art. II, Sec. 4). The next elections are 2028-11-07
+#   (Legislature) and 2030-11-05 (Governor), computed from that rule.
+#
+# Left out because the Legislature chooses them, not voters:
+# - Secretary of State: "The Secretary of State shall be chosen biennially at
+#   the first session of the Legislature, by joint ballot of the Senators and
+#   Representatives in convention." (Art. V, Part Second, Sec. 1). Holder:
+#   Shenna Bellows: "the Chair declared the Honorable Shenna Bellows of
+#   Manchester duly elected to the office of Secretary of State for the
+#   political years 2025 and 2026" (House Legislative Record 2024-12-04,
+#   https://legislature.maine.gov/house/Repository/Documents/132/LegislativeRecords/63b12a60-3275-4662-a4b0-47bc70c89dff_20241204.pdf).
+#   She also runs elections (above).
+# - Treasurer of State: "The Treasurer shall be chosen biennially, at the
+#   first session of the Legislature, by joint ballot of the Senators, and
+#   Representatives in convention." (Art. V, Part Third, Sec. 1). Holder:
+#   Joseph Perry: "The Chair declared the Honorable Joseph Perry of Bangor
+#   duly elected to the office of State Treasurer for the political years 2025
+#   and 2026." (House Legislative Record 2024-12-04).
+# - Attorney General: "The Attorney General shall be chosen biennially by
+#   joint ballot of the Senators and Representatives in convention." (Art. IX,
+#   Sec. 11). Holder: Aaron Frey: "the Chair declared the Honorable Aaron Frey
+#   of Bangor duly elected to the office of Attorney General for the political
+#   years 2025 and 2026." (House Legislative Record 2024-12-04).
+# - State Auditor, a statutory office: "The State Auditor must be elected by
+#   the Legislature by a joint ballot of the Senators and Representatives in
+#   convention and holds office for a term of 4 years or until a successor is
+#   elected and qualified." (5 MRSA §241,
+#   https://legislature.maine.gov/statutes/5/title5sec241.html). Holder:
+#   Matthew Dunlap: "The Chair declared the Honorable Matthew Dunlap of Old
+#   Town duly elected to the office of State Auditor for the political years
+#   2025 through 2028." (House Legislative Record 2024-12-04).
+# On 2026-12-02 the Senate proposed a convention "for the purpose of electing
+# a Secretary of State for the political years 2027 and 2028, a Treasurer of
+# State for the political years 2027 and 2028 and an Attorney General for the
+# political years 2027 and 2028" (S.O. 5, Senate Advance Journal 2026-12-02,
+# p. 4); its result is on no official page read. LD 455, which would have
+# made the Secretary of State, Treasurer and Attorney General elected
+# statewide, ended "Final Disposition Accepted Minority (ONTP) Report, Jun 10,
+# 2025" (https://legislature.maine.gov/legis/bills/display_ps.asp?LD=455&snum=132).
+# Other department heads are appointed under the Governor's power to appoint
+# "all other civil and military officers whose appointment is not by this
+# Constitution, or shall not by law be otherwise provided for" (Art. V, Part
+# First, Sec. 8).
+state: ME
+
+offices:
+  # "The supreme executive power of this State shall be vested in a
+  # Governor." (Art. V, Part First, Sec. 1). Art. V, Part First, Secs. 2 and 3
+  # (quoted at the top). Nominated in ranked-choice party primaries (21-A
+  # §331(1) and §1(27-C), quoted at the top); elected by plurality.
+  #
+  # Open States lists Governor Janet Mills, 2019-01-02 to 2027-01-06
+  # (checked 2026-12-04), which covers her current term, 2023-01-04 to
+  # 2027-01-06, computed from Art. V, Part First, Sec. 2. So holders come from
+  # Open States. She was not on the 2026 ballot (two-consecutive-term limit,
+  # Art. V, Part First, Sec. 2).
+  #
+  # No winner is listed for 2026. The Secretary of State's results are on
+  # www.maine.gov, which refuses tools, so no official 2026 result was read
+  # (hand check). And the Legislature declares the Governor elected only on
+  # 2027-01-06 (Art. V, Part First, Sec. 3, computed; see the top), the day
+  # the new term begins. Open States has no successor, so once the winner is
+  # read on an official page (the Secretary of State's tabulation, or the
+  # House Legislative Record of 2027-01-06), this office should turn
+  # `curated`, with Mills's row (id 3a068db0-d252-4bf9-929d-feb15cb84087,
+  # from her Open States file) ending 2027-01-06.
+  #
+  # No action link: the Governor's contact page is on www.maine.gov (hand
+  # check).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://legislature.maine.gov/ros/LawsOfMaine/Content/documents/2024%20Constitution%20of%20Maine.pdf
+      - https://legislature.maine.gov/statutes/21-A/title21-Asec331.html
+      - https://legislature.maine.gov/statutes/21-A/title21-Asec1.html
+
+  # "The Senate shall consist of an odd number of Senators, not less than 31
+  # nor more than 35, elected at the same time and for the same term as
+  # Representatives by the qualified electors of the districts into which the
+  # State shall be from time to time divided." (Art. IV, Part Second, Sec. 1).
+  # "For Legislatures beginning with the 131st Legislature, the State Senate
+  # consists of 35 Senators, with one Senator elected from each of the
+  # following districts." (21-A §1203-C). The Senate's page: "Each Senator is
+  # elected for a term of two years and limited to four consecutive terms."
+  # Elected by plurality: the Senate "shall, on said first Wednesday of
+  # December, biennially determine who is elected by a plurality of votes to
+  # be Senator in each district" (Art. IV, Part Second, Sec. 5). On
+  # 2026-12-04 the senators page reads "Of the 35 members, there are 23
+  # Democrats, 11 Republicans, and 1 Vacant Seat" and lists "Vacant Seat
+  # (District 29)"; no official page read gives the reason.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://legislature.maine.gov/ros/LawsOfMaine/Content/documents/2024%20Constitution%20of%20Maine.pdf
+      - https://legislature.maine.gov/statutes/21-A/title21-Asec1203-C.html
+      - https://legislature.maine.gov/senate/
+
+  # "The House of Representatives shall consist of 151 members, to be elected
+  # by the qualified electors, and hold their office 2 years from the day next
+  # preceding the first Wednesday in December following the general
+  # election." (Art. IV, Part First, Sec. 2). The 2026-12-02 House Calendar
+  # certificate lists one Representative-elect for each of "District 1" to
+  # "District 151", with party: "District 1 Levesque, Jennifer L., Fort Kent
+  # (Democratic) 1,537 Theriault, Austin, Fort Kent (Republican) 2,554" (H.C.
+  # 2). Elected by plurality: the Governor summons "such persons as shall
+  # appear to have been elected by a plurality of all votes returned" (Art.
+  # IV, Part First, Sec. 5). The House page: "The First Regular Session of
+  # the 133rd Legislature convened on Wednesday, December 2, 2026 at 10:20
+  # AM."
+  #
+  # Four nonvoting tribal representatives sit beside the 151 members, with no
+  # district. The House page: "The House currently has 151 active members
+  # consisting of 87 Democrats , 61 Republicans , 3 Independent ,and 4 Tribal
+  # Representatives ." The Legislators' Handbook: "In addition to its 151
+  # members, the House has traditionally included a member of the Penobscot
+  # Nation, a member of the Passamaquoddy Tribe, and a member of the Houlton
+  # Band of Maliseet Indians ... Beginning with the 133rd Legislature, the
+  # House may include a member of the Mi'kmaq Nation"
+  # (https://legislature.maine.gov/doc/12851, p. 2). 3 MRSA §1: "Beginning
+  # with the 133rd Legislature, the Tribal Clerk of the Mi'kmaq Nation shall
+  # ... furnish ... a certification ... of the Representative-elect of the
+  # Mi'kmaq Nation" (https://legislature.maine.gov/statutes/3/title3sec1.html).
+  # Each tribe sets its own term; the 2026-12-02 House Calendar prints their
+  # certifications: Rena D Newell (Passamaquoddy Tribe, "for a term of four
+  # years commencing October 1, 2026 to September 30, 2030", H.C. 3), James
+  # Sappier, Jr. (Penobscot Nation, "for the term beginning October 1, 2026,
+  # and ending September 30, 2028", H.C. 4), Anthony Bouchard (Mi'kmaq
+  # Nation, "appointed ... for the 2026-2028 term", H.C. 5) and Brian Reynolds
+  # (Houlton Band of Maliseet Indians, "(two-year term) October 2026 through
+  # October 2028", H.C. 6). How Open States lists the four is not yet checked.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://legislature.maine.gov/ros/LawsOfMaine/Content/documents/2024%20Constitution%20of%20Maine.pdf
+      - https://legislature.maine.gov/house/
+      - https://legislature.maine.gov/house/HouseActivities/HouseCalendarDetails/699
+      - https://legislature.maine.gov/doc/12851
+      - https://legislature.maine.gov/statutes/3/title3sec1.html
+
+# Districts Open States writes as names. Its Maine House files (checked
+# 2026-12-04) write two nonvoting tribal seats this way; neither is a
+# district on the map. The 133rd House also seats Penobscot Nation and
+# Mi'kmaq Nation representatives, which Open States does not list yet: add
+# them here, spelled as Open States writes them, once it does.
+district_names:
+  lower:
+    - name: Passamaquoddy Tribe
+      codes: []
+      note: A nonvoting tribal representative, not elected from a district on the map.
+    - name: Houlton Band of Maliseet Indians
+      codes: []
+      note: A nonvoting tribal representative, not elected from a district on the map.

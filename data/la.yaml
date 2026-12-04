@@ -1,0 +1,472 @@
+# Louisiana: its elected state offices.
+#
+# The constitution and the Revised Statutes (R.S.) were read on the
+# Legislature's site, one section per page
+# (https://legis.la.gov/Legis/Law.aspx?d=<id>), on 2026-12-04. The Secretary
+# of State's main site, www.sos.la.gov, is closed to tools by robots.txt
+# ("User-agent: *" / "Disallow: /"), so its results and calendars were not
+# read (hand checks). Party and term end for every statewide officer come from
+# the Secretary of State's Voter Portal "Elected Officials" page
+# (https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17,
+# reached by choosing a parish, here De Soto, at
+# https://voterportal.sos.la.gov/Home/ParishLogin; "Information contained on
+# this page is at least one day old."). It lists exactly seven statewide
+# offices, each with "Party Republican" and "Expiration Date 01/10/2028".
+#
+# Who runs elections: the elected Secretary of State. "The secretary of state
+# shall head the department and shall be the chief election officer of the
+# state. He shall prepare and certify the ballots for all elections,
+# promulgate all election returns, and administer the election laws" (Const.
+# Art. IV, Sec. 7). "The secretary of state is the chief election officer of
+# the state." (R.S. 18:421(A)).
+#
+# Governor and Lieutenant Governor: elected separately, not on a joint ticket.
+# Art. IV, Sec. 3(A) (quoted below) lists them as separate officials, each
+# "elected for a term of four years", and the ballot-order statute lists
+# "governor, lieutenant governor, secretary of state, attorney general,
+# treasurer, commissioner of agriculture, commissioner of insurance" as
+# separate state offices (R.S. 18:551(B)(2)(c)). No joint-ticket provision was
+# found.
+#
+# Ballot: every office in this file is filled by Louisiana's open primary, in
+# which parties do not nominate. "all qualified voters of this state may vote
+# on candidates for public office in primary elections without regard to the
+# voter's party affiliation or lack of it, and all candidates for public
+# office who qualify for a primary may be voted on without regard to the
+# candidate's party affiliation or lack of it." (R.S. 18:401(B)(1); Sec.
+# 401(C) says the same for general elections). A majority in that primary
+# elects the candidate outright: "A candidate who receives a majority of the
+# votes cast for an office in a primary election is elected." (R.S.
+# 18:511(A)). Only otherwise do the top two meet in the November "general
+# election", in effect a runoff, whatever their parties: "the candidates who
+# qualify for each office remaining to be filled in the general election are
+# those who received the two highest numbers of votes ... among those not
+# elected in the primary election" (R.S. 18:481), and "the number of
+# candidates for an office who may qualify for the general election is twice
+# the number of persons remaining to be elected to the office." (R.S. 18:482).
+# An unopposed candidate is "declared elected by the people, and their names
+# shall not appear on the ballot in either the primary or the general
+# election." (R.S. 18:511(B)). The ballot prints each candidate's party, or
+# "other" or "no party" (R.S. 18:551(D)(1)). So every office here, both
+# chambers included, is `majority-top-two`: one all-candidate primary with
+# party labels, where a majority ends the race and only otherwise do the top
+# two meet in November (Joe, 2026-12-04; PR #12). Since 2026-01-01 closed
+# party primaries apply only to a "party primary office": "an office of
+# senator or representative in the United States Congress, justice of the
+# supreme court, the State Board of Elementary and Secondary Education, and
+# the Public Service Commission" (R.S. 18:2(9)). None of those is in this
+# file. Party: the Voter Portal's "Party Republican", written below as
+# Republican.
+#
+# Terms. "Except as provided in Section 20 of this Article, the governor,
+# lieutenant governor, secretary of state, attorney general, treasurer,
+# commissioner of agriculture, commissioner of insurance, superintendent of
+# education, and commissioner of elections each shall be elected for a term of
+# four years by the electors of the state at the time and place of voting for
+# members of the legislature. The term of each such official shall begin at
+# noon on the second Monday in January next following the election." (Art.
+# IV, Sec. 3(A)). Applied to the calendar that gives 2008-01-14, 2016-01-11,
+# 2024-01-08 and 2028-01-10. The Voter Portal's "Expiration Date 01/10/2028"
+# for every statewide officer and legislator matches the last. "(C)
+# Additional Limitation. Except as provided by this constitution, no official
+# shall be elected statewide." (Art. IV, Sec. 3(C)).
+#
+# Next election: left out. Elections are held in odd-numbered "gubernatorial
+# election years": "There shall be a fall primary election held on the third
+# to last Saturday in October of a gubernatorial election year for governor
+# and officers elected at the same time as the governor." (R.S.
+# 18:402(B)(2)(a)). That rule gives 2027-10-16, but R.S. 18:402(A) moves an
+# election that falls on listed holidays "or the three days following
+# Thanksgiving Day", and the general election computed for 2027-11-27 is the
+# Saturday after Thanksgiving, so the 2027 dates are unsettled until the
+# Secretary of State's 2027 calendar can be read (hand check).
+#
+# 2026: no office in this file was on the ballot, and there are no
+# holders-elect. All seven executive terms and all legislative terms run to
+# 2028-01-10 (Voter Portal). Act 414 of 2026 (HB225), voted on 2026-11-03,
+# would change the Governor's term limit ("A person who has served as governor
+# for more than one and one-half terms shall not be elected governor."); its
+# result could not be read (hand check). The limit in force when read: "A
+# person who has served as governor for more than one and one-half terms in
+# two consecutive terms shall not be elected governor for the succeeding
+# term." (Art. IV, Sec. 3(B)). No term limit was found for the other six
+# executives.
+#
+# Open States (checked 2026-12-04, data/la/executive) lists Jeff Landry
+# (governor, 2024-01-08 to 2028-01-03), Billy Nungesser (lt_governor,
+# 2016-01-11 to 2028-01-10), Liz Murrill (attorney general, 2024-01-08 to
+# 2028-01-10) and R. Kyle Ardoin (secretary of state, ending 2024-01-08). It
+# has no State Treasurer, Commissioner of Agriculture and Forestry or
+# Commissioner of Insurance. Ids below are Open States' where it lists the
+# person, in any folder (an id is the person); the others are new.
+#
+# Left out because voters do not elect them:
+# - Superintendent of Education, chosen by the State Board of Elementary and
+#   Secondary Education. Art. IV, Sec. 3(A) still lists the office, but Art.
+#   VIII, Sec. 2 makes it "subject to provisions for appointment in lieu of
+#   election set forth in Article IV, Section 20 ... If the office is made
+#   appointive, the State Board of Elementary and Secondary Education shall
+#   make the appointment."
+#   (https://legis.la.gov/Legis/Law.aspx?d=206573), and "The superintendent
+#   shall be appointed by a two-thirds vote of the total membership of the
+#   State Board of Elementary and Secondary Education." (R.S. 17:21(C),
+#   https://legis.la.gov/Legis/Law.aspx?d=80204).
+# - Commissioner of Elections, merged into the Department of State: "Acts
+#   2001, No. 451, provided, effective January 12, 2004, for the appointment
+#   in lieu of election of the commissioner of elections and for the merger
+#   and consolidation of the Department of Elections and Registration with the
+#   Department of State" (editor's note under Art. IV, Sec. 12,
+#   https://legis.la.gov/Legis/Law.aspx?d=206428).
+# - Legislative Auditor, chosen by the legislature: "He shall be elected by
+#   the concurrence of a majority of the elected members of each house" (Art.
+#   III, Sec. 11, https://legis.la.gov/Legis/Law.aspx?d=206407).
+# The state portal agrees on seven: "Beside the governor, Louisiana's
+# executive branch has six statewide elected officials who have various
+# constitutionally dictated responsibilities."
+# (https://www.louisiana.gov/government/executive-branch-elected-officials/).
+state: LA
+
+offices:
+  # Art. IV, Sec. 3(A) (quoted at the top). The governor is "the chief
+  # executive officer of the state" and "shall see that the laws are
+  # faithfully executed" (constitution, Law.aspx?d=206441). R.S.
+  # 18:402(B)(2)(a) (quoted at the top).
+  #
+  # Curated: Open States ends Jeff Landry's term 2028-01-03, the first Monday
+  # of January 2028; the second-Monday rule (Art. IV, Sec. 3(A)) and the
+  # Voter Portal ("Expiration Date 01/10/2028") give 2028-01-10.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: majority-top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://legis.la.gov/Legis/Law.aspx?d=206439
+      - https://legis.la.gov/Legis/Law.aspx?d=206441
+      - https://legis.la.gov/Legis/Law.aspx?d=81545
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
+    actions:
+      # Loaded (HTTP 200) on 2026-12-04.
+      - label: Contact the Governor's office
+        url: https://gov.louisiana.gov/contact-the-governors-office
+
+  # "the governor, lieutenant governor, ... each shall be elected for a term
+  # of four years" (Art. IV, Sec. 3(A)). "The lieutenant governor shall serve
+  # ex officio as a member of each committee, board, and commission on which
+  # the governor serves. He shall exercise the powers delegated to him by the
+  # governor" (constitution, Law.aspx?d=206442). Elected separately from the
+  # Governor.
+  #
+  # From Open States: its record (Billy Nungesser, lt_governor, 2016-01-11 to
+  # 2028-01-10) matches the notes: "He was elected in 2015 and took office in
+  # January of 2016." (his biography) and "Expiration Date 01/10/2028" (Voter
+  # Portal).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: majority-top-two
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://legis.la.gov/Legis/Law.aspx?d=206439
+      - https://legis.la.gov/Legis/Law.aspx?d=206442
+      - https://www.ltgov.la.gov/lt-governor/biography/
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
+    actions:
+      # Loaded (HTTP 200) on 2026-12-04.
+      - label: Contact the Lieutenant Governor's office
+        url: https://www.ltgov.la.gov/lt-governor/contact/
+
+  # "There shall be a Department of State. The secretary of state shall head
+  # the department and shall be the chief election officer of the state."
+  # (Art. IV, Sec. 7). "secretary of state ... each shall be elected for a
+  # term of four years" (Art. IV, Sec. 3(A)). Since 2004 the department also
+  # holds the former Department of Elections and Registration (see the top).
+  #
+  # Curated: Open States' only Secretary of State record is the former
+  # holder, R. Kyle Ardoin, whose role ended 2024-01-08; the Voter Portal
+  # lists "Secretary of State | Nancy Landry".
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: majority-top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://legis.la.gov/Legis/Law.aspx?d=206443
+      - https://legis.la.gov/Legis/Law.aspx?d=206439
+      - https://legis.la.gov/Legis/Law.aspx?d=81557
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
+    actions:
+      # Loaded (HTTP 200) on 2026-12-04; the portal "can be used to find voter
+      # registration and elections information", including sample ballots,
+      # polling places and elected officials.
+      - label: Look up your voter registration, sample ballot and polling place
+        url: https://voterportal.sos.la.gov/
+
+  # "There shall be a Department of Justice, headed by the attorney general,
+  # who shall be the chief legal officer of the state. The attorney general
+  # shall be elected for a term of four years at the state general election."
+  # (constitution, Law.aspx?d=206444).
+  #
+  # From Open States: its record (Liz Murrill, attorney general, 2024-01-08
+  # to 2028-01-10) matches the notes: "In 2024, Liz Murrill made history as
+  # she was sworn in as Louisiana's first female Attorney General" (her
+  # office's About page) and "Expiration Date 01/10/2028" (Voter Portal).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: majority-top-two
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://legis.la.gov/Legis/Law.aspx?d=206444
+      - https://legis.la.gov/Legis/Law.aspx?d=206439
+      - https://ag.louisiana.gov/About
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
+    actions:
+      # Loaded (HTTP 200) on 2026-12-04: "Consumer Dispute Form Your
+      # Information".
+      - label: File a consumer dispute with the Attorney General
+        url: https://ag.louisiana.gov/Complaint/ConsumerDispute
+
+  # "There shall be a Department of the Treasury. The treasurer shall head
+  # the department and shall be responsible for the custody, investment, and
+  # disbursement of the public funds of the state" (constitution,
+  # Law.aspx?d=206445).
+  # "treasurer ... each shall be elected for a term of four years" (Art. IV,
+  # Sec. 3(A)).
+  #
+  # Curated: Open States has no State Treasurer.
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: majority-top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://legis.la.gov/Legis/Law.aspx?d=206445
+      - https://legis.la.gov/Legis/Law.aspx?d=206439
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
+    actions:
+      # The Treasury's "Search for Unclaimed Property" link redirects here.
+      # Loaded (HTTP 200) on 2026-12-04 with the title "Louisiana Unclaimed
+      # Property - Official State Website"; its body is drawn by script, so
+      # the search form was not seen.
+      - label: Search for unclaimed property
+        url: https://unclaimedproperty.la.gov/
+
+  # "There shall be a Department of Agriculture. The commissioner of
+  # agriculture shall head the department and shall exercise all functions of
+  # the state relating to the promotion, protection, and advancement of
+  # agriculture" (constitution, Law.aspx?d=206426). "commissioner of
+  # agriculture ... each shall be elected for a term of four years" (Art. IV,
+  # Sec. 3(A)). Titled as
+  # the department and the Voter Portal write it: "Commissioner - Department
+  # of Agriculture and Forestry".
+  #
+  # Curated: Open States has no Commissioner of Agriculture and Forestry.
+  - slug: agriculture-commissioner
+    title: Commissioner of Agriculture and Forestry
+    category: statewide
+    seats: 1
+    ballot: majority-top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://legis.la.gov/Legis/Law.aspx?d=206426
+      - https://legis.la.gov/Legis/Law.aspx?d=206439
+      - https://www.ldaf.la.gov/about
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
+    actions:
+      # Loaded (HTTP 200) on 2026-12-04; it takes complaints about "Motor fuel
+      # quality or inaccurate weight, measure, scales, or pricing".
+      - label: File a complaint (fuel quality, scales, pricing and more)
+        url: https://www.ldaf.la.gov/about/contact/complaints
+
+  # "There shall be a Department of Insurance, headed by the commissioner of
+  # insurance." (constitution, Law.aspx?d=206427). "The term of office of the
+  # commissioner shall be four years and said officer shall be elected at the
+  # election for governor and other state officers." (R.S. 22:2(A)(1)).
+  #
+  # Curated: Open States has no Commissioner of Insurance.
+  #
+  # No action link: www.ldi.la.gov answered every page with HTTP 403 "Just a
+  # moment..." (Cloudflare challenge), so no page was seen to load (hand
+  # check).
+  - slug: insurance-commissioner
+    title: Commissioner of Insurance
+    category: statewide
+    seats: 1
+    ballot: majority-top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://legis.la.gov/Legis/Law.aspx?d=206427
+      - https://legis.la.gov/Legis/Law.aspx?d=506142
+      - https://legis.la.gov/Legis/Law.aspx?d=206439
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
+
+  # "The Senate of the Legislature of Louisiana shall be composed of
+  # thirty-nine members. The state shall be divided into the following
+  # senatorial districts and one senator shall be chosen from each of the
+  # districts" (R.S. 24:35.1). "The Louisiana Senate is comprised of 39
+  # senators" (senate.la.gov). "(C) Term. A member of the legislature shall be
+  # elected for a four-year term." (Art. III, Sec. 4(C)). "(A) Full Term.
+  # Members of the legislature shall take office on the same day as the
+  # governor and other officials elected statewide." (Art. III, Sec. 5(A)).
+  # All seats are elected together with the Governor, with no staggering; the
+  # current members' terms end 2028-01-10 (Voter Portal, "Expiration Date
+  # 01/10/2028"). Same open primary as the executives: the legislature is not
+  # a "party primary office" (R.S. 18:2(9), quoted at the top).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: majority-top-two
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://legis.la.gov/Legis/Law.aspx?d=84102
+      - https://senate.la.gov/
+      - https://legis.la.gov/Legis/Law.aspx?d=206419
+      - https://legis.la.gov/Legis/Law.aspx?d=206420
+
+  # "The House of Representatives of the Legislature of Louisiana shall be
+  # composed of one hundred five members. The state shall be divided into the
+  # representative districts provided in this Section. One representative
+  # shall be elected from each district." (R.S. 24:35.3). The constitution
+  # caps both chambers: "the number of senators shall not exceed thirty-nine
+  # and the number of representatives, one hundred five." (Art. III, Sec. 3).
+  # Four-year terms, seated with the Governor (Art. III, Secs. 4(C) and 5(A),
+  # quoted above).
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: majority-top-two
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://legis.la.gov/Legis/Law.aspx?d=84104
+      - https://legis.la.gov/Legis/Law.aspx?d=206418
+      - https://legis.la.gov/Legis/Law.aspx?d=206419
+      - https://legis.la.gov/Legis/Law.aspx?d=206420
+
+holders:
+  # Every term below ends 2028-01-10, computed from Art. IV, Sec. 3(A) ("The
+  # term of each such official shall begin at noon on the second Monday in
+  # January next following the election"; see the top), and matching the
+  # Voter Portal's "Expiration Date 01/10/2028" for each. Where the current
+  # term's start is given, 2024-01-08 is computed from the same rule unless a
+  # quote below states it. No next election is given (see the top). Party:
+  # the Voter Portal's "Party Republican" for each.
+
+  # Voter Portal: "Governor | \"Jeff\" Landry | Expiration Date 01/10/2028 |
+  # Party Republican". "Landry went on to serve as a U.S. Congressman and
+  # Louisiana Attorney General before being elected Governor." (Governor's
+  # site), and a release dated "January 07, 2024" is headed "Governor-Elect
+  # Landry Announces Key Senior Hires in Administration", so this is his first
+  # term. took_office_on and the term's start, 2024-01-08, are computed from
+  # Art. IV, Sec. 3(A). Open States id from its executive folder.
+  - id: 90d9e851-bec3-4bde-b883-bfa43d63194f
+    office: governor
+    name: Jeff Landry
+    party: Republican
+    took_office_on: 2024-01-08
+    terms:
+      - began_on: 2024-01-08
+        ends_on: 2028-01-10
+    sources:
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
+      - https://gov.louisiana.gov/page/meet-the-governor
+      - https://gov.louisiana.gov/news/4168
+
+  # Voter Portal: "Secretary of State | Nancy Landry | Expiration Date
+  # 01/10/2028 | Party Republican". The name is the Voter Portal's. Her first
+  # day in office and in this term are left out: no official page read states
+  # them (www.sos.la.gov is closed to tools; hand check). Open States id from
+  # its retired folder: Nancy Landry, Republican, former Louisiana
+  # representative (District 31), role ended 2019-07-16.
+  - id: 292aa00e-a092-4cd3-b0b1-9cf8da19f822
+    office: secretary-of-state
+    name: Nancy Landry
+    party: Republican
+    terms:
+      - ends_on: 2028-01-10
+    sources:
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
+
+  # "John Fleming was elected Louisiana State Treasurer on November 18, 2023,
+  # and sworn in on January 8, 2024." (Treasury). That states took_office_on
+  # and the term's start, matching Art. IV, Sec. 3(A). Voter Portal: "State
+  # Treasurer | John Fleming | Expiration Date 01/10/2028 | Party
+  # Republican". The name is the Voter Portal's (the Treasury writes "John C.
+  # Fleming, MD"). Open States has no record of him in data/la, so the id is
+  # new.
+  - id: 189a3c9e-4409-40b4-b37e-0f310f7ee83f
+    office: treasurer
+    name: John Fleming
+    party: Republican
+    took_office_on: 2024-01-08
+    terms:
+      - began_on: 2024-01-08
+        ends_on: 2028-01-10
+    sources:
+      - https://www.treasury.la.gov/about
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
+
+  # "Meet Dr. Mike Strain, Commissioner of the Louisiana Department of
+  # Agriculture and Forestry since 2008 ... Dr. Mike Strain, elected to serve
+  # as Commissioner of the Louisiana Department of Agriculture and Forestry in
+  # 2007, was sworn into office in January 2008." took_office_on, 2008-01-14,
+  # is computed from that and Art. IV, Sec. 3(A) ("noon on the second Monday
+  # in January next following the election"). He has served without a break
+  # ("since 2008"), so the current term's start, 2024-01-08, is computed from
+  # the same rule. Voter Portal: "Commissioner - Department of Agriculture and
+  # Forestry | Michael G. \"Mike\" Strain | Expiration Date 01/10/2028 | Party
+  # Republican". The name is as his department writes it, without "Dr.". Open
+  # States has no record of him in data/la, so the id is new.
+  - id: 7828eb99-5416-4082-a6fd-d98a43bb1d47
+    office: agriculture-commissioner
+    name: Mike Strain
+    party: Republican
+    took_office_on: 2008-01-14
+    terms:
+      - began_on: 2024-01-08
+        ends_on: 2028-01-10
+    sources:
+      - https://www.ldaf.la.gov/about/commissioner
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
+
+  # Voter Portal: "Commissioner - Department of Insurance | \"Tim\" Temple |
+  # Expiration Date 01/10/2028 | Party Republican". The name is the Voter
+  # Portal's without the quotes. His first day in office and in this term are
+  # left out: no official page read states them (www.ldi.la.gov refused;
+  # hand check). Open States has no record of him in data/la, so the id is
+  # new.
+  - id: 92ce8d02-0fab-4cd3-bb19-7df39acd4293
+    office: insurance-commissioner
+    name: Tim Temple
+    party: Republican
+    terms:
+      - ends_on: 2028-01-10
+    sources:
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17

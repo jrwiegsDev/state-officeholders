@@ -1,0 +1,560 @@
+# Kansas: its elected state offices.
+#
+# The constitution and the Kansas Statutes Annotated were read on the Office
+# of Revisor of Statutes' site, one page per section
+# (https://www.ksrevisor.gov/kanconst.html and
+# https://www.ksrevisor.gov/statutes/chapters/ch<NN>/<chapter>_<article>_<section>.html),
+# on 2026-12-04. The statute pages carry "K.S.A. 2026 Supp." references, so
+# they are current.
+#
+# The 2026 results come from the Secretary of State's "Kansas Secretary of
+# State 2026 General Election Official Vote Totals"
+# (https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf),
+# linked as "2026 Official General" from
+# https://sos.ks.gov/elections/election-results.html. Certification rests on
+# the Secretary of State's press release dated "Tuesday, December 1, 2026"
+# (https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html):
+# "TOPEKA – Today, the State Board of Canvassers certified the results of the
+# November 3, 2026, general election. The board, comprised of the Secretary
+# of State, Governor, and Attorney General, reviewed the election results as
+# submitted and certified by each of Kansas' 105 counties." Hand check: the
+# Board's signed statement is published in the Kansas Register (K.S.A.
+# 25-3211(d)), whose 2026 volume sos.ks.gov's robots.txt disallows, so it was
+# not seen. The races for Governor, Attorney General and Secretary of State
+# had close-race audits ("Counties also completed close-race audits, as
+# required under K.S.A. 25-3009, for the races for Kansas governor, attorney
+# general, and secretary of state", press release of 2026-11-17,
+# https://sos.ks.gov/media/press-releases/2026/11-17-26-schwab-announces-completion-of-election-audits-and-county-canvasses.html).
+# Kansas has no runoff.
+#
+# Who runs elections: the elected Secretary of State. "\"Chief state election
+# official\" means the secretary of state." (K.S.A. 25-2504). Statewide
+# results are canvassed by the State Board of Canvassers: "The governor,
+# secretary of state and attorney general, or such officers' designee, shall
+# constitute the state board of canvassers." (K.S.A. 25-3201). For general
+# elections the meeting "shall be called not later than December 1 next
+# following the election" (K.S.A. 25-3206(b)).
+#
+# Governor and Lieutenant Governor: a joint ticket, in the primary as well as
+# the general. "at all elections of governor and lieutenant governor the
+# candidates for such offices shall be nominated and elected jointly in such
+# manner as is prescribed by law so that a single vote shall be cast for a
+# candidate for governor and a candidate for lieutenant governor running
+# together" (Const. Art. 1, Sec. 1). The primary ballot has "one pair of
+# governor and lieutenant governor candidates running together" (K.S.A.
+# 25-213a), and "No vacancy in the candidacy of governor or lieutenant
+# governor shall be filled after a joint candidacy has been filed" (K.S.A.
+# 25-4003(b)).
+#
+# Ballot: parties nominate. "all candidates for national, state, county and
+# township offices shall be nominated by: (1) A primary election ... or (2)
+# independent nomination petitions" (K.S.A. 25-202(a)). "The primary
+# national, state, county and township election shall be held on the first
+# Tuesday of August in even-numbered years" (K.S.A. 25-203). Party: the
+# results print "D-" and "R-" before names; the Secretary of State's
+# candidate lists for the 2022 and 2026 General
+# (https://sos.ks.gov/elections/elections_upcoming_candidate.aspx) spell them
+# "Democratic" and "Republican", written below as Democrat and Republican.
+#
+# Terms. "The governor, lieutenant governor, secretary of state, attorney
+# general, state treasurer and commissioner of insurance shall be elected for
+# terms of four (4) years, to begin on the second Monday of January next after
+# their election" (K.S.A. 25-4001). The constitution says the same for the
+# four constitutional officers (Art. 1, Sec. 1), as do K.S.A. 25-101b for the
+# Treasurer and 40-106 for the Commissioner of Insurance. Applied to the
+# calendar that gives 2019-01-14, 2023-01-09, 2027-01-11 and 2031-01-13. The
+# next regular election, 2030-11-05, is computed from K.S.A. 25-101a(a): "On
+# the Tuesday succeeding the first Monday in November in 1978, and each four
+# years thereafter, there shall be elected a governor and lieutenant governor
+# running together, a secretary of state, an attorney general, a state
+# treasurer and a state commissioner of insurance." Term limit: "No person may
+# be elected to more than two successive terms as governor nor to more than
+# two successive terms as lieutenant governor." (Art. 1, Sec. 1). None for the
+# other four ("Kansas law does not impose term limits on those serving as
+# Kansas Secretary of State", https://sos.ks.gov/about/about-the-office.html).
+#
+# Left out because it is appointed:
+# - Commissioner of Education: "The state board of education shall appoint a
+#   commissioner of education who shall serve at the pleasure of the board as
+#   its executive officer." (Const. Art. 6, Sec. 4,
+#   https://www.ksrevisor.gov/kanconst/093_006_0004.html).
+# K.S.A. 25-101a(a) (above) lists exactly six statewide executives, and the
+# 2026 results have no other statewide executive race, so Kansas has no
+# elected auditor, comptroller, agriculture, labor or land commissioner.
+state: KS
+
+offices:
+  # "The constitutional officers of the executive department shall be the
+  # governor, lieutenant governor, secretary of state, and attorney general
+  # ... such officers elected in 1974 and thereafter shall have terms of four
+  # years which shall begin on the second Monday of January next after their
+  # election" (Art. 1, Sec. 1). "The supreme executive power of this state
+  # shall be vested in a governor, who shall be responsible for the
+  # enforcement of the laws of this state." (Art. 1, Sec. 3). K.S.A. 25-101a(a)
+  # and 25-4001 (quoted at the top).
+  #
+  # Curated, like the other five: Open States lists only four of Kansas's six
+  # executives (Governor, Lieutenant Governor, Attorney General, Secretary of
+  # State), has no State Treasurer or Commissioner of Insurance, and lists no
+  # 2027 successor for anyone (checked 2026-12-04).
+  #
+  # No action link: www.governor.ks.gov (governor.kansas.gov redirects there)
+  # answered robots.txt with HTTP 403 Akamai "Access Denied", so the host was
+  # not fetched (hand check).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.ksrevisor.gov/kanconst/093_001_0001.html
+      - https://www.ksrevisor.gov/kanconst/093_001_0003.html
+      - https://www.ksrevisor.gov/statutes/chapters/ch25/025_001_0001a.html
+      - https://www.ksrevisor.gov/statutes/chapters/ch25/025_040_0001.html
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+
+  # "a single vote shall be cast for a candidate for governor and a candidate
+  # for lieutenant governor running together" (Art. 1, Sec. 1). "The
+  # lieutenant governor shall assist the governor and have such other powers
+  # and duties as are prescribed by law." (Art. 1, Sec. 12). "When the office
+  # of governor is vacant, the lieutenant governor shall become governor."
+  # (Art. 1, Sec. 11). K.S.A. 25-4001 (quoted at the top).
+  #
+  # No action link. The office has no site of its own (ltgov.ks.gov,
+  # www.ltgov.ks.gov and ltgovernor.ks.gov gave no answer). The sitting
+  # Lieutenant Governor is also Secretary of Commerce ("David Toland
+  # Lieutenant Governor and Secretary of Commerce",
+  # https://www.kansascommerce.gov/staff-directory/), but that is his
+  # appointment, not a duty of the office, so the Commerce contact page is
+  # not given as the office's action.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.ksrevisor.gov/kanconst/093_001_0001.html
+      - https://www.ksrevisor.gov/kanconst/093_001_0011.html
+      - https://www.ksrevisor.gov/kanconst/093_001_0012.html
+      - https://www.ksrevisor.gov/statutes/chapters/ch25/025_040_0001.html
+
+  # "The Secretary of State is elected to a four year term which begins the
+  # second Monday in January, following the November general election. Kansas
+  # law does not impose term limits on those serving as Kansas Secretary of
+  # State." "Among the many duties of the office, the Kansas Secretary of
+  # State is responsible for administering elections, collecting certain
+  # records of Kansas businesses and publishing the official publications for
+  # the State of Kansas." (https://sos.ks.gov/about/about-the-office.html).
+  # The chief election official (K.S.A. 25-2504, quoted at the top).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sos.ks.gov/about/about-the-office.html
+      - https://www.ksrevisor.gov/statutes/chapters/ch25/025_025_0004.html
+      - https://www.ksrevisor.gov/kanconst/093_001_0001.html
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+    actions:
+      # Loaded 2026-12-04 with the title "Kansas Secretary of State |
+      # VoterView" and "Confirm your address, party association, mail-in
+      # ballot statuses, and polling place locations."
+      - label: Check your voter registration and polling place
+        url: https://myvoteinfo.voteks.org/VoterView
+
+  # "The constitutional officers of the executive department shall be the
+  # governor, lieutenant governor, secretary of state, and attorney general"
+  # (Art. 1, Sec. 1). "The attorney general shall appear for the state, and
+  # prosecute and defend any and all actions and proceedings, civil or
+  # criminal, in the Kansas supreme court, the Kansas court of appeals and in
+  # all federal courts, in which the state shall be interested or a party"
+  # (K.S.A. 75-702(a)). "The attorney general shall: (1) Enforce this act
+  # throughout the state" (Consumer Protection Act, K.S.A. 50-628(a)).
+  #
+  # No action link: www.ag.ks.gov (ag.ks.gov redirects there) answered
+  # robots.txt with HTTP 403 Akamai "Access Denied" (hand check: consumer
+  # complaint page).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.ksrevisor.gov/kanconst/093_001_0001.html
+      - https://www.ksrevisor.gov/statutes/chapters/ch75/075_007_0002.html
+      - https://www.ksrevisor.gov/statutes/chapters/ch50/050_006_0028.html
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+
+  # A statutory office, not in the constitution. "At the general election
+  # held in 1978 and each four years thereafter, there shall be elected a
+  # treasurer for the state of Kansas, whose term of office shall be four
+  # years beginning on the second Monday in January next succeeding such
+  # treasurer's election." (K.S.A. 25-101b(a)). "The State Treasurer ensures
+  # safe and efficient operation of state government through effective
+  # banking, investment and cash management. In short, the State Treasurer is
+  # the Chief Banker of the State." (https://www.kansasstatetreasurer.com/).
+  # "'Administrator' means the state treasurer." (unclaimed property, K.S.A.
+  # 58-3934(a)).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.ksrevisor.gov/statutes/chapters/ch25/025_001_0001b.html
+      - https://www.kansasstatetreasurer.com/
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+    actions:
+      # The Treasurer's "Search Unclaimed Property" link redirects to
+      # unclaimedproperty.ks.gov and then here. Drawn by script; read in a
+      # rendered page on 2026-12-04, it shows "Find Your Unclaimed Property
+      # Now!" with name fields and SEARCH.
+      - label: Search for unclaimed property
+        url: https://missingmoney.ks.gov/
+
+  # A statutory office. "At the general election held in 1978 and each four
+  # years thereafter, there shall be elected a commissioner of insurance for
+  # the state of Kansas, whose term of office shall be four years beginning on
+  # the second Monday in January next succeeding such commissioner's
+  # election." (K.S.A. 40-106(a)). "The commissioner of insurance shall be
+  # charged with the administration of all laws relating to insurance,
+  # insurance companies and fraternal benefit societies doing business in this
+  # state" (K.S.A. 40-102). Slug `insurance-commissioner`, titled as Kansas
+  # titles it.
+  #
+  # No action link: www.insurance.kansas.gov (insurance.kansas.gov redirects
+  # there) answered robots.txt with HTTP 403 Akamai "Access Denied" (hand
+  # check: consumer complaint page).
+  - slug: insurance-commissioner
+    title: Commissioner of Insurance
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.ksrevisor.gov/statutes/chapters/ch40/040_001_0006.html
+      - https://www.ksrevisor.gov/statutes/chapters/ch40/040_001_0002.html
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+
+  # "Representatives and senators shall be elected from single-member
+  # districts prescribed by law. Representatives shall be elected for two year
+  # terms. Senators shall be elected for four year terms. The terms of
+  # representatives and senators shall commence on the second Monday of
+  # January of the year following election." (Art. 2, Sec. 2). "the state of
+  # Kansas is divided into 40 single-member state senatorial districts."
+  # (K.S.A. 4-4,495). "All such senators shall continue to serve the
+  # districts from which elected until the senators elected from the
+  # districts established by this act commence their terms of office in
+  # January of 2025." (K.S.A. 4-4,498). All 40 seats are elected together, so
+  # the Senate was not on the 2026 ballot except for two elections to finish
+  # the 2025-2029 term after appointments ("Any person appointed to the office
+  # of senator under the provisions of this act may hold the office: (a) If
+  # the vacancy occurs prior to May 1 of the second year of the term, until
+  # the next general election, when a senator shall be elected to fill the
+  # term", K.S.A. 25-321(a)): "Kansas Senate 24 ... R-Scott Hill 21,564
+  # 100.00%" and "Kansas Senate 25 ... D-Silas J. Miller 12,659 67.65% ...
+  # R-Christopher Parisho 6,054 32.35%" (2026 results). Governor-elect
+  # Holscher is a sitting senator, so her seat becomes vacant when she takes
+  # office.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.ksrevisor.gov/kanconst/093_002_0002.html
+      - https://www.ksrevisor.gov/statutes/chapters/ch04/004_004_0495.html
+      - https://www.ksrevisor.gov/statutes/chapters/ch04/004_004_0498.html
+      - https://www.ksrevisor.gov/statutes/chapters/ch25/025_003_0021.html
+
+  # "The senate shall consist of forty members, and the house of
+  # representatives of one hundred and twenty-five members." (K.S.A. 4-101).
+  # "the state of Kansas is divided into 125 single-member state
+  # representative districts." (K.S.A. 4-3,860). Two-year terms beginning the
+  # second Monday of January (Art. 2, Sec. 2, quoted above), so the members
+  # elected 2026-11-03 take office 2027-01-11, computed from that rule. The
+  # 2026 results list all 125 districts ("Kansas House of Representatives 1
+  # ... R-Dale Helwig 6,279 100.00%").
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.ksrevisor.gov/statutes/chapters/ch04/004_001_0001.html
+      - https://www.ksrevisor.gov/statutes/chapters/ch04/004_003_0860.html
+      - https://www.ksrevisor.gov/kanconst/093_002_0002.html
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+
+holders:
+  # Term dates are computed from K.S.A. 25-4001 ("to begin on the second
+  # Monday of January next after their election"; see the top), except where a
+  # quote below states them: current terms run 2023-01-09 to 2027-01-11, and
+  # the terms won on 2026-11-03 run 2027-01-11 to 2031-01-13. Every 2026
+  # result was certified by the State Board of Canvassers on 2026-12-01
+  # (press release quoted at the top). The next election, 2030-11-05, is
+  # computed from K.S.A. 25-101a(a). Ids are Open States' where it lists the
+  # person, in any folder (an id is the person).
+
+  # 2022 results: "Governor / Lt. Governor D-Laura Kelly / David Toland
+  # 499,849 49.54% R-Derek Schmidt / Katie Sawyer 477,591 47.33%". 2018
+  # results: "Governor / Lt. Governor D-Laura Kelly / Lynn Rogers ... 506,509
+  # 48.03%" (first line; "R-Kris Kobach / Wink Hartman 453,030 42.96%"); the
+  # text layer puts all totals after the names, and the 2018 page was not
+  # rendered to check. took_office_on, 2019-01-14, is computed from Art. 1,
+  # Sec. 1 ("the second Monday of January next after their election") for the
+  # 2018 win; Open States also starts her term 2019-01-14. Party: 2022
+  # candidate list, "Democratic". Term-limited (Art. 1, Sec. 1), so no next
+  # election. Open States id from its executive folder (it also has a retired
+  # record for her as a former senator, 2a1eea1d-...).
+  - id: 2654d836-700f-464d-a0dd-81cb0bd77b9e
+    office: governor
+    name: Laura Kelly
+    party: Democrat
+    took_office_on: 2019-01-14
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://sos.ks.gov/elections/22elec/2022-General-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/elections/18elec/2018_General_Election_Official_Votes_Cast.pdf
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # 2026 results: "Governor / Lt. Governor D-Cindy Holscher / KC Ohaebosim
+  # 562,367 50.50% R-Ty Masterson / Jeffrey Klemp 551,225 49.50%". Certified
+  # 2026-12-01. took_office_on and the term, 2027-01-11 to 2031-01-13, are
+  # computed from K.S.A. 25-4001. Party: 2026 candidate list, "Democratic".
+  # Open States id from its legislature folder (a sitting senator).
+  - id: 9c36b31f-b9e7-43cd-8aab-6148c8f6cac8
+    office: governor
+    name: Cindy Holscher
+    party: Democrat
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # "TOPEKA – David Toland was sworn in as the 52nd Lieutenant Governor of
+  # Kansas in a ceremony today at the Kansas Statehouse." (Kansas Commerce
+  # release dated "Jan 04, 2021"). That states took_office_on. He was elected
+  # with Kelly in 2022 ("D-Laura Kelly / David Toland 499,849 49.54%"), so his
+  # current term, 2023-01-09 to 2027-01-11, is computed from K.S.A. 25-4001;
+  # Open States also ends it 2027-01-11. Staff directory: "David Toland
+  # Lieutenant Governor and Secretary of Commerce". Party: 2022 candidate
+  # list, joint ticket, "Democratic". Not on the 2026 ballot.
+  - id: 33e1e312-76c0-4d83-81d3-fa07768eab34
+    office: lieutenant-governor
+    name: David Toland
+    party: Democrat
+    took_office_on: 2021-01-04
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://www.kansascommerce.gov/2021/01/commerce-secretary-david-toland-sworn-in-as-lt-governor-of-kansas-today/
+      - https://www.kansascommerce.gov/staff-directory/
+      - https://sos.ks.gov/elections/22elec/2022-General-Official-Vote-Totals.pdf
+
+  # 2026 results: "D-Cindy Holscher / KC Ohaebosim 562,367 50.50%". Certified
+  # 2026-12-01. took_office_on and the term, 2027-01-11 to 2031-01-13, are
+  # computed from K.S.A. 25-4001. Party: 2026 candidate list, "Democratic".
+  # Open States id from its legislature folder (a sitting representative).
+  - id: 16ed9e2b-5a1b-48b1-99c9-651a55061060
+    office: lieutenant-governor
+    name: KC Ohaebosim
+    party: Democrat
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # "In 2018, Schwab was elected to his first term as Kansas Secretary of
+  # State and was re-elected in 2022." took_office_on, 2019-01-14, is computed
+  # from K.S.A. 25-4001 for the 2018 win. The certification release: "This
+  # was the final state election conducted under Secretary Schwab's
+  # administration." Party: 2022 candidate list, "Scott J Schwab ...
+  # Republican" (name as his own site writes it). Open States id from its
+  # executive folder (it also has a retired record for him as a former
+  # representative, 6a7ea31f-...).
+  - id: 5ef16835-fd08-407d-abaf-0407a665ada1
+    office: secretary-of-state
+    name: Scott Schwab
+    party: Republican
+    took_office_on: 2019-01-14
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://sos.ks.gov/about/schwab-biography.html
+      - https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # Open seat. 2026 results: "Secretary of State R-Pat Proctor 531,709 48.13%
+  # D-Jennifer Day 526,060 47.61% UK-Scott E. Morgan 47,043 4.26%". Certified
+  # 2026-12-01. took_office_on and the term, 2027-01-11 to 2031-01-13, are
+  # computed from K.S.A. 25-4001. Party: 2026 candidate list, "Republican".
+  # Open States id from its legislature folder (a sitting representative).
+  - id: fcd23935-0e7e-4896-9381-45ca745e8903
+    office: secretary-of-state
+    name: Pat Proctor
+    party: Republican
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # 2022 results: "Attorney General R-Kris Kobach 506,817 50.80% D-Chris Mann
+  # 490,925 49.20%". 2018 results: "Attorney General R-Derek Schmidt 613,644
+  # 58.96% D-Sarah G. Swain 427,169 41.04%", so his stretch began with the
+  # 2022 win; took_office_on, 2023-01-09, is computed from K.S.A. 25-4001, and
+  # Open States agrees. Party: 2022 and 2026 candidate lists, "Republican". He
+  # lost in 2026, so he has no row after 2027-01-11.
+  - id: 10fdb8a1-6fed-43c9-a7ee-289b859b60ab
+    office: attorney-general
+    name: Kris Kobach
+    party: Republican
+    took_office_on: 2023-01-09
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://sos.ks.gov/elections/22elec/2022-General-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/elections/18elec/2018_General_Election_Official_Votes_Cast.pdf
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # 2026 results: "Attorney General D-Chris Mann 563,794 50.76% R-Kris Kobach
+  # 546,854 49.24%". Certified 2026-12-01. took_office_on and the term,
+  # 2027-01-11 to 2031-01-13, are computed from K.S.A. 25-4001. Party: 2026
+  # candidate list, "Democratic". Open States has no record of him in
+  # data/ks, so the id is new.
+  - id: baa0a226-73e4-4e13-8d23-d45e328fd73a
+    office: attorney-general
+    name: Chris Mann
+    party: Democrat
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # Re-elected, so his row lists both terms. "Steven was elected the state's
+  # 42nd state treasurer in 2022 and assumed office on January 9, 2023." That
+  # states took_office_on and the current term's start, matching K.S.A.
+  # 25-101b(a); the other term dates are computed from that rule. 2026
+  # results: "State Treasurer R-Steven Johnson 561,840 51.00% D-Juan C.
+  # Luengo 489,753 44.45% L-Eric Lund 50,108 4.55%". Certified 2026-12-01.
+  # Party: 2026 candidate list, "Republican". Open States id from its retired
+  # folder: a Republican Kansas representative (District 108) whose role ends
+  # 2023-01-09, the day he became Treasurer; his bio says he ran "for the
+  # state legislature and was elected in 2010".
+  - id: a7cbb327-24e1-4f6b-b0b7-47affa64a84a
+    office: treasurer
+    name: Steven Johnson
+    party: Republican
+    took_office_on: 2023-01-09
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.kansasstatetreasurer.com/meet_steven.html
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # 2022 results: "Commissioner of Insurance R-Vicki Schmidt 618,108 63.01%
+  # D-Kiel Corkran 362,882 36.99%". 2018 results: "Commissioner of Insurance
+  # R-Vicki Schmidt 643,487 62.87% D-Nathaniel McLaughlin 380,086 37.13%".
+  # took_office_on, 2019-01-14, is computed from K.S.A. 40-106(a) ("beginning
+  # on the second Monday in January next succeeding such commissioner's
+  # election") for the 2018 win; the Insurance Department's site refused, so
+  # the day is not confirmed (hand check). Party: 2022 candidate list,
+  # "Republican". She did not run in 2026. Open States id from its retired
+  # folder: a Republican Kansas senator (District 20) whose role ends
+  # 2019-01-13, the day before her computed first day as Commissioner.
+  - id: 88db042e-b141-4086-8260-fa3cc684ab12
+    office: insurance-commissioner
+    name: Vicki Schmidt
+    party: Republican
+    took_office_on: 2019-01-14
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://sos.ks.gov/elections/22elec/2022-General-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/elections/18elec/2018_General_Election_Official_Votes_Cast.pdf
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # Open seat. 2026 results: "Commissioner of Insurance R-Daniel Hawkins
+  # 538,046 48.86% D-Dinah Sykes 523,535 47.55% L-Ric Koehn 39,530 3.59%".
+  # Certified 2026-12-01. took_office_on and the term, 2027-01-11 to
+  # 2031-01-13, are computed from K.S.A. 40-106(a). Party: 2026 candidate
+  # list, "Republican". Open States id from its legislature folder (a sitting
+  # representative).
+  - id: 26eb8f32-d499-4b8b-82c6-8fef014633a3
+    office: insurance-commissioner
+    name: Daniel Hawkins
+    party: Republican
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx

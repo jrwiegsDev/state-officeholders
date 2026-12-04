@@ -1,0 +1,441 @@
+# Maryland: its elected state offices.
+#
+# The constitution was read in the Maryland State Archives' Maryland Manual
+# On-Line, one page per article
+# (https://msa.maryland.gov/msa/mdmanual/43const/html/const.html), which
+# "includes amendments proposed by the General Assembly and ratified by the
+# voters through November 5, 2024", on 2026-12-04. The three amendments
+# passed on 2026-11-03 are not yet in that text; none changes an office here
+# or the number of legislative seats. Statutes were read on the General
+# Assembly's site,
+# https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=<gel|gsg>&section=<n>&enactments=false
+# (gel: Election Law Article, EL; gsg: State Government Article).
+#
+# Who runs elections: the State Board of Elections, five members appointed by
+# the Governor with Senate consent. "There is a State Board of Elections
+# consisting of five members." (EL 2-101(a)). "The State Board shall manage
+# and supervise elections in the State" (EL 2-102(a)). Its appointed State
+# Administrator is "the chief State election official" (EL 2-103(b)(9)).
+# Results are certified by the Board of State Canvassers: "the Secretary of
+# State; the Comptroller; the State Treasurer; the Clerk of the Supreme Court
+# of Maryland; and the Attorney General" (EL 11-502(a)), which shall
+# "determine which candidates, by the greatest number of votes, have been
+# elected to each office" and "prepare and transmit a certified statement of
+# the election results to the State Board" (EL 11-503(a)).
+#
+# The 2026 results come from the State Board of Elections' "Official General
+# Results" (https://elections.maryland.gov/elections/2026/general_results/index.html),
+# one page per contest. Each is headed "Official 2026 Gubernatorial General
+# Election Results" and was "Last refreshed: 12/03/2026 10:27:34 AM", during
+# the "Board of State Canvassers Meeting - Thursday December 3 at 10:00 a.m."
+# (https://elections.maryland.gov/about/board.html), whose agenda lists
+# "Statement of Members to Sign Declaration of Results November 3, 2026
+# Gubernatorial General Election". These pages headed "Official" are taken as
+# certification, the same standard as Alaska's. Hand check: the signed
+# Declaration of Results was not found (on 2026-12-04 the Board's meeting
+# folder held only pre-meeting files, and the press room's latest
+# certification release is for the primary). All four statewide winners are
+# the incumbents, so no office changes hands. The constitution also gives
+# final word on two offices to others: the Speaker opens the Governor's and
+# Lieutenant Governor's returns before both houses when the General Assembly
+# convenes (Art. II, Secs. 2-3), on 2027-01-13, computed from "The General
+# Assembly shall meet on the second Wednesday of January" (Art. III, Sec.
+# 14); and the Attorney General's returns go "to the Governor of the State,
+# whose duty it shall be to decide on the election and qualification of the
+# person returned" (Art. V, Sec. 2).
+#
+# Governor and Lieutenant Governor: a joint ticket, in the primary as well as
+# the general. "In any election, including a primary election, candidates for
+# Governor and Lieutenant Governor shall be listed jointly on the ballot, and
+# a vote cast for the candidate for Governor shall also be cast for
+# Lieutenant Governor jointly listed on the ballot with him" (Art. II, Sec.
+# 1B). The 2026 results list one contest: "Wes Moore and Aruna Miller ...
+# Democratic".
+#
+# Ballot: parties nominate. "A principal political party ... shall use the
+# primary election to: (i) nominate its candidates for public office" (EL
+# 8-202(a)(1)); a party's nominee "may not appear on the ballot in a general
+# election if the individual has not: (1) been nominated in the primary
+# election; or (2) been designated to fill a vacancy in nomination" (EL
+# 8-202(b)). Party: the 2026 results label candidates "Democratic", written
+# below as Democrat.
+#
+# Terms. "All State and county officers elected by qualified voters (except
+# judges ...) shall hold office for terms of four years, and until their
+# successors shall qualify" (Art. XVII, Sec. 3). All four statewide offices
+# and the whole General Assembly are elected together: "elections by
+# qualified voters for State and county officers shall be held on the
+# Tuesday next after the first Monday of November, in the year nineteen
+# hundred and twenty-six, and on the same day in every fourth year
+# thereafter" (Art. XVII, Sec. 2), so the next is 2030-11-05, computed from
+# that rule. Start dates differ by office:
+# - Governor and Lieutenant Governor: the third Wednesday of January (Art.
+#   II, Secs. 1 and 3, quoted below). That gives 2023-01-18, 2027-01-20 and
+#   2031-01-15.
+# - Comptroller: the third Monday of January (Art. VI, Sec. 5, quoted below).
+#   That gives 2023-01-16, 2027-01-18 and 2031-01-20.
+# - Attorney General: no day is fixed. He holds office "for four years from
+#   the time of his election and qualification" (Art. V, Sec. 1), and "Though
+#   not specified by law, the Attorney General by custom takes office in early
+#   January, following the election."
+#   (https://msa.maryland.gov/msa/mdmanual/08conoff/attorney/html/06agf.html).
+# - Legislators: the second Wednesday of January (Art. III, Sec. 6, quoted
+#   below), 2027-01-13.
+# Term limit: the Governor only. "a person who has served two consecutive
+# popular elective terms of office as Governor shall be ineligible to succeed
+# himself as Governor for the term immediately following the second" (Art.
+# II, Sec. 1).
+#
+# Left out because voters do not elect them:
+# - State Treasurer, chosen by the General Assembly: "a Treasurer, to be
+#   appointed on joint ballot by the two Houses of the Legislature at each
+#   regular session in which begins the term of the Governor ... The terms of
+#   office of the Comptroller and Treasurer shall be for four years, and until
+#   their successors shall qualify" (Art. VI, Sec. 1,
+#   https://msa.maryland.gov/msa/mdmanual/43const/html/06art6.html). Holder:
+#   Dereck E. Davis, "State Treasurer since December 17, 2021 (elected
+#   December 9, 2021 & sworn in December 17, 2021; re-elected & sworn in
+#   February 21, 2023)"
+#   (https://msa.maryland.gov/msa/mdmanual/08conoff/treasurer/html/msa12208.html).
+# - Secretary of State, appointed: "A Secretary of State shall be appointed by
+#   the Governor, by and with the advice and consent of the Senate, who shall
+#   continue in office, unless sooner removed by the Governor, till the end of
+#   the official term of the Governor from whom he received his appointment"
+#   (Art. II, Sec. 22). Currently an interim: "Michael Lore, Esq. serves as
+#   the Interim Secretary of State." (https://sos.maryland.gov/Pages/default.aspx).
+#   The Governor named Senator Cheryl Kagan to follow: "Senator Kagan's
+#   appointment as Acting Secretary will be effective Monday, December 14."
+#   (https://governor.maryland.gov/news/press-releases/governor-moore-announces-cabinet-and-agency-head-appointments).
+# - Insurance Commissioner, appointed: "Maryland Insurance Administration
+#   Commissioner Marie Grant has been appointed for a second term starting
+#   January 21, 2027" and "Appointed by Governor Wes Moore in 2024 and
+#   confirmed in April 2025" (same release).
+# The constitution's elected officers (Arts. II, V, VI) and the 2026
+# statewide ballot ("Results for State Offices: Governor / Lt. Governor;
+# Comptroller; Attorney General") show no other elected statewide executive.
+state: MD
+
+offices:
+  # Art. II, Sec. 1: "The executive power of the State shall be vested in a
+  # Governor, whose term of office shall commence on the third Wednesday of
+  # January next ensuing his election, and continue for four years". Art.
+  # XVII, Secs. 2-3 (quoted at the top).
+  #
+  # Curated, like the other three: Open States lists the Governor, Lieutenant
+  # Governor and Attorney General with no new term (Moore and Miller end
+  # 2027-01-20, Brown 2027-01-04), and has no Comptroller (checked
+  # 2026-12-04).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/43const/html/02art2.html
+      - https://msa.maryland.gov/msa/mdmanual/43const/html/17art17.html
+      - https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gel&section=8-202&enactments=false
+      - https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_1.html
+    actions:
+      # Loaded 2026-12-04: "Use this form to send a message directly to the
+      # Governor's Office."
+      - label: Contact the Governor's office
+        url: https://governor.maryland.gov/contact-us
+
+  # Art. II, Sec. 1A: "There shall be a Lieutenant Governor, who shall have
+  # only the duties delegated to him by the Governor". Art. II, Sec. 3: the
+  # winners "shall be the Governor and Lieutenant Governor, and shall qualify,
+  # in the manner herein prescribed, on the third Wednesday of January next
+  # ensuing his election, or as soon thereafter as may be practicable". Joint
+  # ticket (Art. II, Sec. 1B, quoted at the top).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/43const/html/02art2.html
+      - https://msa.maryland.gov/msa/mdmanual/08conoff/ltgov/html/02ltgovf.html
+      - https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_1.html
+    actions:
+      # No separate contact form for the Lieutenant Governor was found; the
+      # Governor's contact page (loaded 2026-12-04) serves both offices.
+      - label: Contact the Governor's and Lieutenant Governor's office
+        url: https://governor.maryland.gov/contact-us
+
+  # Art. V, Sec. 1: "There shall be an Attorney-General elected by the
+  # qualified voters of the State, on general ticket, ... who shall hold his
+  # office for four years from the time of his election and qualification,
+  # and until his successor is elected and qualified, and shall be
+  # re-eligible thereto". No day is fixed for the term to begin (see the top).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/43const/html/05art5.html
+      - https://msa.maryland.gov/msa/mdmanual/08conoff/attorney/html/06agf.html
+      - https://oag.maryland.gov/our-office/Pages/default.aspx
+      - https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_3.html
+    actions:
+      # Loaded 2026-12-04: the Consumer Protection Division "helps Maryland
+      # consumers resolve disputes with businesses through mediation."
+      - label: File a complaint against a business
+        url: https://oag.maryland.gov/i-need-to/Pages/business-complaints.aspx
+
+  # Art. VI, Sec. 1: "There shall be a Treasury Department, consisting of a
+  # Comptroller chosen by the qualified electors of the State, ... and a
+  # Treasurer, to be appointed on joint ballot by the two Houses of the
+  # Legislature". Art. VI, Sec. 5: "The Comptroller shall qualify, and enter
+  # on the duties of his office, on the third Monday of January next
+  # succeeding the time of his election, or as soon thereafter as
+  # practicable." In Maryland the Comptroller collects taxes and runs
+  # unclaimed property: "Administration of the Abandoned Property and Dormant
+  # Bank Account Laws also is a responsibility of this office." (Manual,
+  # 03compf.html). Not in Open States, so curated.
+  - slug: comptroller
+    title: Comptroller
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/43const/html/06art6.html
+      - https://www.marylandcomptroller.gov/about/comptroller.html
+      - https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_2.html
+    actions:
+      # Loaded 2026-12-04: "File returns, make payments, check refund status".
+      - label: File returns and check your Maryland tax refund status (Maryland Tax Connect)
+        url: https://www.marylandcomptroller.gov/individuals/tax-services/mtc-individual-taxpayers.html
+      # The Comptroller's "Claim Unclaimed Property" link redirects here.
+      # Loaded 2026-12-04 with only the title "MD Unclaimed Property"; its
+      # body is drawn by script, so the search form was not seen.
+      - label: Search Maryland unclaimed property
+        url: https://www.claimitmd.gov/
+
+  # Art. III, Sec. 2: "The membership of the Senate shall consist of
+  # forty-seven (47) Senators." gsg 2-201: "(a) The State of Maryland is
+  # divided into 47 districts for the election of members of the General
+  # Assembly of Maryland. (b) Each legislative district shall elect 1 Senator
+  # and 3 Delegates." Art. III, Sec. 6: "A member of the General Assembly
+  # shall be elected by the registered voters of the legislative or delegate
+  # district from which he seeks election, to serve for a term of four years
+  # beginning on the second Wednesday of January following his election", so
+  # the members elected 2026-11-03 take office 2027-01-13, computed from that
+  # rule. All seats are elected together, with no staggering. Senate District
+  # 17's re-elected senator, Cheryl C. Kagan, becomes Acting Secretary of
+  # State on 2026-12-14 (Governor's release, quoted at the top), so that seat
+  # will need filling.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/43const/html/03art3.html
+      - https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsg&section=2-201&enactments=false
+
+  # Art. III, Sec. 3: "Each legislative district shall contain one (1)
+  # Senator and three (3) Delegates. Nothing herein shall prohibit the
+  # subdivision of any one or more of the legislative districts for the
+  # purpose of electing members of the House of Delegates into three (3)
+  # single-member delegate districts or one (1) single-member delegate
+  # district and one (1) multi-member delegate district". gsg 2-202 labels
+  # each subdistrict: "(1) legislative district 1 consists of: (a) delegate
+  # district 1A (single member delegate district) ... (2) ... (a) delegate
+  # district 2A (two member delegate district)". The 2026 results confirm it
+  # contest by contest: "House of Delegates District 1A Vote for 1 ...
+  # District 2A Vote for up to 2 ... District 3 Vote for up to 3". So seats: 3
+  # for the 29 districts that elect at large, and seats_by_district for the
+  # 42 subdistricts of the other 18: three single-member subdistricts in
+  # districts 1, 27, 29, 33, 38 and 42; one two-member and one single-member
+  # in districts 2, 7, 9, 11, 12, 30, 34, 35, 37, 43, 44 and 47. Terms as for
+  # the Senate (Art. III, Sec. 6).
+  - slug: state-house
+    title: Delegate
+    category: legislature
+    seats: 3
+    districts: lower
+    seats_by_district:
+      "1A": 1
+      "1B": 1
+      "1C": 1
+      "2A": 2
+      "2B": 1
+      "7A": 2
+      "7B": 1
+      "9A": 2
+      "9B": 1
+      "11A": 1
+      "11B": 2
+      "12A": 2
+      "12B": 1
+      "27A": 1
+      "27B": 1
+      "27C": 1
+      "29A": 1
+      "29B": 1
+      "29C": 1
+      "30A": 2
+      "30B": 1
+      "33A": 1
+      "33B": 1
+      "33C": 1
+      "34A": 2
+      "34B": 1
+      "35A": 2
+      "35B": 1
+      "37A": 1
+      "37B": 2
+      "38A": 1
+      "38B": 1
+      "38C": 1
+      "42A": 1
+      "42B": 1
+      "42C": 1
+      "43A": 2
+      "43B": 1
+      "44A": 1
+      "44B": 2
+      "47A": 2
+      "47B": 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/43const/html/03art3.html
+      - https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsg&section=2-202&enactments=false
+      - https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html
+
+holders:
+  # Every incumbent was re-elected on 2026-11-03; the results pages headed
+  # "Official" are taken as certification (see the top). Term dates are
+  # computed from the rules quoted at the top (Art. II, Secs. 1 and 3 for the
+  # Governor and Lieutenant Governor; Art. VI, Sec. 5 for the Comptroller),
+  # except where a quote below states them. The next election, 2030-11-05, is
+  # computed from Art. XVII, Sec. 2.
+
+  # "Governor of Maryland since January 18, 2023." (Manual biography). "Wes
+  # Moore is the 63rd Governor of the state of Maryland." That states
+  # took_office_on and the current term's start, matching Art. II, Sec. 1.
+  # The current term's end, 2027-01-20, and the next term, 2027-01-20 to
+  # 2031-01-15, are computed from "the third Wednesday of January next
+  # ensuing his election, and continue for four years" (Art. II, Sec. 1).
+  # 2026 results: "Official 2026 Gubernatorial General Election Results for
+  # Governor / Lt. Governor ... Wes Moore and Aruna Miller | Democratic |
+  # 1,477,881 | 65.38% (Winner Selected); Dan Cox and Rob Krop | Republican |
+  # 684,056 | 30.26%". This is his second consecutive term, so he cannot run
+  # in 2030 (Art. II, Sec. 1, quoted at the top), and no next election is
+  # given.
+  - id: a6a4f3ad-59c0-471c-8fd3-ea06a8e21a87
+    office: governor
+    name: Wes Moore
+    party: Democrat
+    took_office_on: 2023-01-18
+    terms:
+      - began_on: 2023-01-18
+        ends_on: 2027-01-20
+      - began_on: 2027-01-20
+        ends_on: 2031-01-15
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/08conoff/gov/html/msa18374.html
+      - https://governor.maryland.gov/leadership/governor-wes-moore
+      - https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_1.html
+
+  # "Lt. Governor of Maryland since January 18, 2023." (Manual biography).
+  # "Aruna K. Miller is the 10th Lieutenant Governor of the state of
+  # Maryland." That states took_office_on and the current term's start,
+  # matching Art. II, Sec. 3. The current term's end, 2027-01-20, and the
+  # next term, 2027-01-20 to 2031-01-15, are computed from "on the third
+  # Wednesday of January next ensuing his election" (Art. II, Sec. 3) and the
+  # four-year term (Art. XVII, Sec. 3). 2026 results: "Wes Moore and Aruna
+  # Miller | Democratic | 1,477,881 | 65.38% (Winner Selected)". The name is
+  # written as on the Governor's site; the ballot prints "Aruna Miller".
+  - id: 27dd7c4f-0e25-4cd0-b849-6830e5ec7fa1
+    office: lieutenant-governor
+    name: Aruna K. Miller
+    party: Democrat
+    took_office_on: 2023-01-18
+    terms:
+      - began_on: 2023-01-18
+        ends_on: 2027-01-20
+      - began_on: 2027-01-20
+        ends_on: 2031-01-15
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/08conoff/ltgov/html/msa15449.html
+      - https://governor.maryland.gov/leadership/lt-governor
+      - https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_1.html
+
+  # "Anthony G. Brown assumed office as Maryland's 47th Attorney General on
+  # January 3, 2023" and "Attorney General since January 3, 2023." (Manual
+  # biography). That states took_office_on and the current term's start.
+  # The row lists only that term, with no end: he holds office "for four
+  # years from the time of his election and qualification" (Art. V, Sec. 1),
+  # and no rule fixes the day that term ends or the next begins ("Though not
+  # specified by law, the Attorney General by custom takes office in early
+  # January", Manual). Open States ends his term 2027-01-04, a date on no
+  # official page read. 2026 results: "Official 2026 Gubernatorial General
+  # Election Results for Attorney General ... Anthony G. Brown | Democratic |
+  # 1,568,006 | 69.83% (Winner Selected); James B. Rutledge, III |
+  # Republican | 675,152 | 30.07%". No term limit ("shall be re-eligible
+  # thereto", Art. V, Sec. 1).
+  - id: 1ad81709-e1d6-42bd-86bc-afdec934288c
+    office: attorney-general
+    name: Anthony G. Brown
+    party: Democrat
+    took_office_on: 2023-01-03
+    terms:
+      - began_on: 2023-01-03
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://oag.maryland.gov/our-office/Pages/about-the-attorney-general.aspx
+      - https://msa.maryland.gov/msa/mdmanual/08conoff/attorney/html/msa02768.html
+      - https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_3.html
+
+  # "Comptroller of Maryland since January 16, 2023." (Manual biography).
+  # "Brooke Lierman is the 34th Comptroller of the state of Maryland". That
+  # states took_office_on and the current term's start, matching Art. VI,
+  # Sec. 5. The current term's end, 2027-01-18, and the next term,
+  # 2027-01-18 to 2031-01-20, are computed from "on the third Monday of
+  # January next succeeding the time of his election" (Art. VI, Sec. 5) and
+  # the four-year term (Art. VI, Sec. 1). 2026 results: "Official 2026
+  # Gubernatorial General Election Results for Comptroller ... Brooke
+  # Elizabeth Lierman | Democratic | 1,554,325 | 69.72% (Winner Selected);
+  # Sonya Dunn | Republican | 672,740 | 30.18%". The name is written as her
+  # office writes it ("Comptroller Brooke E. Lierman"). No term limit: "The
+  # number of terms a Comptroller may serve is not limited" (Manual).
+  - id: eeb060ed-561b-4b1d-ad5f-5a982ea47bc6
+    office: comptroller
+    name: Brooke E. Lierman
+    party: Democrat
+    took_office_on: 2023-01-16
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/08conoff/comptroller/html/msa17084.html
+      - https://www.marylandcomptroller.gov/about/brooke-lierman.html
+      - https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_2.html
