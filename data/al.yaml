@@ -221,7 +221,7 @@ holders:
   # certified canvass, certified 2026-11-23, with the party label it prints.
 
   # "Governor Kay Ivey, who became the 54th Governor of Alabama in 2017".
-  - id: 1d8a4f25-2e6f-4294-835b-f2ada561a5f7
+  - id: 1fcc4f8d-90c5-4e7c-aa4c-3b58a3a87ba5
     office: governor
     name: Kay Ivey
     terms:
@@ -245,7 +245,7 @@ holders:
 
   # "Lieutenant Governor Will Ainsworth, ... is a small business owner and
   # farmer from Marshall County."
-  - id: 34b7238c-c7a3-41ba-a7f4-887c5d20fab2
+  - id: cb01dcb8-b382-48af-a781-d4019eb3dfa6
     office: lieutenant-governor
     name: Will Ainsworth
     terms:
@@ -269,7 +269,7 @@ holders:
 
   # "Steve Marshall was sworn in as the forty-eighth Attorney General of the
   # State of Alabama on February 10, 2017."
-  - id: 35affe99-ac8d-435b-b0d5-423492e21402
+  - id: 3636b6ed-56b0-44bb-97b8-dee266b6d9c8
     office: attorney-general
     name: Steve Marshall
     took_office_on: 2017-02-10
@@ -294,7 +294,7 @@ holders:
 
   # "Wes Allen, Alabama's Secretary of State, is releasing the unofficial
   # number of straight ticket voting totals".
-  - id: f2a3d3b1-9ba6-4698-84b2-73dbec30e32a
+  - id: f8daba65-dcf6-43b4-8c38-8b02b5b59db7
     office: secretary-of-state
     name: Wes Allen
     terms:
@@ -319,7 +319,7 @@ holders:
   # "Meet Treasurer Young Boozer". Re-elected, so his row lists both terms.
   # Page 7: "State Treasurer ... Total: Rosilyn Houston (D) 750,398;
   # Young Boozer (R) 917,512; Write-In 1,096".
-  - id: 414f7d32-4b36-4dce-9c7c-7f76aadb6584
+  - id: 7a749447-b86f-4788-ab1f-235b8f7a0097
     office: treasurer
     name: Young Boozer
     party: Republican
@@ -336,7 +336,7 @@ holders:
   # people of the great State of Alabama as your 41st State Auditor."
   # Re-elected, so his row lists both terms. Page 9: "State Auditor ... Total: Violet Edwards (D) 745,268;
   # Andrew Sorrell (R) 918,970; Write-In 1,032".
-  - id: 79318830-a1f3-4d48-8fe1-746f6cd5499c
+  - id: 6e7f8f74-90fd-416b-b08e-188d6315b3ce
     office: auditor
     name: Andrew Sorrell
     party: Republican

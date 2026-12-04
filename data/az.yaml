@@ -245,7 +245,7 @@ holders:
   # 1,094,393". Re-elected 2026 (certified); next term begins 2027-01-04,
   # ends 2031-01-06, both computed from Art. V, Sec. 1(A)'s "four years
   # beginning on the first Monday of January".
-  - id: 089ad9a4-f728-47f6-afce-bb587f27ecab
+  - id: 6e522a2a-e7b7-4713-a40f-c897e4341a87
     office: governor
     name: Katie Hobbs
     party: Democrat
@@ -267,7 +267,7 @@ holders:
   # guide (PDF p. 22) reads "John Giles (Hobbs) Party: Independent", so he is
   # written Independent. Term 2027-01-04 to 2031-01-06, computed from Art. V,
   # Sec. 1(A)'s "four years beginning on the first Monday of January".
-  - id: 8bbb4cb8-b12d-462f-8f81-781de6ee4239
+  - id: 5c1097a1-137c-422f-9906-99b9c9503687
     office: lieutenant-governor
     name: John Giles
     party: Independent
@@ -289,7 +289,7 @@ holders:
   # 1,113,173". Re-elected 2026 (certified); next term begins 2027-01-04,
   # ends 2031-01-06, both computed from Art. V, Sec. 1(A)'s "four years
   # beginning on the first Monday of January".
-  - id: 2304f99e-ca6d-4a33-b702-8082eabdfbaf
+  - id: 45ff1caf-0d6b-4915-9e34-5f4694907a07
     office: secretary-of-state
     name: Adrian Fontes
     party: Democrat
@@ -310,7 +310,7 @@ holders:
   # 1,132,437". Re-elected 2026 (certified); next term begins 2027-01-04,
   # ends 2031-01-06, both computed from Art. V, Sec. 1(A)'s "four years
   # beginning on the first Monday of January".
-  - id: 2e5f827a-4a3d-4000-8b02-a427536d9048
+  - id: a94ae259-7b2d-4756-9c9b-d9fc778e6c1f
     office: attorney-general
     name: Kris Mayes
     party: Democrat
@@ -329,7 +329,7 @@ holders:
   # is computed from that and Art. V, Sec. 1(A)'s "first Monday of January".
   # Guide, PDF p. 28: "Kimberly Yee Party: Republican" (she ran for
   # Superintendent in 2026 and lost, so she holds no office after this term).
-  - id: e455e667-60d8-441c-b495-f5a8695fdde8
+  - id: ff55f877-a410-4d9d-a22f-6b10ef911359
     office: treasurer
     name: Kimberly Yee
     party: Republican

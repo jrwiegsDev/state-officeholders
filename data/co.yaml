@@ -262,7 +262,7 @@ holders:
   # 2022 directory: "Governor ... Jared Polis | DEM | Boulder | State |
   # 2023-2027"; 2018 directory: "Jared Polis | DEM | Boulder | State |
   # 2019-2023". Dates computed from Art. IV, Sec. 1(1).
-  - id: abb86eb0-a596-4bb3-a3b9-9b14871d78cd
+  - id: be56ceea-ca7e-46b1-acdd-d4266e9d2893
     office: governor
     name: Jared Polis
     party: Democrat
@@ -281,7 +281,7 @@ holders:
   # 61.13%". took_office_on and both term dates computed from Art. IV, Sec.
   # 1(1).
   # Same id as Weiser's row for the office held now: an id is the person.
-  - id: 3f540f43-11d2-459a-9845-8f64114e8c6c
+  - id: fb02dd97-db94-4350-841f-e5adb9065c0c
     office: governor
     name: Phil Weiser
     party: Democrat
@@ -298,7 +298,7 @@ holders:
   # 2022 directory: "Lieutenant Governor ... Dianne Primavera | DEM | State |
   # 2023-2027"; 2018 directory: "Dianne Primavera | DEM | Broomfield | State |
   # 2019-2023". Dates computed from Art. IV, Sec. 1(1).
-  - id: a88d5ca7-3df0-4072-8b79-2c709eeda2da
+  - id: 21632200-6ff5-4b76-9c2e-190d8804ac16
     office: lieutenant-governor
     name: Dianne Primavera
     party: Democrat
@@ -333,7 +333,7 @@ holders:
   # "Secretary of State ... Jena Griswold | DEM | State | 2023-2027". She is
   # the Attorney General-elect (listed under that office too). Dates
   # computed from Art. IV, Sec. 1(1).
-  - id: 222ad78d-4e4f-42a3-9646-e29c2cd03743
+  - id: 570385fc-0dd8-4754-9e94-3faeae5f2287
     office: secretary-of-state
     name: Jena Griswold
     party: Democrat
@@ -365,7 +365,7 @@ holders:
   # (read in a rendered page). 2022 directory: "State Treasurer ... Dave Young
   # | DEM | Greeley | State | 2023-2027"; 2018 directory: "Dave Young | DEM |
   # Greeley | State | 2019-2023". Dates computed from Art. IV, Sec. 1(1).
-  - id: 13213326-145c-423d-b773-334613154ffc
+  - id: f8dbcfdd-86f8-45e5-ae38-2f6e85ff7a54
     office: treasurer
     name: Dave Young
     party: Democrat
@@ -380,7 +380,7 @@ holders:
 
   # PDF page 6: "State Treasurer: Jeff Bridges (DEM) 1,553,308 58.85%; Kevin
   # Grantham (REP) 1,016,653 38.52%". Dates computed from Art. IV, Sec. 1(1).
-  - id: db067928-0880-48a5-a568-803ea543004c
+  - id: c2cade07-9c95-4439-938c-77ac4ed44fab
     office: treasurer
     name: Jeff Bridges
     party: Democrat
@@ -398,7 +398,7 @@ holders:
   # 2023-2027"; 2018 directory: "Phil Weiser | DEM | Denver | State |
   # 2019-2023". He is the Governor-elect (listed under that office too).
   # Dates computed from Art. IV, Sec. 1(1).
-  - id: 3f540f43-11d2-459a-9845-8f64114e8c6c
+  - id: fb02dd97-db94-4350-841f-e5adb9065c0c
     office: attorney-general
     name: Phil Weiser
     party: Democrat
@@ -415,7 +415,7 @@ holders:
   # Jena Griswold (DEM) 1,561,708 59.03%". Dates computed from Art. IV, Sec.
   # 1(1).
   # Same id as Griswold's row for the office held now: an id is the person.
-  - id: 222ad78d-4e4f-42a3-9646-e29c2cd03743
+  - id: 570385fc-0dd8-4754-9e94-3faeae5f2287
     office: attorney-general
     name: Jena Griswold
     party: Democrat

@@ -224,7 +224,7 @@ holders:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
 
   # treasurer.ca.gov writes her name "Treasurer Fiona Ma, CPA".
-  - id: 756603ea-fc02-4163-9254-4d307df763b6
+  - id: 917e9318-dce2-4a5e-ba5e-0e464bc5ff55
     office: treasurer
     name: Fiona Ma, CPA
     terms:
@@ -235,7 +235,7 @@ holders:
 
   # "Ricardo Lara is California's 8th Insurance Commissioner since voters
   # created the elected position in 1988." (read 2026-12-04)
-  - id: e07b9126-3908-4b4f-819b-cba000024f9a
+  - id: a5f23dc3-1bbc-4c37-8e94-b9ab279107d4
     office: insurance-commissioner
     name: Ricardo Lara
     terms:
@@ -245,7 +245,7 @@ holders:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
 
   # cde.ca.gov: "State Superintendent Tony Thurmond".
-  - id: 358b294f-ab64-4d50-88b1-e8b2b24b0983
+  - id: 9d883430-8c56-438f-bd8a-7c6eb5c34092
     office: superintendent-of-public-instruction
     name: Tony Thurmond
     terms:

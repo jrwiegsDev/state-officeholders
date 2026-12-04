@@ -273,7 +273,7 @@ holders:
   # "Ned Lamont and Susan Bysiewicz 742,430 57.26% [Democratic Party]; Ryan
   # Fazio and Matt Corey 496,466 38.29% [Republican Party]; Ned Lamont and
   # Susan Bysiewicz 29,820 2.30% [Working Families Party]".
-  - id: b2ae2c83-5ee4-4a28-b905-e6c71d0c4dc5
+  - id: 4cd3e60f-3830-4121-965f-f29d9b5ec6e7
     office: governor
     name: Ned Lamont
     party: Democrat
@@ -297,7 +297,7 @@ holders:
   # (certified) on the joint ticket; next term begins 2027-01-06, ends
   # 2031-01-08, both computed from Art. Fourth, Sec. 2. 2026 results: "Ned
   # Lamont and Susan Bysiewicz 742,430 57.26% [Democratic Party]".
-  - id: c5dbd381-7bd4-447b-b146-305c48854ffe
+  - id: e5e49f6f-a9d8-4f9c-b235-53f7f571c3e3
     office: lieutenant-governor
     name: Susan Bysiewicz
     party: Democrat
@@ -322,7 +322,7 @@ holders:
   # Party]". As Secretary she is one of the three canvassers, but the vote
   # for each canvasser's own office is canvassed by the other two (Art.
   # Fourth, Sec. 4).
-  - id: e1796dbd-8ea6-45e3-9a3a-e6cfe4779f14
+  - id: e54205b6-c824-4f64-9a68-301d01318457
     office: secretary-of-state
     name: Stephanie Thomas
     party: Democrat
@@ -373,7 +373,7 @@ holders:
   # 58.46% [Democratic Party]; Jennifer S. Tooker 470,787 37.03% [Republican
   # Party]; Sean Scanlon 33,215 2.61% [Working Families Party]; Sean Scanlon
   # 24,021 1.89% [Independent Party]".
-  - id: f50be248-6a74-4caa-a7a3-19413e773aae
+  - id: b56af509-8913-42b4-85bc-3df186448b01
     office: comptroller
     name: Sean Scanlon
     party: Democrat
@@ -401,7 +401,7 @@ holders:
   # "William Tong 766,078 60.02% [Democratic Party]; John Bolton 469,512
   # 36.79% [Republican Party]; William Tong 40,679 3.19% [Working Families
   # Party]".
-  - id: d1520048-6aed-4062-b376-820ec70f1ece
+  - id: 4e747abf-37ad-41ba-aba5-064e420d2cc8
     office: attorney-general
     name: William Tong
     party: Democrat

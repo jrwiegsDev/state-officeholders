@@ -219,7 +219,7 @@ holders:
   # "Governor and Lieutenant Governor (D) GREEN, Josh For GOVERNOR LUKE,
   # Sylvia For LIEUTENANT GOVERNOR 261,025 62.2%". No next election: he may
   # not be elected to a third consecutive full term (Art. V, Sec. 1).
-  - id: 56c77794-1829-4400-bb0e-336dfee6988a
+  - id: c7e5e0d4-7a5d-42dc-a3cc-d7b54b1dc51b
     office: governor
     name: Josh Green
     party: Democrat
@@ -243,7 +243,7 @@ holders:
   # Art. V, Secs. 1-2. Party: on the 2022 joint ticket line under Green's
   # "(D)": "(D) GREEN, Josh For GOVERNOR LUKE, Sylvia For LIEUTENANT GOVERNOR
   # 261,025 62.2%". She was not on the 2026 ballot.
-  - id: 2a49e7d3-f19b-4422-8cdc-5d624ce4a726
+  - id: f3a50da6-6c22-4c5a-ba48-d10ee2188333
     office: lieutenant-governor
     name: Sylvia Luke
     party: Democrat
@@ -262,7 +262,7 @@ holders:
   # next election, 2030-11-05, has its year from the officials page ("State of
   # Hawaii (D) Derek S.K. Kawakami 2030") and its day computed from Art. II,
   # Sec. 8; he may seek a second term.
-  - id: 58a6bb4f-0f4a-420d-9c4f-0be696da5aa0
+  - id: 4cb3ef3c-822f-4740-9703-c3b2af863898
     office: lieutenant-governor
     name: Derek S.K. Kawakami
     party: Democrat
