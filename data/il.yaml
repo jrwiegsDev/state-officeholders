@@ -162,6 +162,11 @@ offices:
       - https://www.illinoiscourts.gov/courts/supreme-court/
 
 holders:
+  # Party for Pritzker, Stratton and Raoul: checked by hand on 2026-12-04
+  # (research/manual-checks.md) on the State Board of Elections' official
+  # district map, reached from its District Official Search
+  # (https://www.elections.il.gov/ElectionOperations/DistrictLocator/DistrictOfficialSearchByAddress.aspx),
+  # because the Board's site disallows tools.
   # Term dates: the State of Illinois portal states the rule for Governor and
   # Lieutenant Governor, "Inauguration takes place on the second Monday in
   # January following a gubernatorial election in November. A single term
@@ -195,12 +200,14 @@ holders:
   - id: 3a64de3a-70eb-4048-b124-84828b6f6c14
     office: governor
     name: JB Pritzker
+    party: Democrat
     took_office_on: 2019-01-14
     terms:
       - began_on: 2023-01-09
         ends_on: 2027-01-11
     sources:
       - https://gov.illinois.gov/about/the-governor.html
+      - https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/
       - https://gov.illinois.gov/newsroom/press-release.25879.html
       - https://www.illinois.gov/government/executive-branch.html
       - https://www.illinois.gov/government/executive-orders/executive-order.executive-order-number-1.2019.html
@@ -217,12 +224,14 @@ holders:
   - id: 9e139cf7-9397-4737-95c6-a5245f39fd53
     office: lieutenant-governor
     name: Juliana Stratton
+    party: Democrat
     took_office_on: 2019-01-14
     terms:
       - began_on: 2023-01-09
         ends_on: 2027-01-11
     sources:
       - https://ltgov.illinois.gov/about.html
+      - https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/
       - https://gov.illinois.gov/newsroom/press-release.25879.html
       - https://www.illinois.gov/government/executive-branch.html
 
@@ -237,11 +246,13 @@ holders:
   - id: 6d3615e1-2fd9-4170-bb47-673d9f5f2f35
     office: attorney-general
     name: Kwame Raoul
+    party: Democrat
     terms:
       - began_on: 2023-01-09
         ends_on: 2027-01-11
     sources:
       - https://illinoisattorneygeneral.gov/about/biography/
+      - https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/
       - https://www.illinois.gov/government/executive-branch.html
 
 # Official contacts that take the place of Open States'.
