@@ -1,0 +1,419 @@
+# Connecticut: its elected state offices.
+#
+# The offices and their terms come from the Constitution of Connecticut with
+# its amendments, read in the Secretary of the State's State Register and
+# Manual copy on 2026-12-04, and from the General Statutes on the General
+# Assembly's site (chapters 146, 153 and 46, read 2026-12-04).
+#
+# Who runs elections: the elected Secretary of the State (Connecticut's title
+# has "the" in it). Her biography: "she is responsible for overseeing
+# elections, managing the state's official business registry, and serving as
+# the official state record keeper."
+# (https://portal.ct.gov/sots/capitol/about-stephanie-thomas/the-biography-of-stephanie-thomas)
+#
+# Governor and Lieutenant Governor are one joint ticket. Art. Fourth, Sec. 3:
+# "In the election of governor and lieutenant-governor, voting for such
+# offices shall be as a unit." CGS 9-181: their names are placed on the
+# ballot so "that any elector will cast a single vote for both candidates."
+#
+# Six offices are elected statewide. Amendments, Art. I: "A general election
+# for governor, lieutenant-governor, secretary of the state, treasurer,
+# comptroller and attorney general shall be held on the Tuesday after the
+# first Monday of November, 1974, and quadrennially thereafter." The next
+# regular election, 2030-11-05, is computed from that rule.
+#
+# Terms, Art. Fourth, Sec. 2: "Such officers shall hold their respective
+# offices from the Wednesday following the first Monday of the January next
+# succeeding their election until the Wednesday following the first Monday of
+# the fifth January succeeding their election". Applied to the calendar that
+# gives 2019-01-09, 2023-01-04, 2027-01-06 and 2031-01-08. 2023-01-04 is also
+# stated on some holders' own pages; every other one of those dates below is
+# computed from that rule. No term limit was found in Art. Fourth.
+#
+# Ballot: party-nominated, by convention with a primary only when challenged.
+# CGS 9-382: the party's state convention "shall ... choose a candidate for
+# nomination to each of the state or district offices". CGS 9-400(a): a rival
+# who "received at least fifteen per cent of the votes of the convention
+# delegates present and voting on any roll-call vote" (or petitioned with "at
+# least two per cent of the enrolled members of such party in the state") can
+# file, and then CGS 9-415(a): "a primary shall be held". Otherwise CGS
+# 9-416: "no primary shall be held by such party for such office and the
+# party-endorsed candidate for such office shall be deemed to have been
+# lawfully chosen as the nominee". Primaries are "on the second Tuesday in
+# August" (CGS 9-423(a)); in 2026, "August 11, 2026" (SOTS 2026 Election
+# Calendar).
+#
+# Fusion voting: one candidate may appear on several party lines (Democratic,
+# Working Families, Independent Party), with each line's votes reported
+# separately. A holder's party below is the main party line on the official
+# results, not the cross-endorsement lines.
+#
+# Certification: treated as certified. The Secretary of the State's press
+# release of 2026-11-25
+# (https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results):
+# "Today, Secretary of the State Stephanie Thomas, Treasurer Erick Russell,
+# and Comptroller Sean Scanlon performed their constitutional duty to publicly
+# declare candidates with the greatest number of votes as 'duly elected' for
+# Connecticut's November 3 General Election." These three are the
+# constitution's canvassers of the state-officer vote (Art. Fourth, Sec. 4, as
+# amended). Its limits: the release names no winners; its next paragraph
+# speaks of "congressional and legislative election results" without naming
+# state offices; "The vote reports will go to the General Assembly for final
+# acceptance in January"; and "The 2026 Statement of Vote ... will be
+# available ... in early 2027". The signed canvass was not found online. The
+# winners' names come from the SOTS Election Management System
+# (https://ctemspublic.tgstg.net/#/home), headed "Official Results",
+# "Precincts Reported: 774 of 774 (100%)", read in a rendered page on
+# 2026-12-04.
+#
+# Left out because they are appointed: the Commissioner of Education, the
+# Insurance Commissioner, the Labor Commissioner, the Commissioner of
+# Agriculture and the State Board of Education. CGS 4-5 counts them as
+# department heads, and CGS 4-6: "the Governor shall, with the advice and
+# consent of either house of the General Assembly, appoint each department
+# head ... to serve at the pleasure of the Governor"
+# (https://www.cga.ct.gov/current/pub/chap_046.htm). Judges are appointed too,
+# Amendments, Art. XXV: "Judges so nominated shall be appointed by the general
+# assembly".
+state: CT
+
+offices:
+  # Art. Fourth, Sec. 5: "The supreme executive power of the state shall be
+  # vested in the governor." Every bill passed by both houses "shall be
+  # presented to the governor" (Sec. 15).
+  # Curated: Open States lists Governor Lamont, Lieutenant Governor
+  # Bysiewicz, Secretary of the State Thomas and Attorney General Tong with
+  # terms ending 2027-01-06 and no one after (checked 2026-12-04), and each
+  # was re-elected for a term beginning that day. Open States has no
+  # Treasurer and no Comptroller at all. So every executive office is
+  # curated here.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://portal.ct.gov/sots/register-manual/section-i/constitution-of-the-state-of-connecticut
+      - https://www.cga.ct.gov/current/pub/chap_153.htm
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, title "Contact Governor Ned Lamont |
+      # CT.gov").
+      - label: Contact the Governor's office
+        url: https://portal.ct.gov/governor/contact-the-governor
+
+  # Art. Fourth, Sec. 17: "The lieutenant-governor shall by virtue of his
+  # office, be president of the senate" and votes "when the senate is equally
+  # divided". Curated, as for the Governor.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://portal.ct.gov/sots/register-manual/section-i/constitution-of-the-state-of-connecticut
+      - https://www.cga.ct.gov/current/pub/chap_146.htm
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, title "Contact the Lt Governor |
+      # CT.gov"). The office is at /lt-governor; /ltgovernor goes to a 404.
+      - label: Contact the Lieutenant Governor's office
+        url: https://portal.ct.gov/lt-governor/contact-the-lt-governor
+
+  # Art. Fourth, Sec. 23: "The secretary of the state shall have the safe
+  # keeping and custody of the public records and documents". She is
+  # "responsible for overseeing elections, managing the state's official
+  # business registry, and serving as the official state record keeper."
+  # Curated, as for the Governor.
+  - slug: secretary-of-state
+    title: Secretary of the State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://portal.ct.gov/sots/register-manual/section-i/constitution-of-the-state-of-connecticut
+      - https://portal.ct.gov/sots/capitol/about-stephanie-thomas/the-biography-of-stephanie-thomas
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, title "Voter Fact Sheet", heading
+      # "MyVote.CT.gov"). The direct lookup it links to refused the request
+      # and online registration reset the connection: both are hand checks.
+      - label: Voter information (registration, polling place, absentee ballots)
+        url: https://portal.ct.gov/sots/election-services/voter-information/voter-fact-sheet
+
+  # Art. Fourth, Sec. 22: "The treasurer shall receive all monies belonging
+  # to the state, and disburse the same only as he may be directed by law."
+  # "As principal fiduciary for six State pension and nine State trust funds,
+  # the Treasurer is responsible for prudently managing the assets".
+  # Curated: Open States has no current Treasurer (checked 2026-12-04).
+  - slug: treasurer
+    title: Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://portal.ct.gov/sots/register-manual/section-i/constitution-of-the-state-of-connecticut
+      - https://portal.ct.gov/ott/about-the-treasury/overview
+    actions:
+      # Linked from the Treasury's home page. Loads (HTTP 200) with the title
+      # "CT Unclaimed Property - Official State Site", but its body is drawn
+      # by script; confirming the search form is a hand check.
+      - label: Search for unclaimed property (CT Big List)
+        url: https://ctbiglist.gov/
+
+  # Art. Fourth, Sec. 24: "The comptroller shall adjust and settle all public
+  # accounts and demands, except grants and orders of the general assembly."
+  # The office's mission: "To provide accounting and financial services, to
+  # administer employee and retiree benefits".
+  # Curated: Open States has no current Comptroller (checked 2026-12-04).
+  - slug: comptroller
+    title: Comptroller
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://portal.ct.gov/sots/register-manual/section-i/constitution-of-the-state-of-connecticut
+      - https://osc.ct.gov/about/
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, title "OpenCT » Office of the State
+      # Comptroller").
+      - label: See how the state spends money (OpenCT)
+        url: https://osc.ct.gov/openct/
+
+  # "The Attorney General is the chief civil legal officer of the State."
+  # Elected statewide since Amendments, Art. I (1970). Criminal prosecution
+  # belongs to a separate "division of criminal justice". Curated, as for
+  # the Governor.
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://portal.ct.gov/sots/register-manual/section-i/constitution-of-the-state-of-connecticut
+      - https://portal.ct.gov/ag/about-us
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, title "Complaint Form Landing page").
+      - label: File a complaint with the Attorney General
+        url: https://portal.ct.gov/ag/common/complaint-form-landing-page
+
+  # CGA FAQ: "The General Assembly, which is made up of the House of
+  # Representatives (151 members) and the Senate (36 members)". "Members are
+  # elected in November of even-numbered years from the districts in which
+  # they reside. Members of the Connecticut House of Representatives and the
+  # Connecticut Senate serve for a two-year term." No staggering. Each
+  # district "shall elect no more than one senator" / "no more than one
+  # representative" (Art. Third, Secs. 3-4, as amended). Art. Third, Sec. 10:
+  # members "shall hold their offices from the Wednesday following the first
+  # Monday of the January next succeeding their election until the Wednesday
+  # after the first Monday of the third January next succeeding their
+  # election": members elected 2026-11-03 take office 2027-01-06 and serve to
+  # 2029-01-03, both computed from that rule. Party-nominated: CGS 9-382
+  # (district convention) for districts crossing town lines, CGS 9-390 for a
+  # district inside one town.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.cga.ct.gov/asp/Content/FAQs.asp
+      - https://portal.ct.gov/sots/register-manual/section-i/constitution-of-the-state-of-connecticut
+      - https://www.cga.ct.gov/current/pub/chap_153.htm
+
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.cga.ct.gov/asp/Content/FAQs.asp
+      - https://portal.ct.gov/sots/register-manual/section-i/constitution-of-the-state-of-connecticut
+      - https://www.cga.ct.gov/current/pub/chap_153.htm
+
+holders:
+  # Every 2026 winner is the sitting holder, so each person has one row with
+  # the dates of the term now running (2023-01-04 to 2027-01-06). Each row's
+  # the term end, 2027-01-06, is computed from Art. Fourth, Sec. 2 ("until
+  # the Wednesday following the first Monday of the fifth January succeeding
+  # their election"). Each next term, 2027-01-06 to 2031-01-08, is computed
+  # from the same rule; next_election, 2030-11-05, is computed from
+  # Amendments, Art. I ("the Tuesday after the first Monday of November,
+  # 1974, and quadrennially thereafter"). Party is each person's main line on
+  # the 2026 official results ("Democratic Party"), written as a noun.
+
+  # "Ned Lamont was sworn into office as the 89th governor of Connecticut on
+  # January 9, 2019. He began his second term on January 4, 2023."
+  # 2022 results: "Ned Lamont and Susan Bysiewicz 690,183 54.44% [Democratic
+  # Party]". Re-elected 2026 (certified); next term begins 2027-01-06, ends
+  # 2031-01-08, both computed from Art. Fourth, Sec. 2. 2026 results:
+  # "Ned Lamont and Susan Bysiewicz 742,430 57.26% [Democratic Party]; Ryan
+  # Fazio and Matt Corey 496,466 38.29% [Republican Party]; Ned Lamont and
+  # Susan Bysiewicz 29,820 2.30% [Working Families Party]".
+  - id: b2ae2c83-5ee4-4a28-b905-e6c71d0c4dc5
+    office: governor
+    name: Ned Lamont
+    party: Democrat
+    took_office_on: 2019-01-09
+    terms:
+      - began_on: 2023-01-04
+        ends_on: 2027-01-06
+      - began_on: 2027-01-06
+        ends_on: 2031-01-08
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://portal.ct.gov/governor/about-governor-ned-lamont
+      - https://ctemspublic.tgstg.net/#/home
+      - https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results
+
+  # "Susan Bysiewicz was sworn in on January 4, 2023, to serve her second
+  # term as Connecticut's 109th Lieutenant Governor." took_office_on is left
+  # out: no official page read gives the day or year her first term began
+  # (2019-01-09 would be an inference from "second term"). Re-elected 2026
+  # (certified) on the joint ticket; next term begins 2027-01-06, ends
+  # 2031-01-08, both computed from Art. Fourth, Sec. 2. 2026 results: "Ned
+  # Lamont and Susan Bysiewicz 742,430 57.26% [Democratic Party]".
+  - id: c5dbd381-7bd4-447b-b146-305c48854ffe
+    office: lieutenant-governor
+    name: Susan Bysiewicz
+    party: Democrat
+    terms:
+      - began_on: 2023-01-04
+        ends_on: 2027-01-06
+      - began_on: 2027-01-06
+        ends_on: 2031-01-08
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://portal.ct.gov/lt-governor/about-lt-governor-susan-bysiewicz
+      - https://ctemspublic.tgstg.net/#/home
+      - https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results
+
+  # "Stephanie Thomas was sworn in as Connecticut's 75th Secretary of the
+  # State on January 4, 2023". Re-elected 2026 (certified); next term begins
+  # 2027-01-06, ends 2031-01-08, both computed from Art. Fourth, Sec. 2.
+  # 2026 results: "Stephanie Thomas 748,606 58.78% [Democratic Party]; Peter
+  # Lumaj 465,609 36.56% [Republican Party]; Stephanie Thomas 33,673 2.64%
+  # [Working Families Party]; Stephanie Thomas 25,690 2.02% [Independent
+  # Party]". As Secretary she is one of the three canvassers, but the vote
+  # for each canvasser's own office is canvassed by the other two (Art.
+  # Fourth, Sec. 4).
+  - id: e1796dbd-8ea6-45e3-9a3a-e6cfe4779f14
+    office: secretary-of-state
+    name: Stephanie Thomas
+    party: Democrat
+    took_office_on: 2023-01-04
+    terms:
+      - began_on: 2023-01-04
+        ends_on: 2027-01-06
+      - began_on: 2027-01-06
+        ends_on: 2031-01-08
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://portal.ct.gov/sots/capitol/about-stephanie-thomas/the-biography-of-stephanie-thomas
+      - https://ctemspublic.tgstg.net/#/home
+      - https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results
+
+  # "Erick Russell was sworn in as Connecticut's 84th State Treasurer on
+  # January 4, 2023. He is currently serving his first term." 2022 results:
+  # "Erick Russell 631,819 50.77% [Democratic Party]". Re-elected 2026
+  # (certified); next term begins 2027-01-06, ends 2031-01-08, both computed
+  # from Art. Fourth, Sec. 2. 2026 results: "Erick Russell 731,712 57.50%
+  # [Democratic Party]; Fred Wilms 480,801 37.78% [Republican Party]; Erick
+  # Russell 35,367 2.78% [Working Families Party]".
+  - id: ea89f1da-222c-4edd-a319-d09d02ab5efd
+    office: treasurer
+    name: Erick Russell
+    party: Democrat
+    took_office_on: 2023-01-04
+    terms:
+      - began_on: 2023-01-04
+        ends_on: 2027-01-06
+      - began_on: 2027-01-06
+        ends_on: 2031-01-08
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://portal.ct.gov/ott/about-the-treasury/treasurers-biography
+      - https://ctemspublic.tgstg.net/#/home
+      - https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results
+
+  # "Sean Scanlon began his term as Connecticut's 67th State Comptroller in
+  # 2023." took_office_on and the term start, 2023-01-04, are computed from
+  # that sentence and Art. Fourth, Sec. 2 ("from the Wednesday following the
+  # first Monday of the January next succeeding their election"); 2022
+  # results: "Sean Scanlon 645,450 52.20% [Democratic Party]". Re-elected
+  # 2026 (certified); next term begins 2027-01-06, ends 2031-01-08, both
+  # computed from Art. Fourth, Sec. 2. 2026 results: "Sean Scanlon 743,243
+  # 58.46% [Democratic Party]; Jennifer S. Tooker 470,787 37.03% [Republican
+  # Party]; Sean Scanlon 33,215 2.61% [Working Families Party]; Sean Scanlon
+  # 24,021 1.89% [Independent Party]".
+  - id: f50be248-6a74-4caa-a7a3-19413e773aae
+    office: comptroller
+    name: Sean Scanlon
+    party: Democrat
+    took_office_on: 2023-01-04
+    terms:
+      - began_on: 2023-01-04
+        ends_on: 2027-01-06
+      - began_on: 2027-01-06
+        ends_on: 2031-01-08
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://osc.ct.gov/about/
+      - https://ctemspublic.tgstg.net/#/home
+      - https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results
+
+  # "William Tong is the 25th Attorney General to serve Connecticut ... He
+  # first took office in 2019 and is currently serving his second term."
+  # took_office_on, 2019-01-09, is computed from "first took office in 2019"
+  # and Art. Fourth, Sec. 2 (the term day in 2019); the term start,
+  # 2023-01-04, is computed from "currently serving his second term" and the
+  # same rule. His 2022 result was not read; party is his 2026 line.
+  # Re-elected 2026 (certified); next term begins 2027-01-06, ends
+  # 2031-01-08, both computed from Art. Fourth, Sec. 2. 2026 results:
+  # "William Tong 766,078 60.02% [Democratic Party]; John Bolton 469,512
+  # 36.79% [Republican Party]; William Tong 40,679 3.19% [Working Families
+  # Party]".
+  - id: d1520048-6aed-4062-b376-820ec70f1ece
+    office: attorney-general
+    name: William Tong
+    party: Democrat
+    took_office_on: 2019-01-09
+    terms:
+      - began_on: 2023-01-04
+        ends_on: 2027-01-06
+      - began_on: 2027-01-06
+        ends_on: 2031-01-08
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://portal.ct.gov/ag/about-the-ag/william-tong-biography-page
+      - https://ctemspublic.tgstg.net/#/home
+      - https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results
