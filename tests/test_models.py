@@ -101,6 +101,10 @@ def test_a_nonpartisan_office_has_no_party_on_its_holders():
     assert "nonpartisan" in refusal(state([office(ballot="nonpartisan")], [holder()]))
 
 
+def test_a_majority_top_two_holder_can_show_a_party():
+    StateFile.model_validate(state([office(ballot="majority-top-two")], [holder()]))
+
+
 def test_a_top_two_holder_can_show_a_party_preference():
     StateFile.model_validate(state([office(ballot="top-two")], [holder()]))
 

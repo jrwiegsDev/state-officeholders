@@ -43,6 +43,10 @@ class Ballot(StrEnum):
     TOP_TWO = "top-two"
     # As top-two, but four go on, to a ranked-choice general election (Alaska).
     TOP_FOUR = "top-four"
+    # Every candidate runs in one open primary with a party label; a majority
+    # wins the office outright, and only otherwise do the top two meet in a
+    # runoff (Louisiana's executives and legislature).
+    MAJORITY_TOP_TWO = "majority-top-two"
     # No party appears on the ballot (Nebraska's legislature, most courts).
     NONPARTISAN = "nonpartisan"
 

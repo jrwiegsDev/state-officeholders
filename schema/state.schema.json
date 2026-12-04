@@ -28,6 +28,7 @@
         "party-nominated",
         "top-two",
         "top-four",
+        "majority-top-two",
         "nonpartisan"
       ],
       "title": "Ballot",
