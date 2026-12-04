@@ -343,3 +343,123 @@ def test_a_name_lists_each_code_once():
     names = {"lower": [{"name": "Belknap 7", "codes": ["001", "001"]}]}
 
     assert "Belknap 7 lists a code more than once" in refusal(with_names(names))
+
+
+OPEN_STATES_ID = "ocd-person/1fcc4f8d-90c5-4e7c-aa4c-3b58a3a87ba5"
+
+
+def contact(**changes):
+    """A valid contact for whoever holds the comptroller's office."""
+    return {
+        "office": "comptroller",
+        "contact_form": "https://example.gov/contact",
+        "sources": ["https://example.gov/contact"],
+    } | changes
+
+
+def with_contacts(contacts, offices=None, holders=()):
+    data = state(offices if offices is not None else [office()], holders)
+    data["contacts"] = list(contacts)
+    return data
+
+
+def test_an_office_contact_loads():
+    loaded = StateFile.model_validate(with_contacts([contact()]))
+
+    assert loaded.contacts[0].contact_form == "https://example.gov/contact"
+
+
+def test_a_contact_gives_at_least_one_way_to_reach_the_office():
+    empty = contact()
+    del empty["contact_form"]
+
+    assert "give an email, phone, website or contact_form" in refusal(
+        with_contacts([empty])
+    )
+
+
+def test_a_contact_email_must_be_an_address():
+    assert "email" in refusal(with_contacts([contact(email="not-an-address")]))
+
+
+def test_a_contact_website_must_use_https():
+    assert "website" in refusal(with_contacts([contact(website="http://x.gov")]))
+
+
+def test_a_contact_needs_an_office_in_the_file():
+    assert "no office treasurer" in refusal(
+        with_contacts([contact(office="treasurer")])
+    )
+
+
+def test_an_open_states_person_is_named_by_their_ocd_person_id():
+    person = contact(person=OPEN_STATES_ID, name="A. Member", email="a@ilga.gov")
+
+    loaded = StateFile.model_validate(
+        with_contacts([person], offices=[office(holders_from="openstates")])
+    )
+
+    assert loaded.contacts[0].person == OPEN_STATES_ID
+
+
+def test_a_person_needs_a_name():
+    assert "give the name of person" in refusal(
+        with_contacts(
+            [contact(person=OPEN_STATES_ID)], [office(holders_from="openstates")]
+        )
+    )
+
+
+def test_a_curated_holder_is_named_by_their_id_here():
+    held = holder()
+
+    loaded = StateFile.model_validate(
+        with_contacts([contact(person=held["id"], name="A. Person")], holders=[held])
+    )
+
+    assert str(loaded.contacts[0].person) == held["id"]
+
+
+def test_a_holder_id_must_match_a_holder_of_that_office():
+    stranger = str(uuid.uuid4())
+
+    assert "no comptroller holder" in refusal(
+        with_contacts([contact(person=stranger, name="A. Person")])
+    )
+
+
+def test_an_open_states_office_takes_no_holder_id():
+    assert "name the person by their ocd-person id" in refusal(
+        with_contacts(
+            [contact(person=str(uuid.uuid4()), name="A. Person")],
+            [office(holders_from="openstates")],
+        )
+    )
+
+
+def test_a_curated_office_takes_no_open_states_id():
+    assert "name the person by their holder id here" in refusal(
+        with_contacts([contact(person=OPEN_STATES_ID, name="A. Person")])
+    )
+
+
+def test_an_office_has_one_contact_for_whoever_holds_it():
+    assert "comptroller has more than one contact" in refusal(
+        with_contacts([contact(), contact(phone="217-555-0100")])
+    )
+
+
+def test_a_person_has_one_contact_per_office():
+    person = contact(person=OPEN_STATES_ID, name="A. Member")
+
+    assert "more than one contact for A. Member" in refusal(
+        with_contacts([person, person], [office(holders_from="openstates")])
+    )
+
+
+def test_a_person_contact_sits_beside_the_office_contact():
+    person = contact(person=OPEN_STATES_ID, name="A. Member", email="a@ilga.gov")
+
+    StateFile.model_validate(
+        with_contacts([contact(), person], [office(holders_from="openstates")])
+    )
