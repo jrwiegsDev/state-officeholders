@@ -45,6 +45,114 @@
       "title": "Category",
       "type": "string"
     },
+    "Contact": {
+      "additionalProperties": false,
+      "description": "An official contact that takes the place of Open States' for an office.\n\nWithout a person it applies to whoever holds the office; with one, to that\nperson only. A site uses the person's entry first, then the office's, then\nOpen States, field by field. Only government contacts belong here (an\naddress or page on a domain the state or its legislature runs), each shown\non the official page cited in sources.",
+      "properties": {
+        "office": {
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "title": "Office",
+          "type": "string"
+        },
+        "person": {
+          "anyOf": [
+            {
+              "pattern": "^ocd-person/[0-9a-f-]{36}$",
+              "type": "string"
+            },
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Person"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name"
+        },
+        "email": {
+          "anyOf": [
+            {
+              "format": "email",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Email"
+        },
+        "phone": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Phone"
+        },
+        "website": {
+          "anyOf": [
+            {
+              "pattern": "^https://\\S+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Website"
+        },
+        "contact_form": {
+          "anyOf": [
+            {
+              "pattern": "^https://\\S+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Contact Form"
+        },
+        "sources": {
+          "items": {
+            "pattern": "^https://\\S+$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "office",
+        "sources"
+      ],
+      "title": "Contact",
+      "type": "object"
+    },
     "DistrictName": {
       "additionalProperties": false,
       "description": "How Open States names a district, and the map districts it stands for.",
@@ -387,6 +495,14 @@
         "$ref": "#/$defs/Holder"
       },
       "title": "Holders",
+      "type": "array"
+    },
+    "contacts": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Contact"
+      },
+      "title": "Contacts",
       "type": "array"
     },
     "district_names": {
