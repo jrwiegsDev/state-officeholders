@@ -1,0 +1,452 @@
+# Rhode Island: its elected state offices.
+#
+# The constitution was read in the General Assembly's full text
+# (https://rilegislature.gov/riconstitution/Constitution/ConstFull.aspx), and
+# the General Laws one page per section
+# (https://webserver.rilegislature.gov/Statutes/TITLE<NN>/<chapter>/<section>.htm),
+# on 2026-12-04.
+#
+# The 2026 results come from the Board of Elections' results site on a state
+# domain,
+# https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection,
+# read from the data it loads
+# (https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data),
+# which carries "isOfficialResults": true, "asOf": "2026-11-25T15:49:28Z" and
+# "publishDate": "2026-11-25T15:49:46Z", with every state contest at 39 of 39
+# reporting units (the 39 cities and towns). The site labels that flag
+# "OFFICIAL RESULTS". The results are taken as certified on the strength of
+# that flag on a ri.gov host. Hand check: the Board of Elections' own
+# certification (its date, and the certificate it furnishes the Governor
+# under R.I. Gen. Laws 17-22-6) was not seen, because elections.ri.gov
+# answered HTTP 403 with a Cloudflare challenge; nor was any official page
+# seen that links electionresults.ri.gov as the Board's official results.
+# Taking the flag on a ri.gov host as certification was approved by Joe on
+# 2026-12-04.
+# Plurality wins and there is no runoff: "In all elections held by the people
+# for state, city, town, ward or district officers, the person or candidate
+# receiving the largest number of votes cast shall be declared elected."
+# (Const. Art. IV, Sec. 2). Every 2026 margin is far beyond recount range.
+#
+# Who runs elections: two bodies. The elected Secretary of State is the chief
+# election official: "As Rhode Island's chief elections officer, the
+# Secretary of State registers voters, prepares ballots, and administers
+# oaths of office." (https://www.sos.ri.gov/about-us); "The secretary of
+# state is designated as the chief state election official under section 10
+# of the National Voter Registration Act" (17-6-1.3). The State Board of
+# Elections, seven members "appointed by the governor with the advice and
+# consent of the senate" (17-7-2), counts and certifies: "The state board
+# shall, immediately after completing the counting, canvass, and tabulating
+# of the votes cast for general officers and senators and representatives in
+# the general assembly and declaring the result, furnish the governor a
+# certificate of the names of the persons who have been elected general
+# officers" (17-22-6). "The RI Department of State does not report election
+# results" (Secretary of State's release, https://www.ri.gov/press/view/51641).
+#
+# Governor and Lieutenant Governor: elected separately. The five general
+# officers "shall severally hold their offices" (Art. IV, Sec. 1), parties
+# hold separate primaries for each ("DEM Governor", "DEM Lieutenant
+# Governor" in the 2026 primary), and the 2026 general election has two
+# contests with different candidates.
+#
+# Ballot: parties nominate. "At the primary elections, candidates shall be
+# nominated for the following offices ... (3) General officers of the state.
+# (4) Senators in the general assembly ... (5) Representatives in the general
+# assembly" (17-15-7); "Primaries shall be held only by political parties."
+# (17-15-6). Independents reach the ballot by nomination papers (chapter
+# 17-14). Party: the 2026 and 2022 official results print each candidate as
+# "Name (DEM)", party "DEMOCRAT", written below as Democrat.
+#
+# Terms. "The governor, lieutenant governor, secretary of state, attorney
+# general and general treasurer shall be elected on the Tuesday after the
+# first Monday in November, quadrennially commencing A.D. 1994, and every
+# four (4) years thereafter, and shall severally hold their offices ... for
+# four (4) years from the first Tuesday of January next succeeding their
+# election and until their successors are elected and qualified." (Art. IV,
+# Sec. 1). R.I. Gen. Laws 17-2-1 says the same: "The governor, lieutenant
+# governor, secretary of state, attorney general, and general treasurer shall
+# be known as general officers. They shall be elected at a general election,
+# quadrennially ... and shall hold their respective offices for four (4)
+# years beginning on the first Tuesday of January next succeeding their
+# election". Applied to the calendar that gives 2019-01-01, 2023-01-03,
+# 2027-01-05 and 2031-01-07, all computed from that rule. The Governor's
+# inaugural address is dated "January 3, 2023"
+# (https://www.ri.gov/press/view/44995), matching the computed start; no page
+# read states the 2027 inauguration day. The next election, 2030-11-05, is
+# computed from the same section. Term limit: "No person shall serve
+# consecutively in the same general office for more than two (2) full terms,
+# excluding any partial term of less than two (2) years previously served."
+# (Art. IV, Sec. 1).
+#
+# Left out because they are appointed:
+# - Auditor General: "The auditor general shall be appointed by the joint
+#   committee on legislative services"
+#   (https://webserver.rilegislature.gov/Statutes/TITLE22/22-13/22-13-1.htm).
+# - State Controller: "Within the department of administration there shall
+#   be a controller who shall be appointed by the director of administration"
+#   (https://webserver.rilegislature.gov/Statutes/TITLE35/35-6/35-6-1.htm).
+# - Commissioner of Elementary and Secondary Education: "The council on
+#   elementary and secondary education, with the advice and consent of the
+#   board of education, shall appoint a commissioner of elementary and
+#   secondary education"
+#   (https://webserver.rilegislature.gov/Statutes/TITLE16/16-60/16-60-6.htm).
+# - Every other state officer: "The governor shall, by and with the advice
+#   and consent of the senate, appoint all officers of the state whose
+#   appointment is not herein otherwise provided for" (Art. IX, Sec. 5).
+# The Secretary of State's voter page lists only the five general officers
+# and the two chambers under "State Offices"
+# (https://www.sos.ri.gov/divisions/civics-and-education/your-government/offices-you-vote-for-in-rhode-island),
+# and the 2026 results have no other statewide contest.
+state: RI
+
+offices:
+  # "The chief executive power of this state shall be vested in a governor,
+  # who, together with a lieutenant governor, shall be elected by the
+  # people." (Art. IX, Sec. 1). "The governor is the leader of the executive
+  # branch of state government. The governor is responsible for executing
+  # the laws of the state, can sign and veto bills, and appoints the
+  # secretaries of the administrative agencies and chairpersons of various
+  # boards and commissions." (Secretary of State's voter page). Art. IV,
+  # Sec. 1 and 17-2-1 (quoted at the top).
+  #
+  # Curated, like the other four: Open States lists the Governor, Lieutenant
+  # Governor, Secretary of State and Attorney General with no 2027 term or
+  # successor (and the Secretary of State's term ending 2027-01-04, a day
+  # before the rule's 2027-01-05), and has no General Treasurer (checked
+  # 2026-12-04).
+  #
+  # No action link: governor.ri.gov answered HTTP 403 with a Cloudflare
+  # challenge (hand check: contact page).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://rilegislature.gov/riconstitution/Constitution/ConstFull.aspx
+      - https://webserver.rilegislature.gov/Statutes/TITLE17/17-2/17-2-1.htm
+      - https://webserver.rilegislature.gov/Statutes/TITLE17/17-15/17-15-7.htm
+      - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+
+  # "The lieutenant governor is the second ranking officer of the executive
+  # branch and fills the office of governor if the governor dies, resigns, is
+  # impeached or cannot serve. The lieutenant governor chairs the Small
+  # Business Advocacy Council and the Emergency Management Advisory Council."
+  # (Secretary of State's voter page). Elected separately from the Governor
+  # (Art. IV, Sec. 1). A vacancy is filled by the Governor's nominee with
+  # Senate consent: "Under the Rhode Island Constitution, the Lieutenant
+  # Governor nominee is subject to advice and consent of the Rhode Island
+  # Senate" (https://www.ri.gov/press/view/40789).
+  #
+  # No action link: ltgov.ri.gov answered HTTP 403 with a Cloudflare
+  # challenge (hand check: contact page).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://rilegislature.gov/riconstitution/Constitution/ConstFull.aspx
+      - https://www.sos.ri.gov/divisions/civics-and-education/your-government/offices-you-vote-for-in-rhode-island
+      - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+
+  # "The Secretary of State is the state's third ranking elected official,
+  # following the Governor and Lt. Governor." "As Rhode Island's chief
+  # elections officer, the Secretary of State registers voters, prepares
+  # ballots, and administers oaths of office."
+  # (https://www.sos.ri.gov/about-us). 17-2-1 (quoted at the top).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.sos.ri.gov/about-us
+      - https://webserver.rilegislature.gov/Statutes/TITLE17/17-2/17-2-1.htm
+      - https://rilegislature.gov/riconstitution/Constitution/ConstFull.aspx
+      - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+    actions:
+      # Loaded 2026-12-04: "Search for an entity ... Search by entity name
+      # (Corp., LP, LLP, LLC, Non-resident Landlord)". Linked from
+      # https://www.sos.ri.gov/divisions/business-services. The voter lookup
+      # (vote.sos.ri.gov) answered HTTP 403 with a Cloudflare challenge (hand
+      # check).
+      - label: Search registered businesses and corporations
+        url: https://business.sos.ri.gov/CorpWeb/CorpSearch/CorpSearch.aspx
+
+  # "The attorney general, chief law enforcement officer in the state, is
+  # responsible for enforcing all of Rhode Island's laws: prosecuting all
+  # felony criminal cases and misdemeanor appeals, and misdemeanor cases
+  # brought by state law enforcement, and acting as legal counsel to all
+  # state agencies." (Secretary of State's voter page). 17-2-1 (quoted at
+  # the top).
+  #
+  # No action link: riag.ri.gov answered HTTP 403 with a Cloudflare challenge
+  # (hand check: consumer complaint page).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://webserver.rilegislature.gov/Statutes/TITLE17/17-2/17-2-1.htm
+      - https://www.sos.ri.gov/divisions/civics-and-education/your-government/offices-you-vote-for-in-rhode-island
+      - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+
+  # "The state treasurer is the state's chief investment officer: receives
+  # and disburses public funds, manages short- and long-term debt, invests
+  # state funds, administers the retirement systems and pension funds, and
+  # returns unclaimed financial property to its owners." (Secretary of
+  # State's voter page). Titled "General Treasurer" (17-2-1, quoted at the
+  # top); slug `treasurer`. Not in Open States, so curated.
+  - slug: treasurer
+    title: General Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://webserver.rilegislature.gov/Statutes/TITLE17/17-2/17-2-1.htm
+      - https://www.sos.ri.gov/divisions/civics-and-education/your-government/offices-you-vote-for-in-rhode-island
+      - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+    actions:
+      # The Treasurer's release names the site: "Visit www.findRImoney.com to
+      # begin the process." (https://www.ri.gov/press/view/37501). That
+      # address now redirects here, which loaded 2026-12-04 with the title
+      # "Rhode Island Unclaimed Property – Official State Site"; its body is
+      # drawn by script, so the search form was not seen. treasury.ri.gov
+      # answered HTTP 403 with a Cloudflare challenge.
+      - label: Search for unclaimed property
+        url: https://www.findrimoney.gov/
+
+  # "commencing in 2003 the senate shall consist of thirty-eight (38) members
+  # from the senatorial districts in the state" (Art. VIII, Sec. 1). "The
+  # senators and representatives in the general assembly shall be elected on
+  # the Tuesday after the first Monday in November, biennially in even
+  # numbered years, and shall severally hold their offices for two (2) years
+  # from the first Tuesday of January next succeeding their election" (Art.
+  # IV, Sec. 1), so the members elected 2026-11-03 take office 2027-01-05,
+  # computed from that rule. "There shall be a session of the general
+  # assembly at Providence commencing on the first Tuesday of January in each
+  # year." (Art. VI, Sec. 3). All seats are elected together, with no
+  # staggering; the 2026 results have 38 Senate contests, each "Vote for 1",
+  # districts 1-38, which Open States writes as plain numbers.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://rilegislature.gov/riconstitution/Constitution/ConstFull.aspx
+      - https://webserver.rilegislature.gov/Statutes/TITLE17/17-15/17-15-7.htm
+      - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+
+  # "commencing in 2003 there shall be seventy-five (75) members of the house
+  # of representatives" (Art. VII, Sec. 1). Two-year terms beginning the
+  # first Tuesday of January (Art. IV, Sec. 1, quoted above), so the members
+  # elected 2026-11-03 take office 2027-01-05, computed from that rule. The
+  # 2026 results have 75 House contests, each "Vote for 1", districts 1-75,
+  # which Open States writes as plain numbers.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://rilegislature.gov/riconstitution/Constitution/ConstFull.aspx
+      - https://webserver.rilegislature.gov/Statutes/TITLE17/17-15/17-15-7.htm
+      - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+
+holders:
+  # Term dates are computed from Art. IV, Sec. 1 ("for four (4) years from
+  # the first Tuesday of January next succeeding their election"; see the
+  # top): current terms run 2023-01-03 to 2027-01-05, and the terms won on
+  # 2026-11-03 run 2027-01-05 to 2031-01-07. The 2026 results are taken as
+  # certified from the official results data published 2026-11-25 (see the
+  # top). The next election, 2030-11-05, is computed from Art. IV, Sec. 1.
+  # All five current holders are on the RI.gov officials page
+  # (https://www.ri.gov/officials/): "Governor Daniel McKee ... Lt. Governor
+  # Sabina Matos ... Secretary of State Gregg Amore ... Attorney General
+  # Peter Neronha ... General Treasurer James Diossa". Names are written as
+  # the ballot writes them; the officers' own sites refused. Ids are Open
+  # States' where it lists the person, in any folder (an id is the person).
+
+  # "Governor Dan McKee was sworn in as the 76th Governor of Rhode Island on
+  # Tuesday, March 2 in a private ceremony at the State House." (release
+  # dated "03-10-2021"; 2021-03-02 was a Tuesday). That states
+  # took_office_on. "January 3, 2023 ... it is a great honor to address you
+  # today as I begin my first full term as Governor" (inaugural address),
+  # matching the computed start of the current term. 2022 results: "Governor
+  # ... DEM Daniel J. McKee (DEM) 207166 57.9%". He lost the 2026-09-09
+  # Democratic primary to Foulkes (81,314 to 48,872), so he has no row after
+  # 2027-01-05. Open States id from its executive folder.
+  - id: 7ca005d1-05b8-4ce2-80b4-04ff7acaa59e
+    office: governor
+    name: Daniel J. McKee
+    party: Democrat
+    took_office_on: 2021-03-02
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-05
+    sources:
+      - https://www.ri.gov/press/view/40614
+      - https://www.ri.gov/press/view/44995
+      - https://www.ri.gov/election/results/2022/general_election/
+      - https://www.ri.gov/officials/
+
+  # 2026 results: "Governor ... Helena Buonanno Foulkes (DEM) 207600; Kenneth
+  # Block (Ind) 99835; Aaron C. Guckian (REP) 47402; C. D. Reynolds (Ind)
+  # 2050; Jasjit S. Gotra (Ind) 1674; Write-in 1148". took_office_on and the
+  # term, 2027-01-05 to 2031-01-07, are computed from Art. IV, Sec. 1. Party:
+  # 2026 results, "(DEM)". Open States has no record of her in data/ri, so
+  # the id is new.
+  - id: 3a3b6bdd-cf7a-462e-85b9-60199bef6337
+    office: governor
+    name: Helena Buonanno Foulkes
+    party: Democrat
+    took_office_on: 2027-01-05
+    terms:
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+
+  # Re-elected, so her row lists both terms. took_office_on is left out: no
+  # official page read gives the day. The Governor's release of 2021-03-31
+  # calls her his "nominee for Rhode Island Lieutenant Governor. If confirmed
+  # by the Rhode Island Senate ...", and the release of 2021-04-20 is headed
+  # "Governor McKee, Lt. Governor Matos Joint Statement"; Open States'
+  # 2021-04-14 is on no official page read (hand check: ltgov.ri.gov
+  # refused). 2022 results: "Lieutenant Governor ... DEM Sabina Matos (DEM)
+  # 180909 51.2%". 2026 results: "Lieutenant Governor ... Sabina Matos (DEM)
+  # 211626; John J. Loughlin, II (REP) 143885; Write-in 1068". The new term
+  # is her second consecutive full term, so she cannot run in 2030 (Art. IV,
+  # Sec. 1, quoted at the top; her 2021-2023 stretch was a partial term of
+  # under two years), and no next election is given. Open States id from its
+  # executive folder.
+  - id: 811001df-7f40-4641-9461-fb2dc02bacce
+    office: lieutenant-governor
+    name: Sabina Matos
+    party: Democrat
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-05
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
+    sources:
+      - https://www.ri.gov/press/view/40789
+      - https://www.ri.gov/press/view/40935
+      - https://www.ri.gov/election/results/2022/general_election/
+      - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+
+  # Re-elected, so his row lists both terms. "He is Rhode Island's thirtieth
+  # Secretary of State." (https://www.sos.ri.gov/about-us). First elected in
+  # 2022 ("Secretary of State ... DEM Gregg Amore (DEM) 208981 59.5%; REP
+  # Pat V. Cortellessa (REP) 141457 40.3%"), so took_office_on, 2023-01-03,
+  # is computed from Art. IV, Sec. 1. 2026 results: "Secretary of State ...
+  # Gregg M. Amore (DEM) 275571; Write-in 12377" (unopposed on the ballot).
+  # Open States ends his term 2027-01-04; the rule gives 2027-01-05. Second
+  # consecutive full term, so no next election (Art. IV, Sec. 1). Open States
+  # id from its executive folder (the same record carries his House service,
+  # District 65, ending 2023-01-03).
+  - id: 18b9f6aa-ba50-4c0a-953c-fba2720ef2a6
+    office: secretary-of-state
+    name: Gregg M. Amore
+    party: Democrat
+    took_office_on: 2023-01-03
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-05
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
+    sources:
+      - https://www.sos.ri.gov/about-us
+      - https://www.ri.gov/election/results/2022/general_election/
+      - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+
+  # First elected in 2018 ("Official results: Updated November 21, 2018 ...
+  # Attorney General ... Peter F. Neronha (DEM) 274350 79.8%; Alan Gordon
+  # (Com) 65674 19.1%"), so took_office_on, 2019-01-01, is computed from Art.
+  # IV, Sec. 1 (the first Tuesday of January 2019); no page read states his
+  # swearing-in (hand check: riag.ri.gov refused). 2022 results: "Attorney
+  # General ... DEM Peter F. Neronha (DEM) 217066 61.5%; REP Charles C.
+  # Calenda (REP) 135471 38.4%". Two full terms, so he could not run in 2026
+  # (Art. IV, Sec. 1) and has no row after 2027-01-05. Open States id from
+  # its executive folder.
+  - id: 2c4e5251-d011-436c-8d4e-5142d174813e
+    office: attorney-general
+    name: Peter F. Neronha
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-05
+    sources:
+      - https://www.ri.gov/election/results/2018/general_election/
+      - https://www.ri.gov/election/results/2022/general_election/
+      - https://www.ri.gov/officials/
+
+  # Open seat. 2026 results: "Attorney General ... Kimberly Ahern (DEM)
+  # 234202; Alan Leonard Gordon (REP) 117864; Write-in 912". took_office_on
+  # and the term, 2027-01-05 to 2031-01-07, are computed from Art. IV, Sec.
+  # 1. Party: 2026 results, "(DEM)". Open States has no record of her in
+  # data/ri, so the id is new.
+  - id: 07576e07-284e-42cb-bb3f-7226ff3aee12
+    office: attorney-general
+    name: Kimberly Ahern
+    party: Democrat
+    took_office_on: 2027-01-05
+    terms:
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+
+  # Re-elected, so his row lists both terms. "General Treasurer James Diossa
+  # www.treasury.ri.gov" (RI.gov officials page). First elected in 2022
+  # ("General Treasurer ... DEM James A. Diossa (DEM) 190775 54.3%; REP James
+  # L. Lathrop (REP) 159834 45.5%"), so took_office_on, 2023-01-03, is
+  # computed from Art. IV, Sec. 1 (hand check: treasury.ri.gov refused). 2026
+  # results: "General Treasurer ... James A. Diossa (DEM) 229097; Micholas A.
+  # Credle (REP) 121344; Write-in 719". Second consecutive full term, so no
+  # next election (Art. IV, Sec. 1). Open States has no record of him in
+  # data/ri (executive, legislature or retired), so the id is new.
+  - id: 4d221b24-0e37-4f35-9a9c-fcef66fa867e
+    office: treasurer
+    name: James A. Diossa
+    party: Democrat
+    took_office_on: 2023-01-03
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-05
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
+    sources:
+      - https://www.ri.gov/officials/
+      - https://www.ri.gov/election/results/2022/general_election/
+      - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
