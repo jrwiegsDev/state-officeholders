@@ -94,3 +94,5 @@ Only official sources count: the office's own site, the legislature, the secreta
 
 | Checked | State | Fact | Source | Checked by | Quoted text |
 |---|---|---|---|---|---|
+| 2026-12-04 | IL | Holders of the curated offices with no rows yet: Secretary of State Alexi Giannoulias, State Comptroller Susana A. Mendoza and State Treasurer Michael Frerichs, each Democrat | https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/ (the State Board of Elections' district map) | Joe | "Alexi Giannoulias (D) Illinois", "Susana A. Mendoza (D) Illinois", "Michael Frerichs (D) Illinois" (screenshots); term dates still needed before rows are added |
+| 2026-12-04 | IL | Party of Governor JB Pritzker, Lieutenant Governor Juliana Stratton and Attorney General Kwame Raoul: Democrat | https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/ (the State Board of Elections' district map, reached from https://www.elections.il.gov/ElectionOperations/DistrictLocator/DistrictOfficialSearchByAddress.aspx) | Joe | Under each name: "JB Pritzker (D) Illinois", "Juliana Stratton (D) Illinois", "Kwame Raoul (D) Illinois" (screenshots) |

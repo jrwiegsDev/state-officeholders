@@ -12,6 +12,9 @@ offices:
   # Candidate guide: Governor, Lieutenant Governor, Attorney General,
   # Comptroller, Commissioner of the General Land Office and Commissioner of
   # Agriculture each serve 4 years.
+  # Curated: Open States ends Greg Abbott's term with no successor, and on
+  # 2027-01-10, where the rule gives 2027-01-19 (see holders; checked
+  # 2026-12-04).
   - slug: governor
     title: Governor
     category: statewide
@@ -19,10 +22,12 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
 
+  # Curated: Open States ends Dan Patrick's term on 2027-01-19 with no
+  # successor (checked 2026-12-04).
   - slug: lieutenant-governor
     title: Lieutenant Governor
     category: statewide
@@ -30,10 +35,12 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
 
+  # Curated: Open States ends Ken Paxton's term on 2027-01-01 with no
+  # successor (checked 2026-12-04).
   - slug: attorney-general
     title: Attorney General
     category: statewide
@@ -41,7 +48,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
 
@@ -160,3 +167,107 @@ offices:
     sources:
       - https://www.txcourts.gov/cca/
       - https://www.sos.texas.gov/elections/candidates-guide-2026
+
+holders:
+  # The 2026 counts below are from the Secretary of State's results pages,
+  # https://goelect.txelections.civixapps.com/ivis-enr-ui/races ("UNOFFICIAL
+  # RESULTS ... 254 of 254 Counties Reporting ... Last Updated Time Nov 4 2026,
+  # 4:48:37 pm CST") and its plain-HTML copy,
+  # https://electionresults.sos.state.tx.us/results.html ("2026 NOVEMBER
+  # GENERAL ELECTION (Updated 11/04/2026 04:59 PM)"), both read 2026-12-04.
+  # The Secretary of State: "All election night results are unofficial."
+  # Write-ins are left out. No winner is listed until certified, so each
+  # office shows no one once its term ends.
+
+  # Attorney General. The 2026 result is not yet certified. Latest official
+  # count, UNOFFICIAL, Nov 4 2026: "MAYES MIDDLETON REP 4,502,442 45.94% |
+  # NATHAN JOHNSON DEM 5,133,629 52.38% | TOM OXFORD LIB 165,550 1.69%". The
+  # Governor canvasses this office (Election Code 67.010(a)); Advisory 2026-28:
+  # the state canvass "must be held no earlier than ... (Saturday, November
+  # 21, 2026) and no later than ... (Monday, December 7, 2026)". No canvass
+  # notice or result was posted on 2026-12-04, so certification is expected
+  # by 2026-12-07.
+
+  # "Ken Paxton is the 51st Attorney General of Texas. He was elected on
+  # November 4, 2014, and sworn into office on January 5, 2015. He was
+  # re-elected to a second term in 2018 and a third term in 2022." Party from
+  # the Secretary of State's table: "Attorney General | Honorable Ken Paxton |
+  # 2026 | R | E". Term dates computed from Gov't Code 601.003(a): "The
+  # regular term of an elective state, district, county, or precinct office
+  # begins on January 1 of the year following the general election for state
+  # and county officers." He was not on the 2026 ballot for this office.
+  - id: 1c1b6320-5ed6-4739-9f53-389b724b0305
+    office: attorney-general
+    name: Ken Paxton
+    party: Republican
+    took_office_on: 2015-01-05
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.texasattorneygeneral.gov/about-office
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://lrl.texas.gov/legeLeaders/ceo/index.cfm
+      - https://statutes.capitol.texas.gov/Docs/GV/htm/GV.601.htm
+
+  # Governor. The 2026 result is not yet certified. Latest official count,
+  # UNOFFICIAL, Nov 4 2026: "GREG ABBOTT (I) REP 4,524,527 45.67% | GINA
+  # HINOJOSA DEM 5,230,789 52.8% | PAT DIXON LIB 148,078 1.49%". The
+  # Legislature canvasses this office (Election Code 67.011(a)), and the
+  # Speaker "shall, during the first week of the session of the Legislature,
+  # open and publish them in the presence of both Houses" (Const. Art. IV,
+  # Sec. 3). The 90th Legislature convenes 2027-01-12 (computed from Gov't
+  # Code 301.001, quoted below), so certification is expected in the week
+  # from 2027-01-12, not before.
+
+  # LRL: "Party: Republican ... Term as Governor: January 20, 2015 - present".
+  # "Governor Abbott Delivers 2023 Texas Inaugural Address ... January 17,
+  # 2023 | Austin, Texas ... Thanks to Chief Justice Hecht for administering
+  # the oath of office." The term's end, 2027-01-19, is computed from Const.
+  # Art. IV, Sec. 4 ("shall be installed on the first Tuesday after the
+  # organization of the Legislature, or as soon thereafter as practicable")
+  # and Gov't Code 301.001 ("The legislature shall convene ... on the second
+  # Tuesday in January of each odd-numbered year"): 2027-01-12, then the next
+  # Tuesday. "As soon thereafter as practicable" means the day may be later.
+  - id: d73f10ee-69f2-4ca8-ac00-405c453a62d7
+    office: governor
+    name: Greg Abbott
+    party: Republican
+    took_office_on: 2015-01-20
+    terms:
+      - began_on: 2023-01-17
+        ends_on: 2027-01-19
+    sources:
+      - https://lrl.texas.gov/legeLeaders/governors/govPage.cfm?governorID=45
+      - https://gov.texas.gov/news/post/governor-abbott-delivers-2023-texas-inaugural-address-
+      - https://gov.texas.gov/governor-abbott
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://statutes.capitol.texas.gov/Docs/CN/htm/CN.4.htm
+      - https://statutes.capitol.texas.gov/Docs/GV/htm/GV.301.htm
+
+  # Lieutenant Governor. The 2026 result is not yet certified. Latest official
+  # count, UNOFFICIAL, Nov 4 2026: "DAN PATRICK (I) REP 4,484,652 45.63% |
+  # VIKKI GOODWIN DEM 5,083,581 51.73% | ANTHONY CRISTO LIB 170,444 1.73% |
+  # KEVIN MCCORMICK GRE 88,033 0.9%". Canvassed by the Legislature with the
+  # Governor (Election Code 67.011(a)), so certification is expected in the
+  # week from 2027-01-12, not before.
+
+  # LRL: "Party: Republican ... Term as Lt.Governor: January 20, 2015 -
+  # present". "Dan Patrick was first elected Lt. Governor of Texas in 2014 and
+  # then re-elected in 2018 and 2022." Both term dates computed from Const.
+  # Art. IV, Sec. 16(a), "chosen at every election for Governor by the same
+  # voters, in the same manner, continue in office for the same time", with
+  # the Governor's dates above; no page read states his 2023 swearing-in.
+  - id: 22c1bff3-e936-4398-8d7c-95233e85b5c5
+    office: lieutenant-governor
+    name: Dan Patrick
+    party: Republican
+    took_office_on: 2015-01-20
+    terms:
+      - began_on: 2023-01-17
+        ends_on: 2027-01-19
+    sources:
+      - https://lrl.texas.gov/legeleaders/leadership/ltGovPage.cfm?ltgovID=42
+      - https://www.ltgov.texas.gov/about/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://statutes.capitol.texas.gov/Docs/CN/htm/CN.4.htm
