@@ -1,0 +1,573 @@
+# Iowa: its elected state offices.
+#
+# The constitution was read in the Legislative Services Agency's codified
+# version, "Republication of the Original and Codified Versions of the Iowa
+# Constitution in the 2019 Iowa Code"
+# (https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf, linked from
+# https://www.legis.iowa.gov/law/statutory/constitution), on 2026-12-04. It
+# predates the 2024 amendment that rewrote Art. IV, Sec. 17 (succession),
+# which was read in 2023 Acts, ch. 168
+# (https://www.legis.iowa.gov/docs/publications/iactc/90.1/CH0168.pdf). The
+# Iowa Code 2026 was read one PDF per section at
+# https://www.legis.iowa.gov/docs/code/<section>.pdf.
+#
+# The 2026 results come from the State Board of Canvassers' meeting packet for
+# its "Board of Canvass Meeting, Tuesday, November 24, 2026"
+# (https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-735aa708046246fcbb1031936f9d70a0.pdf),
+# linked from the Board's meeting page
+# (https://state-treasury-ia.municodemeetings.com/bc-bc/page/board-canvass-meeting-17)
+# on the Treasurer's meeting site, which the Governor's Executive Council page
+# names as the place to "view the Executive Council's meeting schedule,
+# agendas, and minutes" (https://governor.iowa.gov/exec-council). The packet
+# holds a Certificate of Election for every winner ("It is hereby certified
+# that, at an election held on Tuesday, November 03, 2026, ... was elected to
+# the office of ..."; "Given at the seat of government, Des Moines, Iowa, on
+# Tuesday, November 24, 2026"), the Secretary of State's "State of Iowa
+# Election Canvass Summary Canvass date: 11/24/2026" and an "Abstract of
+# Votes" per office. This packet is taken as certification for the five
+# offices the Board canvasses (Secretary of State, Auditor, Treasurer,
+# Secretary of Agriculture, Attorney General). Hand check: the certificates
+# in the packet are unsigned copies (the signature lines are blank), and the
+# minutes of the 2026-11-24 meeting are not yet posted (on 2026-12-04 the
+# meeting page lists only "Agenda" and "Agenda Packet"). The Secretary of
+# State's own site (sos.iowa.gov) answered every page with a Cloudflare
+# challenge (HTTP 403), so its results pages were not read.
+#
+# Who runs elections: the elected Secretary of State. "The secretary of state
+# is designated as the state commissioner of elections and shall supervise
+# the activities of the county commissioners of elections." (Iowa Code
+# 47.1(1)). Results are canvassed by the Executive Council as the State Board
+# of Canvassers: "The executive council shall constitute a board of canvassers
+# of all abstracts of votes required to be filed with the state commissioner,
+# except for the offices of governor and lieutenant governor." (Code 50.37).
+# The Governor and Lieutenant Governor are canvassed by the General Assembly:
+# "The general assembly shall meet in joint session on the same day the
+# assembly first convenes in January of 1979 and every four years thereafter
+# ... and canvass the votes cast for governor and lieutenant governor and
+# determine the election. When the canvass is completed, the oath of office
+# shall be administered" (Code 2.27). The session convenes "on the second
+# Monday of January of each year" (Const. Art. III, Sec. 2), so that canvass
+# is on 2027-01-11, computed from that rule.
+#
+# Governor and Lieutenant Governor: a joint ticket. "An elector shall cast
+# only one vote for both a nominee for governor and a nominee for lieutenant
+# governor." "The electors shall designate their selections for governor and
+# lieutenant governor as if these two offices were one and the same." (Art.
+# IV, Sec. 3). The Lieutenant Governor nominee is chosen at the party's
+# convention, not in the primary: "the nomination of a person for the office
+# of lieutenant governor for the general election in the year 1990 and each
+# four years thereafter shall be held at the state convention of the
+# political party." (Code 43.123).
+#
+# Ballot: parties nominate. "The candidate of each political party for
+# nomination for each office to be filled by the voters of the entire state
+# ... who receives the highest number of votes cast by the voters of that
+# party for that nomination shall be the candidate of that party for that
+# office in the general election. However, if there are more than two
+# candidates for any nomination and none of the candidates receives
+# thirty-five percent or more of the votes cast ... the primary is
+# inconclusive and the nomination shall be made as provided by section 43.78,
+# subsection 1" (Code 43.65); for "any office listed in section 39.9" that is
+# "by the party's state convention" (43.78(1)(a)). Primaries are on "the first
+# Tuesday after the first Monday in June in each even-numbered year" (43.7).
+# Party: the 2026 Canvass Summary labels candidates "REP" and "DEM", written
+# below as Republican and Democrat.
+#
+# Terms. Code 39.9: "The governor, lieutenant governor, secretary of state,
+# auditor of state, treasurer of state, secretary of agriculture, and
+# attorney general shall be elected for a term of four years at the general
+# election held in the year 1974 and every four years thereafter." Start
+# dates differ by office:
+# - Governor and Lieutenant Governor: "The official terms of the governor and
+#   lieutenant governor shall commence on the Tuesday after the second Monday
+#   of January next after their election" (Art. IV, Sec. 15). That gives
+#   2023-01-10, 2027-01-12 and 2031-01-14.
+# - Secretary of State, Auditor of State, Treasurer of State: "shall be
+#   elected by the qualified electors at the same time that the governor is
+#   elected and for a four-year term commencing on the first day of January
+#   next after their election" (Art. IV, Sec. 22). That gives 2023-01-01,
+#   2027-01-01 and 2031-01-01.
+# - Attorney General and Secretary of Agriculture: no constitutional start
+#   date, so Code 39.8 applies: "The term of office of all officers chosen at
+#   a general election for a full term shall commence on the first day of
+#   January following the election which is not a Sunday or legal holiday,
+#   except when otherwise provided by the Constitution or by statute". New
+#   Year's Day is a legal holiday ("New Year's Day, January 1", Code 1C.1(1)).
+#   That gives 2023-01-02 (January 1, 2023 was a Sunday), 2027-01-02 and
+#   2031-01-02.
+# Conflict, for a hand check: every 2026 certificate in the packet, including
+# the Governor's, says "for the term of 4 years, from Saturday, January 02,
+# 2027". That matches Code 39.8 for the Attorney General and Secretary of
+# Agriculture, but not Art. IV, Sec. 15 (Governor and Lieutenant Governor,
+# 2027-01-12) or Art. IV, Sec. 22 (Secretary of State, Auditor, Treasurer,
+# 2027-01-01). The dates here follow the constitution and code, not the
+# certificates. The next regular election for all seven, 2030-11-05, is
+# computed from 39.9 (above) and 39.1 ("on the first Tuesday after the first
+# Monday in November of each even-numbered year"). No term limit was found
+# in the sections read.
+#
+# Left out because they are appointed:
+# - Director of the Department of Education: "The governor shall appoint a
+#   director of the department of education subject to confirmation by the
+#   senate. ... and shall serve at the pleasure of the governor." (Code 256.8,
+#   https://www.legis.iowa.gov/docs/code/256.8.pdf).
+# - Commissioner of Insurance: "The governor shall appoint subject to
+#   confirmation by the senate, a commissioner of insurance, ... and serve
+#   for four years" (Code 505.2, https://www.legis.iowa.gov/docs/code/505.2.pdf).
+# Code 39.9 (above) lists exactly seven elected state officers, and the 2026
+# canvass has no other statewide executive race, so Iowa has no elected
+# comptroller, labor or land commissioner.
+state: IA
+
+offices:
+  # Art. IV, Sec. 1: "The supreme executive power of this state shall be
+  # vested in a chief magistrate, who shall be styled the governor of the
+  # state of Iowa". Art. IV, Sec. 2: "The governor and the lieutenant governor
+  # shall be elected by the qualified electors at the time and place of
+  # voting for members of the general assembly. Each of them shall hold
+  # office for four years from the time of installation in office". Art. IV,
+  # Sec. 15 and Code 39.9 (quoted at the top).
+  #
+  # Curated, like the other six: Open States lists only four of Iowa's seven
+  # executives (Governor, Lieutenant Governor, Attorney General, Secretary of
+  # State), has no Auditor, Treasurer or Secretary of Agriculture, and lists
+  # no 2027 term for anyone (checked 2026-12-04).
+  #
+  # 2026 winners, not listed yet: Rob Sand and Dave Muhlbauer (Democrat).
+  # Abstract of Votes: "Governor and Lt. Governor ... Zach Lahn and Derek Wulf
+  # ... Received Six Hundred and Eight Thousand and Twenty-Five (608,025)
+  # votes; [Rob Sand and Dave Muhlbauer] Received Seven Hundred and
+  # Fifty-Nine Thousand Five Hundred and Seventy (759,570) votes". Canvass
+  # Summary: "Zach Lahn and Derek Wulf, REP ... Rob Sand and Dave Muhlbauer,
+  # DEM ... Total 608,025 759,570 1,756". The Governor's statement of
+  # 2026-11-04: "Iowans exercised their right to vote yesterday, electing Rob
+  # Sand as Iowa's next governor."
+  # (https://governor.iowa.gov/press-release/2026-11-04/gov-reynolds-issues-statement-mid-term-election).
+  # These votes are certified only by the General Assembly's canvass on
+  # 2027-01-11 (Code 2.27, quoted at the top), so the Governor-elect and
+  # Lieutenant Governor-elect rows are added after that canvass, with terms
+  # from 2027-01-12 to 2031-01-14 computed from Art. IV, Sec. 15.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf
+      - https://www.legis.iowa.gov/docs/code/39.9.pdf
+      - https://www.legis.iowa.gov/docs/code/2.27.pdf
+      - https://www.legis.iowa.gov/docs/code/50.37.pdf
+    actions:
+      # Loaded 2026-12-04: "Complete the Request Assistance form online".
+      - label: Ask the Governor's office for help
+        url: https://governor.iowa.gov/contact-office-governor/request-assistance
+
+  # Art. IV, Sec. 3 and Code 43.123 (quoted at the top). Art. IV, Sec. 18:
+  # "The lieutenant governor shall have the duties provided by law and those
+  # duties of the governor assigned to the lieutenant governor by the
+  # governor". If the Governor dies, resigns or is removed, "the lieutenant
+  # governor shall become governor for the remainder of the term" (Art. IV,
+  # Sec. 17, as amended in 2024). Code 69.8: "An appointment by the governor
+  # to fill a vacancy in the office of lieutenant governor shall be for the
+  # balance of the unexpired term."
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf
+      - https://www.legis.iowa.gov/docs/publications/iactc/90.1/CH0168.pdf
+      - https://www.legis.iowa.gov/docs/code/43.123.pdf
+      - https://www.legis.iowa.gov/docs/code/69.8.pdf
+    actions:
+      # The Lieutenant Governor has no separate site; the Governor's
+      # request-assistance page (loaded 2026-12-04) serves both offices.
+      - label: Contact the Governor and Lieutenant Governor's office
+        url: https://governor.iowa.gov/contact-office-governor/request-assistance
+
+  # Art. IV, Sec. 22 (quoted at the top). The chief election officer (Code
+  # 47.1, quoted at the top), who "shall prescribe uniform election practices
+  # and procedures". No action link: every page on sos.iowa.gov answered HTTP
+  # 403 with a Cloudflare challenge, so the voter registration lookup could
+  # not be opened (hand check).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf
+      - https://www.legis.iowa.gov/docs/code/47.1.pdf
+      - https://www.legis.iowa.gov/docs/code/39.9.pdf
+
+  # Art. IV, Sec. 22 (quoted at the top). "The Auditor of State is a
+  # constitutional official, elected every four years. The Auditor is
+  # required to annually make a complete audit of the books, records and
+  # accounts of every department of state government."
+  # (https://www.auditor.iowa.gov/about-us/).
+  - slug: auditor
+    title: Auditor of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf
+      - https://www.legis.iowa.gov/docs/code/39.9.pdf
+      - https://www.auditor.iowa.gov/about-us/
+    actions:
+      # Loaded 2026-12-04; it gives info@aos.iowa.gov and an online contact
+      # form, and asks officials to "immediately notify the Auditor of State
+      # regarding any suspected embezzlement, theft, or other significant
+      # financial irregularities".
+      - label: Report waste, fraud or abuse to the State Auditor
+        url: https://www.auditor.iowa.gov/contact-us/report-waste-fraud-or-abuse/
+
+  # Art. IV, Sec. 22 (quoted at the top). "As the state's chief financial
+  # officer, Treasurer Smith is responsible for safeguarding public funds"
+  # (https://www.iowatreasurer.gov/the-treasurers-office).
+  - slug: treasurer
+    title: Treasurer of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf
+      - https://www.legis.iowa.gov/docs/code/39.9.pdf
+      - https://www.iowatreasurer.gov/the-treasurers-office
+    actions:
+      # The Treasurer's page: "Search to see if any belong to you at
+      # GreatIowaTreasureHunt.gov." Loaded 2026-12-04 with the title "Great
+      # Iowa Treasure Hunt - Iowa Unclaimed Property Official Website"; its
+      # body is drawn by script, so the search form was not seen.
+      - label: Search for unclaimed property (Great Iowa Treasure Hunt)
+        url: https://www.greatiowatreasurehunt.gov/
+
+  # A statutory office, not in the constitution: Code 39.9 (quoted at the
+  # top) makes it elected, and "The secretary of agriculture is the head of
+  # the department of agriculture and land stewardship" (Code 159.5). Its
+  # term starts under Code 39.8 (quoted at the top), a day after the
+  # Secretary of State's, Auditor's and Treasurer's. Slug
+  # `agriculture-commissioner`, titled as Iowa titles it.
+  - slug: agriculture-commissioner
+    title: Secretary of Agriculture
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.legis.iowa.gov/docs/code/39.9.pdf
+      - https://www.legis.iowa.gov/docs/code/159.5.pdf
+      - https://www.legis.iowa.gov/docs/code/39.8.pdf
+      - https://www.legis.iowa.gov/docs/code/1C.1.pdf
+      - https://iowaagriculture.gov/about
+    actions:
+      # Loaded 2026-12-04 with a topic list including "Fuel, Scales, Weights
+      # and Measures"; there is no separate complaint form.
+      - label: Contact the Department of Agriculture (choose "Fuel, Scales, Weights and Measures")
+        url: https://iowaagriculture.gov/contact
+
+  # "The general assembly shall provide, by law, for the election of an
+  # attorney general by the people, whose term of office shall be four years"
+  # (Art. V, Sec. 12, in the judicial article). "The department of justice,
+  # with the attorney general as head thereof, shall be located at the seat
+  # of government." (Code 13.1). "The attorney general is the State of Iowa's
+  # chief legal officer. ... The attorney general is elected every four
+  # years." (https://www.iowaattorneygeneral.gov/what-we-do/about-us/). Term
+  # start from Code 39.8 (quoted at the top).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf
+      - https://www.legis.iowa.gov/docs/code/13.1.pdf
+      - https://www.legis.iowa.gov/docs/code/39.8.pdf
+      - https://www.iowaattorneygeneral.gov/what-we-do/about-us/
+    actions:
+      # Loaded 2026-12-04: "Use this page to prepare your complaint, choose
+      # the right form".
+      - label: File a consumer complaint with the Attorney General
+        url: https://www.iowaattorneygeneral.gov/for-consumers/file-a-consumer-complaint/
+
+  # "The state of Iowa is hereby divided into fifty senatorial districts, each
+  # composed of two of the representative districts established by section
+  # 41.1" (Code 41.2). "Senators shall be chosen for the term of four years,
+  # at the same time and place as representatives (Art. III, Sec. 5) ...
+  # Senators shall be classified so that as nearly as possible one-half of
+  # the members of the senate shall be elected every two years. (Art. III,
+  # Sec. 6)". The 2026 packet has four-year certificates for the 25
+  # odd-numbered districts ("was elected to the office of: State Senator
+  # District 1 for the term of 4 years, from Saturday, January 02, 2027."), so
+  # the even-numbered districts are next elected in 2028. No constitutional
+  # start date applies to senators, so Code 39.8 gives 2027-01-02, computed
+  # from that rule. Senate District 11 is vacant: "the Office of State
+  # Senator for the Eleventh (11th) District ... became vacant when Senator
+  # Garrett died on June 8, 2026", and the Governor set a special election for
+  # 2026-12-15
+  # (https://governor.iowa.gov/press-release/2026-11-27/gov-reynolds-issues-special-election-proclamation-iowa-senate-district-11).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://www.legis.iowa.gov/docs/code/41.2.pdf
+      - https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf
+      - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-735aa708046246fcbb1031936f9d70a0.pdf
+
+  # "The state of Iowa is hereby divided into one hundred representative
+  # districts as follows" (Code 41.1). "The members of the house of
+  # representatives shall be chosen every second year ... and their term of
+  # office shall commence on the first day of January next after their
+  # election, and continue two years (Art. III, Sec. 3)", so the members
+  # elected 2026-11-03 take office 2027-01-01, computed from that rule (the
+  # certificates say 2027-01-02; hand check). The packet has 100 two-year
+  # certificates, one per district.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://www.legis.iowa.gov/docs/code/41.1.pdf
+      - https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf
+
+holders:
+  # Term dates are computed from the rules quoted at the top (Art. IV, Sec.
+  # 15 for the Governor and Lieutenant Governor; Art. IV, Sec. 22 for the
+  # Secretary of State, Auditor and Treasurer; Code 39.8 and 1C.1 for the
+  # Secretary of Agriculture and Attorney General), except where a quote
+  # below states them. The 2026 winners of the five offices the Board
+  # canvasses are from the 2026-11-24 packet, taken as certification (see the
+  # top). The next election, 2030-11-05, is computed from 39.9 and 39.1.
+
+  # "she was elected Lieutenant Governor and served nearly two terms before
+  # succeeding Branstad as Governor of Iowa in May 2017. She was elected in
+  # November 2018 to her first full term in office and re-elected in November
+  # 2022 to a second term." The page gives no day in May 2017, so
+  # took_office_on is left out. Her current term, 2023-01-10 to 2027-01-12, is
+  # computed from Art. IV, Sec. 15 ("the Tuesday after the second Monday of
+  # January next after their election"). Party left out: no official page
+  # read states it (hand check: the Iowa Official Register refused). She was
+  # not on the 2026 ballot.
+  - id: 3895278c-5226-4b70-bce0-d2ac15b3bce1
+    office: governor
+    name: Kim Reynolds
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2027-01-12
+    sources:
+      - https://governor.iowa.gov/meet-governor-kim-reynolds
+
+  # "Gov. Reynolds today announced she has appointed Chris Cournoyer as
+  # Lieutenant Governor of Iowa." (press release dated 2024-12-16). "Chris
+  # Gearhart Cournoyer is the 48th Lieutenant Governor of Iowa. Before being
+  # appointed by Governor Kim Reynolds in December of 2024, she represented
+  # Clinton, Jackson, and Scott counties in the Iowa State Senate."
+  # took_office_on and her term's start are the appointment date; the
+  # appointment is "for the balance of the unexpired term" (Code 69.8), which
+  # ends 2027-01-12, computed from Art. IV, Sec. 15. Party: the 2026 Canvass
+  # Summary for Auditor of State, "Chris Cournoyer, REP". She lost the
+  # Auditor race, so she has no row after 2027-01-12.
+  - id: a32d2cef-0ce9-4a2d-bbf6-8c8a53eaad4f
+    office: lieutenant-governor
+    name: Chris Cournoyer
+    party: Republican
+    took_office_on: 2024-12-16
+    terms:
+      - began_on: 2024-12-16
+        ends_on: 2027-01-12
+    sources:
+      - https://governor.iowa.gov/press-release/2024-12-16/gov-reynolds-appoints-state-senator-chris-cournoyer-48th-lieutenant-governor-iowa
+      - https://governor.iowa.gov/meet-governor-kim-reynolds/meet-lieutenant-governor-chris-cournoyer
+      - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-735aa708046246fcbb1031936f9d70a0.pdf
+
+  # Re-elected, so his row lists both terms. Executive Council page: "Current
+  # Executive Council Members: Kim Reynolds, Governor; Paul D. Pate,
+  # Secretary of State; ...". His first day in his current stretch could not
+  # be read (sos.iowa.gov refused; hand check), so took_office_on is left
+  # out. Both terms are computed from Art. IV, Sec. 22 ("a four-year term
+  # commencing on the first day of January next after their election"). 2026
+  # Abstract of Votes: "Secretary of State ... Paul D. Pate Ryan Peterman ...
+  # Received Seven Hundred and Twelve Thousand Five Hundred and Twenty-Two
+  # (712,522) votes ... Received Six Hundred and Twenty-Seven Thousand Eight
+  # Hundred and Sixty-Eight (627,868) votes". Canvass Summary: "Paul D. Pate,
+  # REP ... Ryan Peterman, DEM ... Total 712,522 627,868 1,218".
+  - id: f0883baf-9a96-4631-8dd8-2a768fe9357b
+    office: secretary-of-state
+    name: Paul D. Pate
+    party: Republican
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://governor.iowa.gov/exec-council
+      - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-735aa708046246fcbb1031936f9d70a0.pdf
+
+  # "Rob Sand is Iowa's 33rd State Auditor. He was elected in 2018 after
+  # serving seven years as Iowa's chief public corruption prosecutor in the
+  # Iowa Attorney General's Office." The page gives only the election year,
+  # so took_office_on, 2019-01-01, is computed from Art. IV, Sec. 22 ("the
+  # first day of January next after their election"), as is his current
+  # term. Party: the 2026 Canvass Summary for Governor, "Rob Sand and Dave
+  # Muhlbauer, DEM". He did not run for Auditor in 2026; he won Governor
+  # (see the governor office above). This row is his Auditor term only. His
+  # Governor row, added after the General Assembly's canvass on 2027-01-11,
+  # reuses this id, since an id is the person.
+  - id: cd708851-eeec-429d-af64-09aa6750c9c2
+    office: auditor
+    name: Rob Sand
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.auditor.iowa.gov/about-us/
+      - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-735aa708046246fcbb1031936f9d70a0.pdf
+
+  # Open seat. 2026 Abstract of Votes: "Auditor of State ... Chris Cournoyer
+  # Taylor Wettach ... Received Six Hundred and Sixty Thousand Eight Hundred
+  # and Twenty-Nine (660,829) votes ... Received Six Hundred and Sixty-Eight
+  # Thousand Six Hundred and Ninety-Eight (668,698) votes". Canvass Summary:
+  # "Chris Cournoyer, REP ... Taylor Wettach, DEM ... Total 660,829 668,698
+  # 1,342". took_office_on and the term, 2027-01-01 to 2031-01-01, are
+  # computed from Art. IV, Sec. 22 (the certificate says "from Saturday,
+  # January 02, 2027"; see the top). Name as the certificate writes it.
+  - id: ca49b93d-3978-4e2b-b785-92b420283063
+    office: auditor
+    name: Taylor Wettach
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-735aa708046246fcbb1031936f9d70a0.pdf
+
+  # Re-elected, so his row lists both terms. "Roby Smith was sworn into office
+  # on January 1, 2023, and serves as Iowa's 26th State Treasurer." That
+  # states took_office_on and the current term's start, matching Art. IV,
+  # Sec. 22; the other term dates are computed from that rule. 2026 Abstract
+  # of Votes: "Treasurer of State ... Roby Smith John Norwood ... Received Six
+  # Hundred and Sixty-Five Thousand Six Hundred and Twenty-Nine (665,629)
+  # votes ... Received Six Hundred and Fifty-Seven Thousand Eight Hundred and
+  # Seven (657,807) votes". Canvass Summary: "Roby Smith, REP ... John
+  # Norwood, DEM ... Total 665,629 657,807 1,286".
+  - id: a6a6bf4e-4877-434c-b574-9d70d9dd2742
+    office: treasurer
+    name: Roby Smith
+    party: Republican
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.iowatreasurer.gov/the-treasurers-office
+      - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-735aa708046246fcbb1031936f9d70a0.pdf
+
+  # Re-elected, so his row lists both terms. "Mike has been serving as the
+  # 15th Iowa Secretary of Agriculture since November 2018 and was re-elected
+  # for his third term in 2026." No day is stated, so took_office_on is left
+  # out. Both terms are computed from Code 39.8 ("the first day of January
+  # following the election which is not a Sunday or legal holiday") and 1C.1;
+  # the certificate's "from Saturday, January 02, 2027" agrees. 2026 Abstract
+  # of Votes: "Secretary of Agriculture ... Mike Naig Chris Jones ... Received
+  # Seven Hundred and Two Thousand Six Hundred and Twenty-Seven (702,627)
+  # votes ... Received Six Hundred and Thirty-One Thousand Two Hundred and
+  # Sixty (631,260) votes". Canvass Summary: "Mike Naig, REP ... Chris Jones,
+  # DEM ... Total 702,627 631,260 1,144".
+  - id: 4dd62850-7916-4525-a307-dbfbd56eb808
+    office: agriculture-commissioner
+    name: Mike Naig
+    party: Republican
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-02
+      - began_on: 2027-01-02
+        ends_on: 2031-01-02
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://iowaagriculture.gov/mike-naig
+      - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-735aa708046246fcbb1031936f9d70a0.pdf
+
+  # "In November 2022, Iowans elected Brenna Bird to be their next Attorney
+  # General – the first Republican to hold the office since 1979. Before
+  # taking office as Iowa Attorney General in January 2023, ..." The page
+  # gives only the month, so took_office_on and her term are computed from
+  # Code 39.8 ("the first day of January following the election which is not
+  # a Sunday or legal holiday"). She lost in 2026, so she has no row after
+  # 2027-01-02.
+  - id: fcb94ca1-9a57-4378-9568-ecbe6c3ae0d6
+    office: attorney-general
+    name: Brenna Bird
+    party: Republican
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-02
+    sources:
+      - https://www.iowaattorneygeneral.gov/what-we-do/about-attorney-general-brenna-bird/
+      - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-735aa708046246fcbb1031936f9d70a0.pdf
+
+  # 2026 Abstract of Votes: "Attorney General ... Brenna Bird Nate Willems ...
+  # Received Six Hundred and Fifty-Eight Thousand and Ninety (658,090) votes
+  # ... Received Six Hundred and Eighty-Three Thousand One Hundred and
+  # Seventy-Seven (683,177) votes". Canvass Summary: "Brenna Bird, REP ...
+  # Nate Willems, DEM ... Total 658,090 683,177 1,489". took_office_on and the
+  # term, 2027-01-02 to 2031-01-02, are computed from Code 39.8 and 1C.1; the
+  # certificate's "from Saturday, January 02, 2027" agrees. Name as the
+  # certificate writes it.
+  - id: e4ff58c3-582c-4514-a3cf-f8533c62dd11
+    office: attorney-general
+    name: Nate Willems
+    party: Democrat
+    took_office_on: 2027-01-02
+    terms:
+      - began_on: 2027-01-02
+        ends_on: 2031-01-02
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-735aa708046246fcbb1031936f9d70a0.pdf

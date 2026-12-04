@@ -1,0 +1,497 @@
+# Idaho: its elected state offices.
+#
+# The constitution and the Idaho Code were read section by section on the
+# legislature's site (https://legislature.idaho.gov/statutesrules/) on
+# 2026-12-04. The 2026 results come from the Secretary of State's official
+# results site, https://results.voteidaho.gov/results/public/id/elections/nov2026,
+# linked as "Statewide Results Page" under "Official Results" from
+# https://voteidaho.gov/election-results/; it is drawn by script and was read
+# in a rendered page on 2026-12-04. It still carries the banner "UNOFFICIAL
+# RESULTS / Last Updated Thursday, December 3, 2026 at 9:20:06 PM", and no
+# 2026 general canvass report is posted yet, so certification rests on the
+# Secretary of State's press release of 2026-11-24 (quoted under holders).
+#
+# Who runs elections: the elected Secretary of State. "The secretary of state
+# is the chief election officer of this state, and it is his responsibility to
+# obtain and maintain uniformity in the application, operation and
+# interpretation of the election laws." (Idaho Code 34-201). The counties run
+# the voting: "In Idaho, elections are conducted by the county clerk's offices
+# in each of the forty-four counties." (https://voteidaho.gov/frequently-asked-questions/).
+# Results are certified by the State Board of Canvassers: "The secretary of
+# state, state controller and state treasurer shall constitute the state board
+# of canvassers." (Idaho Code 34-1211).
+#
+# Governor and Lieutenant Governor: elected separately, not as a joint ticket.
+# Each has its own statute ("At the general election, 1974, and every four (4)
+# years thereafter, a governor shall be elected.", 34-607; "... there shall be
+# elected a lieutenant governor.", 34-608), and the 2026 results list them as
+# two contests with different candidates.
+#
+# Ballot: parties nominate. "'Primary election' means an election held for the
+# purpose of nominating persons as candidates of political parties for
+# election to offices ... Primary elections shall be held on the third Tuesday
+# of May in each even-numbered year." (34-102). "There shall be a separate
+# primary election ballot for each political party upon which its ticket shall
+# be printed" (34-904(1)). The primary is closed by statute ("an elector who
+# has designated a party affiliation shall be allowed to vote only in the
+# primary election of the political party for which such an elector is so
+# registered.", 34-904A(1)), and a party may choose to admit "(a) Electors
+# designated as unaffiliated; (b) Electors registered with a different
+# political party" (34-904A(2)). Either way each party nominates its own
+# candidates. Party: "(R)" on the Secretary of State's officials page
+# (https://voteidaho.gov/idaho-elected-officials/) and "Republican" on the 2026
+# results.
+#
+# Terms, Const. Art. IV, Sec. 1: "The executive department shall consist of a
+# governor, lieutenant governor, secretary of state, state controller, state
+# treasurer, attorney general and superintendent of public instruction, each
+# of whom shall hold his office for four years beginning on the first Monday
+# in January next after his election, commencing with those elected in the
+# year 1946, except as otherwise provided in this Constitution." Applied to the
+# calendar that gives 2019-01-07, 2023-01-02, 2027-01-04 and 2031-01-06. The
+# officials page agrees with the 2031 end: "Term of office: Four (4) years –
+# Terms expire January 2031". No page read states the 2027 inauguration date.
+# No term limit was found in Art. IV. The next regular election, 2030-11-05, is
+# computed from 34-607 to 34-613 ("At the general election, 1974, and every
+# four (4) years thereafter") and 34-601(2) ("A general election shall be held
+# on the first Tuesday after the first Monday of November, 2012, and every two
+# (2) years thereafter").
+#
+# Left out because they are appointed:
+# - Every other department head. The executive department is the closed list
+#   of seven elected officers above (Art. IV, Sec. 1), and the governor
+#   appoints "all officers whose offices are established by this
+#   constitution, or which may be created by law, and whose appointment or
+#   election is not otherwise provided for" (Art. IV, Sec. 6,
+#   https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect6/). The
+#   Governor's duties page: "The governor appoints department heads and
+#   members of boards and commissions". So Idaho has no elected auditor,
+#   insurance, agriculture, labor or land commissioner. The statutes for each
+#   department were not read.
+# - State Board of Education: "The eight-member State Board of Education is
+#   comprised of the Superintendent of Public Instruction and seven members
+#   appointed by the governor to five-year terms."
+#   (https://www.sde.idaho.gov/about-us/).
+state: ID
+
+offices:
+  # Art. IV, Sec. 1 (quoted at the top). Art. IV, Sec. 2: "The officers named
+  # in section 1 of this article shall be elected by the qualified electors of
+  # the state at the time and places of voting for members of the
+  # legislature". 34-607: "At the general election, 1974, and every four (4)
+  # years thereafter, a governor shall be elected."
+  #
+  # Curated, like the other six: Open States lists only four of Idaho's seven
+  # executives (Governor, Lieutenant Governor, Attorney General, Secretary of
+  # State), has no State Controller, State Treasurer or Superintendent of
+  # Public Instruction, and ends all four on 2027-01-04 with no new term
+  # (checked 2026-12-04). Every incumbent was re-elected, so each row here
+  # lists the current term and the next.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect2/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-607/
+      - https://gov.idaho.gov/our-governor/official-duties-of-the-governor/
+    actions:
+      # Loaded 2026-12-04 with a form ("Agency pertaining to your matter
+      # (Required)"). The duties page: the Governor runs a form for residents
+      # to "Seek Help with State Agency".
+      - label: Ask the Governor's office for help with a state agency
+        url: https://gov.idaho.gov/contact/agency-help/
+
+  # 34-608: "At the general election, 1974, and every four (4) years
+  # thereafter, there shall be elected a lieutenant governor." Art. IV, Sec.
+  # 13: "The lieutenant governor shall be president of the senate, but shall
+  # vote only when the senate is equally divided."
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-608/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect13/
+      - https://lgo.idaho.gov/official-duties-of-the-lt-governor/
+    actions:
+      # Loaded 2026-12-04 with a form.
+      - label: Ask the Lieutenant Governor a question or share an opinion
+        url: https://lgo.idaho.gov/contact-us/ask-a-question-or-share-an-opinion/
+
+  # 34-609: "At the general election, 1974, and every four (4) years
+  # thereafter, a secretary of state shall be elected." The chief election
+  # officer (34-201, quoted at the top).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-609/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH2/SECT34-201/
+    actions:
+      # Loaded 2026-12-04: "You can register for the first time, find out if
+      # you are already registered, or change your information using the
+      # tools below." The lookup tool behind it, votertools.voteidaho.gov,
+      # refuses tools in robots.txt and was not opened.
+      - label: Register to vote or check your voter registration
+        url: https://voteidaho.gov/voter-registration/
+
+  # 34-610: "At the general election, 1974, and every four (4) years
+  # thereafter, a state controller shall be elected." Art. IV, Sec. 1: "...
+  # provided that the state controller shall not perform any post-audit
+  # functions." The duties page: "The Controller is the chief fiscal officer
+  # of the state of Idaho." Slug `comptroller`, as for California's
+  # Controller.
+  - slug: comptroller
+    title: State Controller
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-610/
+      - https://www.sco.idaho.gov/LivePages/duties-of-the-state-controller.aspx
+    actions:
+      # Linked from the Controller's home page. Loaded 2026-12-04 with the
+      # title "Transparent Idaho"; its body is drawn by script, so the search
+      # itself was not seen.
+      - label: Look up state and local government spending (Transparent Idaho)
+        url: https://transparent.idaho.gov/
+
+  # 34-611: "At the general election, 1974, and every four (4) years
+  # thereafter, a state treasurer shall be elected." The Treasurer "operates
+  # as the chief financial officer and banker of monies collected by Idaho"
+  # (https://sto.idaho.gov/aboutus).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-611/
+      - https://sto.idaho.gov/aboutus
+    actions:
+      # The Treasurer's "Unclaimed Property" link redirects here. Loaded
+      # 2026-12-04 with the title "Idaho Unclaimed Property – Official State
+      # Site"; its body is drawn by script, so the search form was not seen.
+      - label: Search for unclaimed property
+        url: https://yourmoney.idaho.gov/
+
+  # 34-612: "At the general election, 1974, and every four (4) years
+  # thereafter, an attorney general shall be elected." The office "provides
+  # legal representation to the State of Idaho" (https://www.ag.idaho.gov/about/).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-612/
+      - https://www.ag.idaho.gov/consumer-protection/
+    actions:
+      # The consumer page: "If you have a complaint to file with our office,
+      # please visit the link below to open the Consumer Complaint Form."
+      # Loaded 2026-12-04 with the heading "File Consumer Complaint".
+      - label: File a consumer protection complaint
+        url: https://www.ag.idaho.gov/office-resources/online-forms/?form=File%20a%20Complaint&complaint=Consumer%20Complaint
+
+  # 34-613: "At the general election, 1974, and every four (4) years
+  # thereafter, a superintendent of public instruction shall be elected."
+  # Art. IX, Sec. 2: "The state superintendent of public instruction shall be
+  # ex officio member of said board." Nominated in party primaries like the
+  # other six (34-904); the 2026 ballot lists "Debbie Critchfield
+  # Republican".
+  - slug: superintendent-of-public-instruction
+    title: Superintendent of Public Instruction
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-613/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIX/Sect2/
+      - https://www.sde.idaho.gov/about-us/
+    actions:
+      # Linked from the Department's home page. Loaded 2026-12-04: "The
+      # Idaho Report Card is a collection of school progress measures related
+      # to school and student success."
+      - label: Look up your school on the Idaho Report Card
+        url: https://www.idahoreportcard.org/
+
+  # "The Senate is comprised of 35 senators elected for two-year terms. The
+  # state is divided into 35 legislative districts, each represented by one
+  # senator and two representatives." Art. III, Sec. 2: "Following the
+  # decennial census of 2020 and in each legislature thereafter, the senate
+  # shall consist of thirty-five members." Art. III, Sec. 3: "The senators and
+  # representatives shall be elected for the term of two years, from and after
+  # the first day of December next following the general election." So the
+  # members elected 2026-11-03 took office 2026-12-01, computed from that
+  # rule. Every seat is elected every even year: "At the general election,
+  # 1972, and every alternate year thereafter, there shall be elected in each
+  # legislative district such representatives and senators as they may be
+  # severally entitled." (34-614(1)).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://legislature.idaho.gov/senate/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIII/Sect2/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIII/Sect3/
+
+  # "The House of Representatives is comprised of 70 representatives elected
+  # for two-year terms. The state is divided into 35 legislative districts,
+  # each represented by two representatives and one senator." So seats: 2 in
+  # every district. The two are elected as separate one-seat contests: "The
+  # secretary of state shall designate positions by using the terms "Position
+  # A", "Position B", and continuing in such fashion until all seats or
+  # positions in each district are properly labeled. The positions in each
+  # district shall be separately and distinctly placed on the primary and
+  # general election ballots, and for each position to be filled the ballot
+  # shall state "Vote for one"." (34-614A). The statute says "Position A" and
+  # "Position B", while the 2026 results ("State Representative District 1
+  # Seat A ... Vote for 1 ... State Representative District 1 Seat B ... Vote
+  # for 1", read in a rendered page) and the legislature's member list
+  # ("District 4 Seat A") say "Seat A" and "Seat B", the label shown beside
+  # each representative. Terms as for the Senate (Art. III, Sec. 3).
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 2
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://legislature.idaho.gov/house/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-614A/
+      - https://results.voteidaho.gov/results/public/id/elections/nov2026
+
+holders:
+  # Term dates are computed from Art. IV, Sec. 1 ("four years beginning on the
+  # first Monday in January next after his election"; see the top), except
+  # where a quote below states them. Every incumbent was re-elected on
+  # 2026-11-03, so each row lists the current term, ending 2027-01-04, and the
+  # next, 2027-01-04 to 2031-01-06, both computed from that rule. The next
+  # election, 2030-11-05, is computed from 34-607 to 34-613 and 34-601(2) (see
+  # the top). Certified: "The Idaho Board of Canvassers officially certified
+  # the results of the November 3, 2026 General Election today at the Idaho
+  # State Capitol." (press release dated "November 24, 2026").
+
+  # "The people of Idaho elected Brad Little to be their Governor in November
+  # of 2018 and reelected him in November of 2022. He has served as Idaho's
+  # 33rd Governor since January 7, 2019." That states took_office_on; both
+  # terms' dates are computed from Art. IV, Sec. 1. 2026
+  # results: "Governor ... Brad Little Republican 56.92% 408,547; Terri
+  # Pickens Democratic 32.25% 231,485" (a third term). Officials page:
+  # "Governor Brad Little (R)".
+  - id: 7b647b3d-a3e6-47b3-91b2-a26f0f7f711c
+    office: governor
+    name: Brad Little
+    party: Republican
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://gov.idaho.gov/our-governor/
+      - https://voteidaho.gov/idaho-elected-officials/
+      - https://results.voteidaho.gov/results/public/id/elections/nov2026
+      - https://press.sos.idaho.gov/press-release/2026-results-certified-and-audit-report/
+
+  # "The people of Idaho elected Scott Bedke as the state's 44th Lieutenant
+  # Governor in November 2022. He officially took office on January 6, 2023."
+  # That states took_office_on and the current term's start; the
+  # constitution's rule would give 2023-01-02 (and Open States has
+  # 2023-01-02), but the stated date is kept. The other
+  # term dates are computed from Art. IV, Sec. 1. 2026 results: "Lieutenant
+  # Governor ... Scott Bedke Republican 63.47% 447,233; Eric Myricks
+  # Democratic 36.53% 257,364". Officials page: "Lieutenant Governor Scott
+  # Bedke (R)".
+  - id: 8f948dc8-8e7a-4a63-8fa8-b65efa9236f8
+    office: lieutenant-governor
+    name: Scott Bedke
+    party: Republican
+    took_office_on: 2023-01-06
+    terms:
+      - began_on: 2023-01-06
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://lgo.idaho.gov/about/
+      - https://voteidaho.gov/idaho-elected-officials/
+      - https://results.voteidaho.gov/results/public/id/elections/nov2026
+      - https://press.sos.idaho.gov/press-release/2026-results-certified-and-audit-report/
+
+  # "Phil McGrane was elected Idaho's twenty-eighth Secretary of State and
+  # took office on January 2, 2023." That states took_office_on and the
+  # current term's start; the other term dates are computed from Art. IV,
+  # Sec. 1. 2026 results: "Secretary of State ... Phil McGrane
+  # Republican 67.33% 473,705; Shawn Keenan Democratic 32.67% 229,804".
+  # Officials page: "Secretary of State Phil McGrane (R)".
+  - id: e64e04bc-21eb-475a-87f3-89aeacfc9f0c
+    office: secretary-of-state
+    name: Phil McGrane
+    party: Republican
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sos.idaho.gov/
+      - https://voteidaho.gov/idaho-elected-officials/
+      - https://results.voteidaho.gov/results/public/id/elections/nov2026
+      - https://press.sos.idaho.gov/press-release/2026-results-certified-and-audit-report/
+
+  # The Controller's history page: "Donna M. Jones (R) 1/2/2007 to 10/15/2012
+  # (retired) ... Brandon D Woolf (R) 10/15/2012 to present (appointed to fill
+  # vacancy then elected)". That states took_office_on; both terms' dates
+  # are computed from Art. IV, Sec. 1. His bio: "Mr. Woolf
+  # was appointed to fill the remainder of his predecessor's term in 2012 and
+  # confirmed as State Controller by a unanimous vote of the Idaho State
+  # Senate. He was subsequently elected by the people of Idaho to a full term
+  # of office in 2014 and was reelected in 2018 and 2022." 2026 results:
+  # "State Controller ... Brandon D Woolf Republican 66.16% 463,100; Rakesh
+  # Mohan Democratic 33.84% 236,824". The name is written as on
+  # sco.idaho.gov, with no period.
+  - id: 5a5db0dc-c90a-4047-9d0d-895b8afd1490
+    office: comptroller
+    name: Brandon D Woolf
+    party: Republican
+    took_office_on: 2012-10-15
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.sco.idaho.gov/LivePages/history-of-the-state-controller.aspx
+      - https://www.sco.idaho.gov/LivePages/brandon-woolf-bio.aspx
+      - https://results.voteidaho.gov/results/public/id/elections/nov2026
+      - https://press.sos.idaho.gov/press-release/2026-results-certified-and-audit-report/
+
+  # "Julie A. Ellsworth was elected Idaho's 24th State Treasurer in 2018."
+  # The page gives only the election year, so took_office_on is computed from
+  # Art. IV, Sec. 1 ("the first Monday in January next after his election"),
+  # as are both terms' dates. 2026 results: "State Treasurer ... Julie A. Ellsworth Republican 65.43%
+  # 456,971; Kevin A Jones Democratic 34.57% 241,444". Officials page: "State
+  # Treasurer Julie A. Ellsworth (R)".
+  - id: 2ffca4dd-203e-442b-89dd-4bf3c5d77c4f
+    office: treasurer
+    name: Julie A. Ellsworth
+    party: Republican
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sto.idaho.gov/About/Julie-A-Ellsworth-State-Treasurer
+      - https://voteidaho.gov/idaho-elected-officials/
+      - https://results.voteidaho.gov/results/public/id/elections/nov2026
+      - https://press.sos.idaho.gov/press-release/2026-results-certified-and-audit-report/
+
+  # "Raúl R. Labrador is Idaho's 33rd Attorney General. He was elected to his
+  # first term on November 8th, 2022." The page gives only the election, so
+  # took_office_on is computed from Art. IV, Sec. 1 ("the first Monday in
+  # January next after his election"), as are both terms' dates. 2026
+  # results: "Attorney General ...
+  # Raul R. Labrador Republican 59.79% 423,179; Lori Hickman Democratic
+  # 40.21% 284,543". The name is written as on the Attorney General's page;
+  # the ballot writes "Raul R. Labrador". Officials page: "Attorney General
+  # Raúl Labrador (R)".
+  - id: a6d731ea-af56-43f8-ba93-124774ae97c4
+    office: attorney-general
+    name: Raúl R. Labrador
+    party: Republican
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.ag.idaho.gov/about/
+      - https://voteidaho.gov/idaho-elected-officials/
+      - https://results.voteidaho.gov/results/public/id/elections/nov2026
+      - https://press.sos.idaho.gov/press-release/2026-results-certified-and-audit-report/
+
+  # "Debbie Critchfield was elected Superintendent of Public Instruction in
+  # November 2022 and was sworn in on January 2, 2023." That states
+  # took_office_on and the current term's start; the other term dates are
+  # computed from Art. IV, Sec. 1. 2026 results:
+  # "Superintendent of Public Instruction ... Debbie Critchfield Republican
+  # 61.54% 430,861; Becky Sundin Mitchell Democratic 34.91% 244,391; Teresa
+  # Roundy Constitution 3.55% 24,827". Officials page: "Superintendent of
+  # Public Instruction Debbie Critchfield (R)".
+  - id: 888e3eaf-ebc0-4f2f-a249-4b65b1f4e07d
+    office: superintendent-of-public-instruction
+    name: Debbie Critchfield
+    party: Republican
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.sde.idaho.gov/about-us/superintendent/
+      - https://voteidaho.gov/idaho-elected-officials/
+      - https://results.voteidaho.gov/results/public/id/elections/nov2026
+      - https://press.sos.idaho.gov/press-release/2026-results-certified-and-audit-report/

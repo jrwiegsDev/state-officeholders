@@ -1,0 +1,420 @@
+# Indiana: its elected state offices.
+#
+# The constitution was read in the General Assembly's "Constitution (as
+# amended 2026)" PDF,
+# https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf,
+# fetched through a browser on 2026-12-04 (a plain request gets the site's
+# script shell). The 2026 Indiana Code was read in a rendered page at
+# https://iga.in.gov/laws/2026/ic/titles/N (N = 2, 3, 4, 20) on 2026-12-04;
+# every IC quote below was read that way. Results come from the Election
+# Division's results site, https://enr.indianavoters.in.gov/site/index.html,
+# linked as "General Election Results" from https://www.in.gov/sos/elections/;
+# it is drawn by script, so its own data files were read directly.
+#
+# Who runs elections: the elected Secretary of State. "Except as provided by
+# IC 3-7-11-1, the secretary of state is the state's chief election
+# official." (IC 3-6-3.7-1). "The secretary of state shall perform all
+# ministerial duties related to the administration of elections by the
+# state. (b) The election division shall assist the commission and the
+# secretary of state in the administration of this title." (IC 3-6-4.2-2).
+# The Indiana Election Commission is appointed by the governor: "Not more
+# than two (2) members of the commission may be a member of the same
+# political party." (IC 3-6-4.1-2). For voter registration only, "The
+# co-directors of the election division are jointly designated under 52
+# U.S.C. 20509 as the chief state election official responsible for the
+# coordination of state responsibilities under NVRA." (IC 3-7-11-1).
+#
+# Governor and Lieutenant Governor: a joint ticket in the general election.
+# "Each candidate for Lieutenant Governor shall run jointly in the general
+# election with a candidate for Governor, and his name shall appear jointly
+# on the ballot with the candidate for Governor. Each vote cast for a
+# candidate for Governor shall be considered cast for the candidate for
+# Lieutenant Governor as well." (Const. Art. 5, Sec. 4). They are nominated
+# separately, though: the Governor at the primary (IC 3-10-1-4) and the
+# Lieutenant Governor at the state convention (IC 3-8-4-2).
+#
+# Ballot: parties nominate, by primary or by state convention depending on
+# the office, so every office is party-nominated.
+# - By primary: Governor and the legislature. "At a primary election each
+#   political party subject to section 2 of this chapter shall nominate its
+#   candidates for the following offices to be voted for at the general
+#   election:(1) United States Senator.(2) Governor.(3) United States
+#   Representative.(4) Legislative offices.(5) Local offices." (IC
+#   3-10-1-4(a)). Section 2: "Each political party whose nominee received at
+#   least ten percent (10%) of the votes cast in the state for secretary of
+#   state at the last election shall hold a primary election" (IC 3-10-1-2).
+# - By state convention: Lieutenant Governor, Secretary of State, State
+#   Comptroller, Treasurer of State and Attorney General. "A political party
+#   shall conduct a state convention to nominate the candidates of the
+#   political party for the following offices to be voted on at the next
+#   general election:(1) Lieutenant governor.(2) Secretary of state.(3) State
+#   comptroller (auditor of state).(4) Treasurer of state.(5) Attorney
+#   general." (IC 3-8-4-2(a)).
+# - A party whose secretary of state nominee got "at least two percent (2%)
+#   but less than ten percent (10%)" nominates every office, Governor and
+#   legislature included, at its convention (IC 3-8-4-10).
+# Party labels: the 2026 candidate list writes "Democratic" and
+# "Republican"; the results site maps "PARTY_NAME":"Republican",
+# "PARTY_ABBREV":"R".
+#
+# Terms. Two cycles: "The following public officials shall be elected in
+# 2024, 2028, 2032, 2036, 2040, 2044, and every four (4) years
+# thereafter:(1) Governor.(2) Lieutenant governor.(3) Attorney general."
+# (IC 3-10-2-6). "The following public officials shall be elected in 2026,
+# 2030, 2034, 2038, 2042, and every four (4) years thereafter:(1) Secretary
+# of state.(2) State comptroller (referred to as "auditor of state" in the
+# Constitution of the State of Indiana).(3) Treasurer of state." (IC
+# 3-10-2-7(a)). Two start days: "The official term of the Governor and
+# Lieutenant Governor shall commence on the second Monday of January ...
+# and on the same day every fourth year thereafter." (Art. 5, Sec. 9); the
+# Attorney General's term is "four (4) years, beginning on the second Monday
+# in January after election" (IC 4-6-1-2); and "The individual elected as
+# secretary of state shall take office on January 1 following the
+# individual's election." (IC 4-5-1-1(a)), with the same words for the state
+# comptroller (IC 4-7-1-1(a)) and the treasurer of state (IC 4-8.1-2-4(a)).
+# Term limits: the Governor "shall not be eligible more than eight years in
+# any period of twelve years" (Art. 5, Sec. 1); for the Secretary, Auditor
+# and Treasurer "no person shall be eligible to either of said offices, more
+# than eight years in any period of twelve years." (Art. 6, Sec. 1).
+#
+# 2026 results are NOT certified. The results page says "Results for the
+# November 2026 General Election are final, subject to pending local
+# recounts/special elections." (rendered 2026-12-04), but its settings file
+# (https://enr.indianavoters.in.gov/site/data/settings.json, "WriteTime":
+# "2026-12-03T16:03:50.59") has "Certified":"F", while the 2022 and 2024
+# archives have "Certified":"T". The Secretary of State is to "certify to
+# the governor the candidate receiving the highest number of votes for each
+# office" after the Election Division's tabulation (IC 3-12-5-7); no
+# certificate or announcement was found. So no 2026 winner and no new term
+# is listed; the counts are in comments above each office's holders, and
+# the winners are added once certification is confirmed (hand check).
+#
+# Left out because they are appointed:
+# - Secretary of Education (formerly the elected Superintendent of Public
+#   Instruction). "(a) The governor shall appoint an individual to be the
+#   secretary of education. (b) For purposes of Article 8, Section 8 of the
+#   Constitution of the State of Indiana, the secretary of education is the
+#   state superintendent of public instruction. (c) The individual appointed
+#   under this section serves at the pleasure of and at a salary determined
+#   by the governor." (IC 20-19-1-1.1). "On January 11, 2021, all powers,
+#   duties, agreements, and liabilities of the state superintendent of
+#   public instruction are transferred to the secretary of education" (IC
+#   20-18-3-2(a)). The constitution leaves this to statute: "There shall be a
+#   State Superintendent of Public Instruction, whose method of selection,
+#   tenure, duties and compensation shall be prescribed by law." (Art. 8,
+#   Sec. 8). (https://iga.in.gov/laws/2026/ic/titles/20)
+# - State Board of Education: "The state board consists of the following
+#   members:(1) The secretary of education.(2) Eight (8) members appointed by
+#   the governor." (IC 20-19-2-2.2).
+state: IN
+
+offices:
+  # "The executive power of the State shall be vested in a Governor. He shall
+  # hold his office during four years, and shall not be eligible more than
+  # eight years in any period of twelve years." (Art. 5, Sec. 1). Elected in
+  # 2024 and every four years (IC 3-10-2-6); nominated at the primary (IC
+  # 3-10-1-4(a)(2)). Not on the 2026 ballot.
+  #
+  # Governor, Lieutenant Governor and Attorney General come from Open States,
+  # which lists Mike Braun (governor) and Micah Beckwith (lt_governor), both
+  # 2025-01-13 to 2029-01-08, and Todd Rokita (attorney general), 2021-01-11
+  # to 2029-01-08 (checked 2026-12-04). Those ends match the next term's start,
+  # 2029-01-08, computed from Art. 5, Sec. 9 and IC 4-6-1-2.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
+      - https://iga.in.gov/laws/2026/ic/titles/3
+    actions:
+      # Loaded 2026-12-04: "Please click the button below if you are seeking
+      # assistance with a state agency."
+      - label: Contact the Governor or get help with a state agency
+        url: https://www.in.gov/gov/contact-gov-braun/
+
+  # "There shall be a Lieutenant Governor, who shall hold his office during
+  # four years." (Art. 5, Sec. 2). Joint ticket with the Governor (Art. 5,
+  # Sec. 4, quoted at the top), but nominated at the state convention (IC
+  # 3-8-4-2(a)(1)). Not on the 2026 ballot.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
+      - https://iga.in.gov/laws/2026/ic/titles/3
+      - https://www.in.gov/lg/about-the-office/biography/
+    actions:
+      # Loaded 2026-12-04: "If you have concerns with a state agency,
+      # questions about a state-related matter, or suggestions on how we can
+      # better perform our duties, my office is willing to listen and help."
+      - label: Send the Lieutenant Governor a concern about a state agency
+        url: https://www.in.gov/lg/ask-micah/constituent-concerns/
+
+  # "There shall be elected, by the voters of the state, a Secretary, an
+  # Auditor and a Treasurer of State, who shall, severally, hold their offices
+  # for four years." (Art. 6, Sec. 1). "The individual elected as secretary of
+  # state shall take office on January 1 following the individual's
+  # election." (IC 4-5-1-1(a)). The chief election official (IC 3-6-3.7-1,
+  # quoted at the top). Nominated at the state convention (IC
+  # 3-8-4-2(a)(2)).
+  #
+  # Curated: Open States lists Diego Morales with an end date of 2026-12-31,
+  # no start, and no 2027 term (checked 2026-12-04).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
+      - https://iga.in.gov/laws/2026/ic/titles/4
+      - https://iga.in.gov/laws/2026/ic/titles/3
+      - https://www.in.gov/sos/about-sos/about-the-office/
+    actions:
+      # Loaded 2026-12-04 ("Check Your Registration Record", "FIND MY POLLING
+      # LOCATION").
+      - label: Check your voter registration and find your polling place
+        url: https://indianavoters.in.gov/
+
+  # The constitution's "Auditor" (Art. 6, Sec. 1, quoted above), renamed by
+  # statute: "The auditor of state shall also be known as the state
+  # comptroller. After June 30, 2023, the auditor of state's office shall use
+  # the title "state comptroller" in conducting state business" (IC
+  # 4-7-1-1(c)). The 2026 ballot read "State Comptroller (Auditor of State)"
+  # (IC 3-10-2-7(b)). "The state comptroller (auditor of state) is the chief
+  # financial officer of the state of Indiana." (the Election Division's
+  # office description on the results site). Takes office January 1 after
+  # election (IC 4-7-1-1(a)); nominated at the state convention (IC
+  # 3-8-4-2(a)(3)). Slug `comptroller`, as for California's Controller.
+  #
+  # Curated: Open States has no State Comptroller (checked 2026-12-04).
+  - slug: comptroller
+    title: State Comptroller
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
+      - https://iga.in.gov/laws/2026/ic/titles/4
+      - https://iga.in.gov/laws/2026/ic/titles/3
+      - https://enr.indianavoters.in.gov/site/data/statewideElectionsC_B.json
+    actions:
+      # Loaded 2026-12-04: "an online resource for government financial
+      # transparency administered by the State Comptroller's Office".
+      - label: Look up state contracts and spending on the Indiana Transparency Portal
+        url: https://www.in.gov/itp/
+
+  # Art. 6, Sec. 1 (quoted above). "The individual elected as treasurer of
+  # state shall take office on January 1 following the individual's
+  # election." (IC 4-8.1-2-4(a)). "The treasurer of state is the custodian of
+  # all state revenues." (the Election Division's office description on the
+  # results site). Nominated at the state convention (IC 3-8-4-2(a)(4)).
+  #
+  # Curated: Open States has no Treasurer of State (checked 2026-12-04).
+  - slug: treasurer
+    title: Treasurer of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
+      - https://iga.in.gov/laws/2026/ic/titles/4
+      - https://enr.indianavoters.in.gov/site/data/statewideElectionsC_B.json
+      - https://www.in.gov/tos/about-the-office/about-the-treasurer/
+    actions:
+      # Loaded 2026-12-04: "ABLE accounts, also known as 529A accounts, allow
+      # for individuals with disabilities to save for their future and pay
+      # for disability related expenses without jeopardizing access to public
+      # benefits."
+      - label: Learn about INvestABLE Indiana savings accounts for people with disabilities
+        url: https://www.in.gov/tos/able/
+
+  # "There is created the office of attorney general for the state to be
+  # administered by an attorney general who shall be elected under IC
+  # 3-10-2-6 by the voters of the state. The term of office of the attorney
+  # general is four (4) years, beginning on the second Monday in January
+  # after election" (IC 4-6-1-2). Nominated at the state convention (IC
+  # 3-8-4-2(a)(5)). Not on the 2026 ballot. From Open States (see the
+  # Governor).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://iga.in.gov/laws/2026/ic/titles/4
+      - https://iga.in.gov/laws/2026/ic/titles/3
+      - https://www.in.gov/attorneygeneral/about-the-office/
+    actions:
+      # Loaded 2026-12-04; lists "Consumer Complaint", "Identity Theft
+      # Complaint", "Do Not Call/Text/Fax Complaint" and others. The unclaimed
+      # property site, indianaunclaimed.gov, refused (hand check).
+      - label: File a consumer complaint with the Attorney General
+        url: https://www.in.gov/attorneygeneral/consumer-protection-division/file-a-complaint/
+
+  # "Senators shall be elected for the term of four years, and
+  # Representatives for the term of two years, from the day next after their
+  # general election. One half of the Senators, as nearly as possible, shall
+  # be elected biennially." (Art. 4, Sec. 3). So the members elected
+  # 2026-11-03 began 2026-11-04, computed from that rule. "Indiana is divided
+  # into fifty (50) senate districts ... From each of these districts there
+  # shall be elected one (1) senator of the senate of the Indiana general
+  # assembly." (IC 2-1-9-9(a)). "Indiana Senators serve four-year terms
+  # without term limits." (the Election Division's office description).
+  # Nominated at the primary (IC 3-10-1-4(a)(4)). A Senate District 45
+  # recount is before the Indiana Recount Commission.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
+      - https://iga.in.gov/laws/2026/ic/titles/2
+      - https://enr.indianavoters.in.gov/site/data/statewideElectionsC_B.json
+
+  # "Indiana is divided into one hundred (100) house districts ... From each
+  # of these districts there shall be elected one (1) representative of the
+  # house of representatives of the Indiana general assembly." (IC 2-1-9-8).
+  # "Members are elected to two-year terms without term limits." (the
+  # Election Division's office description). Terms as for the Senate (Art. 4,
+  # Sec. 3); nominated at the primary (IC 3-10-1-4(a)(4)).
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://iga.in.gov/laws/2026/ic/titles/2
+      - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
+      - https://enr.indianavoters.in.gov/site/data/statewideElectionsC_B.json
+
+holders:
+  # Each current term ends 2027-01-01, computed from "shall take office on
+  # January 1 following the individual's election" (IC 4-5-1-1(a), 4-7-1-1(a)
+  # and 4-8.1-2-4(a)). No 2026 winner or re-election term is listed, since
+  # the results are not certified (see the top); the winners' new terms
+  # would begin 2027-01-01, computed from the same rule. No next_election is
+  # given: Morales did not run, Nieshalla lost on the uncertified count, and
+  # Elliott, if his win is certified, could not run in 2030 (eight years in
+  # twelve, Art. 6, Sec. 1).
+
+  # Secretary of State. 2026 results, not certified ("Certified":"F"):
+  # "Secretary Of State: Beau Bayh (D) 1,007,815 isWinner T; Max Engling (R)
+  # 829,083; Greg Ballard (Lp) 70,068; Lauri A. Shillings (L) 38,663; Andrew
+  # Delano (W/I) 139" (https://enr.indianavoters.in.gov/site/data/OffCatC_1041_B.json).
+  # Morales was not a candidate: "Indiana Secretary of State Diego Morales
+  # congratulates Beau Bayh on his election as Indiana's next Secretary of
+  # State" (2026-11-04). The winner is added once certification is confirmed
+  # (hand check).
+  #
+  # "Diego Morales is Indiana's 63rd Secretary of State. He made history in
+  # 2022 as the first Latino elected to a statewide office in Indiana." The
+  # Recount Commission page: "Diego Morales, Chairman and member since
+  # January 1, 2023." That gives took_office_on and the term's start, which
+  # agree with IC 4-5-1-1(a); the end is computed from that rule. 2022
+  # results (certified archive): "Secretary Of State: Diego Morales (R)
+  # 999,679 isWinner T; Destiny Wells (D) 742,554; Jeffrey Maurer (L)
+  # 104,503".
+  - id: 3ed7846b-4aaa-44fc-b502-a64d70bfd36f
+    office: secretary-of-state
+    name: Diego Morales
+    party: Republican
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.in.gov/sos/about-sos/about-the-secretary/
+      - https://www.in.gov/sos/elections/indiana-recount-commission/
+      - https://enr.indianavoters.in.gov/archive/2022General/data/OffCatC_1040_A.json
+      - https://events.in.gov/event/indiana-secretary-of-state-diego-morales-congratulates-beau-bayh-pledges-commitment-to-smooth-transition
+
+  # State Comptroller. 2026 results, not certified ("Certified":"F"): "State
+  # Comptroller (Auditor Of State): Jessica Bailey (D) 959,833 isWinner T;
+  # Elise Nieshalla (R) 909,968; John Schick (L) 55,948"
+  # (https://enr.indianavoters.in.gov/site/data/OffCatC_1047_B.json). The
+  # winner is added once certification is confirmed (hand check).
+  #
+  # Nieshalla filled a vacancy (the 2022 winner was "Tera K. Klutz (R)
+  # 1,108,377 isWinner T"). Her office's release: "FOR IMMEDIATE RELEASE
+  # DECEMBER 1, 2023 ... Hoosiers from around the state gathered at the
+  # Statehouse today to join Elise Nieshalla as she was sworn in as
+  # Indiana's next State Comptroller. ... She was appointed by Gov. Eric
+  # Holcomb on November 28, 2023." Her own first day is taken as the
+  # swearing-in, 2023-12-01, for took_office_on and the term's began_on. The
+  # end is computed from Art. 5, Sec. 18 (the Governor fills a vacancy "by
+  # appointment, which shall expire, when a successor shall have been
+  # elected and qualified") and IC 4-7-1-1(a) (the successor takes office
+  # January 1). "Elise M. Nieshalla is the Indiana State Comptroller,
+  # fulfilling the duties of the Constitutional Office of State Auditor."
+  # Candidate list: "Elise Nieshalla | Republican | State Comptroller
+  # (Auditor of State) | 6/22/2026".
+  - id: 099c7d64-76de-44fd-b157-31616cfe4249
+    office: comptroller
+    name: Elise Nieshalla
+    party: Republican
+    took_office_on: 2023-12-01
+    terms:
+      - began_on: 2023-12-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.in.gov/dA/5b87320ff1/Elise-Nieshalla-Sworn-in-as-Indianas-State-Comptroller.pdf?language_id=1
+      - https://www.in.gov/comptroller/about-the-comptroller/
+      - https://www.in.gov/sos/elections/files/Candidate_List_Abbreviated_20260922_011251PM.xlsx
+      - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
+
+  # Treasurer of State. 2026 results, not certified ("Certified":"F"):
+  # "Treasurer Of State: Daniel Elliott (R) 980,239 isWinner T; Coumba Kebe
+  # (D) 941,117" (https://enr.indianavoters.in.gov/site/data/OffCatC_1037_B.json).
+  # His re-election term, 2027-01-01 to 2031-01-01 (computed from IC
+  # 4-8.1-2-4(a)), is added once certification is confirmed (hand check). On
+  # that count it would be his last: eight years in twelve (Art. 6, Sec. 1).
+  #
+  # "Daniel Elliott was elected as the 56th Indiana State Treasurer on
+  # November 8th, 2022. ... Since taking office on January 1, 2023". That
+  # gives took_office_on and the term's start; the end is computed from IC
+  # 4-8.1-2-4(a). 2022 results (certified archive): "Treasurer Of State:
+  # Daniel Elliott (R) 1,120,934 isWinner T; Jessica McClellan (D) 720,701".
+  - id: e610c726-f7ec-47f4-9c73-20156951a7f5
+    office: treasurer
+    name: Daniel Elliott
+    party: Republican
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.in.gov/tos/about-the-office/about-the-treasurer/
+      - https://enr.indianavoters.in.gov/archive/2022General/data/OffCatC_1036_A.json
+      - https://enr.indianavoters.in.gov/site/data/OffCatC_1037_B.json
