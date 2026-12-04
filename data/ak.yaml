@@ -123,8 +123,9 @@ holders:
     name: Mike Dunleavy
     party: Republican
     took_office_on: 2018-12-03
-    term_began_on: 2022-12-05
-    term_ends_on: 2026-12-07
+    terms:
+      - began_on: 2022-12-05
+        ends_on: 2026-12-07
     sources:
       - https://gov.alaska.gov/meet-mike-dunleavy/
       - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
@@ -136,8 +137,9 @@ holders:
     name: Jonathan S. "JKT" Kreiss-Tomkins
     party: Democrat
     took_office_on: 2026-12-07
-    term_began_on: 2026-12-07
-    term_ends_on: 2030-12-02
+    terms:
+      - began_on: 2026-12-07
+        ends_on: 2030-12-02
     sources:
       - https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf
       - https://www.elections.alaska.gov/?p=19791
@@ -148,8 +150,9 @@ holders:
   - id: 877b2058-8de6-4c99-96c9-024ec1a860b6
     office: lieutenant-governor
     name: Nancy Dahlstrom
-    term_began_on: 2022-12-05
-    term_ends_on: 2026-12-07
+    terms:
+      - began_on: 2022-12-05
+        ends_on: 2026-12-07
     sources:
       - https://www.elections.alaska.gov/?p=19939
       - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
@@ -160,8 +163,9 @@ holders:
     name: Zac Johnson
     party: Nonpartisan
     took_office_on: 2026-12-07
-    term_began_on: 2026-12-07
-    term_ends_on: 2030-12-02
+    terms:
+      - began_on: 2026-12-07
+        ends_on: 2030-12-02
     sources:
       - https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf
       - https://www.elections.alaska.gov/?p=19791

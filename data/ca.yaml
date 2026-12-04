@@ -217,7 +217,8 @@ holders:
   - id: 97456a67-65b7-47b2-911b-aeb7cf78751e
     office: comptroller
     name: Malia M. Cohen
-    term_ends_on: 2027-01-04
+    terms:
+      - ends_on: 2027-01-04
     sources:
       - https://www.sco.ca.gov/
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
@@ -226,7 +227,8 @@ holders:
   - id: 756603ea-fc02-4163-9254-4d307df763b6
     office: treasurer
     name: Fiona Ma, CPA
-    term_ends_on: 2027-01-04
+    terms:
+      - ends_on: 2027-01-04
     sources:
       - https://www.treasurer.ca.gov/
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
@@ -236,7 +238,8 @@ holders:
   - id: e07b9126-3908-4b4f-819b-cba000024f9a
     office: insurance-commissioner
     name: Ricardo Lara
-    term_ends_on: 2027-01-04
+    terms:
+      - ends_on: 2027-01-04
     sources:
       - https://www.insurance.ca.gov/0500-about-us/01-commissioner
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
@@ -245,7 +248,8 @@ holders:
   - id: 358b294f-ab64-4d50-88b1-e8b2b24b0983
     office: superintendent-of-public-instruction
     name: Tony Thurmond
-    term_ends_on: 2027-01-04
+    terms:
+      - ends_on: 2027-01-04
     sources:
       - https://www.cde.ca.gov/
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf

@@ -92,6 +92,30 @@ class Office(Strict):
     actions: list[ActionLink] = []
 
 
+class Term(Strict):
+    """One term a person serves in an office.
+
+    For someone appointed or elected to finish another's term, began_on is
+    their own first day in it. A term serves from began_on up to, not
+    including, ends_on, so one term can end on the day the next begins.
+    Leave a date out when no official source gives it.
+    """
+
+    began_on: date | None = None
+    ends_on: date | None = None
+
+    @model_validator(mode="after")
+    def check_order(self) -> Self:
+        """Check that the term begins before it ends."""
+        if self.began_on and self.ends_on and self.began_on >= self.ends_on:
+            raise ValueError(f"a term beginning {self.began_on} must end after it")
+        return self
+
+    def span(self) -> tuple[date, date]:
+        """Return the days served, with a missing start long ago, an end far off."""
+        return (self.began_on or date.min, self.ends_on or date.max)
+
+
 class Holder(Strict):
     """A person holding an office whose holders are listed in this file."""
 
@@ -105,11 +129,11 @@ class Holder(Strict):
     # The first day of the person's unbroken stretch in this office, shown as
     # "In office since": Kay Ivey took office in 2017, before her 2023 term.
     took_office_on: date | None = None
-    # The first day of the term this row covers. A row whose term has not
-    # begun is a holder-elect, shown only from this day. Leave it out when no
-    # official source gives it; the row is then taken as already serving.
-    term_began_on: date | None = None
-    term_ends_on: date | None = None
+    # The terms the person serves, in order: the current one, and the next
+    # once a re-election is certified. A row whose first term has not begun is
+    # a holder-elect, shown only from that day. With no terms, the row is
+    # taken as serving now.
+    terms: list[Term] = []
     next_election: date | None = None
     # A sitting judge may face a yes-or-no retention vote where an open seat
     # would be contested, so the kind belongs to the person, not the office.
@@ -117,33 +141,45 @@ class Holder(Strict):
     sources: list[HttpsUrl] = Field(min_length=1)
 
     @model_validator(mode="after")
-    def check_dates_in_order(self) -> Self:
-        """Check that the person took office, began the term and ends it in order."""
-        took, began, ends = self.took_office_on, self.term_began_on, self.term_ends_on
-        if took and began and took > began:
-            raise ValueError(f"{self.name}: took_office_on is after term_began_on")
-        if began and ends and began >= ends:
-            raise ValueError(f"{self.name}: term_began_on is not before term_ends_on")
-        if took and ends and took >= ends:
-            raise ValueError(f"{self.name}: took_office_on is not before term_ends_on")
+    def check_terms_in_order(self) -> Self:
+        """Check that the terms follow one another and start after taking office."""
+        for earlier, later in zip(self.terms, self.terms[1:], strict=False):
+            if earlier.ends_on is None or later.began_on is None:
+                raise ValueError(
+                    f"{self.name}: only the first term may leave out began_on,"
+                    " and only the last may leave out ends_on"
+                )
+            if later.began_on < earlier.ends_on:
+                raise ValueError(f"{self.name}: terms overlap at {later.began_on}")
+        took = self.took_office_on
+        if took and self.terms:
+            began, ends = self.terms[0].began_on, self.terms[-1].ends_on
+            if began and took > began:
+                raise ValueError(f"{self.name}: took_office_on is after the first term")
+            if ends and took >= ends:
+                raise ValueError(f"{self.name}: took_office_on is after the last term")
         return self
+
+    def spans(self) -> list[tuple[date, date]]:
+        """Return the days the person serves, as one span per term."""
+        return [term.span() for term in self.terms] or [(date.min, date.max)]
+
+    def serving_on(self, day: date) -> bool:
+        """Return whether the person serves on the given day."""
+        return any(began <= day < ends for began, ends in self.spans())
 
 
 def most_serving_at_once(holders: Iterable[Holder]) -> tuple[int, date]:
     """Return the most holders serving on one day, and the first such day.
 
-    A holder serves from term_began_on up to, not including, term_ends_on, so
-    one term can end on the day the next begins. A missing start counts as
-    long ago and a missing end as far off. The most people serve at once on
-    the day some term begins, so only those days need counting.
+    The most people serve at once on the day some term begins, so only those
+    days need counting.
     """
-    terms = [
-        (holder.term_began_on or date.min, holder.term_ends_on or date.max)
-        for holder in holders
-    ]
+    holders = list(holders)
+    days = sorted({began for holder in holders for began, _ in holder.spans()})
     most, first_day = 0, date.min
-    for day in sorted({began for began, _ in terms}):
-        serving = sum(began <= day < ends for began, ends in terms)
+    for day in days:
+        serving = sum(holder.serving_on(day) for holder in holders)
         if serving > most:
             most, first_day = serving, day
     return most, first_day
@@ -181,10 +217,21 @@ class StateFile(Strict):
         if repeated:
             raise ValueError(f"offices share a slug: {', '.join(repeated)}")
 
-        ids = Counter(holder.id for holder in self.holders)
-        repeated_ids = sorted(str(id_) for id_, count in ids.items() if count > 1)
-        if repeated_ids:
-            raise ValueError(f"holders share an id: {', '.join(repeated_ids)}")
+        # An id is the person: it repeats only where the same person holds
+        # different offices one after another.
+        by_id: defaultdict[UUID, list[Holder]] = defaultdict(list)
+        for holder in self.holders:
+            by_id[holder.id].append(holder)
+        for id_, rows in by_id.items():
+            if len(rows) == 1:
+                continue
+            if len({row.name for row in rows}) > 1:
+                raise ValueError(f"holders share an id: {id_}")
+            if len({row.office for row in rows}) < len(rows):
+                raise ValueError(f"{rows[0].name}: one row per office, so list terms")
+            count, day = most_serving_at_once(rows)
+            if count > 1:
+                raise ValueError(f"{rows[0].name}: holds two offices on {day}")
 
         for office in self.offices:
             if office.seats_by_district and office.districts is None:

@@ -224,8 +224,9 @@ holders:
   - id: 1d8a4f25-2e6f-4294-835b-f2ada561a5f7
     office: governor
     name: Kay Ivey
-    term_began_on: 2023-01-16
-    term_ends_on: 2027-01-18
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
     sources:
       - https://governor.alabama.gov/
 
@@ -236,8 +237,9 @@ holders:
     name: Tommy Tuberville
     party: Republican
     took_office_on: 2027-01-18
-    term_began_on: 2027-01-18
-    term_ends_on: 2031-01-20
+    terms:
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
     sources:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
 
@@ -246,8 +248,9 @@ holders:
   - id: 34b7238c-c7a3-41ba-a7f4-887c5d20fab2
     office: lieutenant-governor
     name: Will Ainsworth
-    term_began_on: 2023-01-16
-    term_ends_on: 2027-01-18
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
     sources:
       - https://ltgov.alabama.gov/
 
@@ -258,8 +261,9 @@ holders:
     name: John Wahl
     party: Republican
     took_office_on: 2027-01-18
-    term_began_on: 2027-01-18
-    term_ends_on: 2031-01-20
+    terms:
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
     sources:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
 
@@ -269,8 +273,9 @@ holders:
     office: attorney-general
     name: Steve Marshall
     took_office_on: 2017-02-10
-    term_began_on: 2023-01-16
-    term_ends_on: 2027-01-18
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
     sources:
       - https://www.alabamaag.gov/
 
@@ -281,8 +286,9 @@ holders:
     name: Katherine Robertson
     party: Republican
     took_office_on: 2027-01-18
-    term_began_on: 2027-01-18
-    term_ends_on: 2031-01-20
+    terms:
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
     sources:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
 
@@ -291,8 +297,9 @@ holders:
   - id: f2a3d3b1-9ba6-4698-84b2-73dbec30e32a
     office: secretary-of-state
     name: Wes Allen
-    term_began_on: 2023-01-16
-    term_ends_on: 2027-01-18
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
     sources:
       - https://www.sos.alabama.gov/
 
@@ -303,62 +310,52 @@ holders:
     name: Caroleene Dobson
     party: Republican
     took_office_on: 2027-01-18
-    term_began_on: 2027-01-18
-    term_ends_on: 2031-01-20
+    terms:
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
     sources:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
 
-  # "Meet Treasurer Young Boozer". Re-elected, so he has a row for each
-  # term. Page 7: "State Treasurer ... Total: Rosilyn Houston (D) 750,398;
+  # "Meet Treasurer Young Boozer". Re-elected, so his row lists both terms.
+  # Page 7: "State Treasurer ... Total: Rosilyn Houston (D) 750,398;
   # Young Boozer (R) 917,512; Write-In 1,096".
   - id: 414f7d32-4b36-4dce-9c7c-7f76aadb6584
     office: treasurer
     name: Young Boozer
     party: Republican
-    term_began_on: 2023-01-16
-    term_ends_on: 2027-01-18
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
     sources:
       - https://treasury.alabama.gov/
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
 
-  - id: e0f56969-0765-45d5-9ac0-49e76b6e4a0f
-    office: treasurer
-    name: Young Boozer
-    party: Republican
-    term_began_on: 2027-01-18
-    term_ends_on: 2031-01-20
-    sources:
-      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
-
   # auditor.alabama.gov: "I am honored to have the privilege to serve the
   # people of the great State of Alabama as your 41st State Auditor."
-  # Re-elected. Page 9: "State Auditor ... Total: Violet Edwards (D) 745,268;
+  # Re-elected, so his row lists both terms. Page 9: "State Auditor ... Total: Violet Edwards (D) 745,268;
   # Andrew Sorrell (R) 918,970; Write-In 1,032".
   - id: 79318830-a1f3-4d48-8fe1-746f6cd5499c
     office: auditor
     name: Andrew Sorrell
     party: Republican
-    term_began_on: 2023-01-16
-    term_ends_on: 2027-01-18
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
     sources:
       - https://auditor.alabama.gov/
-      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
-
-  - id: 1fad323a-1f51-441d-a7b2-11994e9f9164
-    office: auditor
-    name: Andrew Sorrell
-    party: Republican
-    term_began_on: 2027-01-18
-    term_ends_on: 2031-01-20
-    sources:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
 
   # agi.alabama.gov: "Meet Commissioner Rick Pate."
   - id: ef911c16-ec9f-4224-8ff2-aa288e13a1b1
     office: agriculture-commissioner
     name: Rick Pate
-    term_began_on: 2023-01-16
-    term_ends_on: 2027-01-18
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
     sources:
       - https://agi.alabama.gov/
 
@@ -370,7 +367,8 @@ holders:
     name: Corey Hill
     party: Republican
     took_office_on: 2027-01-18
-    term_began_on: 2027-01-18
-    term_ends_on: 2031-01-20
+    terms:
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
     sources:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
