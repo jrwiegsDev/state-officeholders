@@ -1,0 +1,505 @@
+# Kentucky: its elected state offices.
+#
+# The constitution was read on the Legislative Research Commission's site
+# (https://apps.legislature.ky.gov/law/constitution), one PDF per section at
+# https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=<n>,
+# and the Kentucky Revised Statutes one PDF per section at
+# https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=<n>, on
+# 2026-12-04. Holders come from the Secretary of State's Executive Journal
+# (https://web.sos.ky.gov/execjournal/jrnl.aspx), which indexes every oath of
+# office filed with the Secretary of State and links a scan of each. The scans
+# have no text layer and were read by OCR; quotes from them say so (hand
+# check: re-read them in a browser). Party for four holders comes from the
+# Secretary of State's candidate filings for the 2027 primary
+# (https://web.sos.ky.gov/CandidateFilings/), which write "Republican Party";
+# written below as Republican. Every other *.ky.gov agency site tried
+# (elect.ky.gov, which holds the certified results; www.sos.ky.gov;
+# governor.ky.gov; www.ag.ky.gov; www.auditor.ky.gov; treasury.ky.gov;
+# legislature.ky.gov) answered even robots.txt with HTTP 403 and "The request
+# is blocked.", so none was read (hand check).
+#
+# Who runs elections: the State Board of Elections, "an independent agency of
+# state government, which shall administer the election laws of the state"
+# (KRS 117.015(1)), chaired by the elected Secretary of State: "The Secretary
+# of State, who shall be: ... 2. The chief election official for the
+# Commonwealth; and 3. The chair of the board" (KRS 117.015(2)(a),
+# https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53154). Its
+# eight voting members are appointed by the Governor (KRS 117.015(2)(b)-(c)).
+# The board certifies statewide winners: "The State Board of Elections shall
+# issue certificates of election where the successful candidate was voted for
+# by the state at large" (KRS 118.425(1)).
+#
+# Governor and Lieutenant Governor: a joint ticket. "The Governor and
+# Lieutenant Governor shall be elected for the term of four years by the
+# qualified voters of the State. They shall be elected jointly by the casting
+# by each voter of a single vote applicable to both offices" (Const. Sec. 70).
+# The running mate is named after the primary: "not later than 4 p.m. on the
+# second Tuesday in August preceding the regular election for the office of
+# Governor, the candidate shall designate his or her running mate" (KRS
+# 118.126(1)), and "No candidate for Governor or Lieutenant Governor shall
+# appear individually on the ballot at a regular election" (KRS 118.126(2)).
+#
+# Ballot: parties nominate by primary. "every political party shall nominate
+# all of its candidates for elective offices to be voted for at any regular
+# election at a primary held as provided in this chapter, and the governing
+# authority of any political party shall have no power to nominate any
+# candidate for any elective office or to provide any method of nominating
+# candidates for any elective office other than by a primary" (KRS
+# 118.105(1)). The 2027 primary is "the first Tuesday after the third Monday
+# in May" (KRS 118.025(3)): 2027-05-18, computed from that rule.
+#
+# Elections and terms. Seven executives, all elected in odd years: "A
+# Treasurer, Auditor of Public Accounts, Commissioner of Agriculture, Labor and
+# Statistics, Secretary of State, and Attorney-General, shall be elected by the
+# qualified voters of the State at the same time the Governor and Lieutenant
+# Governor are elected, for the term of four years" (Sec. 91). "The election
+# under this Constitution for Governor, Lieutenant Governor, ... shall be held
+# on the first Tuesday after the first Monday in November, eighteen hundred
+# and ninety-five, and the same day every four years thereafter." (Sec. 95).
+# So the last was 2023 and the next is 2027-11-02, computed from Sec. 95. No
+# executive office was on the 2026 ballot, so there are no holders-elect.
+# Start dates differ:
+# - Governor and Lieutenant Governor: "The Governor and the Lieutenant
+#   Governor shall commence the execution of the duties of their offices on
+#   the fifth Tuesday succeeding their election" (Sec. 73). That gives
+#   2019-12-10, 2023-12-12 and 2027-12-07.
+# - The other five: "The officers named in this section shall enter upon the
+#   discharge of their duties the first Monday in January after their
+#   election, and shall hold their offices until their successors are elected
+#   and qualified" (Sec. 91). That gives 2020-01-06, 2024-01-01 and
+#   2028-01-03.
+# Term limits: "The Governor shall be ineligible for the succeeding four years
+# after the expiration of any second consecutive term" (Sec. 71). "The
+# Treasurer, Auditor of Public Accounts, Secretary of State, Commissioner of
+# Agriculture, Labor and Statistics, and Attorney General shall be ineligible
+# to reelection for the succeeding four years after the expiration of any
+# second consecutive term" (Sec. 93). None was found for the Lieutenant
+# Governor.
+#
+# Left out because they are appointed:
+# - Commissioner of Education: "The commissioner of education shall be the
+#   chief state school officer." "The commissioner shall: (a) Be appointed or
+#   reappointed by the Kentucky Board of Education, subject to Senate
+#   confirmation" (KRS 156.148(1), (2)(a),
+#   https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53562).
+# - Insurance and labor: both sit in "Program cabinets headed by appointed
+#   officers", the Department of Insurance in the Public Protection Cabinet
+#   and labor in the "Education and Labor Cabinet" (KRS 12.020 II(3)(g) and
+#   II(10), https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56778).
+#   The constitution's "Commissioner of Agriculture, Labor and Statistics" is
+#   elected but runs only the Department of Agriculture (see
+#   agriculture-commissioner below).
+state: KY
+
+offices:
+  # "The supreme executive power of the Commonwealth shall be vested in a
+  # Chief Magistrate, who shall be styled the "Governor of the Commonwealth of
+  # Kentucky."" (Sec. 69). "Every bill which shall have passed the two Houses
+  # shall be presented to the Governor. If he approve, he shall sign it; but if
+  # not, he shall return it, with his objections" (Sec. 88). Sec. 70, 73, 95
+  # and 71 (quoted at the top). The 2026 amendment to Sec. 77 ("Text as
+  # Ratified on: November 3, 2026") bars pardons "For the period beginning
+  # sixty days prior to the date of the gubernatorial election and ending the
+  # fifth Tuesday succeeding the election"; it does not change how the office
+  # is filled.
+  #
+  # Curated: Open States ends Andy Beshear's term on 2027-12-14 (checked
+  # 2026-12-04), but Sec. 73 ("the fifth Tuesday succeeding their election")
+  # gives 2027-12-07, the same day as the Lieutenant Governor's. No action
+  # link: governor.ky.gov refused (hand check).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=77
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=78
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=79
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=81
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=96
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=103
+
+  # "The slate of candidates having the highest number of votes cast jointly
+  # for them for Governor and Lieutenant Governor shall be elected" (Sec.
+  # 70). "Each candidate for the office of Governor shall designate a
+  # candidate for Lieutenant Governor to serve as his or her running mate in a
+  # slate of candidates." (KRS 118.126(1)). "The duties of the Lieutenant
+  # Governor shall be prescribed by law, and he shall have such other duties
+  # as delegated by the Governor." (Sec. 72). If the Governor dies, resigns,
+  # is removed or cannot serve, "the Lieutenant Governor shall exercise all
+  # the power and authority appertaining to the office of Governor" (Sec. 84).
+  #
+  # Curated with the Governor: the two are one ticket with one start day
+  # (Sec. 73), and the Governor is curated (above), so both rows are kept
+  # here and stay in step. Open States' own end for Jacqueline Coleman,
+  # 2027-12-07, agrees (checked 2026-12-04). No action link:
+  # ltgovernor.ky.gov redirects to governor.ky.gov, which refused (hand
+  # check).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=78
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=50325
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=80
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=92
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=81
+
+  # Sec. 91 (quoted at the top). The chief election official and chair of
+  # the State Board of Elections (KRS 117.015(2)(a), quoted at the top). "The
+  # Office of Elections shall be responsible for assisting the Secretary of
+  # State in his or her duties as the chief election official of Kentucky and
+  # shall be responsible for candidate filings" (KRS 14.025(4)).
+  #
+  # Curated: Open States' only role for Michael Adams ends 2024-01-01
+  # (checked 2026-12-04), a lapsed role; he still holds the office (see his
+  # row).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=99
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53154
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51441
+    actions:
+      # Loaded 2026-12-04 with "Candidate Filings with the Office of the
+      # Secretary of State" and "Election: 2027 Primary Election". The voter
+      # registration lookup (https://vrsws.sos.ky.gov/vic/) answered HTTP 403
+      # with a bot-policy page, so it is not used (hand check).
+      - label: See who has filed to run for statewide office in 2027
+        url: https://web.sos.ky.gov/CandidateFilings/
+
+  # Sec. 91 (quoted at the top). "The Attorney General is the chief law
+  # officer of the Commonwealth of Kentucky and all of its departments,
+  # commissions, agencies, and political subdivisions, and the legal adviser
+  # of all state officers" (KRS 15.020(1)).
+  #
+  # From Open States, which lists Russell Coleman (attorney general,
+  # 2024-01-01 to 2028-01-03, Republican; checked 2026-12-04). That matches
+  # his oath ("this the 1st day of January ... 2024", read by OCR from a
+  # scanned oath, https://web.sos.ky.gov/execjournalimages/2024-OATH-289687.pdf),
+  # the end computed from Sec. 91 and his 2027 filing ("Russell Coleman |
+  # Attorney General | Republican Party | 11/30/2026",
+  # https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=7). No action
+  # link: www.ag.ky.gov refused (hand check).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=99
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51423
+
+  # Sec. 91 (quoted at the top). "The Auditor constitutes an agency
+  # independent of the administrative departments", so that state spending is
+  # audited by "a disinterested auditor, who is entirely independent of the
+  # state administration whose affairs he is called upon to audit" (KRS
+  # 43.050(1)). "the Auditor shall audit annually: 1. The funds contained in
+  # each county's budget; 2. The books, accounts, and papers of all county
+  # clerks and sheriffs" (KRS 43.070(1)(a)).
+  #
+  # Curated: Open States has no Kentucky Auditor of Public Accounts (checked
+  # 2026-12-04). No action link: www.auditor.ky.gov refused (hand check).
+  - slug: auditor
+    title: Auditor of Public Accounts
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=99
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56944
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=58176
+
+  # Sec. 91 (quoted at the top). "The Department of the Treasury shall be
+  # headed by the State Treasurer." (KRS 41.020). In the unclaimed property
+  # act, ""Administrator" means the Kentucky State Treasurer" (KRS
+  # 393A.010(1)), and "A person claiming to be the owner of property held
+  # under this chapter by the administrator may file a claim for the
+  # property" (KRS 393A.510(1)).
+  #
+  # Curated: Open States has no Kentucky State Treasurer (checked
+  # 2026-12-04). No action link: treasury.ky.gov, which hosts the unclaimed
+  # property search, refused (hand check).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=99
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57523
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=48098
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=48148
+
+  # Sec. 91 (quoted at the top) elects a "Commissioner of Agriculture, Labor
+  # and Statistics"; statute and the filing list call the office
+  # "Commissioner of Agriculture" (KRS 12.020; "Candidates for Commissioner of
+  # Agriculture"). "The Commissioner shall be the head of the department."
+  # (KRS 246.040(1)). Labor is a separate appointed cabinet (see the top).
+  # "The gas pump program is responsible for the testing of retail motor fuel
+  # dispensers for compliance with NIST Handbook 44 requirements including
+  # the quantity delivered is accurate and that the total price is computed
+  # correctly." (https://www.kyagr.com/consumer/weights-and-measures.html).
+  #
+  # Curated: Open States has no Kentucky Commissioner of Agriculture (checked
+  # 2026-12-04).
+  - slug: agriculture-commissioner
+    title: Commissioner of Agriculture
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=99
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=11510
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=11508
+      - https://www.kyagr.com/consumer/weights-and-measures.html
+    actions:
+      # Linked from kyagr.com as "Weights, Measures & Motor Fuel
+      # Complaint/Request Form". Loaded 2026-12-04 titled "OCEP Weights and
+      # Measures Complaint Form" after a cookie-check redirect.
+      - label: Report a gas pump, scale or motor fuel problem
+        url: https://www.kyagr-apps.com/AgComplaint/Public/Complaint/Create
+
+  # "The Commonwealth of Kentucky is divided into thirty-eight (38)
+  # senatorial districts as provided by KRS 5.101 to 5.138." (KRS 5.100).
+  # "The number of Representatives shall be one hundred, and the number of
+  # Senators thirty-eight." (Sec. 35). "Members of the House of
+  # Representatives and Senators shall be elected at the general election in
+  # even-numbered years for terms of four years for Senators and two years for
+  # members of the House of Representatives. The term of office of
+  # Representatives and Senators shall begin upon the first day of January of
+  # the year succeeding their election." (Sec. 30). So the members elected
+  # 2026-11-03 take office 2027-01-01, computed from that rule. Staggered:
+  # "there shall be elected for four years one Senator in each Senatorial
+  # District in which the term of his predecessor in office will then expire"
+  # (Sec. 31). The Executive Journal lists senators of even-numbered districts
+  # sworn 2019-01-08 and 2023-01-03 and of odd-numbered districts sworn
+  # 2021-01-05 and 2025-01-07, so the even-numbered districts were on the
+  # 2026 ballot and the odd-numbered are next in 2028 (inferred from those
+  # oath records; no page read lists the 2026 seats, hand check).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=34
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=35
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=39
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=105
+
+  # "The Commonwealth of Kentucky is divided into one hundred (100)
+  # representative districts as provided by KRS 5.201 to 5.300." (KRS 5.200).
+  # "At the general election to be held in November, 1984, and every two
+  # years thereafter, there shall be elected ... in every Representative
+  # District one Representative for two years." (Sec. 31). Terms begin as
+  # for the Senate (Sec. 30): 2027-01-01 for the members elected 2026-11-03,
+  # computed from that rule.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=35
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=34
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=144
+
+holders:
+  # No executive office was on the 2026 ballot (Sec. 95), so each row lists
+  # only the current term. The Governor's and Lieutenant Governor's run
+  # 2023-12-12 to 2027-12-07, computed from Sec. 73 ("the fifth Tuesday
+  # succeeding their election"); the other five run 2024-01-01 to 2028-01-03,
+  # computed from Sec. 91 ("the first Monday in January after their
+  # election"). The next election, 2027-11-02, is computed from Sec. 95. Ids
+  # are Open States' where it lists the person (an id is the person).
+
+  # "the Honorable Andy Beshear, Governor of the Commonwealth of Kentucky,
+  # appeared the 10th day of December, 2019, in Frankfort, Kentucky before the
+  # Honorable Michelle M. Keller, Justice, Supreme Court of Kentucky, and took
+  # the oath" (read by OCR from a scanned oath). "the Honorable Andrew Graham
+  # Beshear, Governor of the Commonwealth of Kentucky, appeared on December
+  # 12, 2023, in Frankfort Kentucky before the Honorable Pamela R. Goodwine,
+  # Deputy Chief Judge, Kentucky Court of Appeals ... and took the oath" (read
+  # by OCR from a scanned oath; the index's "12/19/2023" is the received
+  # stamp). Those state took_office_on and the term's start, matching Sec.
+  # 73; the end is computed from Sec. 73. Party left out: no official page
+  # read states it (hand check: the 2023 certification on elect.ky.gov).
+  # Term-limited (Sec. 71), so no next election. Open States id from its
+  # executive folder (governor, from 2019-12-10).
+  - id: c7dbc1b4-67fb-4bb2-b1c5-cc5ef9356a5a
+    office: governor
+    name: Andy Beshear
+    took_office_on: 2019-12-10
+    terms:
+      - began_on: 2023-12-12
+        ends_on: 2027-12-07
+    sources:
+      - https://web.sos.ky.gov/execjournalimages/2019-OATH-264961.pdf
+      - https://web.sos.ky.gov/execjournalimages/2023-OATH-289461.pdf
+
+  # Executive Journal index: "Name: Jacqueline Coleman | Office: Lieutenant
+  # Governor of the Commonwealth of Kentucky | Oath Date: 12/10/2019". "the
+  # Honorable Jacqueline Coleman, Lieutenant Governor of the Commonwealth of
+  # Kentucky, appeared on December 12, 2023, in Frankfort, Kentucky before
+  # the Honorable Cole Adams Maier, Judge, 25th Circuit Court of Kentucky, and
+  # took the oath" (read by OCR from a scanned oath). Those state
+  # took_office_on and the term's start, matching Sec. 73; the end is
+  # computed from Sec. 73. Party left out: no official page read states it
+  # (hand check, as for the Governor). No term limit was found for this
+  # office, so the next election, 2027-11-02, is computed from Sec. 95;
+  # whether she has filed is not in the notes. Open States id from its
+  # executive folder (lt_governor, from 2019-12-10).
+  - id: 9b07a848-b96c-4424-826a-5194b65e43d9
+    office: lieutenant-governor
+    name: Jacqueline Coleman
+    took_office_on: 2019-12-10
+    terms:
+      - began_on: 2023-12-12
+        ends_on: 2027-12-07
+    next_election: 2027-11-02
+    next_election_kind: contested
+    sources:
+      - https://web.sos.ky.gov/execjournal/jrnl.aspx
+      - https://web.sos.ky.gov/execjournalimages/2023-OATH-289459.pdf
+
+  # "The Honorable Michael G. Adams, having been elected Kentucky Secretary of
+  # State, by the citizens of the Commonwealth of Kentucky; Whereupon, the
+  # Honorable Michael G. Adams, Kentucky Secretary of State, appeared the 6th
+  # day of January, 2020 ... and took the oath" (read by OCR from a scanned
+  # oath). That states took_office_on, matching Sec. 91. No 2024 oath for him
+  # is in the index, and his 2023 re-election was not read on an official
+  # page (elect.ky.gov refused; hand check); that he stayed in office rests
+  # on the filing site's header, "Kentucky Secretary of State Michael G.
+  # Adams", on 2026-12-04. So his current term's dates are computed from Sec.
+  # 91. Party: "I, Matthew G. Bevin, Governor ... do hereby appoint Michael G.
+  # Adams ... as a member of the State Board of Elections, representing the
+  # Republican Party of Kentucky" (Executive Order 2016-543, July 15, 2016;
+  # read by OCR from a scanned order). That order is from 2016, before his
+  # 2019 election, and is the only official statement of his party read
+  # (hand check: his 2023 ballot label). Term-limited (Sec. 93), so no next
+  # election. Open States id from its executive folder ("Michael Adams",
+  # secretary of state).
+  - id: 88966c8e-873b-4bb4-8b06-6ddef3f16171
+    office: secretary-of-state
+    name: Michael G. Adams
+    party: Republican
+    took_office_on: 2020-01-06
+    terms:
+      - began_on: 2024-01-01
+        ends_on: 2028-01-03
+    sources:
+      - https://web.sos.ky.gov/execjournalimages/2020-OATH-265516.pdf
+      - https://web.sos.ky.gov/CandidateFilings/
+      - https://web.sos.ky.gov/execjournalimages/2016-COMM-245769.pdf
+
+  # "I administered the Oath of Office to Kentucky Auditor of Public Accounts,
+  # Allison Joy Ball, on Tuesday, January 2, 2024." (letter of Hon. Dwight S.
+  # Marshall to the Secretary of State, March 22, 2024; read by OCR from a
+  # scanned oath). took_office_on and the term's start, 2024-01-01, are
+  # computed from Sec. 91 ("the first Monday in January after their
+  # election"), a day before the oath (hand check: 2024-01-02 is the other
+  # choice). She was State Treasurer before ("Allison Ball | Kentucky State
+  # Treasurer | Oath Date: 1/4/2016"), a different office, so it does not
+  # extend her stretch here. Party: "Allison Ball | Auditor of Public
+  # Accounts | Republican Party | 11/30/2026" (2027 primary filing). Open
+  # States has no record of her in data/ky, so the id is new.
+  - id: bb5cb9cd-2e79-489f-bae3-a6f5f9f7fb16
+    office: auditor
+    name: Allison Ball
+    party: Republican
+    took_office_on: 2024-01-01
+    terms:
+      - began_on: 2024-01-01
+        ends_on: 2028-01-03
+    next_election: 2027-11-02
+    next_election_kind: contested
+    sources:
+      - https://web.sos.ky.gov/execjournalimages/2024-OATH-290807.pdf
+      - https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=8
+
+  # "CONSTITUTIONAL OATH OF MARK H. METCALF TO SERVE AS KENTUCKY STATE
+  # TREASURER ... I, BILL OLIVER, Chief District Judge of the 13th District,
+  # hereby certify that I administered the above oath to Mark H. Metcalf"
+  # (read by OCR from a scanned oath; the day is handwritten and the index
+  # gives "Oath Date: 1/1/2024"). That gives took_office_on and the term's
+  # start, matching Sec. 91; the end is computed from Sec. 91. Party: "Mark
+  # H. Metcalf | State Treasurer | Republican Party | 11/30/2026" (2027
+  # primary filing). Open States has no record of him in data/ky, so the id
+  # is new.
+  - id: 52c04960-8e9c-485b-b358-2a661aa83a3b
+    office: treasurer
+    name: Mark H. Metcalf
+    party: Republican
+    took_office_on: 2024-01-01
+    terms:
+      - began_on: 2024-01-01
+        ends_on: 2028-01-03
+    next_election: 2027-11-02
+    next_election_kind: contested
+    sources:
+      - https://web.sos.ky.gov/execjournalimages/2024-OATH-289644.pdf
+      - https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=9
+
+  # "Jonathan Shell was elected Kentucky Agriculture Commissioner on Nov. 7,
+  # 2023." "Commissioners of Agriculture (1891 - Present) Jonathan Shell
+  # Republican Party 2024-Present". Executive Journal index: "Name: Jonathan
+  # Shell | Office: Kentucky State Commissioner of Agriculture | Oath Date:
+  # 1/1/2024". That gives took_office_on and the term's start, matching Sec.
+  # 91; the end is computed from Sec. 91. Party: the Department's list above
+  # and "Jonathan Shell | Commissioner of Agriculture | Republican Party |
+  # 11/30/2026" (2027 primary filing). Open States id from its retired
+  # folder: a Republican Kentucky representative (District 71) whose role
+  # ends 2018-12-31. The match rests on full name, state and party; no page
+  # in the notes states his House service (hand check).
+  - id: 9f69c352-3c8b-4c2c-995b-26dbcc841a74
+    office: agriculture-commissioner
+    name: Jonathan Shell
+    party: Republican
+    took_office_on: 2024-01-01
+    terms:
+      - began_on: 2024-01-01
+        ends_on: 2028-01-03
+    next_election: 2027-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.kyagr.com/Content.aspx?PageId=1257
+      - https://www.kyagr.com/Content.aspx?PageId=1258
+      - https://web.sos.ky.gov/execjournal/jrnl.aspx
+      - https://web.sos.ky.gov/execjournalimages/2024-OATH-289645.pdf
+      - https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=10
