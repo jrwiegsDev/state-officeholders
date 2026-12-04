@@ -495,3 +495,220 @@ holders:
       - https://voteidaho.gov/idaho-elected-officials/
       - https://results.voteidaho.gov/results/public/id/elections/nov2026
       - https://press.sos.idaho.gov/press-release/2026-results-certified-and-audit-report/
+
+# Districts Open States writes as names. It writes each House seat as the
+# district number and seat letter ("10A"); the Census draws Idaho's 35
+# legislative districts, coded by number padded to three characters, and
+# both seats of a district share its map district.
+district_names:
+  lower:
+    - name: "1A"
+      codes: ["001"]
+      seat: Seat A
+    - name: "1B"
+      codes: ["001"]
+      seat: Seat B
+    - name: "2A"
+      codes: ["002"]
+      seat: Seat A
+    - name: "2B"
+      codes: ["002"]
+      seat: Seat B
+    - name: "3A"
+      codes: ["003"]
+      seat: Seat A
+    - name: "3B"
+      codes: ["003"]
+      seat: Seat B
+    - name: "4A"
+      codes: ["004"]
+      seat: Seat A
+    - name: "4B"
+      codes: ["004"]
+      seat: Seat B
+    - name: "5A"
+      codes: ["005"]
+      seat: Seat A
+    - name: "5B"
+      codes: ["005"]
+      seat: Seat B
+    - name: "6A"
+      codes: ["006"]
+      seat: Seat A
+    - name: "6B"
+      codes: ["006"]
+      seat: Seat B
+    - name: "7A"
+      codes: ["007"]
+      seat: Seat A
+    - name: "7B"
+      codes: ["007"]
+      seat: Seat B
+    - name: "8A"
+      codes: ["008"]
+      seat: Seat A
+    - name: "8B"
+      codes: ["008"]
+      seat: Seat B
+    - name: "9A"
+      codes: ["009"]
+      seat: Seat A
+    - name: "9B"
+      codes: ["009"]
+      seat: Seat B
+    - name: "10A"
+      codes: ["010"]
+      seat: Seat A
+    - name: "10B"
+      codes: ["010"]
+      seat: Seat B
+    - name: "11A"
+      codes: ["011"]
+      seat: Seat A
+    - name: "11B"
+      codes: ["011"]
+      seat: Seat B
+    - name: "12A"
+      codes: ["012"]
+      seat: Seat A
+    - name: "12B"
+      codes: ["012"]
+      seat: Seat B
+    - name: "13A"
+      codes: ["013"]
+      seat: Seat A
+    - name: "13B"
+      codes: ["013"]
+      seat: Seat B
+    - name: "14A"
+      codes: ["014"]
+      seat: Seat A
+    - name: "14B"
+      codes: ["014"]
+      seat: Seat B
+    - name: "15A"
+      codes: ["015"]
+      seat: Seat A
+    - name: "15B"
+      codes: ["015"]
+      seat: Seat B
+    - name: "16A"
+      codes: ["016"]
+      seat: Seat A
+    - name: "16B"
+      codes: ["016"]
+      seat: Seat B
+    - name: "17A"
+      codes: ["017"]
+      seat: Seat A
+    - name: "17B"
+      codes: ["017"]
+      seat: Seat B
+    - name: "18A"
+      codes: ["018"]
+      seat: Seat A
+    - name: "18B"
+      codes: ["018"]
+      seat: Seat B
+    - name: "19A"
+      codes: ["019"]
+      seat: Seat A
+    - name: "19B"
+      codes: ["019"]
+      seat: Seat B
+    - name: "20A"
+      codes: ["020"]
+      seat: Seat A
+    - name: "20B"
+      codes: ["020"]
+      seat: Seat B
+    - name: "21A"
+      codes: ["021"]
+      seat: Seat A
+    - name: "21B"
+      codes: ["021"]
+      seat: Seat B
+    - name: "22A"
+      codes: ["022"]
+      seat: Seat A
+    - name: "22B"
+      codes: ["022"]
+      seat: Seat B
+    - name: "23A"
+      codes: ["023"]
+      seat: Seat A
+    - name: "23B"
+      codes: ["023"]
+      seat: Seat B
+    - name: "24A"
+      codes: ["024"]
+      seat: Seat A
+    - name: "24B"
+      codes: ["024"]
+      seat: Seat B
+    - name: "25A"
+      codes: ["025"]
+      seat: Seat A
+    - name: "25B"
+      codes: ["025"]
+      seat: Seat B
+    - name: "26A"
+      codes: ["026"]
+      seat: Seat A
+    - name: "26B"
+      codes: ["026"]
+      seat: Seat B
+    - name: "27A"
+      codes: ["027"]
+      seat: Seat A
+    - name: "27B"
+      codes: ["027"]
+      seat: Seat B
+    - name: "28A"
+      codes: ["028"]
+      seat: Seat A
+    - name: "28B"
+      codes: ["028"]
+      seat: Seat B
+    - name: "29A"
+      codes: ["029"]
+      seat: Seat A
+    - name: "29B"
+      codes: ["029"]
+      seat: Seat B
+    - name: "30A"
+      codes: ["030"]
+      seat: Seat A
+    - name: "30B"
+      codes: ["030"]
+      seat: Seat B
+    - name: "31A"
+      codes: ["031"]
+      seat: Seat A
+    - name: "31B"
+      codes: ["031"]
+      seat: Seat B
+    - name: "32A"
+      codes: ["032"]
+      seat: Seat A
+    - name: "32B"
+      codes: ["032"]
+      seat: Seat B
+    - name: "33A"
+      codes: ["033"]
+      seat: Seat A
+    - name: "33B"
+      codes: ["033"]
+      seat: Seat B
+    - name: "34A"
+      codes: ["034"]
+      seat: Seat A
+    - name: "34B"
+      codes: ["034"]
+      seat: Seat B
+    - name: "35A"
+      codes: ["035"]
+      seat: Seat A
+    - name: "35B"
+      codes: ["035"]
+      seat: Seat B
