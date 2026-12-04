@@ -4,7 +4,8 @@ Every file in data/ is read into a StateFile. A file that breaks a rule fails
 validation, and the error names the file, the field and the reason.
 """
 
-from collections import Counter
+from collections import Counter, defaultdict
+from collections.abc import Iterable
 from datetime import date
 from enum import StrEnum
 from typing import Annotated, Self
@@ -27,6 +28,21 @@ class Category(StrEnum):
     COMMISSION = "commission"
     COURT = "court"
     BOARD = "board"
+
+
+class Ballot(StrEnum):
+    """How candidates reach the ballot, and what it says beside their names."""
+
+    # Parties choose their nominees, in a primary or at a convention, and the
+    # ballot names the party.
+    PARTY_NOMINATED = "party-nominated"
+    # Every candidate runs in one primary with a party preference beside the
+    # name, and the top two go on to the general election (California).
+    TOP_TWO = "top-two"
+    # As top-two, but four go on, to a ranked-choice general election (Alaska).
+    TOP_FOUR = "top-four"
+    # No party appears on the ballot (Nebraska's legislature, most courts).
+    NONPARTISAN = "nonpartisan"
 
 
 class Selection(StrEnum):
@@ -68,7 +84,7 @@ class Office(Strict):
     districts: Slug | None = None
     # Districts that elect a different number of seats, by district code.
     seats_by_district: dict[Text, Annotated[int, Field(ge=1)]] = {}
-    partisan: bool
+    ballot: Ballot
     selection: Selection
     term_years: int = Field(ge=1, le=15)
     holders_from: HoldersFrom
@@ -86,13 +102,51 @@ class Holder(Strict):
     seat: Text | None = None
     name: Text
     party: Text | None = None
-    started_on: date
+    # The first day of the person's unbroken stretch in this office, shown as
+    # "In office since": Kay Ivey took office in 2017, before her 2023 term.
+    took_office_on: date | None = None
+    # The first day of the term this row covers. A row whose term has not
+    # begun is a holder-elect, shown only from this day. Leave it out when no
+    # official source gives it; the row is then taken as already serving.
+    term_began_on: date | None = None
     term_ends_on: date | None = None
     next_election: date | None = None
     # A sitting judge may face a yes-or-no retention vote where an open seat
     # would be contested, so the kind belongs to the person, not the office.
     next_election_kind: Selection | None = None
     sources: list[HttpsUrl] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def check_dates_in_order(self) -> Self:
+        """Check that the person took office, began the term and ends it in order."""
+        took, began, ends = self.took_office_on, self.term_began_on, self.term_ends_on
+        if took and began and took > began:
+            raise ValueError(f"{self.name}: took_office_on is after term_began_on")
+        if began and ends and began >= ends:
+            raise ValueError(f"{self.name}: term_began_on is not before term_ends_on")
+        if took and ends and took >= ends:
+            raise ValueError(f"{self.name}: took_office_on is not before term_ends_on")
+        return self
+
+
+def most_serving_at_once(holders: Iterable[Holder]) -> tuple[int, date]:
+    """Return the most holders serving on one day, and the first such day.
+
+    A holder serves from term_began_on up to, not including, term_ends_on, so
+    one term can end on the day the next begins. A missing start counts as
+    long ago and a missing end as far off. The most people serve at once on
+    the day some term begins, so only those days need counting.
+    """
+    terms = [
+        (holder.term_began_on or date.min, holder.term_ends_on or date.max)
+        for holder in holders
+    ]
+    most, first_day = 0, date.min
+    for day in sorted({began for began, _ in terms}):
+        serving = sum(began <= day < ends for began, ends in terms)
+        if serving > most:
+            most, first_day = serving, day
+    return most, first_day
 
 
 class DistrictName(Strict):
@@ -143,7 +197,7 @@ class StateFile(Strict):
                 raise ValueError(f"{holder.name}: no office {holder.office} here")
             if office.holders_from is not HoldersFrom.CURATED:
                 raise ValueError(f"{holder.name}: {office.slug} comes from Open States")
-            if holder.party is not None and not office.partisan:
+            if holder.party is not None and office.ballot is Ballot.NONPARTISAN:
                 raise ValueError(f"{holder.name}: {office.slug} is nonpartisan")
             if (holder.district is None) != (office.districts is None):
                 raise ValueError(
@@ -153,13 +207,21 @@ class StateFile(Strict):
             if holder.next_election_kind is not None and holder.next_election is None:
                 raise ValueError(f"{holder.name}: next_election_kind needs a date")
 
-        filled = Counter((holder.office, holder.district) for holder in self.holders)
-        for (slug, district), count in filled.items():
+        # A seat can list the person in it and the winner who takes over when
+        # the term ends, but never more people serving at once than seats.
+        by_seat: defaultdict[tuple[str, str | None], list[Holder]] = defaultdict(list)
+        for holder in self.holders:
+            by_seat[(holder.office, holder.district)].append(holder)
+        for (slug, district), holders in by_seat.items():
             office = offices[slug]
             seats = office.seats_by_district.get(district or "", office.seats)
+            count, day = most_serving_at_once(holders)
             if count > seats:
                 where = f" district {district}" if district else ""
-                raise ValueError(f"{slug}{where}: {count} holders for {seats} seats")
+                when = "" if day == date.min else f" on {day}"
+                raise ValueError(
+                    f"{slug}{where}: {count} holders serving{when} for {seats} seats"
+                )
         return self
 
     @model_validator(mode="after")

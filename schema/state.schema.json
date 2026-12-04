@@ -22,6 +22,17 @@
       "title": "ActionLink",
       "type": "object"
     },
+    "Ballot": {
+      "description": "How candidates reach the ballot, and what it says beside their names.",
+      "enum": [
+        "party-nominated",
+        "top-two",
+        "top-four",
+        "nonpartisan"
+      ],
+      "title": "Ballot",
+      "type": "string"
+    },
     "Category": {
       "description": "Which section of the officials tile an office appears in.",
       "enum": [
@@ -143,10 +154,31 @@
           "default": null,
           "title": "Party"
         },
-        "started_on": {
-          "format": "date",
-          "title": "Started On",
-          "type": "string"
+        "took_office_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Took Office On"
+        },
+        "term_began_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Term Began On"
         },
         "term_ends_on": {
           "anyOf": [
@@ -199,7 +231,6 @@
         "id",
         "office",
         "name",
-        "started_on",
         "sources"
       ],
       "title": "Holder",
@@ -261,9 +292,8 @@
           "title": "Seats By District",
           "type": "object"
         },
-        "partisan": {
-          "title": "Partisan",
-          "type": "boolean"
+        "ballot": {
+          "$ref": "#/$defs/Ballot"
         },
         "selection": {
           "$ref": "#/$defs/Selection"
@@ -300,7 +330,7 @@
         "title",
         "category",
         "seats",
-        "partisan",
+        "ballot",
         "selection",
         "term_years",
         "holders_from",

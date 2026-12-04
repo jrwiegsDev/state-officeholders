@@ -1,0 +1,251 @@
+# California: its elected state offices.
+#
+# Terms and start dates come from the Secretary of State's 2026 primary
+# election guide, section 1, which has a table of every office with "Term of
+# Office" and "Term Begins" (read 2026-12-04). Its host's robots.txt answers
+# HTTP 403, which the research brief does not count as "no restrictions", so
+# the guide is on research/manual-checks.md for a person to re-read in a
+# browser.
+#
+# Who runs elections: the elected Secretary of State.
+# Governor and Lieutenant Governor are elected separately.
+#
+# Ballot: the executive offices and the Legislature are "voter-nominated
+# offices" (top-two): "Anyone can vote for any candidate for a
+# voter-nominated office, regardless of party preference." "The
+# Superintendent of Public Instruction will be on the June ballot as a
+# nonpartisan office." (Secretary of State, 2026-03-26:
+# https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-certifies-candidate-list-june-2-2026-primary-election)
+#
+# 2026 results are not certified yet: "The official certified results of the
+# election will be posted by December 11, 2026, at sos.ca.gov/elections."
+# (https://voterguide.sos.ca.gov/voter-info/election-results.htm) No
+# holder-elect is listed until then.
+#
+# Term limits (same guide): executive officers "May not serve in the same
+# office for more than two terms".
+#
+# None of the familiar titles is appointed. The State Board of Equalization,
+# elected by district, is added with the other elected boards.
+state: CA
+
+offices:
+  # Guide: "Governor, Lt. Governor | 4 years | Jan. 4, 2027". Open States
+  # lists the current Governor, Lieutenant Governor, Secretary of State and
+  # Attorney General (checked 2026-12-04).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+    actions:
+      # "Use this form to send a message to the Governor." (read 2026-12-04)
+      - label: Contact the Governor's office
+        url: https://www.gov.ca.gov/contact/
+
+  # "As President of the Senate, the Lieutenant Governor casts tie-breaking
+  # votes and serves on key higher education boards."
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+      - https://ltg.ca.gov/
+    actions:
+      - label: Contact the Lieutenant Governor
+        url: https://ltg.ca.gov/contact/
+
+  # Guide: "Secretary of State, Controller, Treasurer | 4 years | Jan. 4, 2027".
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+    actions:
+      # "Check if you are registered to vote." (read 2026-12-04)
+      - label: Check the status of your voter registration
+        url: https://voterstatus.sos.ca.gov/
+
+  # Guide: "Attorney General | 4 years | Jan. 4, 2027".
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+      - https://oag.ca.gov/
+    actions:
+      # oag.ca.gov sets Crawl-delay: 10.
+      - label: File a consumer complaint with the Attorney General
+        url: https://oag.ca.gov/contact/consumer-complaint-against-business-or-company
+
+  # California's title is Controller; the slug is the one Illinois and Texas
+  # use for the same kind of office. The Controller's site: "California
+  # returns over 1 million dollar plusdaily to those who file Unclaimed
+  # Property claims." Open States has no holder, so the holder is listed
+  # below, as for the next three offices.
+  - slug: comptroller
+    title: Controller
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+      - https://www.sco.ca.gov/
+    actions:
+      # ucpi.sco.ca.gov redirects here. It loads with the title "California
+      # Unclaimed Property", but its body is drawn by script; confirming the
+      # search is a hand check.
+      - label: Search for unclaimed property
+        url: https://claimit.ca.gov/
+
+  # "The California State Treasurer's Office has broad responsibilities and
+  # authority in the areas of investment and finance."
+  - slug: treasurer
+    title: Treasurer
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+      - https://www.treasurer.ca.gov/
+    actions:
+      # "CalSavers Retirement Savings Board": "Check your eligibility" and
+      # "Set up your account" (read 2026-12-04).
+      - label: Set up a CalSavers retirement savings account
+        url: https://www.treasurer.ca.gov/calsavers
+
+  # Guide: "Insurance Commissioner | 4 years | Jan. 4, 2027".
+  - slug: insurance-commissioner
+    title: Insurance Commissioner
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+      - https://www.insurance.ca.gov/
+    actions:
+      # "Getting Help": "File a Complaint - Consumers" (read 2026-12-04).
+      - label: Ask a question or file a complaint about insurance
+        url: https://www.insurance.ca.gov/01-consumers/101-help
+
+  # Guide: "Superintendent of Public Instruction | 4 years | Jan. 4, 2027".
+  # The Department of Education: "We are in charge of enforcing education law
+  # and regulations and continuing to reform and improve public school
+  # programs." Nonpartisan, so its holder has no party.
+  - slug: superintendent-of-public-instruction
+    title: Superintendent of Public Instruction
+    category: statewide
+    seats: 1
+    ballot: nonpartisan
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+      - https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-certifies-candidate-list-june-2-2026-primary-election
+      - https://www.cde.ca.gov/
+    actions:
+      # www.cde.ca.gov/schooldirectory/ redirects here. "Use the field below
+      # to search by county, district, or school name" (read 2026-12-04).
+      - label: Look up a school in the California School Directory
+        url: https://sd.cde.ca.gov/schooldirectory/
+
+  # Guide: "State Senator | 4 years | Dec. 7, 2026 | 20 (even - numbered)" and
+  # "Member of the State Assembly | 2 years | Dec. 7, 2026 | 80". New members
+  # took office 2026-12-07. The Senate's 40 seats, half elected every two
+  # years, are inferred from the 20 even-numbered seats up in 2026; the
+  # constitution's statement of it is a hand check.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+  - slug: state-house
+    title: Member of the State Assembly
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: top-two
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+holders:
+  # Every current term ends 2027-01-04, when the next begins (guide). The
+  # dates these holders took office and began their terms, and their party
+  # preferences, are not on an official page read yet (hand checks).
+
+  # sco.ca.gov: "Controller Malia M. Cohen".
+  - id: 97456a67-65b7-47b2-911b-aeb7cf78751e
+    office: comptroller
+    name: Malia M. Cohen
+    term_ends_on: 2027-01-04
+    sources:
+      - https://www.sco.ca.gov/
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+  # treasurer.ca.gov writes her name "Treasurer Fiona Ma, CPA".
+  - id: 756603ea-fc02-4163-9254-4d307df763b6
+    office: treasurer
+    name: Fiona Ma, CPA
+    term_ends_on: 2027-01-04
+    sources:
+      - https://www.treasurer.ca.gov/
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+  # "Ricardo Lara is California's 8th Insurance Commissioner since voters
+  # created the elected position in 1988." (read 2026-12-04)
+  - id: e07b9126-3908-4b4f-819b-cba000024f9a
+    office: insurance-commissioner
+    name: Ricardo Lara
+    term_ends_on: 2027-01-04
+    sources:
+      - https://www.insurance.ca.gov/0500-about-us/01-commissioner
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+  # cde.ca.gov: "State Superintendent Tony Thurmond".
+  - id: 358b294f-ab64-4d50-88b1-e8b2b24b0983
+    office: superintendent-of-public-instruction
+    name: Tony Thurmond
+    term_ends_on: 2027-01-04
+    sources:
+      - https://www.cde.ca.gov/
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf

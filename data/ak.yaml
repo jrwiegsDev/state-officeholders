@@ -1,0 +1,167 @@
+# Alaska: its elected state offices.
+#
+# Only the Governor and Lieutenant Governor are elected statewide. Every
+# principal department head, the Attorney General included, is appointed:
+# "He shall be appointed by the governor, subject to confirmation by a
+# majority of the members of the legislature" (Const. Art. III, Sec. 25).
+# Alaska has no Secretary of State; the Division of Elections works under the
+# Lieutenant Governor, who certifies candidates ("Today Lt. Gov. Nancy
+# Dahlstrom announced that the Division of Elections will certify Treg
+# Taylor's nomination", https://www.elections.alaska.gov/?p=19939).
+#
+# The constitution was read at https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+# on 2026-12-04; a second fetch the same day was refused (HTTP 403), so the
+# quotes still missing from it are hand checks.
+#
+# Ballot: a top-four primary and a ranked-choice general election. "The
+# primary election no longer determines the nominee of a political party or
+# group," and a candidate's registered affiliation "does not imply the
+# candidate is nominated by, endorsed by, approved by, or associated with"
+# that party (https://www.elections.alaska.gov/election-information/). The
+# official results print each candidate's registration (REP, DEM, NON, UND).
+# Ballot Measure 2 (2026), which would have repealed this system, failed:
+# YES 127,090, NO 148,104 (official summary report, read 2026-12-04).
+state: AK
+
+offices:
+  # Art. III, Sec. 3: "The governor shall be chosen by the qualified voters of
+  # the State at a general election." Sec. 4: "The term of office of the
+  # governor is four years, beginning at noon on the first Monday in
+  # December" after the election: the new term begins 2026-12-07, computed
+  # from that rule. Sec. 8: "the votes cast for a candidate for governor shall
+  # be considered as cast also for the candidate" for lieutenant governor
+  # running with them, so the two are one joint ticket. Sec. 7 gives the
+  # Lieutenant Governor the Governor's term (read as a summary, not quoted;
+  # the quote is a hand check).
+  #
+  # Open States lists Governor Dunleavy and Lieutenant Governor Dahlstrom with
+  # terms ending 2026-12-07, and no one after them (checked 2026-12-04), so
+  # both offices are curated here: the holders below include the certified
+  # winners, who take office that day.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: top-four
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+      - https://www.elections.alaska.gov/election-information/
+    actions:
+      - label: Contact the Governor's office
+        url: https://gov.alaska.gov/contact/
+
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: top-four
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+      - https://www.elections.alaska.gov/?p=19939
+    actions:
+      # Loaded 2026-12-04 with the heading "Voter Information Lookup".
+      - label: Look up your voter registration
+        url: https://myvoterportal.alaska.gov/
+
+  # Art. II, Sec. 1: "a senate with a membership of twenty" and a house of
+  # forty members (the house clause read as a summary; the 2026 official
+  # summary report lists House contests in districts 1 through 40). Sec. 3:
+  # "The term of representatives shall be two years, and the term of
+  # senators, four years. One-half of the senators shall be elected every two
+  # years." Senate districts are letters A-T; in 2026, A, C, E ... S were
+  # elected. Terms "begin on the fourth Monday of the January following
+  # election unless otherwise provided by law"; the statute that may change
+  # this is still to be found (hand check).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: top-four
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+      - https://www.elections.alaska.gov/election-information/
+
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: top-four
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+      - https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf
+
+holders:
+  # Terms run from noon on the first Monday in December (Art. III, Sec. 4):
+  # 2022-12-05 to 2026-12-07, then 2026-12-07 to 2030-12-02, each computed
+  # from that rule. 2026 results: "Results Status: Official", page "last
+  # updated December 2, 2026 at 2:59 pm"
+  # (https://www.elections.alaska.gov/election-results/e/?id=26genr); the
+  # summary report is headed "2026 GENERAL ELECTION ... OFFICIAL RESULTS":
+  # "Kreiss-Tomkins/Johnson DEM/NON 145,546 51.09%", a majority in the first
+  # round. No certificate is linked from the results page.
+
+  # gov.alaska.gov: "Governor Mike Dunleavy arrived in Alaska in 1983" and
+  # "Dunleavy was first elected Governor in 2018 and then again in 2022,
+  # making him the first Republican Governor in Alaska to win re-election
+  # since 1978." took_office_on is computed from Art. III, Sec. 4 for 2018.
+  - id: 2510050a-11b8-4c2f-9fde-f15e67f49d37
+    office: governor
+    name: Mike Dunleavy
+    party: Republican
+    took_office_on: 2018-12-03
+    term_began_on: 2022-12-05
+    term_ends_on: 2026-12-07
+    sources:
+      - https://gov.alaska.gov/meet-mike-dunleavy/
+      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+
+  # Candidate list: "Jonathan S. "JKT" Kreiss-Tomkins / Zac Johnson ...
+  # Registered Democrat / Nonpartisan".
+  - id: bd92a83a-b5ce-4dcd-99f1-057330b31456
+    office: governor
+    name: Jonathan S. "JKT" Kreiss-Tomkins
+    party: Democrat
+    took_office_on: 2026-12-07
+    term_began_on: 2026-12-07
+    term_ends_on: 2030-12-02
+    sources:
+      - https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf
+      - https://www.elections.alaska.gov/?p=19791
+
+  # "Today Lt. Gov. Nancy Dahlstrom announced that the Division of Elections
+  # will certify Treg Taylor's nomination" (2026-09-04). Her party and the
+  # date she first took office are not on an official page read yet.
+  - id: 877b2058-8de6-4c99-96c9-024ec1a860b6
+    office: lieutenant-governor
+    name: Nancy Dahlstrom
+    term_began_on: 2022-12-05
+    term_ends_on: 2026-12-07
+    sources:
+      - https://www.elections.alaska.gov/?p=19939
+      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+
+  # Registered "Nonpartisan" (candidate list), written as Alaska registers it.
+  - id: f57a4a58-a9d3-4ba7-b487-600cd0456756
+    office: lieutenant-governor
+    name: Zac Johnson
+    party: Nonpartisan
+    took_office_on: 2026-12-07
+    term_began_on: 2026-12-07
+    term_ends_on: 2030-12-02
+    sources:
+      - https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf
+      - https://www.elections.alaska.gov/?p=19791

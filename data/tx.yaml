@@ -16,7 +16,7 @@ offices:
     title: Governor
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: openstates
@@ -27,7 +27,7 @@ offices:
     title: Lieutenant Governor
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: openstates
@@ -38,7 +38,7 @@ offices:
     title: Attorney General
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: openstates
@@ -49,7 +49,7 @@ offices:
     title: Comptroller of Public Accounts
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: curated
@@ -65,7 +65,7 @@ offices:
     title: Commissioner of the General Land Office
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: curated
@@ -76,7 +76,7 @@ offices:
     title: Commissioner of Agriculture
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: curated
@@ -92,7 +92,7 @@ offices:
     title: Railroad Commissioner
     category: commission
     seats: 3
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 6
     holders_from: curated
@@ -111,7 +111,7 @@ offices:
     category: legislature
     seats: 1
     districts: upper
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: openstates
@@ -123,7 +123,7 @@ offices:
     category: legislature
     seats: 1
     districts: lower
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 2
     holders_from: openstates
@@ -138,7 +138,7 @@ offices:
     title: Justice of the Supreme Court
     category: court
     seats: 9
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 6
     holders_from: curated
@@ -153,7 +153,7 @@ offices:
     title: Judge of the Court of Criminal Appeals
     category: court
     seats: 9
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 6
     holders_from: curated

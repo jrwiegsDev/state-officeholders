@@ -12,13 +12,13 @@ It is built for [DoPolitics](https://dopolitics.org), which shows a person their
 
 ## What is in it
 
-`data/<state>.yaml` holds one state, named by its postal code (`il.yaml`, `tx.yaml`). Each file lists:
+`data/<state>.yaml` holds one state, named by its postal code (`al.yaml`, `ca.yaml`). Each file lists:
 
-- **Offices:** every elected office, with its title, its category (`legislature`, `statewide`, `commission`, `court` or `board`), its number of seats, whether it is elected statewide or by district, whether the ballot is partisan, whether voters choose in a contested election or a yes-or-no retention vote, its term length, and official pages where a resident can act (file a complaint, find unclaimed money).
-- **Holders:** the people in the offices that Open States does not cover, each with an id, the dates of their term, their next election, and sources.
+- **Offices:** every elected office, with its title, its category (`legislature`, `statewide`, `commission`, `court` or `board`), its number of seats, whether it is elected statewide or by district, how candidates reach the ballot (`party-nominated`, a `top-two` or `top-four` primary, or `nonpartisan`), whether voters choose in a contested election or a yes-or-no retention vote, its term length, and official pages where a resident can act (file a complaint, find unclaimed money).
+- **Holders:** the people in the offices that Open States does not cover, each with an id, the day they took office, the days their term began and ends, their next election, and sources. A certified winner who has not yet taken office is listed beside the person they replace, as a row whose term begins on a later day; a site using the data shows each row only between its term dates.
 - **District names:** where Open States names a legislative district with something other than a plain number, which Census map districts the name stands for. Massachusetts writes "First Essex"; a New Hampshire floterial district sits over several base districts; an Idaho seat letter such as `10A` means District 10, Seat A; a seat with no district on the map, such as a nonvoting tribal seat, says why.
 
-Legislators and governors, and in most states the lieutenant governor and attorney general, are marked `holders_from: openstates`: their holders come from Open States, so they are not repeated here. Where Open States has no current holder for an office (it lists no Illinois Secretary of State), the office is marked `holders_from: curated` and its holder is listed in the file.
+Legislators and governors, and in most states the lieutenant governor and attorney general, are marked `holders_from: openstates`: their holders come from Open States, so they are not repeated here. Where Open States has no current holder for an office (it lists no Illinois Secretary of State), or lags behind a change of holder (it ends Alaska's Governor's term on 2026-12-07 with no successor), the office is marked `holders_from: curated` and its holders are listed in the file, so the data here stays current.
 
 ## Sources
 
@@ -30,7 +30,7 @@ Some official sites refuse automated requests or ask tools not to fetch them in 
 
 ## The rules a file must follow
 
-The rules live in `state_officeholders/models.py` ([Pydantic](https://docs.pydantic.dev/) models). Among them: no unknown or misspelled fields, `https` links only, no two offices with the same slug, a district on a holder exactly when the office is elected by district, no more holders in a district than it has seats, no party on a holder of a nonpartisan office, district names only for a map an office in the file is elected from, each name listed once, and a note on any seat with no district.
+The rules live in `state_officeholders/models.py` ([Pydantic](https://docs.pydantic.dev/) models). Among them: no unknown or misspelled fields, `https` links only, no two offices with the same slug, a district on a holder exactly when the office is elected by district, no more holders serving on any one day than a district has seats, a holder's dates in order (took office, term began, term ends), no party on a holder of an office with a nonpartisan ballot, district names only for a map an office in the file is elected from, each name listed once, and a note on any seat with no district.
 
 The same rules are published as a JSON Schema in [`schema/state.schema.json`](schema/state.schema.json), for checking the files from any language.
 
@@ -62,7 +62,7 @@ uv run ty check
 
 ## Status
 
-Started in December 2026. Illinois and Texas have their first offices, including both chambers of each legislature; the other states follow, and the offices still waiting on a hand check are listed in [research/manual-checks.md](research/manual-checks.md).
+Started in December 2026. Alabama, Alaska, Arkansas, California, Illinois and Texas have their statewide executive offices and both chambers of each legislature; the other states follow, and the offices still waiting on a hand check are listed in [research/manual-checks.md](research/manual-checks.md).
 
 ## License
 

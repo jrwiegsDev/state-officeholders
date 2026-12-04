@@ -15,7 +15,7 @@ offices:
     title: Comptroller
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: curated
