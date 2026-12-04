@@ -1,4 +1,4 @@
-"""The shape of a state file: its offices, the holders Open States lacks, and district names.
+"""The shape of a state file: offices, holders and contacts Open States lacks, district names.
 
 Every file in data/ is read into a StateFile. A file that breaks a rule fails
 validation, and the error names the file, the field and the reason.
@@ -11,13 +11,15 @@ from enum import StrEnum
 from typing import Annotated, Self
 from uuid import UUID
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, ConfigDict, EmailStr, Field, model_validator
 
 # Text that must match a pattern.
 Postal = Annotated[str, Field(pattern=r"^[A-Z]{2}$")]
 Slug = Annotated[str, Field(pattern=r"^[a-z][a-z0-9-]*$")]
 HttpsUrl = Annotated[str, Field(pattern=r"^https://\S+$")]
 Text = Annotated[str, Field(min_length=1)]
+# A person's id in Open States, as its files write it.
+OpenStatesId = Annotated[str, Field(pattern=r"^ocd-person/[0-9a-f-]{36}$")]
 
 
 class Category(StrEnum):
@@ -185,6 +187,41 @@ def most_serving_at_once(holders: Iterable[Holder]) -> tuple[int, date]:
     return most, first_day
 
 
+class Contact(Strict):
+    """An official contact that takes the place of Open States' for an office.
+
+    Without a person it applies to whoever holds the office; with one, to that
+    person only. A site uses the person's entry first, then the office's, then
+    Open States, field by field. Only government contacts belong here (an
+    address or page on a domain the state or its legislature runs), each shown
+    on the official page cited in sources.
+    """
+
+    office: Slug
+    # An Open States person ("ocd-person/<uuid>") for an office whose holders
+    # come from Open States, or a holder's id in this file for a curated one.
+    person: OpenStatesId | UUID | None = None
+    # Who the person is, for readers of the file; needed with a person.
+    name: Text | None = None
+    email: EmailStr | None = None
+    phone: Text | None = None
+    website: HttpsUrl | None = None
+    contact_form: HttpsUrl | None = None
+    sources: list[HttpsUrl] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def check_contact(self) -> Self:
+        """Check that the entry gives a contact and names whom it is for."""
+        given = (self.email, self.phone, self.website, self.contact_form)
+        if all(field is None for field in given):
+            raise ValueError(
+                f"{self.office}: give an email, phone, website or contact_form"
+            )
+        if self.person is not None and self.name is None:
+            raise ValueError(f"{self.office}: give the name of person {self.person}")
+        return self
+
+
 class DistrictName(Strict):
     """How Open States names a district, and the map districts it stands for."""
 
@@ -206,6 +243,8 @@ class StateFile(Strict):
     state: Postal
     offices: list[Office] = Field(min_length=1)
     holders: list[Holder] = []
+    # Official contacts that correct or fill in Open States'.
+    contacts: list[Contact] = []
     # Districts whose names are not plain numbers, by map ("upper", "lower").
     district_names: dict[Slug, list[DistrictName]] = {}
 
@@ -269,6 +308,38 @@ class StateFile(Strict):
                 raise ValueError(
                     f"{slug}{where}: {count} holders serving{when} for {seats} seats"
                 )
+        return self
+
+    @model_validator(mode="after")
+    def check_contacts(self) -> Self:
+        """Check that each contact's office and person exist, and none repeats."""
+        offices = {office.slug: office for office in self.offices}
+        holder_ids = {(holder.office, holder.id) for holder in self.holders}
+        seen: set[tuple[str, str | UUID | None]] = set()
+        for contact in self.contacts:
+            office = offices.get(contact.office)
+            if office is None:
+                raise ValueError(f"contact: no office {contact.office} here")
+            person = contact.person
+            if isinstance(person, UUID):
+                if office.holders_from is not HoldersFrom.CURATED:
+                    raise ValueError(
+                        f"contact {contact.name}: {office.slug} comes from Open"
+                        " States, so name the person by their ocd-person id"
+                    )
+                if (office.slug, person) not in holder_ids:
+                    raise ValueError(
+                        f"contact {contact.name}: no {office.slug} holder {person}"
+                    )
+            elif person is not None and office.holders_from is HoldersFrom.CURATED:
+                raise ValueError(
+                    f"contact {contact.name}: {office.slug} is curated, so name"
+                    " the person by their holder id here"
+                )
+            if (office.slug, person) in seen:
+                who = f" for {contact.name}" if person else ""
+                raise ValueError(f"{office.slug} has more than one contact{who}")
+            seen.add((office.slug, person))
         return self
 
     @model_validator(mode="after")

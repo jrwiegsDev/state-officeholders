@@ -153,3 +153,19 @@ offices:
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con6.htm
       - https://www.illinoiscourts.gov/courts/supreme-court/
+
+# Official contacts that take the place of Open States'.
+contacts:
+  # Open States' contact form for the Governor
+  # (https://www2.illinois.gov/sites/gov/contactus/Pages/VoiceAnOpinion.aspx)
+  # now redirects to the illinois.gov home page. This page's first section is
+  # "Contact the Governor", under "Office of the Governor": "Phone:
+  # 217-782-6830 or 217-782-6831" (Springfield), with a link to the
+  # "Governor's Online Contact Page"
+  # (https://gov.illinois.gov/contact-us/contact-the-governor.html).
+  # Read 2026-12-04.
+  - office: governor
+    phone: 217-782-6830
+    contact_form: https://www.illinois.gov/about/contact-us.html
+    sources:
+      - https://www.illinois.gov/about/contact-us.html
