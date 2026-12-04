@@ -22,6 +22,17 @@
       "title": "ActionLink",
       "type": "object"
     },
+    "Ballot": {
+      "description": "How candidates reach the ballot, and what it says beside their names.",
+      "enum": [
+        "party-nominated",
+        "top-two",
+        "top-four",
+        "nonpartisan"
+      ],
+      "title": "Ballot",
+      "type": "string"
+    },
     "Category": {
       "description": "Which section of the officials tile an office appears in.",
       "enum": [
@@ -143,12 +154,7 @@
           "default": null,
           "title": "Party"
         },
-        "started_on": {
-          "format": "date",
-          "title": "Started On",
-          "type": "string"
-        },
-        "term_ends_on": {
+        "took_office_on": {
           "anyOf": [
             {
               "format": "date",
@@ -159,7 +165,15 @@
             }
           ],
           "default": null,
-          "title": "Term Ends On"
+          "title": "Took Office On"
+        },
+        "terms": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Term"
+          },
+          "title": "Terms",
+          "type": "array"
         },
         "next_election": {
           "anyOf": [
@@ -199,7 +213,6 @@
         "id",
         "office",
         "name",
-        "started_on",
         "sources"
       ],
       "title": "Holder",
@@ -261,9 +274,8 @@
           "title": "Seats By District",
           "type": "object"
         },
-        "partisan": {
-          "title": "Partisan",
-          "type": "boolean"
+        "ballot": {
+          "$ref": "#/$defs/Ballot"
         },
         "selection": {
           "$ref": "#/$defs/Selection"
@@ -300,7 +312,7 @@
         "title",
         "category",
         "seats",
-        "partisan",
+        "ballot",
         "selection",
         "term_years",
         "holders_from",
@@ -317,6 +329,40 @@
       ],
       "title": "Selection",
       "type": "string"
+    },
+    "Term": {
+      "additionalProperties": false,
+      "description": "One term a person serves in an office.\n\nFor someone appointed or elected to finish another's term, began_on is\ntheir own first day in it. A term serves from began_on up to, not\nincluding, ends_on, so one term can end on the day the next begins.\nLeave a date out when no official source gives it.",
+      "properties": {
+        "began_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Began On"
+        },
+        "ends_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ends On"
+        }
+      },
+      "title": "Term",
+      "type": "object"
     }
   },
   "additionalProperties": false,

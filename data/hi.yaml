@@ -1,0 +1,278 @@
+# Hawaii: its elected state offices.
+#
+# The constitution was read on the Legislative Reference Bureau's single page,
+# https://lrb.hawaii.gov/constitution/, on 2026-12-04. The 2026 results come
+# from the Office of Elections' results page, which lists the general election
+# reports under "Certified Reports" ("General Election November 3, 2026 / Last
+# Updated: November 24, 2026 7:37 am"); the Statewide Summary PDF is headed
+# "SUMMARY REPORT / FINAL" and has a text layer. The Hawaii Revised Statutes
+# were read only on data.capitol.hawaii.gov, which serves the same application
+# as the legislature's main host www.capitol.hawaii.gov, whose robots.txt
+# answers 403. Reading it would work around that block, so no statute is
+# quoted or relied on here; those facts are hand checks.
+#
+# Who runs elections: the Office of Elections, headed by the Chief Election
+# Officer, not the Lieutenant Governor. "I, SCOTT T. NAGO, Chief Election
+# Officer of the State of Hawaii do hereby proclaim..."
+# (https://elections.hawaii.gov/state-senate-district-18-proclamation/). How
+# the Chief Election Officer is chosen is set by statute (hand check).
+#
+# Governor and Lieutenant Governor: separate party primaries, one joint vote
+# in the general election. Const. Art. V, Sec. 2: the Lieutenant Governor
+# "shall be elected at the same time, for the same term and in the same
+# manner as the governor; provided that the votes cast in the general election
+# for the nominee for governor shall be deemed cast for the nominee for
+# lieutenant governor of the same political party." The 2026 primary summary
+# reports "Governor - D" and "Lieutenant Governor - D" as separate contests;
+# the general election summary reports one contest, "Governor and Lieutenant
+# Governor", with "(D) GREEN, Josh / For GOVERNOR / KAWAKAMI, Derek S.K. / For
+# LIEUTENANT GOVERNOR" as one line. Unlike Colorado, the running mate is
+# chosen by primary voters, not by the Governor nominee.
+#
+# Ballot: parties nominate. The official 2026 primary summary
+# (https://elections.hawaii.gov/wp-content/results/2026%20Primary/histatewide.pdf)
+# reports each party's contest separately: "Lieutenant Governor - D /
+# KAWAKAMI, Derek S.K. 140,247 62.2% / BELATTI, Della Au 55,245 24.5% ...
+# Lieutenant Governor - R / ANTHONY, Daniel 16,982 31.1% ...", so each party
+# nominates its own candidate and the primary is not top-two. Party labels:
+# the general election summary prints on every page "(R) - REPUBLICAN PARTY
+# (R) (D) - DEMOCRATIC PARTY (D)"; written below as Democrat.
+#
+# Terms, Art. V, Sec. 1: "The term of office of the governor shall begin at
+# noon on the first Monday in December next following the governor's election
+# and end at noon on the first Monday in December, four years thereafter. No
+# person shall be elected to the office of governor for more than two
+# consecutive full terms." The Lieutenant Governor has "the same term" (Sec.
+# 2). Applied to the calendar that gives 2022-12-05, 2026-12-07 and
+# 2030-12-02. The Governor's 2026-11-25 release states the 2026 date:
+# "Deputy director appointments will be announced closer to the official
+# inauguration on December 7." The next regular election, 2030-11-05, has its
+# year from the Office of Elections' officials page ("(D) Josh Green 2030")
+# and its day computed from Art. II, Sec. 8: "General elections shall be held
+# on the first Tuesday after the first Monday in November in all
+# even-numbered years."
+#
+# Left out because they are appointed, or do not exist:
+# - Attorney General and every other department head: each principal
+#   department "shall be headed by a single executive. Such single executive
+#   shall be nominated and, by and with the advice and consent of the senate,
+#   appointed by the governor. That person shall hold office for a term to
+#   expire at the end of the term for which the governor was elected" (Art.
+#   V, Sec. 6). The Governor's cabinet page lists "Anne Lopez, Attorney
+#   General" and "Keith Regan, Comptroller"
+#   (https://governor.hawaii.gov/about/department-directors-and-deputies/).
+#   No elected comptroller, treasurer, auditor, insurance, agriculture, labor
+#   or land commissioner exists: Art. V names only the Governor and
+#   Lieutenant Governor as elected executives.
+# - Superintendent of Education: "The board of education shall have the
+#   power, as provided by law, to formulate statewide educational policy and
+#   appoint the superintendent of education as the chief executive officer of
+#   the public school system." (Art. X, Sec. 3).
+# - Board of Education: "The governor shall nominate and, by and with the
+#   advice and consent of the senate, appoint the members of the board of
+#   education, as provided by law." (Art. X, Sec. 2, as amended in 2010).
+# - Secretary of State: Hawaii has none. The Lieutenant Governor carries the
+#   role: "The Lieutenant Governor serves as Secretary of State for the State
+#   of Hawai'i and is responsible for the authentication of Hawai'i state
+#   documents that are used overseas."
+#   (https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/).
+state: HI
+
+offices:
+  # "The executive power of the State shall be vested in a governor. The
+  # governor shall be elected by the qualified voters of this State at a
+  # general election." (Art. V, Sec. 1). The officials page: "Governor and
+  # Lieutenant Governor - 4 year term / 4 year term beginning noon on first
+  # Monday in December following election / Maximum of 2 consecutive full
+  # terms ... (D) Josh Green 2030". The primary summary: "Governor - D" (GREEN,
+  # Josh 184,289).
+  #
+  # Curated: Open States lists Josh Green and Sylvia Luke with terms from
+  # 2022-12-05 to 2026-12-07 and no one after them (checked 2026-12-04). Both
+  # offices turn over on 2026-12-07, so both are curated here, with the
+  # winners listed beside the holders.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://lrb.hawaii.gov/constitution/
+      - https://elections.hawaii.gov/resources/elected-officials/
+      - https://elections.hawaii.gov/wp-content/results/2026%20Primary/histatewide.pdf
+      - https://elections.hawaii.gov/wp-content/results/2026%20General/histatewide.pdf
+      - https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-announces-second-term-cabinet-elevating-proven-leaders/
+    actions:
+      # Loaded 2026-12-04 with the title "Contact the Governor | Governor Josh
+      # Green, M.D.".
+      - label: Contact the Governor
+        url: https://governor.hawaii.gov/contact-us/contact-the-governor/
+
+  # Art. V, Sec. 2: "There shall be a lieutenant governor who shall have the
+  # same qualifications as the governor. The lieutenant governor shall be
+  # elected at the same time, for the same term and in the same manner as the
+  # governor ... No person shall be elected to the office of lieutenant
+  # governor for more than two consecutive full terms." The Lieutenant
+  # Governor "serves as Acting Governor when the Governor is absent from the
+  # state or unable to fulfill the duties of office"
+  # (https://ltgov.hawaii.gov/role-of-the-lt-governor/).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://lrb.hawaii.gov/constitution/
+      - https://elections.hawaii.gov/wp-content/results/2026%20Primary/histatewide.pdf
+      - https://elections.hawaii.gov/wp-content/results/2026%20General/histatewide.pdf
+      - https://ltgov.hawaii.gov/role-of-the-lt-governor/
+    actions:
+      # Loaded 2026-12-04 with the title "Lieutenant Governor Sylvia Luke |
+      # Apostilles and Certification of Documents".
+      - label: Get an apostille or certification for a Hawaii document used abroad
+        url: https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/
+
+  # "The senate shall be composed of twenty-five members, who shall be elected
+  # by the qualified voters of the respective senatorial districts." (Art.
+  # III, Sec. 2). "The house of representatives shall be composed of fifty-one
+  # members, who shall be elected by the qualified voters of the respective
+  # representative districts." (Art. III, Sec. 3). "The term of office of a
+  # member of the house of representatives shall be two years and the term of
+  # office of a member of the senate shall be four years. The term of a member
+  # of the legislature shall begin on the day of the general election at which
+  # elected" (Art. III, Sec. 4), so the members elected 2026-11-03 took office
+  # that same day. The officials page lists one incumbent for each of Senate
+  # Districts 1-25 and House Districts 1-51, each with a party label ("Senate
+  # District 1 (D) Lorraine R. Inouye 2028"), so every district has one seat
+  # and is named by a plain number.
+  #
+  # The Senate is staggered: "The reapportionment commission shall, as part of
+  # the reapportionment plan, assign two-year terms for twelve senate seats
+  # for the election immediately following the adoption of the reapportionment
+  # plan. The remaining seats shall be assigned four-year terms." (Art. IV,
+  # Sec. 8). The officials page gives each seat's next election: 2030 for
+  # districts 2, 5, 8, 9, 10, 11, 13, 14, 15, 17, 20, 21 and 25; 2028 for the
+  # other 12. It also notes "*On November 6, 2026, Senator Brenton Awa
+  # resigned from the Republican Party" (Senate District 23); Open States'
+  # party for him may lag.
+  #
+  # No action link: member pages are on www.capitol.hawaii.gov, which refuses
+  # tools (hand check).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://lrb.hawaii.gov/constitution/
+      - https://elections.hawaii.gov/resources/elected-officials/
+      - https://elections.hawaii.gov/wp-content/results/2026%20Primary/histatewide.pdf
+
+  # The officials page: "State Representative- 2 year term / 2 year term
+  # beginning on the date of the general election". All 51 seats are elected
+  # every two years.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://lrb.hawaii.gov/constitution/
+      - https://elections.hawaii.gov/resources/elected-officials/
+      - https://elections.hawaii.gov/wp-content/results/2026%20Primary/histatewide.pdf
+
+holders:
+  # Term dates are computed from Art. V, Sec. 1 ("at noon on the first Monday
+  # in December next following the governor's election and end at noon on the
+  # first Monday in December, four years thereafter"; see the top), except
+  # where a quote below states them. The winners are from the 2026 general
+  # election summary, listed under "Certified Reports": "SUMMARY REPORT FINAL
+  # ... Governor and Lieutenant Governor (D) GREEN, Josh For GOVERNOR
+  # KAWAKAMI, Derek S.K. For LIEUTENANT GOVERNOR 279,445 71.2% (R) CORDERY,
+  # Gary For GOVERNOR ANTHONY, Daniel For LIEUTENANT GOVERNOR 105,258 26.8%".
+  # The officials page already lists Kawakami as the Lieutenant Governor
+  # "Incumbent", three days before his term begins, so it is not a source for
+  # who holds office today.
+
+  # Re-elected, so his row lists both terms. "Posted on Dec 5, 2022 ...
+  # Hawai'i began a new chapter today with the inauguration and swearing-in of
+  # Josh Green, M.D., as the ninth Governor of the State of Hawai'i." That
+  # states took_office_on and the first term's start; its end and the second
+  # term's dates are computed from Art. V, Sec. 1, and the 2026-12-07 start
+  # matches "the official inauguration on December 7". His site writes "Josh
+  # Green, M.D." in its titles and "Governor Josh Green" in its text, and the
+  # ballot prints "GREEN, Josh"; the row uses "Josh Green". 2022 summary:
+  # "Governor and Lieutenant Governor (D) GREEN, Josh For GOVERNOR LUKE,
+  # Sylvia For LIEUTENANT GOVERNOR 261,025 62.2%". No next election: he may
+  # not be elected to a third consecutive full term (Art. V, Sec. 1).
+  - id: 56c77794-1829-4400-bb0e-336dfee6988a
+    office: governor
+    name: Josh Green
+    party: Democrat
+    took_office_on: 2022-12-05
+    terms:
+      - began_on: 2022-12-05
+        ends_on: 2026-12-07
+      - began_on: 2026-12-07
+        ends_on: 2030-12-02
+    sources:
+      - https://governor.hawaii.gov/featured/hawaii-begins-a-new-chapter-with-inauguration-of-governor-josh-b-green-m-d/
+      - https://files.hawaii.gov/elections/files/results/2022/general/histatewide.pdf
+      - https://elections.hawaii.gov/wp-content/results/2026%20General/histatewide.pdf
+      - https://elections.hawaii.gov/election-results/
+      - https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-announces-second-term-cabinet-elevating-proven-leaders/
+
+  # "Lieutenant Governor Sylvia Luke is the 16th Lieutenant Governor of the
+  # State of Hawai'i". The Governor's release "Posted on Dec 5, 2022": "Sylvia
+  # Luke was sworn in as Lt. Governor for the State of Hawai'i", which states
+  # took_office_on and the term's start; its end, 2026-12-07, is computed from
+  # Art. V, Secs. 1-2. Party: on the 2022 joint ticket line under Green's
+  # "(D)": "(D) GREEN, Josh For GOVERNOR LUKE, Sylvia For LIEUTENANT GOVERNOR
+  # 261,025 62.2%". She was not on the 2026 ballot.
+  - id: 2a49e7d3-f19b-4422-8cdc-5d624ce4a726
+    office: lieutenant-governor
+    name: Sylvia Luke
+    party: Democrat
+    took_office_on: 2022-12-05
+    terms:
+      - began_on: 2022-12-05
+        ends_on: 2026-12-07
+    sources:
+      - https://ltgov.hawaii.gov/lg-luke/
+      - https://governor.hawaii.gov/featured/hawaii-begins-a-new-chapter-with-inauguration-of-governor-josh-b-green-m-d/
+      - https://files.hawaii.gov/elections/files/results/2022/general/histatewide.pdf
+
+  # 2026 summary: "(D) GREEN, Josh For GOVERNOR KAWAKAMI, Derek S.K. For
+  # LIEUTENANT GOVERNOR 279,445 71.2%". took_office_on and both term dates
+  # computed from Art. V, Secs. 1-2 ("the same term ... as the governor"). The
+  # next election, 2030-11-05, has its year from the officials page ("State of
+  # Hawaii (D) Derek S.K. Kawakami 2030") and its day computed from Art. II,
+  # Sec. 8; he may seek a second term.
+  - id: 58a6bb4f-0f4a-420d-9c4f-0be696da5aa0
+    office: lieutenant-governor
+    name: Derek S.K. Kawakami
+    party: Democrat
+    took_office_on: 2026-12-07
+    terms:
+      - began_on: 2026-12-07
+        ends_on: 2030-12-02
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.hawaii.gov/wp-content/results/2026%20General/histatewide.pdf
+      - https://elections.hawaii.gov/election-results/
+      - https://elections.hawaii.gov/resources/elected-officials/

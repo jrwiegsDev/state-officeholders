@@ -15,7 +15,7 @@ offices:
     title: Governor
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: openstates
@@ -26,7 +26,7 @@ offices:
     title: Lieutenant Governor
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: openstates
@@ -37,7 +37,7 @@ offices:
     title: Attorney General
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: openstates
@@ -55,7 +55,7 @@ offices:
     title: Secretary of State
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: curated
@@ -66,7 +66,7 @@ offices:
     title: Comptroller
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: curated
@@ -83,7 +83,7 @@ offices:
     title: Treasurer
     category: statewide
     seats: 1
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: curated
@@ -112,7 +112,7 @@ offices:
     category: legislature
     seats: 1
     districts: upper
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 4
     holders_from: openstates
@@ -125,7 +125,7 @@ offices:
     category: legislature
     seats: 1
     districts: lower
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 2
     holders_from: openstates
@@ -146,7 +146,7 @@ offices:
     districts: supreme-court
     seats_by_district:
       "1": 3
-    partisan: true
+    ballot: party-nominated
     selection: contested
     term_years: 10
     holders_from: curated

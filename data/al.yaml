@@ -1,0 +1,374 @@
+# Alabama: its elected state offices.
+#
+# The executive offices and their terms come from the Constitution of Alabama
+# of 2022, read in the Legislative Services Agency's PDF (headed "PROPOSED":
+# the text voters ratified in November 2022; the legislature's current copy
+# at alaleg.gov/constitution is still to be read). The 2026 results come from
+# the State Canvassing Board's certified canvass, a scanned PDF read page by
+# page in a rendered page on 2026-12-04; every page's footer reads "Certified
+# by the State Canvassing Board November 23, 2026".
+#
+# Who runs elections: the elected Secretary of State, the state's "Chief
+# Election Official" (https://www.sos.alabama.gov/sos-office).
+# Governor and Lieutenant Governor are elected separately: the certified
+# canvass reports them as two contests (page 1 of 206).
+#
+# Party nominations: the canvass prints every candidate with a party, and the
+# Secretary of State publishes each party's certification of its general
+# election candidates, such as
+# https://www.sos.alabama.gov/sites/default/files/election-2026/2026GeneralElectionStateCertificationofRepublicanCandidates.pdf
+# (a scanned PDF, so quoting it is a hand check in research/manual-checks.md).
+#
+# Terms, Sec. 116: executive officers "shall hold their respective offices
+# for the term of four years ... from the first Monday after the second
+# Tuesday in January next succeeding their election". Applied to the
+# calendar that gives 2023-01-16, 2027-01-18 and 2031-01-20; each of those
+# dates below is computed from that rule.
+#
+# Left out because it is appointed: the Superintendent of Education. Sec. 112
+# lists the office in the executive department, but Sec. 114's list of
+# officers elected statewide does not include it, and the Governor's office
+# wrote: "the Alabama State Board of Education selected Dr. Eric Mackey to
+# serve as the next state superintendent of education."
+# (https://governor.alabama.gov/newsroom/2018/04/governor-ivey-comments-on-selection-of-dr-eric-mackey-as-state-superintendent-of-education/)
+state: AL
+
+offices:
+  # Sec. 112: "The executive department shall consist of a governor,
+  # lieutenant governor, attorney-general, state auditor, secretary of state,
+  # state treasurer, superintendent of education, commissioner of agriculture
+  # and industries, and a sheriff for each county." Sec. 116: no person
+  # "shall be eligible to succeed himself for more than one additional term."
+  # Open States lists the current Governor, Lieutenant Governor, Attorney
+  # General, Secretary of State, Treasurer and Auditor, but ends each term on
+  # 2027-01-18 with no one after (checked 2026-12-04), so every executive
+  # office is curated here, with the certified winners listed beside the
+  # holders they replace.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://alaleg.gov/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+    actions:
+      # "Send your questions and comments to Governor Ivey" (read 2026-12-04).
+      - label: Contact the Governor's office
+        url: https://governor.alabama.gov/contact/
+
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://alaleg.gov/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+    actions:
+      # "Lt. Governor Will Ainsworth and his staff welcome your comments and
+      # concerns." ltgov.alabama.gov sets Crawl-delay: 10.
+      - label: Contact the Lieutenant Governor's office
+        url: https://ltgov.alabama.gov/contact/
+
+  # The Attorney General is "the state's chief law-enforcement officer".
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://alaleg.gov/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf
+      - https://www.alabamaag.gov/about/
+    actions:
+      # "Please fill out the form completely and describe your situation in
+      # as much detail as possible." (read 2026-12-04)
+      - label: File a consumer complaint with the Attorney General
+        url: https://www.alabamaag.gov/consumer-complaint/
+
+  # The Secretary of State is the "Chief Election Official" and carries out
+  # "more than 1,000 different duties", most about public records.
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://alaleg.gov/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf
+      - https://www.sos.alabama.gov/sos-office
+    actions:
+      # "Confirm your registration status, ballot status, polling location,
+      # and address."
+      - label: Check your voter registration and polling place
+        url: https://myinfo.alabamavotes.gov/voterview
+
+  # The Treasury "manages Alabama's public funds with transparency, care, and
+  # accountability", and runs unclaimed property.
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://alaleg.gov/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf
+      - https://treasury.alabama.gov/
+    actions:
+      # Linked from the Treasury's home page. The page loads with the title
+      # "Alabama Unclaimed Property - Official State Website", but its body is
+      # drawn by script; confirming the search form is a hand check.
+      - label: Search for unclaimed property
+        url: https://unclaimed.alabama.gov/
+
+  # The Auditor keeps "central control" of the state's personal property and
+  # sits on the "State Board of Appointments for Board of Registrars".
+  - slug: auditor
+    title: State Auditor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://alaleg.gov/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf
+      - https://auditor.alabama.gov/about/about-the-office/
+    actions:
+      # "To create a new Office of the State Auditor public records request,
+      # please fill out the form below" (read 2026-12-04).
+      - label: Request public records from the State Auditor
+        url: https://publicrecordsrequest.alabama.gov/Requests/Create?Code=AUD-0000
+
+  # The Department of Agriculture and Industries works to "protect our food
+  # supply, animal health, environment and fair commerce". Its Weights and
+  # Measures Division "inspects and regulates weighing and measuring devices
+  # used commercially" and "takes complaints alleging problems with
+  # determinations of quantity and quality in commercial transactions".
+  # Open States has no holder.
+  - slug: agriculture-commissioner
+    title: Commissioner of Agriculture and Industries
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://alaleg.gov/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf
+      - https://agi.alabama.gov/
+    actions:
+      # No complaint form: the page gives a phone number and an email address.
+      - label: Report a gas pump or scale problem to Weights and Measures
+        url: https://agi.alabama.gov/weights-and-measures/
+
+  # alaleg.gov: "The Alabama State Senate is composed of 35 Senators" and
+  # "The Alabama House of Representatives is comprised of 105 members".
+  # Sec. 46(a): "all the senators and representatives shall be elected" every
+  # fourth year from 1906, so both chambers serve four years with no
+  # staggering, and "The terms of office of the senators and representatives
+  # shall commence on the day after the general election at which they are
+  # elected": the members elected 2026-11-03 took office 2026-11-04. The
+  # legislature "shall convene on the second Tuesday in January next
+  # succeeding their election" (Sec. 48.01(a)): 2027-01-12, computed from
+  # that rule. The certified canvass lists legislative candidates by party
+  # ("State Senator, District 3: John Dickey (D) ... Arthur Orr (R)", page 37).
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://alaleg.gov/
+      - https://alaleg.gov/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://alaleg.gov/
+      - https://alaleg.gov/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+
+holders:
+  # Every term date below is computed from Sec. 116 (see the top). The
+  # current holders' parties and the dates they first took office are not on
+  # their own pages unless quoted (hand check). The winners are from the
+  # certified canvass, certified 2026-11-23, with the party label it prints.
+
+  # "Governor Kay Ivey, who became the 54th Governor of Alabama in 2017".
+  - id: 1d8a4f25-2e6f-4294-835b-f2ada561a5f7
+    office: governor
+    name: Kay Ivey
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
+    sources:
+      - https://governor.alabama.gov/
+
+  # Page 1: "Governor ... Total: Doug Jones (D) 806,868; Tommy Tuberville (R)
+  # 872,910; Write-In 5,924".
+  - id: cc123240-bb4b-45b2-94c5-c4b87d605c0b
+    office: governor
+    name: Tommy Tuberville
+    party: Republican
+    took_office_on: 2027-01-18
+    terms:
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
+    sources:
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+
+  # "Lieutenant Governor Will Ainsworth, ... is a small business owner and
+  # farmer from Marshall County."
+  - id: 34b7238c-c7a3-41ba-a7f4-887c5d20fab2
+    office: lieutenant-governor
+    name: Will Ainsworth
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
+    sources:
+      - https://ltgov.alabama.gov/
+
+  # Page 1: "Lieutenant Governor ... Total: Phillip Ensler (D) 765,811; John
+  # Wahl (R) 911,656; Write-In 1,782".
+  - id: 6ac60c5f-32b7-4e42-bf38-0cff1712918a
+    office: lieutenant-governor
+    name: John Wahl
+    party: Republican
+    took_office_on: 2027-01-18
+    terms:
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
+    sources:
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+
+  # "Steve Marshall was sworn in as the forty-eighth Attorney General of the
+  # State of Alabama on February 10, 2017."
+  - id: 35affe99-ac8d-435b-b0d5-423492e21402
+    office: attorney-general
+    name: Steve Marshall
+    took_office_on: 2017-02-10
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
+    sources:
+      - https://www.alabamaag.gov/
+
+  # Page 3: "Attorney General ... Total: Jeff McLaughlin (D) 754,062; Katherine
+  # Robertson (R) 920,773; Write-In 1,321".
+  - id: b05b7324-f23b-4c7e-84bb-1642c8255e04
+    office: attorney-general
+    name: Katherine Robertson
+    party: Republican
+    took_office_on: 2027-01-18
+    terms:
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
+    sources:
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+
+  # "Wes Allen, Alabama's Secretary of State, is releasing the unofficial
+  # number of straight ticket voting totals".
+  - id: f2a3d3b1-9ba6-4698-84b2-73dbec30e32a
+    office: secretary-of-state
+    name: Wes Allen
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
+    sources:
+      - https://www.sos.alabama.gov/
+
+  # Page 7: "Secretary Of State ... Total: Wayne Rogers (D) 757,116; Caroleene
+  # Dobson (R) 909,796; Write-In 1,259".
+  - id: 18c9862e-7834-4f4c-ad9f-3e3165d63b29
+    office: secretary-of-state
+    name: Caroleene Dobson
+    party: Republican
+    took_office_on: 2027-01-18
+    terms:
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
+    sources:
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+
+  # "Meet Treasurer Young Boozer". Re-elected, so his row lists both terms.
+  # Page 7: "State Treasurer ... Total: Rosilyn Houston (D) 750,398;
+  # Young Boozer (R) 917,512; Write-In 1,096".
+  - id: 414f7d32-4b36-4dce-9c7c-7f76aadb6584
+    office: treasurer
+    name: Young Boozer
+    party: Republican
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
+    sources:
+      - https://treasury.alabama.gov/
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+
+  # auditor.alabama.gov: "I am honored to have the privilege to serve the
+  # people of the great State of Alabama as your 41st State Auditor."
+  # Re-elected, so his row lists both terms. Page 9: "State Auditor ... Total: Violet Edwards (D) 745,268;
+  # Andrew Sorrell (R) 918,970; Write-In 1,032".
+  - id: 79318830-a1f3-4d48-8fe1-746f6cd5499c
+    office: auditor
+    name: Andrew Sorrell
+    party: Republican
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
+    sources:
+      - https://auditor.alabama.gov/
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+
+  # agi.alabama.gov: "Meet Commissioner Rick Pate."
+  - id: ef911c16-ec9f-4224-8ff2-aa288e13a1b1
+    office: agriculture-commissioner
+    name: Rick Pate
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2027-01-18
+    sources:
+      - https://agi.alabama.gov/
+
+  # Certified canvass, page 9 of 206: "Commissioner Of Agriculture And
+  # Industries ... Total: Ron Sparks (D) 765,111; Corey Hill (R) 902,106;
+  # Write-In 883".
+  - id: 790356f9-24c3-4581-95ee-c2265e7da567
+    office: agriculture-commissioner
+    name: Corey Hill
+    party: Republican
+    took_office_on: 2027-01-18
+    terms:
+      - began_on: 2027-01-18
+        ends_on: 2031-01-20
+    sources:
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf

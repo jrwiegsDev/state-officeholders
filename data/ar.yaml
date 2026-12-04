@@ -1,0 +1,197 @@
+# Arkansas: its elected state offices.
+#
+# Terms and the partisan ballot come from the 2026 "Running for Public
+# Office" handbook, published by the State Board of Election Commissioners
+# "in conjunction with the Office of the Secretary of State"
+# (https://sbec.arkansas.gov/forms-checklists/candidate-information/). For
+# all seven executive offices: "Four-year term of office Amendment 63, §1"
+# and "Limited to two (2) four-year terms Amendment 73, §1". The handbook has
+# party candidates file for "Federal (including Presidential), State, and
+# District Offices" with their party, and lists only judicial offices as
+# nonpartisan. The constitution itself is still to be read (hand check).
+#
+# Who runs elections: the Secretary of State's Elections Division with the
+# State Board of Election Commissioners.
+# Governor and Lieutenant Governor are elected separately (separate contests
+# in 2026).
+#
+# When terms begin: the current Governor was "Inaugurated on January 10,
+# 2023" and the Lieutenant Governor "sworn in on January 10, 2023" (their own
+# sites), but no official page read gives the rule or the 2027 date. Until
+# one does, no holder-elect is listed: the 2026 results site
+# (https://arkansas.tally-enr.com/, linked from the Secretary of State) shows
+# full counts but no certification, and the date their terms begin is
+# unknown. The results show Cole Jester (Republican) winning Commissioner of
+# State Lands; see research/manual-checks.md.
+#
+# None of the familiar statewide titles is appointed.
+state: AR
+
+offices:
+  # Open States lists the current Governor, Lieutenant Governor, Attorney
+  # General, Secretary of State, Treasurer and Auditor (checked 2026-12-04).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+      - https://governor.arkansas.gov/
+    actions:
+      - label: Contact the Governor
+        url: https://governor.arkansas.gov/interact/contact-the-governor/
+
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+      - https://ltgovernor.arkansas.gov/
+    actions:
+      - label: Contact the Lieutenant Governor
+        url: https://ltgovernor.arkansas.gov/meet-leslie-rutledge/contact-form/
+
+  # Handbook: "Secretary of State, Treasurer, Auditor, Attorney General,
+  # Commissioner of Lands: Four-year term of office Amendment 63, §1".
+  # "As Arkansas's lawyer and chief law enforcement officer, the Attorney
+  # General provides legal representation to the state and its agencies."
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+      - https://arkansasag.gov/
+    actions:
+      # "You may use the fillable form below to submit your consumer complaint
+      # electronically." (read 2026-12-04)
+      - label: File a consumer complaint with the Attorney General
+        url: https://arkansasag.gov/file-a-complaint/
+
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+      - https://www.sos.arkansas.gov/
+    actions:
+      # "Confirm your address, party association, ballot statuses, and polling
+      # place locations."
+      - label: Check your voter registration and polling place
+        url: https://www.voterview.ar-nova.org/voterview
+
+  # "The Treasurer of State serves as the State's banker and is responsible
+  # for an investment portfolio of about $11 billion." Unclaimed property is
+  # the Auditor's, not the Treasurer's.
+  - slug: treasurer
+    title: Treasurer of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+      - https://www.artreasury.gov/
+
+  # "The Auditor administers Arkansas's Unclaimed Property program, the Great
+  # Arkansas Treasure Hunt."
+  - slug: auditor
+    title: Auditor of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+      - https://www.auditor.ar.gov/
+    actions:
+      # Linked from the Auditor's home page. It loads with the title "AR
+      # Unclaimed Property", but its body is drawn by script; confirming the
+      # search is a hand check.
+      - label: Search for unclaimed property
+        url: https://www.claimitar.gov/
+
+  # Unlike Texas's land commissioner, Arkansas's sells tax-delinquent land:
+  # the home page offers to "View and claim available funds from the sale of
+  # tax delinquent property." Open States has no holder, so the holder is
+  # listed below.
+  - slug: land-commissioner
+    title: Commissioner of State Lands
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+      - https://www.cosl.org/
+    actions:
+      # Loaded 2026-12-04 with the heading "Arkansas Lands".
+      - label: Look up tax-delinquent land held by the state
+        url: https://cosl.org/ArLands
+
+  # arkansashouse.org: "The Arkansas General Assembly is made up of two
+  # houses, the House of Representatives (100 members) and the Senate (35
+  # members)." Handbook: senators serve "Generally, a four-year term of
+  # office; after redistricting following the census, some members serve a
+  # two-year term", so term_years holds the usual four; representatives,
+  # "Two-year term of office Article 5, §2". arkleg.state.ar.us: "The Regular
+  # Session of the 96th General Assembly convenes on Monday, January 11,
+  # 2027." When members' terms legally begin is still to be found.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+      - https://arkansashouse.org/learn/resources
+
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+      - https://arkansashouse.org/learn/resources
+
+holders:
+  # cosl.org names "Commissioner Tommy Land" (home page link text). His party
+  # and term dates are not on an official page read yet (hand check).
+  - id: 43d62e4d-65c4-407e-b2bb-dae28e811624
+    office: land-commissioner
+    name: Tommy Land
+    sources:
+      - https://www.cosl.org/

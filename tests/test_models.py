@@ -15,7 +15,7 @@ def office(**changes):
         "title": "Comptroller",
         "category": "statewide",
         "seats": 1,
-        "partisan": True,
+        "ballot": "party-nominated",
         "selection": "contested",
         "term_years": 4,
         "holders_from": "curated",
@@ -43,7 +43,7 @@ def holder(**changes):
         "office": "comptroller",
         "name": "A. Person",
         "party": "Democratic",
-        "started_on": "2023-01-09",
+        "terms": [{"began_on": "2023-01-09"}],
         "sources": ["https://example.gov/comptroller"],
     } | changes
 
@@ -85,13 +85,6 @@ def test_two_offices_cannot_share_a_slug():
     assert "share a slug: comptroller" in refusal(state([office(), office()]))
 
 
-def test_two_holders_cannot_share_an_id():
-    same = str(uuid.uuid4())
-    holders = [holder(id=same), holder(id=same, name="B. Person")]
-
-    assert "share an id" in refusal(state([office(seats=2)], holders))
-
-
 def test_a_holder_needs_an_office_in_the_file():
     assert "no office treasurer" in refusal(
         state([office()], [holder(office="treasurer")])
@@ -105,7 +98,136 @@ def test_holders_of_an_open_states_office_are_not_listed_here():
 
 
 def test_a_nonpartisan_office_has_no_party_on_its_holders():
-    assert "nonpartisan" in refusal(state([office(partisan=False)], [holder()]))
+    assert "nonpartisan" in refusal(state([office(ballot="nonpartisan")], [holder()]))
+
+
+def test_a_top_two_holder_can_show_a_party_preference():
+    StateFile.model_validate(state([office(ballot="top-two")], [holder()]))
+
+
+def test_an_unknown_ballot_is_refused():
+    assert "ballot" in refusal(state([office(ballot="partisan")]))
+
+
+def term(began=None, ends=None):
+    """One term, with only the dates given."""
+    return {
+        key: value for key, value in (("began_on", began), ("ends_on", ends)) if value
+    }
+
+
+def test_a_holder_needs_no_dates():
+    StateFile.model_validate(state([office()], [holder(terms=[])]))
+
+
+def test_a_term_ends_after_it_begins():
+    backwards = holder(terms=[term("2027-01-18", "2023-01-16")])
+
+    assert "must end after it" in refusal(state([office()], [backwards]))
+
+
+def test_a_re_elected_holder_lists_both_terms_on_one_row():
+    both = holder(
+        terms=[term("2023-01-16", "2027-01-18"), term("2027-01-18", "2031-01-20")]
+    )
+
+    loaded = StateFile.model_validate(state([office()], [both]))
+
+    assert len(loaded.holders[0].terms) == 2
+
+
+def test_terms_on_one_row_cannot_overlap():
+    overlapping = holder(
+        terms=[term("2023-01-16", "2027-01-18"), term("2027-01-04", "2031-01-20")]
+    )
+
+    assert "terms overlap at 2027-01-04" in refusal(state([office()], [overlapping]))
+
+
+def test_only_the_first_term_may_leave_out_its_start():
+    gap = holder(terms=[term("2023-01-16", "2027-01-18"), term(ends="2031-01-20")])
+
+    assert "only the first term may leave out began_on" in refusal(
+        state([office()], [gap])
+    )
+
+
+def test_an_appointee_s_term_begins_on_their_first_day():
+    appointed = holder(
+        took_office_on="2025-07-21", terms=[term("2025-07-21", "2027-01-05")]
+    )
+
+    StateFile.model_validate(state([office()], [appointed]))
+
+
+def test_a_holder_took_office_by_the_first_term():
+    late = holder(took_office_on="2023-02-01", terms=[term("2023-01-09")])
+
+    assert "took_office_on is after the first term" in refusal(
+        state([office()], [late])
+    )
+
+
+def test_a_holder_elect_can_follow_the_holder_in_one_seat():
+    current = holder(terms=[term("2023-01-16", "2027-01-18")])
+    elect = holder(name="B. Person", terms=[term("2027-01-18")])
+
+    StateFile.model_validate(state([office()], [current, elect]))
+
+
+def test_terms_in_one_seat_cannot_overlap():
+    current = holder(terms=[term("2023-01-16", "2027-01-18")])
+    early = holder(name="B. Person", terms=[term("2027-01-04")])
+
+    assert "comptroller: 2 holders serving on 2027-01-04 for 1 seats" in refusal(
+        state([office()], [current, early])
+    )
+
+
+def test_an_undated_holder_counts_as_serving_now():
+    undated = holder(terms=[])
+    dated = holder(name="B. Person")
+
+    assert "2 holders serving on 2023-01-09 for 1 seats" in refusal(
+        state([office()], [undated, dated])
+    )
+
+
+def test_one_person_keeps_one_id_across_offices():
+    same = str(uuid.uuid4())
+    now = holder(id=same, terms=[term("2023-01-10", "2027-01-12")])
+    next_office = holder(
+        id=same, office="treasurer", terms=[term("2027-01-12", "2031-01-14")]
+    )
+
+    StateFile.model_validate(
+        state([office(), office(slug="treasurer")], [now, next_office])
+    )
+
+
+def test_two_people_cannot_share_an_id():
+    same = str(uuid.uuid4())
+    holders = [holder(id=same), holder(id=same, name="B. Person", office="treasurer")]
+
+    assert "share an id" in refusal(
+        state([office(), office(slug="treasurer")], holders)
+    )
+
+
+def test_one_person_has_one_row_per_office():
+    same = str(uuid.uuid4())
+    holders = [holder(id=same), holder(id=same)]
+
+    assert "one row per office" in refusal(state([office(seats=2)], holders))
+
+
+def test_one_person_cannot_hold_two_offices_at_once():
+    same = str(uuid.uuid4())
+    holders = [holder(id=same), holder(id=same, office="treasurer")]
+
+    assert "holds two offices on 2023-01-09" in refusal(
+        state([office(), office(slug="treasurer")], holders)
+    )
 
 
 def test_a_district_is_given_exactly_when_the_office_has_districts():
@@ -124,7 +246,9 @@ def test_a_district_can_have_more_seats_than_the_rest():
 def test_no_district_holds_more_people_than_seats():
     holders = [holder(office="supreme-court", district="2") for _ in range(2)]
 
-    assert "district 2: 2 holders for 1 seats" in refusal(state([court()], holders))
+    message = refusal(state([court()], holders))
+
+    assert "district 2: 2 holders serving on 2023-01-09 for 1 seats" in message
 
 
 def test_seats_by_district_needs_districts():
