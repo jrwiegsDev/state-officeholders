@@ -1,0 +1,349 @@
+# Virginia: its elected state offices.
+#
+# The constitution was read whole on the Division of Legislative Automated
+# Systems' Virginia Law site (https://law.lis.virginia.gov/constitutionfull/)
+# and the Code of Virginia one section per page
+# (https://law.lis.virginia.gov/vacode/<section>/), on 2026-12-04. No
+# section read showed an amendment later than 2024, so the three amendments
+# voted on 2026-11-03 (reproductive freedom, marriage, the right to vote) are
+# not in that text; none changes how an office here is filled or its term.
+#
+# Who runs elections: the State Board of Elections, "five members appointed
+# by the Governor ... subject to confirmation by the General Assembly" (Code
+# § 24.2-102(A)), working "through the Department of Elections" (§
+# 24.2-103(A)). The Department is headed by a Commissioner of Elections whom
+# "The Governor shall appoint ... subject to confirmation by the General
+# Assembly" (§ 24.2-102(B), https://law.lis.virginia.gov/vacode/24.2-102/).
+# The Board's December 7, 2026 agenda names "Steven Koski Commissioner" and
+# "John O'Bannon, Chairman". Virginia has no elected Secretary of State.
+# Results are certified by the Board: "The State Board shall meet by the
+# first Monday in December to ascertain the results of the November
+# election" and then signs "a certificate of their determination" (§
+# 24.2-679(A), https://law.lis.virginia.gov/vacode/24.2-679/).
+#
+# The 2025 results come from the Department of Elections' Election Results
+# page (https://www.elections.virginia.gov/resultsreports/election-results/),
+# which lists the 2025 November General under "Official Results" and links it
+# to https://enr.elections.virginia.gov/results/public/virginia/2025-November-General
+# (its data carries `isOfficialResults: true`, published 2025-12-01). These
+# official results are taken as certification; the signed State Board
+# certificate was not looked for.
+#
+# Governor, Lieutenant Governor and Attorney General: three separate
+# elections, not a joint ticket. Each is its own contest on the 2025 results,
+# and "The person having the highest number of votes for each office shall be
+# declared elected" (§ 24.2-210). The Lieutenant Governor is elected "at the
+# same time and for the same term as the Governor" (Const. Art. V, Sec. 13),
+# as is the Attorney General (Art. V, Sec. 15).
+#
+# Ballot: parties nominate, by a method each party chooses. "The duly
+# constituted authorities of the state political party shall have the right
+# to determine the method by which a party nomination for a member of the
+# United States Senate or for any statewide office shall be made." (§
+# 24.2-509(A), https://law.lis.virginia.gov/vacode/24.2-509/). In 2025 both
+# parties used primaries ("2025 June Democratic Primary", "2025 June
+# Republican Primary" on the results site). Party: the 2025 results print
+# "Democratic" and "Republican" beside each candidate, written below as
+# Democrat and Republican.
+#
+# Terms. "The qualified voters of the Commonwealth shall elect the Governor,
+# Lieutenant Governor, and Attorney General at the general election in
+# November 1997, and every fourth year thereafter for terms of four years, to
+# commence on the Saturday after the second Wednesday in January following
+# their election." (§ 24.2-210, https://law.lis.virginia.gov/vacode/24.2-210/).
+# The Governor "shall hold office for a term commencing upon his inauguration
+# on the Saturday after the second Wednesday in January, next succeeding his
+# election, and ending in the fourth year thereafter immediately upon the
+# inauguration of his successor." (Art. V, Sec. 1). Applied to the calendar
+# that gives 2026-01-17 (the second Wednesday was 2026-01-14) and 2030-01-12
+# (the second Wednesday is 2030-01-09). The next election, 2029-11-06, is
+# computed from § 24.2-210 (1997 and every fourth year) and "the Tuesday
+# succeeding the first Monday in November" (Art. IV, Secs. 2-3; the Governor
+# is elected "at the time and place of choosing members of the General
+# Assembly", Art. V, Sec. 2). Term limit: the Governor only. He "shall be
+# ineligible to the same office for the term next succeeding that for which
+# he was elected" (Art. V, Sec. 1); "there shall be no limit on the terms of
+# the Lieutenant Governor" (Sec. 13); "There shall be no limit on the terms
+# of the Attorney General" (Sec. 15).
+#
+# 2026: no office in this file was on the regular ballot, and there are no
+# holders-elect. The Department's list of the 2026-11-03 ballot: "U.S. Senate
+# / U.S. House of Representatives / Virginia House of Delegates, District 20
+# Special Election / Local Offices ... / Proposed Constitutional Amendments /
+# Local Referendums"
+# (https://www.elections.virginia.gov/casting-a-ballot/calendars-schedules/upcoming-elections.html).
+# House District 20 is noted under state-house below.
+#
+# Open States (checked 2026-12-04, data/va/executive) lists Abigail
+# Spanberger (governor, 2026-01-17 to 2030-01-17), Ghazala Hashmi
+# (lt_governor, 2026-01-17 to 2030-01-12), Jerrauld C. "Jay" Jones (attorney
+# general, 2026-01-17 to 2030-01-12) and Susan Beals ("chief election
+# officer", ended 2024-12-31, no start). The chief election officer is not an
+# elected office in Virginia (the Commissioner of Elections is appointed;
+# see above), so that file is left aside. Ids below are Open States' where it
+# lists the person, in any folder (an id is the person).
+#
+# Left out because voters do not elect them:
+# - Secretary of the Commonwealth, appointed: "The Governor shall appoint,
+#   subject to confirmation by the General Assembly, a Secretary of the
+#   Commonwealth for a term commencing on the Monday after the third
+#   Wednesday in January after his inauguration." (§ 2.2-400(A),
+#   https://law.lis.virginia.gov/vacode/2.2-400/). Executive Order One (2026)
+#   is attested by "Jennifer B. Moon, Secretary of the Commonwealth". The
+#   office does not run elections.
+# - State Treasurer, appointed: "The State Treasurer shall be appointed by
+#   the Governor to serve at his pleasure or until a successor is appointed
+#   and qualified." (§ 2.2-1800(A),
+#   https://law.lis.virginia.gov/vacode/2.2-1800/).
+# - Comptroller, appointed: "The Director of the Department shall be known as
+#   the Comptroller. He shall be appointed by the Governor to serve at his
+#   pleasure." (§ 2.2-800(A), https://law.lis.virginia.gov/vacode/2.2-800/).
+# - Superintendent of Public Instruction, appointed: "A Superintendent of
+#   Public Instruction, who shall be an experienced educator, shall be
+#   appointed by the Governor, subject to confirmation by the General
+#   Assembly, for a term coincident with that of the Governor making the
+#   appointment" (Const. Art. VIII, Sec. 6,
+#   https://law.lis.virginia.gov/constitutionfull/).
+# - Commissioner of Agriculture and Consumer Services, appointed: "under the
+#   management and control of a Commissioner appointed by the Governor,
+#   subject to confirmation by the General Assembly, for a term coincident
+#   with that of the Governor" (§ 3.2-101(A),
+#   https://law.lis.virginia.gov/vacode/3.2-101/).
+# - Auditor of Public Accounts, chosen by the legislature: "An Auditor of
+#   Public Accounts shall be elected by the joint vote of the two houses of
+#   the General Assembly for the term of four years." (Const. Art. IV, Sec.
+#   18, https://law.lis.virginia.gov/constitutionfull/).
+# - State Corporation Commission (utilities and insurance), chosen by the
+#   legislature: "Members of the Commission shall be elected by the General
+#   Assembly and shall serve for regular terms of six years" (Const. Art. IX,
+#   Sec. 1).
+# The constitution's executive article (Art. V, Secs. 1, 13 and 15) and the
+# General Assembly's elections page ("The Governor, Lieutenant Governor, and
+# Attorney General are statewide elected officials who serve four-year
+# terms", https://vga.virginia.gov/learn/elections/) show no other elected
+# statewide executive.
+state: VA
+
+offices:
+  # "The chief executive power of the Commonwealth shall be vested in a
+  # Governor." (Art. V, Sec. 1, term quoted at the top). § 24.2-210 (quoted
+  # at the top). "Virginia's Inauguration, per the Constitution of Virginia,
+  # (Article V, Section 1), is held on the Saturday succeeding the second
+  # Wednesday in January. The ceremony is an official function of the General
+  # Assembly sitting in Joint Session."
+  # (https://vga.virginia.gov/about/2026-inauguration/). Ties are broken by
+  # "a majority of the total membership of the General Assembly" (Art. V,
+  # Sec. 2).
+  #
+  # Curated: Open States ends Abigail Spanberger's term 2030-01-17, the 2026
+  # inauguration day carried forward four years; the Saturday after the
+  # second Wednesday in January (Art. V, Sec. 1) gives 2030-01-12, the same
+  # day Open States gives the Lieutenant Governor and Attorney General.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://law.lis.virginia.gov/constitutionfull/
+      - https://law.lis.virginia.gov/vacode/24.2-210/
+      - https://law.lis.virginia.gov/vacode/24.2-509/
+      - https://vga.virginia.gov/about/2026-inauguration/
+      - https://enr.elections.virginia.gov/results/public/virginia/2025-November-General
+    actions:
+      # Loaded 2026-12-04 ("Contact the Governor's Office"); its form is an
+      # iframe from constituentservices.solutions.virginia.gov (not fetched).
+      - label: Contact the Governor's office
+        url: https://www.governor.virginia.gov/constituent-services/contact-the-governors-office/
+
+  # "A Lieutenant Governor shall be elected at the same time and for the same
+  # term as the Governor, and his qualifications and the manner and
+  # ascertainment of his election, in all respects, shall be the same, except
+  # that there shall be no limit on the terms of the Lieutenant Governor."
+  # (Art. V, Sec. 13). "The Lieutenant Governor shall be President of the
+  # Senate but shall have no vote except in case of an equal division." (Art.
+  # V, Sec. 14). Elected separately from the Governor (see the top).
+  #
+  # From Open States: its record (Ghazala Hashmi, lt_governor, 2026-01-17 to
+  # 2030-01-12) matches the notes: "Ghazala F. Hashmi is the 43rd Lieutenant
+  # Governor of the Commonwealth of Virginia. She was sworn in on January 17,
+  # 2026, in a historic moment for the Commonwealth."
+  # (https://www.ltgov.virginia.gov/about/about-the-lt-gov/), and the term's
+  # end, 2030-01-12, is computed from Art. V, Secs. 1 and 13. 2025 results:
+  # "Lieutenant Governor ... Ghazala F. Hashmi | Democratic | 1900104 ... John
+  # J. Reid, II | Republican | 1505395". Next election 2029-11-06 (computed;
+  # see the top).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://law.lis.virginia.gov/constitutionfull/
+      - https://law.lis.virginia.gov/vacode/24.2-210/
+      - https://www.ltgov.virginia.gov/about/about-the-lt-gov/
+      - https://enr.elections.virginia.gov/results/public/virginia/2025-November-General
+    actions:
+      # Loaded 2026-12-04 ("Constituent Concerns"); its form is drawn by a
+      # script from us.formbank.us (not fetched).
+      - label: Send a concern to the Lieutenant Governor's office
+        url: https://www.ltgov.virginia.gov/connect-with-us/constituent-concerns/
+
+  # "An Attorney General shall be elected by the qualified voters of the
+  # Commonwealth at the same time and for the same term as the Governor; and
+  # the fact of his election shall be ascertained in the same manner. ...
+  # There shall be no limit on the terms of the Attorney General." (Art. V,
+  # Sec. 15). "The Attorney General shall be the chief executive officer of
+  # the Department of Law, and shall perform such duties as may be provided
+  # by law." (§ 2.2-500). "The Office of the Attorney General is the
+  # Commonwealth's law firm." (about-the-office page).
+  #
+  # From Open States: its record (Jerrauld C. "Jay" Jones, attorney general,
+  # 2026-01-17 to 2030-01-12) matches the notes: "Jay Jones was sworn in as
+  # Virginia's 49th Attorney General of Virginia on January 17, 2026."
+  # (https://www.oag.state.va.us/our-office/about-the-attorney-general), and
+  # the term's end, 2030-01-12, is computed from § 24.2-210 and Art. V, Sec.
+  # 1. 2025 results: "Attorney General ... Jay C. Jones | Democratic |
+  # 1804940 ... Jason S. Miyares | Republican | 1577843". Next election
+  # 2029-11-06 (computed; see the top).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://law.lis.virginia.gov/constitutionfull/
+      - https://law.lis.virginia.gov/vacode/2.2-500/
+      - https://www.oag.state.va.us/our-office/about-the-office
+      - https://www.oag.state.va.us/our-office/about-the-attorney-general
+      - https://enr.elections.virginia.gov/results/public/virginia/2025-November-General
+    actions:
+      # Loaded 2026-12-04 ("3 Steps to File Your Complaint"). The office will
+      # "Enforce state consumer protections laws through investigation,
+      # referral, and prosecution of complaints." (about-the-office page).
+      - label: File a consumer complaint
+        url: https://www.oag.state.va.us/consumer-protection/index.php/file-a-complaint
+
+  # "The members of the Senate of Virginia shall be elected at the general
+  # election in November 1995, and every four years thereafter for terms of
+  # four years, to begin on the second Wednesday in January succeeding their
+  # election." (§ 24.2-214). "The Senate shall consist of not more than forty
+  # and not less than thirty-three members, who shall be elected
+  # quadrennially by the voters of the several senatorial districts on the
+  # Tuesday succeeding the first Monday in November." (Art. IV, Sec. 2). "The
+  # Senate of Virginia is composed of 40 members who are elected to serve
+  # four-year terms. ... Senators' terms are not staggered, meaning all
+  # members stand for election every four years." (Senate page). So all 40
+  # seats were elected in 2023; the next election is 2027-11-02, and the
+  # members elected then take office 2028-01-12, both computed from those
+  # rules. The Senate directory
+  # (https://apps.senate.virginia.gov/Senator/index.php) lists one Senator in
+  # each of Districts 1 to 40. A party nominates "by the method designated
+  # by" a lone incumbent of that party (§ 24.2-509(B)). Two 2026 special
+  # elections changed members: District 15 (2026-01-06, Mike J. Jones,
+  # Democratic, after Ghazala Hashmi became Lieutenant Governor) and District
+  # 39 (2026-02-10, Elizabeth B. Bennett-Parker, Democratic); Open States has
+  # both, from 2026-01-17 and 2026-02-18. Open States writes the districts as
+  # plain numbers "1" to "40", so no district_names are needed.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://law.lis.virginia.gov/vacode/24.2-214/
+      - https://law.lis.virginia.gov/constitutionfull/
+      - https://vga.virginia.gov/about/senate/
+      - https://law.lis.virginia.gov/vacode/24.2-509/
+
+  # "The members of the House of Delegates shall be elected at the general
+  # election in November 1995, and every two years thereafter for terms of
+  # two years, to begin on the second Wednesday in January succeeding their
+  # election." (§ 24.2-215). "The Virginia House of Delegates consists of 100
+  # members. Each Delegate is elected from a separate and distinct district
+  # for a term of two years. All Delegates' terms begin and end at the same
+  # time." (House page). The current term runs 2026-01-14 to 2028-01-12, and
+  # the next election is 2027-11-02, all computed from § 24.2-215 and Art.
+  # IV, Sec. 3. The House roster lists one Delegate in each of Districts 1 to
+  # 100; Open States writes them as plain numbers, so no district_names are
+  # needed. Seven 2026 special elections changed members (Districts 5, 11,
+  # 17, 23, 77 and 98, and 20 below); Open States has every winner but
+  # District 20's, with start dates matching the House profiles' "Member
+  # Since" lines.
+  #
+  # House District 20 (hand check, no curated row): Open States shows the
+  # seat vacant (Michelle E. Maldonado in its retired folder, role ended
+  # 2026-06-03). Sonia Ruth Vasquez Luna (Democratic) won the 2026-11-03
+  # special election 16,825 to 7,150, but the result is unofficial
+  # (`isOfficialResults: false` on
+  # https://enr.elections.virginia.gov/results/public/virginia/2026-November-General)
+  # until the State Board certifies it at its 2026-12-07 meeting, whose agenda
+  # lists "District 20 Sonia Ruth Vasquez Luna". Her House profile already
+  # reads "Sonia Vásquez Luna 20th District D ... Member Since: November 5,
+  # 2026" (https://house.vga.virginia.gov/members/H0408): a special-election
+  # winner's term "shall commence as soon as he shall qualify" (§ 24.2-201,
+  # https://law.lis.virginia.gov/vacode/24.2-201/), and runs to 2028-01-12.
+  # Once certified, Open States should add her; if it has not, she needs a
+  # row here.
+  - slug: state-house
+    title: Delegate
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://law.lis.virginia.gov/vacode/24.2-215/
+      - https://vga.virginia.gov/about/house/about-house/
+      - https://law.lis.virginia.gov/constitutionfull/
+      - https://law.lis.virginia.gov/vacode/24.2-509/
+
+holders:
+  # No office here was on the 2026 ballot (§ 24.2-210: 1997 and every fourth
+  # year, so 2025 and 2029), so there are no holders-elect.
+
+  # "Abigail D. Spanberger grew up just outside of Richmond ... She then
+  # represented Virginia's Seventh Congressional District in the U.S. House
+  # of Representatives for three terms." (Governor's site), so this is her
+  # first term. took_office_on and the term's start, 2026-01-17, are computed
+  # from Art. V, Sec. 1 (the Saturday after the second Wednesday in January).
+  # No page read says she was sworn in that day; Executive Order One ends
+  # "Given under my hand and under the Seal of the Commonwealth of Virginia
+  # this 17th day of January 2026. Abigail D. Spanberger, Governor", and the
+  # executive actions page lists EO-1 to EO-10 on January 17, 2026. The
+  # term's end, 2030-01-12, is computed from the same rule (Open States has
+  # 2030-01-17; see the office). 2025 results: "Governor ... Abigail D.
+  # Spanberger | Democratic | 1976857 ... Winsome Earle-Sears | Republican |
+  # 1449586" (official, 133 of 133 localities). She cannot run in 2029: the
+  # Governor "shall be ineligible to the same office for the term next
+  # succeeding that for which he was elected" (Art. V, Sec. 1), so no next
+  # election is given. The name is the Governor's site's; Open States writes
+  # "Abigail Spanberger". Open States id from its executive folder.
+  - id: 30e93a95-5457-4263-96f9-2ea38017a253
+    office: governor
+    name: Abigail D. Spanberger
+    party: Democrat
+    took_office_on: 2026-01-17
+    terms:
+      - began_on: 2026-01-17
+        ends_on: 2030-01-12
+    sources:
+      - https://www.governor.virginia.gov/about-the-governor/
+      - https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/EXECUTIVE-ORDER-ONE_1.17.pdf
+      - https://www.governor.virginia.gov/executive-actions/
+      - https://enr.elections.virginia.gov/results/public/virginia/2025-November-General

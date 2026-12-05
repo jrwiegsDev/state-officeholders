@@ -63,7 +63,7 @@ uv run ty check
 
 ## Status
 
-Started in December 2026. Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina and Texas have their statewide executive offices and both chambers of each legislature; the other states follow, and the offices still waiting on a hand check are listed in [research/manual-checks.md](research/manual-checks.md).
+Started in December 2026. Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont and Virginia have their statewide executive offices and both chambers of each legislature; the other states follow, and the offices still waiting on a hand check are listed in [research/manual-checks.md](research/manual-checks.md).
 
 ## License
 

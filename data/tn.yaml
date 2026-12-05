@@ -1,0 +1,241 @@
+# Tennessee: its elected state offices.
+#
+# Almost every official Tennessee host is closed to tools (checked
+# 2026-12-04). robots.txt answered HTTP 403 with a CloudFront "Request
+# blocked" page at sos.tn.gov (tnsos.gov redirects there), elections.tn.gov,
+# tnsos.net, tnsos.org, govotetn.com, publications.tnsosfiles.com,
+# sos-prod.tnsosgovfiles.com and the results site tnelectionresults.com;
+# www.tn.gov (the Governor and Attorney General) answered HTTP 403 from
+# nginx; the General Assembly's capitol.tn.gov and wapp.capitol.tn.gov answer
+# `User-agent: *` / `Disallow: /`; www.tncourts.gov serves a JavaScript
+# cookie challenge in place of robots.txt; and the Tennessee Code on
+# advance.lexis.com redirected to a sign-in error. So the statewide 2026
+# results, the election code (Tenn. Code Title 2) and the Governor's own
+# pages are hand checks (research/manual-checks.md).
+#
+# The constitution was read in a Tennessee Blue Book reprint on a county
+# clerk's site, the Knox County Criminal Court Clerk's PDF
+# (https://criminalcourt.knoxcounty.org/assets/pdfs/Tennessee-Constitution.pdf),
+# on 2026-12-04. Its pages are headed "TENNESSEE BLUE BOOK" (pp. 536-560) and
+# "CONSTITUTION OF THE STATE OF TENNESSEE", and its introduction says
+# amendments "followed in 1960, 1966, 1972, 1978, 1998, and 2006", so it
+# predates the 2014 and 2022 amendments. The text is the Secretary of
+# State's publication, but this copy is old and not on a state host: every
+# constitutional quote below is from this Blue Book reprint and needs
+# confirming on a current official copy (hand check). Art. III, Sec. 12,
+# changed in 2022, is not relied on.
+#
+# Election results and ballot labels come from the Knox County Election
+# Commission, the county election authority, whose "Official Results"
+# cumulative reports are text PDFs
+# (https://www.knoxcounty.org/election/archive/<YYYY-MM-DD>/cumulative.pdf).
+# They are one county's totals of 95, not the statewide canvass.
+#
+# Who runs elections: lead only. The Secretary of State's Division of
+# Elections (Coordinator of Elections) and the State Election Commission;
+# every page that would say so (sos.tn.gov, Tenn. Code Title 2) is closed.
+# The Knox County Election Commission links "TN Division of Elections" to
+# https://sos.tn.gov/elections (https://www.knoxcounty.org/election/).
+#
+# The Governor is the only executive elected statewide. "The supreme
+# executive power of this state shall be vested in a governor." (Art. III,
+# Sec. 1, Blue Book reprint), and Art. III provides for no other elected
+# executive. The Knox County Election Commission's "Qualifications for
+# Elected Offices in Tennessee"
+# (https://www.knoxcounty.org/election/pdfs/QualificationsforOffice.pdf)
+# lists GOVERNOR as the only statewide executive, before STATE EXECUTIVE
+# COMMITTEE, STATE SENATOR and STATE REPRESENTATIVE. There is no elected
+# Lieutenant Governor, so no joint ticket.
+#
+# Ballot: parties nominate, by primary in August, with Independents on the
+# November ballot. The county's official primary results print
+# party-specific contests: "Governor - Republican Party - Vote for One (1)
+# ... Governor - Democratic Party - Vote for One (1)"
+# (https://www.knoxcounty.org/election/archive/2026-08-06/cumulative.pdf),
+# and "Tennessee Senate District 5 - Republican Party", "Tennessee House of
+# Representatives District 14 - Republican Party" for the legislature. The
+# qualifications sheet cites "Shall be bona fide members of the political
+# party whose election they seek. (TCA 2-13-104)" for party offices. The
+# election code itself was not readable (hand check).
+#
+# Terms. "The governor shall be elected to hold office for four years and
+# until a successor is elected and qualified. ... no person presently
+# serving or elected hereafter shall be eligible for election to more than
+# two terms consecutively, including an election to a partial term." (Art.
+# III, Sec. 4, Blue Book reprint). "The governor shall be chosen by the
+# electors of the members of the General Assembly, at the time and places
+# where they shall respectively vote for the members thereof." (Art. III,
+# Sec. 2), and those elections "shall be held once in two years, on the
+# first Tuesday after the first Monday in November" (Art. II, Sec. 7), so the
+# next election for Governor is 2030-11-05, computed from those rules. "The
+# term of office of the governor and other executive officers shall be
+# computed from the fifteenth of January next after the election of the
+# governor." (Art. VII, Sec. 5), which gives 2023-01-15 and 2027-01-15,
+# computed. Lead, not read: Tenn. Code 8-1-101 has the Governor take the oath
+# on "the first Saturday following the fourteenth day of January", which
+# would be 2027-01-16, the day Open States ends Bill Lee's term.
+#
+# Left out because voters do not elect them:
+# - Secretary of State, chosen by the General Assembly: "A secretary of state
+#   shall be appointed by joint vote of the General Assembly, and
+#   commissioned during the term of four years" (Art. III, Sec. 17, Blue
+#   Book reprint). Lead: Tre Hargett, re-elected by the General Assembly in
+#   January 2025.
+# - Treasurer and Comptroller of the Treasury, chosen by the General
+#   Assembly: "There shall be a treasurer or treasurers and a comptroller of
+#   the treasury appointed for the state, by the joint vote of both Houses of
+#   the General Assembly who shall hold their offices for two years." (Art.
+#   VII, Sec. 3, Blue Book reprint). "David H. Lillard, Jr. has served as
+#   Tennessee State Treasurer since his election by the Tennessee General
+#   Assembly in January 2009."
+#   (https://treasury.tn.gov/Explore-Treasury/Meet-Treasurer-Lillard). "The
+#   Comptroller is elected by the Tennessee General Assembly to serve for a
+#   two-year term."
+#   (https://comptroller.tn.gov/about-us/learn-about-our-office.html); "The
+#   members of the Tennessee Senate and House of Representatives have
+#   re-elected Jason E. Mumpower ... during Wednesday's Joint Convention of
+#   the 114th General Assembly"
+#   (https://comptroller.tn.gov/news/2025/1/15/mumpower-re-elected-to-third-term-as-comptroller-of-the-treasury.html).
+# - Attorney General, appointed by the Supreme Court: "An attorney general
+#   and reporter for the state, shall be appointed by the judges of the
+#   Supreme Court and shall hold his office for a term of eight years." (Art.
+#   VI, Sec. 5, Blue Book reprint).
+# - Lieutenant Governor, the Senate's Speaker, whom the Senate chooses: "The
+#   Senate and House of Representatives, when assembled shall each choose a
+#   speaker" (Art. II, Sec. 11, Blue Book reprint), and each speaker "shall
+#   hold his office as speaker for two years or until his successor is
+#   elected and qualified" (Art. II, Sec. 3). The statute giving the Speaker
+#   the title was not read (hand check).
+# Open States lists Attorney General Jonathan Skrmetti (2022-09-01 to
+# 2030-09-01) and a lapsed Secretary of State, Tre Hargett (role ended
+# 2024-12-31), as executives (checked 2026-12-04,
+# https://github.com/openstates/people/tree/main/data/tn/executive); neither
+# office is listed here because voters do not elect it. No elected auditor,
+# superintendent, insurance, labor, agriculture or land commissioner appears
+# in Art. III or Art. VII, nor on the Knox qualifications list.
+state: TN
+
+offices:
+  # "The supreme executive power of this state shall be vested in a
+  # governor." (Art. III, Sec. 1, Blue Book reprint). Art. III, Secs. 2 and 4
+  # and Art. VII, Sec. 5 (quoted at the top).
+  #
+  # Holders from Open States, which lists Bill Lee from 2019-01-19 to
+  # 2027-01-16 (checked 2026-12-04, file
+  # Bill-Lee-d94cf7a2-1ba6-46f2-bdbf-54ace20b8dfc.yml). He was the 2022
+  # Republican nominee ("Governor - Republican Party - Vote for One (1) ...
+  # Bill Lee", https://www.knoxcounty.org/election/archive/2022-08-04/cumulative.pdf;
+  # "Governor - Vote for One (1) ... Bill Lee",
+  # https://www.knoxcounty.org/election/archive/2022-11-08/cumulative.pdf)
+  # and is serving a second consecutive term, so he could not run in 2026
+  # (Art. III, Sec. 4, quoted at the top).
+  #
+  # The term change is unsettled. The notes compute it as 2027-01-15 from
+  # Art. VII, Sec. 5 as printed in the old Blue Book reprint (amended through
+  # 2006), while Open States ends Lee's term 2027-01-16 (the oath day under
+  # Tenn. Code 8-1-101, a lead that was not read). Neither date is confirmed
+  # on a current official page (hand check).
+  #
+  # The 2026 winner is pending. No official statewide result could be read
+  # (sos.tn.gov, tnelectionresults.com and www.tn.gov refused; the only
+  # official count read is one county's,
+  # https://www.knoxcounty.org/election/archive/2026-11-03/cumulative.pdf).
+  # The result is declared before both houses in January: "The returns of
+  # every election for governor shall be sealed up, and transmitted to the
+  # seat of government, by the returning officers, directed to the speaker of
+  # the Senate, who shall open and publish them in the presence of a majority
+  # of the members of each House of the General Assembly. The person having
+  # the highest number of votes shall be governor" (Art. III, Sec. 2, Blue
+  # Book reprint). The General Assembly meets "the second Tuesday in January
+  # next succeeding the election ... at which session, if in order, the
+  # governor shall be inaugurated" (Art. II, Sec. 8), 2027-01-12, computed.
+  # Once the statewide result is confirmed this office becomes curated, with
+  # Lee's row (Open States id d94cf7a2-1ba6-46f2-bdbf-54ace20b8dfc) and the
+  # winner's.
+  #
+  # No action link: the Governor's contact page is on www.tn.gov (robots.txt
+  # HTTP 403; hand check).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://criminalcourt.knoxcounty.org/assets/pdfs/Tennessee-Constitution.pdf
+      - https://www.knoxcounty.org/election/archive/2026-08-06/cumulative.pdf
+      - https://www.knoxcounty.org/election/pdfs/QualificationsforOffice.pdf
+
+  # The General Assembly "shall consist of a Senate and House of
+  # Representatives" (Art. II, Sec. 3, Blue Book reprint). The Senate "shall
+  # not exceed one-third the number of representatives" (Art. II, Sec. 6),
+  # that is 33; the statute fixing 33 districts was not read (Lexis; hand
+  # check), and Open States lists one senator in each of districts 1 to 33.
+  # "Counties having two or more representatives shall be divided into
+  # separate districts" (Art. II, Sec. 5), and Art. II, Sec. 6 applies the
+  # same rule to senators, so every district elects one member.
+  # "Representatives shall hold office for two years and senators for four
+  # years from the day of the general election" (Art. II, Sec. 3), so the
+  # members elected 2026-11-03 took office that day. The Senate is staggered
+  # by district parity: odd-numbered Districts 5 and 7 were on both the 2022
+  # ballot ("Tennessee Senate District 5" and "District 7" Republican
+  # primaries, https://www.knoxcounty.org/election/archive/2022-08-04/cumulative.pdf)
+  # and the 2026 ballot. Only those two districts were seen officially; the
+  # full 2026 list is on sos.tn.gov (hand check).
+  #
+  # Holders from Open States for now, although it does not list the 2026
+  # class: its Tennessee legislators were last updated 2026-10-22 ("People
+  # legislators update tn 2026-10-22-00-27",
+  # https://github.com/openstates/people/tree/main/data/tn/legislature),
+  # before the election, and no current role starts 2026-11-03. It still
+  # lists Randy McNally, the Senate's Speaker, for District 5, though the
+  # 2026 Republican primary there lists only "Jimmy Matlock" and the general
+  # "Jimmy Matlock ... David Miller"
+  # (https://www.knoxcounty.org/election/archive/2026-11-03/cumulative.pdf).
+  # If Open States has not listed the 2026 class by about 2026-12-15, both
+  # chambers turn curated, as decided for New Hampshire, Oklahoma,
+  # Pennsylvania and South Carolina (Joe, 2026-12-04;
+  # research/manual-checks.md). Open States writes the districts "1" to "33",
+  # plain numbers, so no district_names are needed.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://criminalcourt.knoxcounty.org/assets/pdfs/Tennessee-Constitution.pdf
+      - https://www.knoxcounty.org/election/archive/2026-08-06/cumulative.pdf
+      - https://www.knoxcounty.org/election/archive/2026-11-03/cumulative.pdf
+
+  # "The number of representatives shall be ninety-nine" (Art. II, Sec. 5,
+  # Blue Book reprint), in single-member districts (Art. II, Sec. 5, quoted
+  # above). Two-year terms "from the day of the general election" (Art. II,
+  # Sec. 3), so the members elected 2026-11-03 took office that day; every
+  # seat is elected every even year. The organizational session meets "on the
+  # second Tuesday in January next succeeding the election of the members of
+  # the House of Representatives" (Art. II, Sec. 8), 2027-01-12, computed.
+  #
+  # Holders from Open States for now, with the same lag as the Senate: no
+  # current role starts 2026-11-03, and it lists 98 of 99 seats (none in
+  # District 84). The same decision as the Senate applies. Open States writes
+  # the districts "1" to "99", plain numbers, so no district_names are
+  # needed.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://criminalcourt.knoxcounty.org/assets/pdfs/Tennessee-Constitution.pdf
+      - https://www.knoxcounty.org/election/archive/2026-08-06/cumulative.pdf
+      - https://www.knoxcounty.org/election/archive/2026-11-03/cumulative.pdf
