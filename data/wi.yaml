@@ -1,0 +1,495 @@
+# Wisconsin: its elected state offices.
+#
+# The constitution was read on the Legislature's site, one page per section
+# (https://docs.legis.wisconsin.gov/document/wisconsinconstitution/<Art>,<Sec>,
+# which redirects to a whole-article page), and the statutes one chapter PDF
+# at a time (https://docs.legis.wisconsin.gov/statutes/statutes/<ch>.pdf,
+# headed "Updated 2023-24 Wis. Stats. Published and certified under s. 35.18.
+# December 4, 2026."), on 2026-12-04.
+#
+# No 2026 result is certified here. The Elections Commission's results page
+# (https://elections.wi.gov/elections/election-results) answered HTTP 403
+# with a Cloudflare "Just a moment... Enable JavaScript and cookies to
+# continue" challenge, so the statewide canvass, its certification and the
+# statewide totals were not read (hand check). The canvass was due by
+# 2026-12-01: "the chairperson of the commission ... shall publicly canvass
+# the returns and make his or her certifications and determinations on or
+# before ... the first day of December following a general election" (Wis.
+# Stat. 7.70(3)(a), https://docs.legis.wisconsin.gov/statutes/statutes/7.pdf).
+# The only official counts read are Dane County's, one of 72 counties: "The
+# County Clerk's office is responsible for tabulating and certifying the
+# results of elections for county, state and federal offices and referenda.
+# These results are labeled as Official Canvass."
+# (https://elections.countyofdane.com/Election-Result/197 for 2026-11-03;
+# /145 for 2022, /179 for the 2025 spring election, /130 for the 2021 spring
+# election). Those county pages give the nominees and their ballot labels, not
+# the winners. The latest official naming of any 2026 winner is the
+# Governor's office's "Gov. Tony Evers releases statement on victory of
+# Gov.-elect David Crowley" (2026-11-03,
+# https://content.govdelivery.com/accounts/WIGOV/bulletins/43191cf), which is
+# not a canvass. So no holder-elect is listed for any office, and the offices
+# Open States lists correctly stay with Open States until the canvass is read.
+#
+# Who runs elections: the Wisconsin Elections Commission, an appointed board,
+# with local clerks. "The elections commission shall have the responsibility
+# for the administration of chs. 5 to 10 and 12 and other laws relating to
+# elections and election campaigns, other than laws relating to campaign
+# financing." (Wis. Stat. 5.05(1),
+# https://docs.legis.wisconsin.gov/statutes/statutes/5.pdf). Its members are
+# appointed: "One member appointed by the senate majority leader. ... Two
+# members who formerly served as county or municipal clerks and who are
+# nominated by the governor" (Wis. Stat. 15.61(1)(a),
+# https://docs.legis.wisconsin.gov/statutes/statutes/15.pdf). The Secretary of
+# State's FAQ: "Does the Secretary of State run elections? No. Elections are
+# administered by the Wisconsin Elections Commission and local election
+# officials." (https://sos.wi.gov/Pages/About/whatwedo.aspx). Open States
+# lists Meagan Wolfe, the Commission's administrator, as "chief election
+# officer" with a role ending 2024-06-01 (checked 2026-12-04): stale, and not
+# an elected office, so not listed here.
+#
+# Governor and Lieutenant Governor: nominated separately, elected jointly.
+# "The persons who receive the greatest number of votes respectively for the
+# offices of governor and lieutenant governor on any party ballot at a primary
+# shall be the party's joint candidates for the offices" (Wis. Stat. 8.16(6)).
+# "They shall be chosen jointly, by the casting by each voter of a single vote
+# applicable to both offices beginning with the general election in 1970."
+# (Const. Art. V, Sec. 3).
+#
+# Ballot. Parties nominate for every office here but the Superintendent: the
+# partisan primary nominates "candidates of recognized political parties for
+# national, state and county offices ... with each party ... having its own
+# ballot" (Wis. Stat. 5.62(1)(a)), for "governor, lieutenant governor,
+# attorney general, secretary of state, state treasurer, U.S. senator, U.S.
+# representative in congress, state senator, representative to the assembly"
+# (5.62(3)); "'Partisan primary' means the primary held the 2nd Tuesday in
+# August" (5.02(12s)). The Superintendent runs on the nonpartisan spring
+# ballot (see that office). Party: Dane County's official canvasses print
+# "DEM" and "REP" beside each name, written below as Democrat and Republican;
+# the Superintendent is printed "(Non)".
+#
+# Terms. "The executive power shall be vested in a governor who shall hold
+# office for 4 years; a lieutenant governor shall be elected at the same time
+# and for the same term." (Art. V, Sec. 1). The people "shall in 1970 and
+# every 4 years thereafter elect a secretary of state, treasurer and attorney
+# general who shall hold their offices for 4 years." (Art. VI, Sec. 1). No
+# term limits appear in Art. V or VI. Term start, Wis. Stat. 8.25(4)(b): "1.
+# The regular full term of office of the state superintendent commences on
+# the first Monday of July, next succeeding the superintendent's election. 2.
+# The regular full term of each other officer enumerated in par. (a)
+# commences on the first Monday of January, next succeeding the officer's
+# election." (https://docs.legis.wisconsin.gov/statutes/statutes/8.pdf).
+# Applied to the calendar that gives 2023-01-02, 2027-01-04 and 2031-01-06
+# for the partisan offices, and 2021-07-05, 2025-07-07 and 2029-07-02 for the
+# Superintendent. The 2023 oath day was not the first Monday: "Gov. Tony
+# Evers was sworn in today for his second term" (release dated January 3,
+# 2023, https://content.govdelivery.com/accounts/WIGOV/bulletins/3402316),
+# which also names the "constitutional officers who are leaving office
+# today—State Treasurer Sarah Godlewski and Lieutenant Governor Mandela
+# Barnes". So 2023 starts below are the stated 2023-01-03. Election day: "A
+# governor, lieutenant governor, secretary of state, treasurer and an attorney
+# general shall be elected at the general election in 1970 and quadrennially
+# thereafter. A state superintendent shall be elected on the first Tuesday in
+# April 1917 and quadrennially thereafter." (8.25(4)(a)). The general
+# election is "on the Tuesday next succeeding the first Monday of November in
+# even-numbered years" (Const. Art. XIII, Sec. 1). So the next partisan
+# statewide election is 2030-11-05 and the next Superintendent election
+# 2029-04-03, both computed from those rules.
+#
+# Left out because they are appointed:
+# - Commissioner of Insurance: "The commissioner of insurance shall be
+#   nominated by the governor, and with the advice and consent of the senate
+#   appointed, to serve at the pleasure of the governor." (Wis. Stat.
+#   15.06(1)(b), https://docs.legis.wisconsin.gov/statutes/statutes/15.pdf).
+# - Secretary of Agriculture, Trade and Consumer Protection: "The secretary of
+#   agriculture, trade and consumer protection shall be nominated by the
+#   governor, and with the advice and consent of the senate appointed, to
+#   serve at the pleasure of the governor." (Wis. Stat. 15.05(1)(d)).
+# - State Auditor, a legislative appointment: the Joint Legislative Audit
+#   Committee may "Evaluate the qualifications of the candidates for the
+#   position of state auditor and make recommendations to the joint committee
+#   on legislative organization." (Wis. Stat. 13.53(2)(a),
+#   https://docs.legis.wisconsin.gov/statutes/statutes/13.pdf).
+# The constitution names only the Governor and Lieutenant Governor (Art. V),
+# the Secretary of State, Treasurer and Attorney General (Art. VI) and the
+# Superintendent (Art. X), and Wis. Stat. 5.02(23) lists the state offices:
+# "governor, lieutenant governor, secretary of state, state treasurer,
+# attorney general, state superintendent, justice of the supreme court, court
+# of appeals judge, circuit court judge, state senator, state representative
+# to the assembly and district attorney." So Wisconsin has no elected
+# comptroller, auditor, agriculture, insurance, labor or land commissioner.
+state: WI
+
+offices:
+  # Art. V, Sec. 1 and Sec. 3, Wis. Stat. 8.16(6) and 8.25(4)(b)2 (quoted at
+  # the top). The governor "shall be commander in chief of the military and
+  # naval forces of the state" and "shall take care that the laws be
+  # faithfully executed" (Art. V, Sec. 4).
+  #
+  # Open States lists Governor Tony Evers, 2019-01-07 to 2027-01-04 (checked
+  # 2026-12-04). That covers his current term, 2023-01-03 (the stated oath
+  # day; see the top) to 2027-01-04, computed from 8.25(4)(b)2. So holders
+  # come from Open States. He was not a 2026 candidate: Dane's 2026 canvass
+  # lists only "REP Tom Tiffany /David Varnam (REP)" and "DEM David Crowley
+  # /Sarah Godlewski (DEM)".
+  #
+  # 2026 winner pending the Elections Commission's canvass (Wis. Stat.
+  # 7.70(3)(a), due by 2026-12-01; not readable, see the top). The latest
+  # official naming: "Gov. Tony Evers releases statement on victory of
+  # Gov.-elect David Crowley" (Governor's office, 2026-11-03,
+  # https://content.govdelivery.com/accounts/WIGOV/bulletins/43191cf). Dane
+  # County only: "REP Tom Tiffany /David Varnam (REP) 19.5% 60,842" and "DEM
+  # David Crowley /Sarah Godlewski (DEM) 80.3% 250,411". Once the canvass is
+  # read, this office should turn `curated`, with Evers's row (id
+  # 44ad52d1-4ba8-4ca2-b1e1-cda1621a0bc7, from his Open States file) ending
+  # 2027-01-04 and the winner's row from 2027-01-04 to 2031-01-06. Open
+  # States has a retired record for David Crowley
+  # (7f5ef6aa-65d9-4f2b-bd93-27c2b928d08f); confirm it is the same person
+  # before reusing it.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/V,1
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/V,3
+      - https://docs.legis.wisconsin.gov/statutes/statutes/8.pdf
+      - https://docs.legis.wisconsin.gov/statutes/statutes/5.pdf
+    actions:
+      # Linked from the Governor's home page as "Voice an Opinion". Loaded
+      # 2026-12-04 (HTTP 200, title "Wisconsin Public Forms"); the form is
+      # drawn by script, so its fields were not seen.
+      - label: Share an opinion with the Governor's office
+        url: https://wi.accessgov.com/public/Forms/Page/governor/voice-an-opinion
+
+  # "a lieutenant governor shall be elected at the same time and for the same
+  # term" (Art. V, Sec. 1). "Upon the governor's death, resignation or removal
+  # from office, the lieutenant governor shall become governor for the balance
+  # of the unexpired term" (Art. V, Sec. 7). Nominated separately, elected
+  # jointly (8.16(6) and Art. V, Sec. 3, quoted at the top).
+  #
+  # Open States lists Sara Rodriguez (file "Sara-J-Rodriguez"), 2023-01-02 to
+  # 2027-01-04 (checked 2026-12-04). The end matches 8.25(4)(b)2; the start
+  # does not match her official page: "Lt. Gov. Sara Rodriguez, MSN, MPH, RN,
+  # was sworn in as Wisconsin's 46th Lieutenant Governor on January 3, 2023."
+  # (https://evers.wi.gov/ltgov/Pages/About_LG.aspx). The term she serves now
+  # is right, so holders come from Open States. She was not on the 2026 ballot
+  # for this office.
+  #
+  # 2026 winner pending the canvass, as for the Governor. The vote is joint
+  # (Art. V, Sec. 3) and Dane's 2026 canvass prints the ticket "DEM David
+  # Crowley /Sarah Godlewski (DEM)", but no official page names a Lieutenant
+  # Governor-elect. Once the canvass is read, this office should turn
+  # `curated`, with Rodriguez's row (id 827a69f2-8b85-4a72-ac01-14be2c08aa6c)
+  # ending 2027-01-04. If the winner is Sarah Godlewski, she keeps the id of
+  # her Secretary of State row below (an id is the person).
+  #
+  # No action link: the office's pages under evers.wi.gov/ltgov offer only
+  # the Governor's shared contact forms.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/V,1
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/V,3
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/V,7
+      - https://docs.legis.wisconsin.gov/statutes/statutes/8.pdf
+      - https://evers.wi.gov/ltgov/Pages/About_LG.aspx
+
+  # Art. VI, Sec. 1 (quoted at the top). "The Wisconsin Department of Justice
+  # (Wisconsin DOJ) is led by the attorney general, a constitutional officer
+  # who is elected by partisan ballot to a four-year term."
+  # (https://www.wisdoj.gov/Pages/home.aspx). Its duties include "Providing
+  # legal advice and representation for the State of Wisconsin" and
+  # "Investigating crimes that are statewide in nature, importance, or
+  # influence".
+  #
+  # Open States lists Josh Kaul, 2019-01-07 to 2027-01-04 (checked
+  # 2026-12-04). "Josh Kaul was sworn in as Wisconsin's 45th Attorney General
+  # on January 7, 2019." (DOJ home page). His current term ends 2027-01-04,
+  # computed from 8.25(4)(b)2. So holders come from Open States.
+  #
+  # 2026 winner pending the canvass: Kaul was on the 2026 ballot, and no
+  # official page read names the winner. Dane County only: "REP Eric Toney
+  # (REP) 19.5% 60,593" and "DEM Josh Kaul (DEM) 80.4% 249,358". Once the
+  # canvass is read, this office should turn `curated` (a re-elected Kaul
+  # keeps one row, id 21c76f44-b31e-4300-b8d1-bb8d4b93bc51, with the term
+  # 2027-01-04 to 2031-01-06 added; a new person gets a row from
+  # 2027-01-04).
+  #
+  # Use www.wisdoj.gov: the bare host wisdoj.gov answered robots.txt with
+  # HTTP 401.
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/VI,1
+      - https://www.wisdoj.gov/Pages/home.aspx
+      - https://docs.legis.wisconsin.gov/statutes/statutes/8.pdf
+    actions:
+      # "helps pay for unreimbursed eligible expenses that result from the
+      # crime"; "The State of Wisconsin pays up to $40,000". Consumer
+      # complaints go mostly to the appointed DATCP, so that is not linked.
+      - label: Apply for crime victim compensation
+        url: https://www.wisdoj.gov/Pages/CrimeVictimServices/crime-victim-compensation-program.aspx
+
+  # Art. VI, Sec. 1 (quoted at the top). "The secretary of state shall keep a
+  # fair record of the official acts of the legislature and executive
+  # department of the state" (Art. VI, Sec. 2). The office does not run
+  # elections (see the top): "The Secretary of State's Office provides public
+  # services, maintains certain official records, supports document
+  # authentication for international use, participates in economic
+  # opportunity work through BCPL, and maintains specific democracy-related
+  # records and duties." (https://sos.wi.gov/Pages/About/whatwedo.aspx).
+  #
+  # Curated: Open States has no Wisconsin Secretary of State (checked
+  # 2026-12-04).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/VI,1
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/VI,2
+      - https://sos.wi.gov/Pages/About/whatwedo.aspx
+      - https://docs.legis.wisconsin.gov/statutes/statutes/8.pdf
+    actions:
+      # "The office handles over 15,000 requests a year!"
+      - label: Get a document apostilled or authenticated for use abroad
+        url: https://sos.wi.gov/Pages/Apostilles/howto.aspx
+
+  # Art. VI, Sec. 1 (quoted at the top). "The powers, duties and compensation
+  # of the treasurer and attorney general shall be prescribed by law." (Art.
+  # VI, Sec. 3). "As a constitutional officer, the State Treasurer oversees
+  # investments on the Board of Commissioners of Public Lands, promotes the
+  # state's unclaimed property program to return money to citizens, and
+  # advocates for fiscal responsibility."
+  # (https://statetreasurer.wi.gov/Pages/Home.aspx). The unclaimed property
+  # program itself is run by the Department of Revenue.
+  #
+  # Curated: Open States has no Wisconsin State Treasurer (checked
+  # 2026-12-04).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/VI,1
+      - https://statetreasurer.wi.gov/Pages/Home.aspx
+      - https://docs.legis.wisconsin.gov/statutes/statutes/8.pdf
+    actions:
+      # Linked from the Treasurer's home page ("You can search and claim your
+      # property all on one site, by visiting DOR Unclaimed Property").
+      # Loaded 2026-12-04 with "Unclaimed Property ... Step 1: Search for
+      # Property".
+      - label: Search for unclaimed property (Department of Revenue)
+        url: https://www.revenue.wi.gov/Pages/UnclaimedProperty/Home.aspx
+
+  # "The supervision of public instruction shall be vested in a state
+  # superintendent ... The state superintendent shall be chosen by the
+  # qualified electors of the state at the same time and in the same manner
+  # as members of the supreme court, and shall hold office for 4 years from
+  # the succeeding first Monday in July." (Art. X, Sec. 1). Wis. Stat.
+  # 8.25(4)(a) and (b)1 (quoted at the top). Nonpartisan: "'Spring election'
+  # means the election held on the first Tuesday in April to elect judicial,
+  # educational and municipal officers" (5.02(21)); "'Spring primary' means
+  # the nonpartisan primary held on the 3rd Tuesday in February to nominate
+  # nonpartisan candidates to be voted for at the spring election"
+  # (5.02(22)); "There shall be one separate ballot for state superintendent,
+  # judicial officers, county executive" (5.58(2) and 5.60(1)(ag)). Dane's
+  # 2025 canvass prints "Jill Underly (Non)". Not on the 2026 ballot.
+  #
+  # Curated: Open States has no Wisconsin Superintendent (checked
+  # 2026-12-04).
+  - slug: superintendent-of-public-instruction
+    title: State Superintendent of Public Instruction
+    category: statewide
+    seats: 1
+    ballot: nonpartisan
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/X,1
+      - https://docs.legis.wisconsin.gov/statutes/statutes/5.pdf
+      - https://docs.legis.wisconsin.gov/statutes/statutes/8.pdf
+      - https://dpi.wi.gov/about-dpi
+    actions:
+      # Loaded 2026-12-04 with the heading "License Lookup".
+      - label: Look up an educator's license
+        url: https://dpi.wi.gov/licensing/license-lookup
+
+  # "This state is divided into 33 senate districts, each composed of 3
+  # assembly districts. Each senate district shall be entitled to elect one
+  # member of the senate." (Wis. Stat. 4.001,
+  # https://docs.legis.wisconsin.gov/statutes/statutes/4.pdf). "the senators
+  # shall be chosen alternately from the odd and even-numbered districts for
+  # the term of 4 years" (Art. IV, Sec. 5), "by single districts". Dane's 2026
+  # canvass lists "State Senator District 15 - Official Canvass ... State
+  # Senator District 17 - Official Canvass ... State Senator District 27 -
+  # Official Canvass", so the odd-numbered districts were on the 2026 ballot
+  # (one county's evidence; the statewide list is a hand check). Even-numbered
+  # seats are next elected 2028-11-07 and odd-numbered seats 2030-11-05, both
+  # computed from that alternation and Art. XIII, Sec. 1. Members elected
+  # 2026-11-03 take office 2027-01-04, computed from "The legislature shall
+  # convene in the capitol on the first Monday of January in each
+  # odd-numbered year, at 2 p.m., to take the oath of office ... but if the
+  # first Monday of January falls on January 1 or 2, the actions here
+  # required shall be taken on January 3." (Wis. Stat. 13.02(1),
+  # https://docs.legis.wisconsin.gov/document/statutes/13.02). Districts from
+  # 2023 Wisconsin Act 94. Open States writes the 33 districts as plain
+  # numbers "1" to "33" (checked 2026-12-04), so no district_names.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://docs.legis.wisconsin.gov/statutes/statutes/4.pdf
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/IV,5
+      - https://docs.legis.wisconsin.gov/document/statutes/13.02
+      - https://elections.countyofdane.com/Election-Result/197
+
+  # "The members of the assembly shall be chosen biennially, by single
+  # districts, on the Tuesday succeeding the first Monday of November in
+  # even-numbered years" (Art. IV, Sec. 4). "Each assembly district shall be
+  # entitled to elect one representative to the assembly." (Wis. Stat.
+  # 4.001); chapter 4 runs 4.01 "First assembly district" through 4.99
+  # "Ninety-ninth assembly district". All 99 seats are elected every two
+  # years; the next election is 2028-11-07, computed from Art. IV, Sec. 4.
+  # Members elected 2026-11-03 take office 2027-01-04, computed from Wis.
+  # Stat. 13.02(1) (quoted above). Titled as 5.62(3) names it. Open States
+  # writes the 99 districts as plain numbers "1" to "99" (checked
+  # 2026-12-04), so no district_names.
+  - slug: state-house
+    title: Representative to the Assembly
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/IV,4
+      - https://docs.legis.wisconsin.gov/statutes/statutes/4.pdf
+      - https://docs.legis.wisconsin.gov/document/statutes/13.02
+
+holders:
+  # Current partisan terms end 2027-01-04, computed from Wis. Stat.
+  # 8.25(4)(b)2 ("on the first Monday of January, next succeeding the
+  # officer's election"; see the top). No 2026 winner is listed: the
+  # Elections Commission's canvass was not readable (see the top). Ids are
+  # Open States' where it lists the person, in any folder (an id is the
+  # person); none of these three is in Open States' executive, legislature or
+  # retired folders for Wisconsin (checked 2026-12-04), so all three ids are
+  # new.
+
+  # "Godlewski's appointment is effective March 18, 2023, and will fill the
+  # remainder of La Follette's four-year term ending in January 2027."
+  # (Governor's release,
+  # https://content.govdelivery.com/accounts/WIGOV/bulletins/34f5349). That
+  # states took_office_on and her term's start (her own first day, as an
+  # appointee); the end, 2027-01-04, is computed from 8.25(4)(b)2. "Appointed
+  # by Governor Evers as the 29th Secretary of State of Wisconsin" (her
+  # office). Party: her 2026 ticket label on Dane's official canvass, "DEM
+  # David Crowley /Sarah Godlewski (DEM)". She did not run for Secretary of
+  # State in 2026; she was the Democratic nominee for Lieutenant Governor,
+  # result pending (see that office), so no next election here.
+  #
+  # Secretary of State 2026: pending, open seat. Dane County only: "REP Jay
+  # Schroeder (REP) 60,261", "DEM JoCasta Zamarripa (DEM) 234,433", "GRN Pete
+  # Karas (GRN) 13,117". No winner is named on any official page read (hand
+  # check). Open States has a retired record for JoCasta Zamarripa
+  # (2c6705eb-4edd-45b4-8b61-45b60031af3f) to check if she is the winner.
+  - id: b5880058-9015-4627-b9a4-9cd40314e81e
+    office: secretary-of-state
+    name: Sarah Godlewski
+    party: Democrat
+    took_office_on: 2023-03-18
+    terms:
+      - began_on: 2023-03-18
+        ends_on: 2027-01-04
+    sources:
+      - https://content.govdelivery.com/accounts/WIGOV/bulletins/34f5349
+      - https://sos.wi.gov/Pages/About.aspx
+      - https://elections.countyofdane.com/Election-Result/197
+
+  # "John Leiber was elected Wisconsin State Treasurer in November 2022 and
+  # began serving in January 2023." (his office). The day, 2023-01-03, is
+  # from the Governor's release of that day naming "constitutional officers
+  # who are leaving office today—State Treasurer Sarah Godlewski and
+  # Lieutenant Governor Mandela Barnes" (see the top). The term's end,
+  # 2027-01-04, is computed from 8.25(4)(b)2. The name is written as on the
+  # official canvass ("REP John S. Leiber (REP)"); his office writes "John
+  # Leiber". Party: Dane's 2022 and 2026 official canvasses, "REP".
+  #
+  # State Treasurer 2026: pending. Leiber was on the ballot. Dane County
+  # only: "REP John S. Leiber (REP) 21.8% 67,034" and "DEM Yee Leng Xiong
+  # (DEM) 78.1% 239,679". No winner is named on any official page read (hand
+  # check), so no next election or successor is listed.
+  - id: c288cc79-c290-439f-a332-6d9db428d1c7
+    office: treasurer
+    name: John S. Leiber
+    party: Republican
+    took_office_on: 2023-01-03
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-04
+    sources:
+      - https://statetreasurer.wi.gov/Pages/About/Treasurer.aspx
+      - https://content.govdelivery.com/accounts/WIGOV/bulletins/3402316
+      - https://elections.countyofdane.com/Election-Result/145
+      - https://elections.countyofdane.com/Election-Result/197
+
+  # "Dr. Jill Underly was re-elected as Wisconsin's state superintendent of
+  # Public Instruction in April 2025, marking the start of her second term in
+  # the role." (DPI). So one earlier term, won at the 2021 spring election
+  # (Dane's 2021 canvass: "Jill Underly (Non) 80.1% 94,819 ... Deborah Kerr
+  # (Non) 19.8% 23,464"; the 2021 statewide result was not read).
+  # took_office_on, 2021-07-05, and the current term, 2025-07-07 to
+  # 2029-07-02, are computed from "the first Monday of July, next succeeding
+  # the superintendent's election" (8.25(4)(b)1) and "4 years from the
+  # succeeding first Monday in July" (Art. X, Sec. 1). The next election,
+  # 2029-04-03, is computed from "the first Tuesday in April 1917 and
+  # quadrennially thereafter" (8.25(4)(a)). Dane's 2025 canvass: "Brittany
+  # Kinser (Non) 22.1% 58,718 ... Jill Underly (Non) 77.5% 205,935". No party:
+  # the office is nonpartisan. DPI writes "Dr. Jill Underly".
+  - id: f385dd30-7f9d-47d5-be89-a3c17f6b8173
+    office: superintendent-of-public-instruction
+    name: Jill Underly
+    took_office_on: 2021-07-05
+    terms:
+      - began_on: 2025-07-07
+        ends_on: 2029-07-02
+    next_election: 2029-04-03
+    next_election_kind: contested
+    sources:
+      - https://dpi.wi.gov/statesupt/about
+      - https://elections.countyofdane.com/Election-Result/179
+      - https://elections.countyofdane.com/Election-Result/130

@@ -1,0 +1,647 @@
+# Washington: its elected state offices.
+#
+# The constitution was read on the Legislature's own full-text page, every
+# article on one page
+# (https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true),
+# on 2026-12-04. The Revised Code of Washington (RCW) was read in the
+# Legislature's own law archive on lawfilesext.leg.wa.gov, the "2026 RCW
+# Archive" linked from leg.wa.gov's "Past versions of state laws" page, one
+# text PDF per section
+# (https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%20<title>%20%20TITLE/...),
+# because the current code on app.leg.wa.gov disallows tools in its
+# robots.txt (`User-agent: *` / `Disallow: /`). The sections used carry
+# "Certified on 7/12/2024"; chapter 43.17 reads "Certified on 7/15/2026"
+# (hand check: confirm against the current code).
+#
+# Who runs elections: the elected Secretary of State. "The secretary of
+# state through the election division shall be the chief election officer
+# for all federal, state, county, city, town, and district elections that
+# are subject to this title." (RCW 29A.04.230). The Secretary of State
+# canvasses and certifies "candidates for statewide offices, the United
+# States senate, congress, and all legislative and judicial candidates whose
+# districts extend beyond the limits of a single county" (RCW 29A.60.250);
+# the counties certify single-county legislative races.
+#
+# The 2026 results come from the Secretary of State's signed "Official
+# Canvass of the Returns" (G2026), linked from
+# https://www.sos.wa.gov/elections/data-research/election-data-and-maps/election-results-and-voters-pamphlets/2026-general-election
+# and signed by Secretary of State Steve R. Hobbs "on this third day of
+# December 2026"
+# (https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf).
+# It is a scan with no text layer, read in rendered pages. No statewide
+# executive office was on the 2026 ballot: the canvass runs from three
+# initiatives (page 1) straight to Congress (page 2), then legislative and
+# judicial races (pages 3-8), with no "Washington State -" contest. So there
+# are no executive holders-elect. All nine sitting executives won on
+# 2024-11-05, per the signed 2024 canvass (pages 3-4, also read in rendered
+# pages,
+# https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf).
+#
+# Governor and Lieutenant Governor: elected separately. "The Lieutenant
+# Governor is elected independent of the Governor, and serves as the
+# presiding officer of the state Senate."
+# (https://www.sos.wa.gov/elections/candidates/information/descriptions-elected-offices).
+# The 2024 canvass lists them as separate contests ("Washington State -
+# Governor (4-year term)", "Washington State – Lt. Governor (4-year term)").
+#
+# Ballot: top-two for the eight partisan executives and both chambers;
+# nonpartisan for the Superintendent of Public Instruction. "'Primary' or
+# 'primary election' means a procedure for winnowing candidates for public
+# office to a final list of two as part of a special or general election.
+# Each voter has the right to cast a vote for any candidate for each office
+# without any limitation based on party preference or affiliation, of either
+# the voter or the candidate." (RCW 29A.04.127). "Based upon votes cast at
+# the primary, the top two candidates will be certified as qualified to
+# appear on the general election ballot ... Any party preferences are shown
+# for the information of voters only and may in no way limit the options
+# available to voters." (RCW 29A.52.112(2), (4)). Partisan offices are "All
+# state offices, including legislative, except (a) judicial offices and (b)
+# the office of superintendent of public instruction" (RCW 29A.04.110), and
+# "The offices of superintendent of public instruction, justice of the
+# supreme court, ... shall be nonpartisan and the candidates therefor shall
+# be nominated and elected as such." (RCW 29A.52.231). The Secretary of
+# State's voter FAQ: "The two candidates in a nonpartisan race who receive
+# the most votes in the primary are the only candidates allowed to advance
+# to the general election."
+# (https://www.sos.wa.gov/elections/voters/helpful-information/top-two-primary-faqs-voters).
+#
+# Party: on a top-two ballot it is the candidate's stated preference, not a
+# party nomination. "A candidate's preference does not imply that the
+# candidate is nominated or endorsed by the party, or that the party
+# approves of or associates with that candidate." (voter FAQ, above). The
+# label is free text the candidate writes ("(Prefers GOP Party)", "(States
+# No Party Preference)" appear on other lines). All eight partisan holders
+# below stated "(Prefers Democratic Party)" on the 2024 canvass, written as
+# Democrat. The Superintendent is "Nonpartisan" there and has no party.
+#
+# Terms. Four years for all eight constitutional officers (Const. Art. III,
+# Secs. 2-3). The constitution starts terms "on the second Monday in January
+# after their election until otherwise provided by law" (Art. III, Sec. 4),
+# and the law provides otherwise: "The governor, lieutenant governor,
+# secretary of state, treasurer, auditor, attorney general, superintendent
+# of public instruction, commissioner of public lands, and insurance
+# commissioner, shall hold office for the term of four years, and until
+# their successors are elected and qualified; and the term shall commence on
+# the Wednesday after the second Monday of January following their
+# election." (RCW 43.01.010; the same day for the Insurance Commissioner in
+# RCW 48.02.020). Applied to the calendar that gives 2017-01-11, 2021-01-13,
+# 2025-01-15 and 2029-01-10. The Governor's first executive order matches
+# 2025-01-15 ("Signed and sealed ... on this 15th day of January, AD, Two
+# Thousand and Twenty-Five", EO 25-01). All nine are elected in presidential
+# years ("(4-year term)" on each line of the 2024 canvass), so the next
+# regular election, 2028-11-07, is computed from "each election shall be on
+# the first Tuesday after the first Monday in November" (Art. II, Sec. 5;
+# Art. III, Sec. 1 ties the executives' election to the legislature's). No
+# term limits: "While our state does not have term limits for statewide
+# office, I believe we should impose those limits on ourselves"
+# (Superintendent's statement of 2026-11-09). The Treasurer's original
+# one-term limit was removed by Amendment 31 (1956).
+#
+# Left out because they are appointed:
+# - Director of Agriculture and Director of Labor and Industries (the
+#   agriculture and labor commissioners of other states): "There shall be a
+#   chief executive officer of each department to be known as: ... (3) the
+#   director of labor and industries, (4) the director of agriculture ...
+#   Such officers, except the director of fish and wildlife, shall be
+#   appointed by the governor, with the consent of the senate, and hold
+#   office at the pleasure of the governor." (RCW 43.17.020, read in the
+#   2026 RCW Archive's "COMBINEDCHAPTER" PDF for chapter 43.17, because the
+#   section's own PDF there is an empty file).
+# - Unclaimed property is run by the Department of Revenue, whose director
+#   is appointed under the same section ("(11) the director of revenue").
+# Washington has no comptroller or controller (none in Art. III, Sec. 1 or
+# RCW 43.01.010); the Treasurer is the state's "chief financial officer".
+state: WA
+
+offices:
+  # "The executive department shall consist of a governor, lieutenant
+  # governor, secretary of state, treasurer, auditor, attorney general,
+  # superintendent of public instruction, and a commissioner of public lands,
+  # who shall be severally chosen by the qualified electors of the state at
+  # the same time and place of voting as for the members of the legislature."
+  # (Art. III, Sec. 1). "The supreme executive power of this state shall be
+  # vested in a governor, who shall hold his office for a term of four years,
+  # and until his successor is elected and qualified." (Art. III, Sec. 2).
+  # RCW 43.01.010 (quoted at the top).
+  #
+  # Curated, like the other eight: Open States lists only four of
+  # Washington's nine executives (Governor, Lieutenant Governor, Attorney
+  # General, Secretary of State), has no Treasurer, Auditor, Commissioner of
+  # Public Lands, Superintendent or Insurance Commissioner, and ends all four
+  # of its terms on dates other than RCW 43.01.010's 2029-01-10: Ferguson
+  # 2028-12-30, Heck and Brown 2029-01-08, Hobbs 2029-01-01 (checked
+  # 2026-12-04).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2043%20%20TITLE/RCW%20%2043%20.%2001%20%20CHAPTER/RCW%20%2043%20.%2001%20.010.pdf
+      - https://www.sos.wa.gov/elections/candidates/information/descriptions-elected-offices
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+    actions:
+      # Loaded 2026-12-04 with the title "Send Gov. Ferguson an e-message".
+      - label: Send the Governor a message
+        url: https://governor.wa.gov/contacting-governor/contacting-governors-office/send-gov-ferguson-e-message
+
+  # "The lieutenant governor shall be presiding officer of the state senate,
+  # and shall discharge such other duties as may be prescribed by law."
+  # (Art. III, Sec. 16). "The Lieutenant Governor is first in line of
+  # succession and becomes Acting Governor whenever the Governor leaves the
+  # state or is otherwise unable to serve." (Descriptions of Elected
+  # Offices). "The legislature may in its discretion abolish the offices of
+  # the lieutenant governor, auditor and commissioner of public lands." (Art.
+  # III, Sec. 25). Four-year term (Art. III, Sec. 3; RCW 43.01.010).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2043%20%20TITLE/RCW%20%2043%20.%2001%20%20CHAPTER/RCW%20%2043%20.%2001%20.010.pdf
+      - https://www.sos.wa.gov/elections/candidates/information/descriptions-elected-offices
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+    actions:
+      # The home page's /contact-1 link redirects here; loaded 2026-12-04
+      # with the title "My Office — Lieutenant Governor Denny Heck" and the
+      # heading "Contact".
+      - label: Contact the Lieutenant Governor's office
+        url: https://www.ltgov.wa.gov/by-e-mail-phone-and-postal
+
+  # The chief election officer (RCW 29A.04.230, quoted at the top). "The
+  # Secretary of State leads the state Elections Division, Corporations and
+  # Charities Division, state Archives and Library, and other programs and
+  # services. ... The Secretary of State is second in line of succession for
+  # Governor." (Descriptions of Elected Offices). Four-year term (Art. III,
+  # Sec. 3; RCW 43.01.010).
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2029A%20TITLE/RCW%20%2029A.%2004%20%20CHAPTER/RCW%20%2029A.%2004%20.230.pdf
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2043%20%20TITLE/RCW%20%2043%20.%2001%20%20CHAPTER/RCW%20%2043%20.%2001%20.010.pdf
+      - https://www.sos.wa.gov/elections/candidates/information/descriptions-elected-offices
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+    actions:
+      # Redirects to https://voter.votewa.gov/portal2023/login.aspx, which
+      # loaded 2026-12-04 ("VoteWA Voter Portal", "Voter registration and
+      # ballot management portal").
+      - label: Check your voter registration (VoteWA)
+        url: https://voter.votewa.gov/WhereToVote.aspx
+
+  # "The treasurer shall perform such duties as shall be prescribed by law."
+  # (Art. III, Sec. 19). "The Treasurer is a constitutional officer,
+  # independently elected by the people of Washington to manage Washington's
+  # investments, debt, and cash." "The State Treasurer is Washington's chief
+  # financial officer" (https://tre.wa.gov/our-office/meet-mike/role-state-treasurer).
+  # The Treasurer does not run unclaimed property in Washington (Department
+  # of Revenue; see the top). Four-year term (Art. III, Sec. 3; RCW
+  # 43.01.010).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2043%20%20TITLE/RCW%20%2043%20.%2001%20%20CHAPTER/RCW%20%2043%20.%2001%20.010.pdf
+      - https://tre.wa.gov/our-office/meet-mike/role-state-treasurer
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+    actions:
+      # Loaded 2026-12-04 ("Contact Us | Office of the Washington State
+      # Treasurer").
+      - label: Contact the State Treasurer's office
+        url: https://tre.wa.gov/our-office/contact-us
+
+  # "The auditor shall be auditor of public accounts, and shall have such
+  # powers and perform such duties in connection therewith as may be
+  # prescribed by law." (Art. III, Sec. 20). "The Auditor works with state
+  # and local governments to conduct independent financial and performance
+  # audits." (Descriptions of Elected Offices). The legislature may abolish
+  # the office (Art. III, Sec. 25). Four-year term (Art. III, Sec. 3; RCW
+  # 43.01.010).
+  - slug: auditor
+    title: State Auditor
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2043%20%20TITLE/RCW%20%2043%20.%2001%20%20CHAPTER/RCW%20%2043%20.%2001%20.010.pdf
+      - https://www.sos.wa.gov/elections/candidates/information/descriptions-elected-offices
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+    actions:
+      # Loaded 2026-12-04 ("The Citizen Hotline | Office of the Washington
+      # State Auditor"): "Any citizen can report suspected misuse of
+      # government property or waste of taxpayer money."
+      - label: Report government waste or misuse to the Citizen Hotline
+        url: https://sao.wa.gov/report-concern/how-report-concern/citizen-hotline
+
+  # "The attorney general shall be the legal adviser of the state officers,
+  # and shall perform such other duties as may be prescribed by law." (Art.
+  # III, Sec. 21). "The Attorney General serves as legal counsel to the
+  # Governor, members of the Legislature, state officials, and more than 200
+  # state agencies, boards, commissions, colleges, and universities."
+  # (Descriptions of Elected Offices). Four-year term (Art. III, Sec. 3; RCW
+  # 43.01.010).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2043%20%20TITLE/RCW%20%2043%20.%2001%20%20CHAPTER/RCW%20%2043%20.%2001%20.010.pdf
+      - https://www.sos.wa.gov/elections/candidates/information/descriptions-elected-offices
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+    actions:
+      # Loaded 2026-12-04 ("File a Complaint | Washington State").
+      - label: File a consumer complaint with the Attorney General
+        url: https://www.atg.wa.gov/file-complaint
+
+  # "The commissioner of public lands shall perform such duties and receive
+  # such compensation as the legislature may direct." (Art. III, Sec. 23).
+  # "The Commissioner of Public Lands is the head of the Department of
+  # Natural Resources, overseeing management of more than 5 million acres of
+  # state forest, agricultural, range, aquatic, and commercial lands."
+  # (Descriptions of Elected Offices). The slug is the one used for AR, SD
+  # and TX; Washington's office is a wildfire and forest agency more than a
+  # land-sales office. The legislature may abolish the office (Art. III,
+  # Sec. 25). Four-year term (Art. III, Sec. 3; RCW 43.01.010).
+  - slug: land-commissioner
+    title: Commissioner of Public Lands
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2043%20%20TITLE/RCW%20%2043%20.%2001%20%20CHAPTER/RCW%20%2043%20.%2001%20.010.pdf
+      - https://www.sos.wa.gov/elections/candidates/information/descriptions-elected-offices
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+    actions:
+      # Loaded 2026-12-04 ("Burn Restrictions | Department of Natural
+      # Resources").
+      - label: Check current burn restrictions
+        url: https://dnr.wa.gov/wildfire-resources/outdoor-burning/burn-restrictions
+
+  # "The superintendent of public instruction shall have supervision over all
+  # matters pertaining to public schools, and shall perform such specific
+  # duties as may be prescribed by law." (Art. III, Sec. 22). Nonpartisan
+  # (RCW 29A.52.231 and 29A.04.110, quoted at the top); the top two from the
+  # primary advance, as in partisan races (voter FAQ). Four-year term (Art.
+  # III, Sec. 3; RCW 43.01.010).
+  - slug: superintendent-of-public-instruction
+    title: Superintendent of Public Instruction
+    category: statewide
+    seats: 1
+    ballot: nonpartisan
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2029A%20TITLE/RCW%20%2029A.%2052%20%20CHAPTER/RCW%20%2029A.%2052%20.231.pdf
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2043%20%20TITLE/RCW%20%2043%20.%2001%20%20CHAPTER/RCW%20%2043%20.%2001%20.010.pdf
+      - https://www.sos.wa.gov/elections/candidates/information/descriptions-elected-offices
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+    actions:
+      # Loaded 2026-12-04 ("Ask OSPI"). The School Report Card host answered
+      # robots.txt with HTTP 502, so it was not used (hand check).
+      - label: Ask OSPI a question (certification, schools, programs)
+        url: https://ospi.k12.wa.us/about-ospi/contact-us/ask-ospi
+
+  # Statutory, not constitutional: "There shall be an insurance commissioner
+  # of this state who shall be elected at the time and in the manner that
+  # other state officers are elected." (RCW 48.02.010(1)). "The term of
+  # office of the commissioner shall be four years, commencing on the
+  # Wednesday after the second Monday in January after his or her election."
+  # (RCW 48.02.020). Same term and start day as the constitutional officers
+  # (RCW 43.01.010).
+  - slug: insurance-commissioner
+    title: Insurance Commissioner
+    category: statewide
+    seats: 1
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2048%20%20TITLE/RCW%20%2048%20.%2002%20%20CHAPTER/RCW%20%2048%20.%2002%20.010.pdf
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2048%20%20TITLE/RCW%20%2048%20.%2002%20%20CHAPTER/RCW%20%2048%20.%2002%20.020.pdf
+      - https://www.sos.wa.gov/elections/candidates/information/descriptions-elected-offices
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+    actions:
+      # Loaded 2026-12-04 ("File a complaint or check your complaint status |
+      # Office of the Insurance Commissioner").
+      - label: File an insurance complaint or check its status
+        url: https://www.insurance.wa.gov/complaints-appeals-fraud/complaints/file-complaint-or-check-your-complaint-status
+
+  # "The Senate consists of 49 individuals, who serve for 4-year terms. ...
+  # Senator's terms are staggered: Voters elect about half of the Senators in
+  # every even-numbered year's election." (leg.wa.gov Senate page). "They
+  # shall be elected for the term of four years, one-half of their number
+  # retiring every two years." (Art. II, Sec. 6). "The regular term of office
+  # of each senator and representative shall commence on the second Monday in
+  # January following the date of election." (RCW 44.04.021), so the members
+  # elected 2026-11-03 take office 2027-01-11, computed from that rule and
+  # matching the term-expirations page's "Terms expire January 11, 2027".
+  # 24 seats were on the 2026 ballot (Districts 6, 7, 8, 13, 15, 21, 26, 29
+  # to 38, 42 to 48), the 24 the term-expirations page lists as expiring
+  # 2027-01-11; the other 25 expire in January 2029. That page prints
+  # "January 9, 2029", a Tuesday, while RCW 44.04.021 gives 2029-01-08 (hand
+  # check; holders come from Open States, so it matters only as a
+  # cross-check).
+  #
+  # Open States (checked 2026-12-04) lists 49 senators and writes each
+  # district as a plain number, "1" to "49", so no district_names are
+  # needed. Its legislature folder was last updated 2026-10-19, before the
+  # election, so the class seated 2027-01-11 is not in it yet; Open States
+  # still lists the people serving today.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: top-two
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://leg.wa.gov/about-the-legislature/senate/
+      - https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2044%20%20TITLE/RCW%20%2044%20.%2004%20%20CHAPTER/RCW%20%2044%20.%2004%20.021.pdf
+      - https://leg.wa.gov/about-the-legislature/senate/administration/term-expirations/
+
+  # "The House consists of 98 elected officials who serve two-year terms.
+  # Every legislative district in Washington has two representatives who live
+  # in and represent the district. Voters elect the 98 representatives in
+  # every even-numbered year's election." (leg.wa.gov House page). "members of
+  # the house of representatives shall be elected biennially and their term
+  # of office shall be two years" (Art. II, Sec. 5). So seats: 2 in every one
+  # of the 49 districts, the same districts as the Senate ("no
+  # representative district shall be divided in the formation of a
+  # senatorial district", Art. II, Sec. 6). The two are separate contests,
+  # "Legislative District 1 – State Representative Pos. 1 (2-year term) ...
+  # Legislative District 1 – State Representative Pos. 2 (2-year term)"
+  # (2026 canvass, page 3, read in a rendered page); all 98 were on the 2026
+  # ballot. Terms begin 2027-01-11, as for the Senate (RCW 44.04.021).
+  #
+  # Open States (checked 2026-12-04) lists 98 representatives, two in each
+  # district, and writes the district as a plain number ("24") with no
+  # position, so no district_names are needed and "Pos. 1" / "Pos. 2" are
+  # not shown beside the person. As for the Senate, the 2026 class is not
+  # in Open States yet.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 2
+    districts: lower
+    ballot: top-two
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://leg.wa.gov/about-the-legislature/house-of-representatives/
+      - https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2044%20%20TITLE/RCW%20%2044%20.%2004%20%20CHAPTER/RCW%20%2044%20.%2004%20.021.pdf
+      - https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf
+
+holders:
+  # All nine won on 2024-11-05 (2024 canvass, signed 2024-12-04, pages 3-4,
+  # read in rendered pages). Current terms run 2025-01-15 to 2029-01-10, both
+  # computed from RCW 43.01.010 ("the term shall commence on the Wednesday
+  # after the second Monday of January following their election"; see the
+  # top). No executive office was on the 2026 ballot (2026 canvass, signed
+  # 2026-12-03), so there are no holders-elect. The next election,
+  # 2028-11-07, is computed from Art. II, Sec. 5. All nine are named on the
+  # Secretary of State's list of officials
+  # (https://www.sos.wa.gov/elections/voters/helpful-information/elected-officials).
+  # Party: the stated preference on the 2024 canvass (see the top). Ids are
+  # Open States' where it lists the person, in any folder (an id is the
+  # person).
+
+  # 2024 canvass: "Washington State - Governor (4-year term) Bob Ferguson
+  # (Prefers Democratic Party) 2,143,368 Dave Reichert (Prefers Republican
+  # Party) 1,709,818". took_office_on, 2025-01-15, is computed from RCW
+  # 43.01.010 and matches EO 25-01: "Signed and sealed with the official seal
+  # of the state of Washington on this 15th day of January, AD, Two Thousand
+  # and Twenty-Five, at Olympia, Washington. By: /s/ Bob Ferguson Governor".
+  # Open States starts his term 2025-01-09 and ends it 2028-12-30. Open
+  # States id from its executive folder.
+  - id: 117499b6-79e9-4eaf-827d-59c0ed14b7c0
+    office: governor
+    name: Bob Ferguson
+    party: Democrat
+    took_office_on: 2025-01-15
+    terms:
+      - began_on: 2025-01-15
+        ends_on: 2029-01-10
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.sos.wa.gov/elections/voters/helpful-information/elected-officials
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+      - https://governor.wa.gov/sites/default/files/exe_order/25-01%20-%20Reproductive%20Roundtable.pdf
+
+  # "Denny Heck is humbled to serve as Washington's 17th Lieutenant Governor.
+  # First elected in 2020". took_office_on, 2021-01-13, is computed from RCW
+  # 43.01.010 for the 2020 win (Open States: 2021-01-11). 2024 canvass:
+  # "Washington State – Lt. Governor (4-year term) Denny Heck (Prefers
+  # Democratic Party) 2,112,132 Dan Matthews (Prefers Republican Party)
+  # 1,674,025". Open States ends his term 2029-01-08. Open States id from its
+  # executive folder.
+  - id: b1789e29-3532-4554-9ee1-853497224a85
+    office: lieutenant-governor
+    name: Denny Heck
+    party: Democrat
+    took_office_on: 2021-01-13
+    terms:
+      - began_on: 2025-01-15
+        ends_on: 2029-01-10
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.ltgov.wa.gov/aboutdenny
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+
+  # "Steve Hobbs is the 16th and current Secretary of State. He began his
+  # tenure in 2021 and was elected by the people of Washington in 2022 and
+  # 2024. ... Kim Wyman ... resigned during her third term in November 2021"
+  # (Secretary of State history page). He was appointed in November 2021; no
+  # official page read gives the day, so took_office_on is left out (Open
+  # States: 2021-11-22; hand check). His current term is the full term won
+  # in 2024: "Washington State - Secretary of State (4-year term) Steve Hobbs
+  # (Prefers Democratic Party) 2,234,420 Dale Whitaker (Prefers Republican
+  # Party) 1,535,977". Open States ends it 2029-01-01. Open States id from
+  # its executive folder (the current-office record; it also has a retired
+  # record for him as a former senator, 14816361-...).
+  - id: 4a203502-87b1-49f6-8cf2-8cbf4dedb954
+    office: secretary-of-state
+    name: Steve Hobbs
+    party: Democrat
+    terms:
+      - began_on: 2025-01-15
+        ends_on: 2029-01-10
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.sos.wa.gov/about-office/washingtons-secretaries-state-past-and-present
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+
+  # "Mike Pellicciotti (Pelleh-chee-otti) was elected Washington's 24th State
+  # Treasurer in 2020." took_office_on, 2021-01-13, is computed from RCW
+  # 43.01.010 for the 2020 win. 2024 canvass: "Washington State – State
+  # Treasurer (4-year term) Mike Pellicciotti (Prefers Democratic Party)
+  # 2,148,764 Sharon Hanek (Prefers Republican Party) 1,600,370". Open States
+  # has no Treasurer; id from its retired folder (a former representative,
+  # District 30, to 2020).
+  - id: 90c071c5-106f-4b94-a60c-8bb5abaaf2e2
+    office: treasurer
+    name: Mike Pellicciotti
+    party: Democrat
+    took_office_on: 2021-01-13
+    terms:
+      - began_on: 2025-01-15
+        ends_on: 2029-01-10
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://tre.wa.gov/our-office/meet-mike
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+
+  # "Pat McCarthy is the 11th Washington State Auditor and became the first
+  # woman elected to the position when she took the oath of office in 2017.
+  # She is currently serving her third consecutive term as state auditor".
+  # took_office_on, 2017-01-11, is computed from RCW 43.01.010 for the 2016
+  # win. 2024 canvass: "Washington State – State Auditor (4-year term) Pat
+  # (Patrice) McCarthy (Prefers Democratic Party) 2,170,306 Matt Hawkins
+  # (Prefers Republican Party) 1,568,750"; the name is written as her office
+  # writes it. Open States does not list her in any folder, so the id is
+  # minted.
+  - id: 7b8db737-4b31-4f26-bc66-2077845df34f
+    office: auditor
+    name: Pat McCarthy
+    party: Democrat
+    took_office_on: 2017-01-11
+    terms:
+      - began_on: 2025-01-15
+        ends_on: 2029-01-10
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://sao.wa.gov/about-sao/state-auditor-pat-mccarthy
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+
+  # "Nick Brown is Washington State's 19th Attorney General, elected into
+  # office in November 2024." took_office_on, 2025-01-15, is computed from
+  # RCW 43.01.010 (first term). 2024 canvass: "Washington State – Attorney
+  # General (4-year term) Pete Serrano (Prefers Republican Party) 1,669,884
+  # Nick Brown (Prefers Democratic Party) 2,093,570". Open States starts his
+  # term 2025-01-13 and ends it 2029-01-08. Open States id from its executive
+  # folder.
+  - id: 4816d75e-eac4-4ff8-8270-fb79324b93c8
+    office: attorney-general
+    name: Nick Brown
+    party: Democrat
+    took_office_on: 2025-01-15
+    terms:
+      - began_on: 2025-01-15
+        ends_on: 2029-01-10
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.atg.wa.gov/about-nick-brown
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+
+  # "Before being elected to serve as your Commissioner of Public Lands, Dave
+  # spent twelve years representing the diverse working-class suburbs of
+  # South King County in the State House of Representatives."
+  # took_office_on, 2025-01-15, is computed from RCW 43.01.010 (first term).
+  # 2024 canvass: "Washington State – Commissioner of Public Lands (4-year
+  # term) Jaime Herrera Beutler (Prefers Republican Party) 1,765,121 Dave
+  # Upthegrove (Prefers Democratic Party) 1,969,936". Open States has no
+  # Commissioner of Public Lands; id from its retired folder (a former
+  # representative, District 33).
+  - id: 87a26619-be93-4246-9144-adab2d442506
+    office: land-commissioner
+    name: Dave Upthegrove
+    party: Democrat
+    took_office_on: 2025-01-15
+    terms:
+      - began_on: 2025-01-15
+        ends_on: 2029-01-10
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://dnr.wa.gov/commissioner-public-lands-dave-upthegrove
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+
+  # "First elected in 2017, Chris is currently serving in his third term as
+  # Washington's 16th State Superintendent." The election was in 2016 and
+  # the term began in 2017, so took_office_on, 2017-01-11, is computed from
+  # RCW 43.01.010. 2024 canvass: "Washington State – Superintendent of
+  # Public Instruction (4-year term) Chris Reykdal Nonpartisan 1,746,848
+  # David Olson Nonpartisan 1,543,550". No party: the office is nonpartisan.
+  # No next election: "In 2028, I will not seek re-election as Washington's
+  # Superintendent of Public Instruction for a fourth term." (OSPI release
+  # of 2026-11-09). Open States has no Superintendent; id from its retired
+  # folder (a former representative, District 22).
+  - id: db7bdf77-9587-49b2-a837-6232b1e19a7a
+    office: superintendent-of-public-instruction
+    name: Chris Reykdal
+    took_office_on: 2017-01-11
+    terms:
+      - began_on: 2025-01-15
+        ends_on: 2029-01-10
+    sources:
+      - https://ospi.k12.wa.us/about-ospi/superintendent-chris-reykdal
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+      - https://ospi.k12.wa.us/about-ospi/news-center/news-releases/state-superintendent-chris-reykdals-statement-2028-plans
+
+  # "Patty Kuderer was elected in 2024 as Washington's ninth insurance
+  # commissioner." took_office_on, 2025-01-15, is computed from RCW
+  # 48.02.020 and 43.01.010 (first term). 2024 canvass: "Washington State –
+  # Insurance Commissioner (4-year term) Patty Kuderer (Prefers Democratic
+  # Party) 2,091,969 Phil Fortunato (Prefers Republican Party) 1,598,032".
+  # Open States has no Insurance Commissioner; id from its retired folder (a
+  # former senator, District 48, to 2025-01-13).
+  - id: ef6a28f2-da94-4a3f-850a-b005cffa884d
+    office: insurance-commissioner
+    name: Patty Kuderer
+    party: Democrat
+    took_office_on: 2025-01-15
+    terms:
+      - began_on: 2025-01-15
+        ends_on: 2029-01-10
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.insurance.wa.gov/about-us/about-patty-kuderer
+      - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
