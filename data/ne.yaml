@@ -110,6 +110,8 @@
 # Art. IV, Sec. 1 names exactly six elected executives: "The executive
 # officers of the state shall be the Governor, Lieutenant Governor, Secretary
 # of State, Auditor of Public Accounts, State Treasurer, Attorney General".
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch06-ne.md.
 state: NE
 
 offices:
@@ -334,6 +336,267 @@ offices:
       - https://nebraskalegislature.gov/senators/senator_list.php
       - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch06-ne.md
+  # (read 2026-12-05).
+  #
+  # Two bodies are in scope, and both have a voter role, so none is left out
+  # as appointed: the Public Service Commission is elected (Art. IV, Sec. 20;
+  # 32-509), and the Supreme Court's judges face retention votes (Art. V,
+  # Sec. 21(3); both quoted below). The Court of Appeals and the trial courts
+  # also face retention but are out of scope as intermediate and trial
+  # courts, not because they are appointed.
+  #
+  # Hosts: every host read was open (robots.txt read 2026-12-05 on
+  # nebraskalegislature.gov, sos.nebraska.gov, psc.nebraska.gov,
+  # governor.nebraska.gov and nebraskajudicial.gov; none names an AI user
+  # agent). supremecourt.nebraska.gov redirects to nebraskajudicial.gov (even
+  # its robots.txt answers HTTP 301), so the court's pages are cited on
+  # nebraskajudicial.gov.
+  #
+  # Holders are curated for both: Open States has no commissioner or judge
+  # role in data/ne (executive folder: Pillen, Kelly, Hilgers, Evnen only;
+  # checked 2026-12-05).
+
+  # Public Service Commission. "There shall be a Public Service Commission,
+  # consisting of not less than three nor more than seven members, as the
+  # Legislature shall prescribe, whose term of office shall be six years ...
+  # Commissioners shall be elected by districts of substantially equal
+  # population as the Legislature shall provide." (Art. IV, Sec. 20). "The
+  # commissioners shall be elected on the partisan ballot. (2) Each public
+  # service commissioner shall be elected for a term of six years. One public
+  # service commissioner from public service commissioner district number one
+  # and one public service commissioner from public service commissioner
+  # district number three shall be elected at the statewide general election
+  # in 1994 and each six years thereafter. ... district number four and ...
+  # district number five shall be elected at the statewide general election
+  # in 1992 and each six years thereafter. One public service commissioner
+  # from public service commissioner district number two shall be elected at
+  # the statewide general election in 1996 and each six years thereafter."
+  # (32-509). The SoS agrees: "Districts 1 & 3: Elect ... 2024, 2030 District
+  # 2: Elect ... 2026, 2032 Districts 4 & 5: Elect ... 2028, 2034 Partisan
+  # ballot 6-year term" (Elected Offices for the 2026 Elections).
+  #
+  # Ballot: party-nominated. Partisan ballot (32-509), and parties nominate
+  # in the primary: "Public Service Commissioner Partisan Primary: Candidates
+  # file for office by political party. ... Nominees per Office: Top
+  # vote-getter per political party." (2026 primary canvass, page 33). The
+  # general canvass prints "(Republican)" and "(Democratic)" beside each
+  # candidate.
+  #
+  # Districts: voters in each district elect that district's one
+  # commissioner ("Commissioners shall be elected by districts", above;
+  # "the State of Nebraska is hereby divided into five public service
+  # commissioner districts, and each public service commissioner district
+  # shall be entitled to one member. (2) The numbers and boundaries of the
+  # districts are designated and established by maps identified and labeled
+  # as maps PSC21-39001, PSC21-39001-1, ... and PSC21-39001-5", 75-101.01).
+  # The 2026 District 2 race drew votes from Douglas County only (canvass
+  # page 25). So `districts: public-service-commission`, one seat each,
+  # codes "1" to "5". The statute lists no counties; the official map is
+  # PSC21-39001 on the SoS District Maps page
+  # (https://sos.nebraska.gov/elections/district-subdivision-maps: statewide
+  # map https://sos.nebraska.gov/sites/default/files/doc/elections/maps/PSC/PSC%2C%20State.pdf,
+  # Douglas County detail
+  # https://sos.nebraska.gov/sites/default/files/doc/elections/maps/PSC/PSC%2C%20Douglas.pdf,
+  # shapefile https://sos.nebraska.gov/sites/default/files/doc/PSC21-39001.zip).
+  # Douglas County is split between Districts 2 (east) and 3 (west), so its
+  # line needs that map; every other county is whole. Whole-county lists,
+  # from the canvass county rows and the PSC's own commissioner pages:
+  #   District 1 (8): Cass, Gage, Johnson, Lancaster, Nemaha, Otoe, Pawnee,
+  #     Richardson (2024 canvass page 20; PSC: "District 1, comprised of
+  #     eight counties in Southeast Nebraska").
+  #   District 2: eastern Douglas only (2026 canvass page 25, single row
+  #     "Douglas 41,798 90,792"; PSC: "District 2 encompasses all of eastern
+  #     Douglas County").
+  #   District 3: Sarpy, Saunders and western Douglas (2024 canvass page 20;
+  #     PSC: "District 3, which covers Sarpy, Saunders, and western Douglas
+  #     Counties").
+  #   District 4 (31): Adams, Antelope, Boone, Burt, Butler, Cedar, Clay,
+  #     Colfax, Cuming, Dakota, Dixon, Dodge, Fillmore, Hamilton, Jefferson,
+  #     Knox, Madison, Merrick, Nance, Nuckolls, Pierce, Platte, Polk, Saline,
+  #     Seward, Stanton, Thayer, Thurston, Washington, Wayne, York (2022
+  #     canvass page 20).
+  #   District 5 (51): Arthur, Banner, Blaine, Box Butte, Boyd, Brown,
+  #     Buffalo, Chase, Cherry, Cheyenne, Custer, Dawes, Dawson, Deuel, Dundy,
+  #     Franklin, Frontier, Furnas, Garden, Garfield, Gosper, Grant, Greeley,
+  #     Hall, Harlan, Hayes, Hitchcock, Holt, Hooker, Howard, Kearney, Keith,
+  #     Keya Paha, Kimball, Lincoln, Logan, Loup, McPherson, Morrill, Perkins,
+  #     Phelps, Red Willow, Rock, Scotts Bluff, Sheridan, Sherman, Sioux,
+  #     Thomas, Valley, Webster, Wheeler (2022 canvass page 20; PSC: "the 51
+  #     counties that comprise the vast 5th District").
+  #
+  # What it does: despite the name, its listed duties include no electric
+  # rates. It "regulates telecommunications carriers, natural gas
+  # jurisdictional utilities, major oil pipelines, railroad safety, household
+  # goods movers and passenger carriers, grain warehouses and dealers,
+  # construction of manufactured and modular homes and recreational vehicles,
+  # high voltage electric transmission lines, and private water company
+  # rates" (https://psc.nebraska.gov/administration/history-commission).
+  # Public power district boards are elected separately (local, 32-512).
+  #
+  # Vacancies are filled by the Governor (32-567(1)) for the rest of the
+  # term, with no special election. "Each public service commissioner shall
+  # be a resident of the district from which he or she is elected. ... (3) A
+  # commissioner shall not hold any other office" (75-101). The Legislature
+  # canvasses PSC races again at its next session ("The votes cast for the
+  # officers of the executive departments of this state and members of the
+  # Public Service Commission shall be canvassed by the Legislature at its
+  # next regular session.", 32-1039); the 2026 result is taken as certified
+  # on the Board of State Canvassers' report, as for the executives (see the
+  # top). Term days: Art. XVII, Sec. 5 (quoted at the top); "Public Service
+  # Commissioner Term Length: Six years. ... Term Start: January 7, 2027."
+  # (2026 canvass page 25).
+  - slug: public-service-commission
+    title: Public Service Commissioner
+    category: commission
+    seats: 1
+    districts: public-service-commission
+    ballot: party-nominated
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://nebraskalegislature.gov/laws/display-fullconst.php?print=false
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=32-509
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=75-101.01
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=75-101
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/Candidates/Elected_Offices_and_Maps.pdf
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_Primary_Canvass_Book.pdf
+      - https://psc.nebraska.gov/administration/history-commission
+      - https://psc.nebraska.gov/administration/psc-commissioners
+    actions:
+      # Loaded 2026-12-05 (HTTP 200): "Telecommunications Department
+      # Complaint Form", "Natural Gas Department Complaint Form",
+      # "Transportation Department Complaint Form".
+      - label: File a complaint with the Nebraska Public Service Commission
+        url: https://psc.nebraska.gov/for-consumers/file-complaint
+
+  # Supreme Court. "The Supreme Court shall consist of seven judges, one of
+  # whom shall be the Chief Justice." (Art. V, Sec. 2). "The Supreme Court
+  # consists of a Chief Justice and six associate justices. The Chief
+  # Justice, who represents the state at large, is appointed by the Governor
+  # from a statewide list of candidates selected by a judicial nominating
+  # commission. The six remaining associate justices are chosen by the same
+  # judicial nominating commission procedure but each represents one of six
+  # districts." (https://nebraskajudicial.gov/courts/supreme-court).
+  #
+  # Selection: retention only, never contested. Vacancies are "filled by the
+  # Governor from a list of at least two nominees presented to him by the
+  # appropriate judicial nominating commission" (Art. V, Sec. 21(1)), and
+  # "(3) At the next general election following the expiration of three years
+  # from the date of appointment ... and every six years thereafter as long
+  # as such judge retains office, each Justice or Judge of the Supreme Court
+  # ... shall have his right to remain in office subject to approval or
+  # rejection by the electorate ... In the case of the Chief Justice of the
+  # Supreme Court, the electorate of the entire state shall vote on the
+  # question of approval or rejection. In the case of any Judge of the
+  # Supreme Court, other than the Chief Justice, ... the electorate of the
+  # district from which such judge was selected shall vote on the question of
+  # such approval or rejection." (Art. V, Sec. 21(3)). "A judge must run for
+  # retention in office in the first general election that occurs more than
+  # three (3) years after his or her appointment, and every six (6) years
+  # thereafter." (voters' guide). A judge voted down leaves at the end of the
+  # term (24-817).
+  #
+  # Ballot: nonpartisan. The question goes "to the appropriate electorate at
+  # the next general election, on the nonpolitical ballot ... \"Shall Judge
+  # ... be retained in office? .... Yes .... No\"" (24-815). No holder has a
+  # party.
+  #
+  # Districts: each associate judge is retained only by the voters of the
+  # district (Sec. 21(3), above), so the districts are voting districts, not
+  # residency labels. "The Legislature shall divide the state into six
+  # contiguous and compact districts ... numbered from one to six" (Art. V,
+  # Sec. 5); "Each district shall be entitled to one Supreme Court judge. (2)
+  # The numbers and boundaries of the districts are designated and
+  # established by maps identified and labeled as maps SUP21-39001,
+  # SUP21-39001-1, ... and SUP21-39001-6" (24-201.02). So `districts:
+  # supreme-court`, one seat each, codes "1" to "6". Official map: SUP21-39001
+  # on the SoS District Maps page
+  # (https://sos.nebraska.gov/elections/district-subdivision-maps: statewide
+  # map https://sos.nebraska.gov/sites/default/files/doc/elections/maps/Supreme_Court/Supreme%20Court%2C%20State.pdf,
+  # Douglas and Sarpy details Supreme%20Court%2C%20Douglas.pdf and
+  # Supreme%20Court%2C%20Sarpy.pdf in the same folder, shapefile
+  # https://sos.nebraska.gov/sites/default/files/doc/SUP21-39001.zip).
+  # Douglas County is split three ways (Districts 2, 3, 4) and Sarpy two ways
+  # (3, 4), so those lines need the map. Whole-county lists, from canvass
+  # county rows (checked against each printed total) and the Governor's
+  # releases:
+  #   District 1: Lancaster (2024 canvass page 26, single row "Lancaster
+  #     89,834 28,310").
+  #   District 2: part of Douglas ("The Nebraska Supreme Court Second
+  #     Judicial District consists of Douglas County.", Governor's release of
+  #     2025-11-10; only part, since Districts 3 and 4 also drew Douglas votes
+  #     in 2022).
+  #   District 3 (18 whole, plus parts of Douglas and Sarpy): Antelope, Boone,
+  #     Boyd, Burt, Cedar, Cuming, Dakota, Dixon, Dodge, Holt, Knox, Madison,
+  #     Pierce, Stanton, Thurston, Washington, Wayne, Wheeler (2022 canvass
+  #     page 27, Cassel, "Total 67,276 25,648").
+  #   District 4: parts of Douglas and Sarpy (2022 canvass page 27, Papik,
+  #     "Total 53,844 26,586").
+  #   District 5 (25): Butler, Cass, Clay, Colfax, Fillmore, Gage, Hall,
+  #     Hamilton, Jefferson, Johnson, Merrick, Nance, Nemaha, Nuckolls, Otoe,
+  #     Pawnee, Platte, Polk, Richardson, Saline, Saunders, Seward, Thayer,
+  #     Webster, York (Governor's release of 2025-01-02, quoted under
+  #     Bergevin; the Governor's 2024-10-25 release gave only six of these, so
+  #     the 25-county list, which places every remaining county, is used).
+  #   District 6 (47): Adams, Arthur, Banner, Blaine, Box Butte, Brown,
+  #     Buffalo, Chase, Cherry, Cheyenne, Custer, Dawes, Dawson, Deuel, Dundy,
+  #     Franklin, Frontier, Furnas, Garden, Garfield, Gosper, Grant, Greeley,
+  #     Harlan, Hayes, Hitchcock, Hooker, Howard, Kearney, Keith, Keya Paha,
+  #     Kimball, Lincoln, Logan, Loup, McPherson, Morrill, Perkins, Phelps, Red
+  #     Willow, Rock, Scotts Bluff, Sheridan, Sherman, Sioux, Thomas, Valley
+  #     (2022 canvass pages 27-28, Freudenberg, "Total 67,676 21,172").
+  #
+  # The Chief Justice is a seventh, statewide seat: appointed from a
+  # statewide nominating commission's list ("There shall be a judicial
+  # nominating commission for the Chief Justice of the Supreme Court and one
+  # for each judicial district of the Supreme Court", Art. V, Sec. 21(4)) and
+  # retained by "the electorate of the entire state" (Sec. 21(3)). This
+  # file's rules cannot hold that seat in this office: an office with
+  # `districts` needs a district on every holder ("give a district exactly
+  # when supreme-court is elected by district", models.py), and the Chief
+  # Justice has none. So the Chief Justice's row (Jeffrey J. Funke) is left
+  # out until the rules allow a statewide seat beside district seats; see
+  # the note in the holders.
+  #
+  # Terms: an appointee "enters upon full term of office upon appointment and
+  # qualification" (annotation to Art. V, Sec. 21, Garrotto v. McManus, 185
+  # Neb. 644 (1970)); a retained judge's new term starts on the general
+  # term-start day, which the canvass prints for retention: "Judicial
+  # Retention Term Length: Six years. ... Term Start: January 7, 2027.
+  # Statutory Reference: Neb. Const. Art. V-21, §§ 24-813 to 820" (2026
+  # canvass page 31). No mandatory retirement age was found (24-708 only
+  # allows retirement at 65). No Supreme Court judge was on the 2026 ballot:
+  # the SoS's "List of Judges Who Filed For Retention, November 3, 2026
+  # General Election"
+  # (https://sos.nebraska.gov/sites/default/files/doc/elections/2026/Final_List_of_Judges_Who_Filed_for_Retention_List_8.3.26.pdf)
+  # has none, and the canvass's retention section starts with the Court of
+  # Appeals.
+  - slug: supreme-court
+    title: Judge of the Supreme Court
+    category: court
+    seats: 1
+    districts: supreme-court
+    ballot: nonpartisan
+    selection: retention
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://nebraskalegislature.gov/laws/display-fullconst.php?print=false
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=24-201.02
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=24-815
+      - https://nebraskalegislature.gov/laws/statutes.php?statute=24-817
+      - https://nebraskajudicial.gov/courts/supreme-court
+      - https://nebraskajudicial.gov/administration/public/voters%E2%80%99-guide-nebraska%E2%80%99s-judicial-retention-elections
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/Final_List_of_Judges_Who_Filed_for_Retention_List_8.3.26.pdf
+    actions:
+      # Loaded 2026-12-05 (HTTP 200): "Supreme Court Opinions ... Online
+      # Opinion Library".
+      - label: Read Nebraska Supreme Court opinions
+        url: https://nebraskajudicial.gov/courts/supreme-court/opinions
+
 holders:
   # Current terms run 2023-01-05 to 2027-01-07; the terms won on 2026-11-03
   # run 2027-01-07 (stated: "Term Start: January 7, 2027.", canvass page 17)
@@ -530,3 +793,394 @@ holders:
       - https://auditors.nebraska.gov/About_Us/AboutAuditor.html
       - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
       - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+
+  # ---- Public Service Commission (pass 2, 2026-12-05) ----
+  # Who sits: "District 1- Dan Watermeier", "District 2- Christian Mirch",
+  # "District 3- Tim Schram", "District 4- Eric Kamler", "District 5- Kevin
+  # Stocker" (https://psc.nebraska.gov/administration/psc-commissioners,
+  # read 2026-12-05). The PSC's home-page district map is stale (it still
+  # links Rhoades, Johnson and Ridder, who left in 2022-2023); the
+  # Commissioners page and each commissioner's page are current.
+  # Party: the canvass label ("(Republican)") for the four who were on a PSC
+  # ballot; Mirch's from the Blue Book (see his row). Term starts: "Term
+  # Start: January 9, 2025" (2024 canvass page 20) and "Term Start: January
+  # 7, 2027" (2026 canvass page 25), or the PSC's own oath release for 2023.
+  # Term ends are computed from Art. XVII, Sec. 5 (quoted at the top) and
+  # match the Blue Book's "Term Expires" month and year. Next elections: the
+  # year from 32-509's cycle (quoted at the office) and the SoS PDF, the day
+  # from Art. XVII, Sec. 4 ("the Tuesday succeeding the first Monday of
+  # November"); 2028-11-07, 2030-11-05 and 2032-11-02 are each that Tuesday.
+  # Ids: Open States has no PSC role; its retired folder has Watermeier (a
+  # former senator) and its legislature folder has DeBoer (a sitting
+  # senator), whose ids are used below. The rest have no Open States file in
+  # data/ne (checked 2026-12-05), so their ids were minted 2026-12-05.
+
+  # District 1. "Dan Watermeier was elected to the Nebraska Public Service
+  # Commission (PSC) in November 2018 for a six-year term representing
+  # District 1" (PSC page). took_office_on is stated: "On Thursday, January
+  # 10, newly elected and appointed public officials were sworn-in. ...
+  # Commissioner Dan Watermeier, 57, Syracuse, begins his first term as a
+  # member of the Public Service Commission representing District 1." (PSC
+  # release of 2019-01-10). Re-elected unopposed in 2024: "District 1 ... Dan
+  # Watermeier✔ ... (Republican) ... Total 137,263" (2024 canvass page 20);
+  # current term 2025-01-09 (stated, above) to 2031-01-09 (computed from Art.
+  # XVII, Sec. 5; Blue Book "January 2031"). Next election 2030-11-05
+  # (32-509: 1994 and each six years). Open States id from
+  # retired/Dan-Watermeier-5db22a7c-be3a-4084-8aea-c2085f7a7911.yml (his
+  # District 1 legislature role ended 2019-01-08): the same person.
+  - id: 5db22a7c-be3a-4084-8aea-c2085f7a7911
+    office: public-service-commission
+    district: "1"
+    name: Dan Watermeier
+    party: Republican
+    took_office_on: 2019-01-10
+    terms:
+      - began_on: 2025-01-09
+        ends_on: 2031-01-09
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://psc.nebraska.gov/administration/psc-commissioners
+      - https://psc.nebraska.gov/administration/dan-watermeier
+      - https://psc.nebraska.gov/for-consumers/psc-commissioners-sworn
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2024/2024%20General%20Canvass%20Book.pdf
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+
+  # District 2, outgoing. Appointed to the rest of Crystal Rhoades's term:
+  # "Nebraska Governor Jim Pillen announced he is appointing Christian Mirch
+  # to serve as the District 2 Commissioner on the Nebraska Public Service
+  # Commission. The position was previously held by Crystal Rhoades who was
+  # elected last fall to serve as the Douglas County Clerk of the District
+  # Court." (Governor's release of 2023-01-27); "appointed in January 2023,
+  # by Governor Jim Pillen to serve the remaining four-years of a six-year
+  # term representing District 2" (PSC page). took_office_on and the term's
+  # start are the appointment day, "Appointed to Public Service Commission:
+  # Jan. 27, 2023" (Blue Book, PDF page 678); his oath day was not found
+  # (his first Commission meeting was 2023-02-08, PSC release). The term ends
+  # 2027-01-07, the day his successor's term starts ("Term Start: January 7,
+  # 2027", 2026 canvass page 25; Blue Book "January 2027"). He did not run in
+  # 2026 (the primary nominees were McCann and DeBoer), so no next election.
+  # Party: Republican from the Nebraska Blue Book 2024-2025, an official
+  # state publication of the Legislature ("Republican.", PDF page 678;
+  # "Christian Mirch (R)" in its holder list). He was never on a PSC ballot
+  # (the 2022 canvass lists him only in the nonpartisan Legislative District
+  # 6 race), so no ballot label exists; the Blue Book is the only official
+  # page that states his party. Minted id.
+  - id: 42cbe2b3-8bd5-4ecf-b4ae-ff089d7f8b82
+    office: public-service-commission
+    district: "2"
+    name: Christian Mirch
+    party: Republican
+    took_office_on: 2023-01-27
+    terms:
+      - began_on: 2023-01-27
+        ends_on: 2027-01-07
+    sources:
+      - https://psc.nebraska.gov/administration/psc-commissioners
+      - https://psc.nebraska.gov/administration/christian-mirch
+      - https://governor.nebraska.gov/governor-pillen-appoints-public-service-commissioner-district-2
+      - https://psc.nebraska.gov/for-consumers/psc-welcomes-newly-appointed-second-district-commissioner-christian-mirch
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+
+  # District 2, holder-elect. "Public Service Commissioner District 2 – Six
+  # Year Term Dennis McCann Wendy DeBoer ✓ ... (Republican) (Democratic)
+  # Total 41,798 90,792 Douglas 41,798 90,792" (2026 canvass page 25). Listed
+  # as certified on the Board of State Canvassers' official report, which the
+  # SoS posts as "the official certified 2026 General election results"
+  # (https://sos.nebraska.gov/elections; the Board met 2026-11-30; see the
+  # top). The Legislature's own canvass of PSC races (32-1039) comes at its
+  # 2027-01-06 session; a 49,000-vote margin allows no recount. Party:
+  # canvass label "(Democratic)", written as the noun. took_office_on and the
+  # term's start are stated ("Term Start: January 7, 2027", page 25); the
+  # end, 2033-01-06, is computed from Art. XVII, Sec. 5 (January 1, 2033 is a
+  # Saturday). Next election 2032-11-02 (32-509: 1996 and each six years;
+  # SoS PDF "2032").
+  # She is the sitting senator for Legislative District 10, and her
+  # Legislature term ends 2027-01-06, when the new Legislature convenes
+  # ("Legislature ... Term Start: January 6, 2027", 2026 canvass), the day
+  # before her PSC term begins, so she never holds both (75-101(3) bars a
+  # commissioner from any other office). Open States id from
+  # legislature/Wendy-DeBoer-bc906a77-5932-4042-9ede-a13b24924236.yml (her
+  # current legislature file): the same person, so the same id.
+  - id: bc906a77-5932-4042-9ede-a13b24924236
+    office: public-service-commission
+    district: "2"
+    name: Wendy DeBoer
+    party: Democrat
+    took_office_on: 2027-01-07
+    terms:
+      - began_on: 2027-01-07
+        ends_on: 2033-01-06
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+      - https://sos.nebraska.gov/elections
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_Primary_Canvass_Book.pdf
+
+  # District 3. "First elected to the Nebraska Public Service Commission in
+  # 2006, Commissioner Tim Schram is serving his fourth term. Commissioner
+  # Schram represents District 3, which covers Sarpy, Saunders, and western
+  # Douglas Counties" (PSC page). took_office_on, 2007-01-04, is computed
+  # from Art. XVII, Sec. 5 for his 2006 election (January 1, 2007 was a
+  # Monday, so the rule is not ambiguous); the Blue Book gives "Tim Schram
+  # (R) .... 2007-" and no oath record was found. Re-elected unopposed in
+  # 2024: "District 3 ... Tim Schram✔ ... (Republican) ... Total 162,613"
+  # (2024 canvass page 20); current term 2025-01-09 (stated) to 2031-01-09
+  # (computed; Blue Book "January 2031"). Commission chair for 2026 ("re-elected
+  # Tim Schram of Gretna to serve as chair for 2026", PSC release of
+  # 2026-01-06), a note, not a seat. Next election 2030-11-05. Minted id.
+  - id: bc180ee6-c244-4751-8fcd-e7f048f4ab8e
+    office: public-service-commission
+    district: "3"
+    name: Tim Schram
+    party: Republican
+    took_office_on: 2007-01-04
+    terms:
+      - began_on: 2025-01-09
+        ends_on: 2031-01-09
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://psc.nebraska.gov/administration/psc-commissioners
+      - https://psc.nebraska.gov/tim-schram
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2024/2024%20General%20Canvass%20Book.pdf
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+      - https://psc.nebraska.gov/for-consumers/commissioners-elect-2026-leadership
+
+  # Districts 4 and 5, both elected unopposed in 2022 (2022 canvass page 20:
+  # "District 4 – Six Year Term Eric Kamler ... (Republican) ... Total
+  # 104,862"; "District 5 – Six Year Term Kevin Stocker ... (Republican) ...
+  # Total 102,665"). took_office_on and the term's start are stated: "The
+  # Nebraska State Capitol was the site on Thursday, January 5, for the
+  # swearing-in of Nebraska Public Service Commissioners Eric Kamler, and
+  # Kevin Stocker. The public inaugural ceremony held in the Legislative
+  # Chambers marked the beginning of a six-year term for both Commissioners."
+  # (PSC release of 2023-01-05). Term end 2029-01-04, computed from Art.
+  # XVII, Sec. 5 (Blue Book "January 2029"). Next election 2028-11-07
+  # (32-509: 1992 and each six years). Minted ids.
+  - id: 8e756927-f373-4249-a9c9-70eec5c3eeed
+    office: public-service-commission
+    district: "4"
+    name: Eric Kamler
+    party: Republican
+    took_office_on: 2023-01-05
+    terms:
+      - began_on: 2023-01-05
+        ends_on: 2029-01-04
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://psc.nebraska.gov/administration/psc-commissioners
+      - https://psc.nebraska.gov/administration/eric-kamler
+      - https://psc.nebraska.gov/for-consumers/psc-commissioners-kamler-stocker-sworn-during-capitol-ceremony
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2022/2022%20General%20Canvass%20Book.pdf
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+
+  - id: dd31cc94-a70c-4543-bfce-0207a3a84465
+    office: public-service-commission
+    district: "5"
+    name: Kevin Stocker
+    party: Republican
+    took_office_on: 2023-01-05
+    terms:
+      - began_on: 2023-01-05
+        ends_on: 2029-01-04
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://psc.nebraska.gov/administration/psc-commissioners
+      - https://psc.nebraska.gov/administration/kevin-stocker
+      - https://psc.nebraska.gov/for-consumers/psc-commissioners-kamler-stocker-sworn-during-capitol-ceremony
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2022/2022%20General%20Canvass%20Book.pdf
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+
+  # ---- Supreme Court (pass 2, 2026-12-05) ----
+  # Who sits: "Hon. Jeffrey J. Funke, Chief Justice", "Hon. Stephanie F.
+  # Stacy District: 1", "Hon. Derek R. Vaughn District: 2", "Hon. William B.
+  # Cassel District: 3", "Hon. Jonathan J. Papik District: 4", "Hon. Jason
+  # M. Bergevin District: 5", "Hon. John R. Freudenberg District: 6"
+  # (https://nebraskajudicial.gov/courts/supreme-court/supreme-court-justices,
+  # read 2026-12-05). No seat is vacant. No party (nonpartisan ballot).
+  # took_office_on is each judge's first day on the court, from the Blue
+  # Book ("Took office as Nebraska Supreme Court Judge: ...") and the
+  # Judicial Branch's FY2026 Annual Report ("Judicial Oath: ...",
+  # https://nebraskajudicial.gov/sites/default/files/publication-report-files/Annual-Report-of-Nebraska-Administrative-Office-of-the-Courts-and-Probation-26.pdf).
+  # Current terms: a retained judge's began on the general term-start day
+  # after the retention vote (2025-01-09 after 2024, stated: "Term Start:
+  # January 9, 2025", 2024 canvass; 2023-01-05 after 2022, computed from Art.
+  # XVII, Sec. 5, as the 2022 canvass prints no start); an appointee's began
+  # on qualification (Garrotto annotation, quoted at the office) and runs
+  # until the term after the first retention vote begins. Ends computed from
+  # Art. XVII, Sec. 5, matching the Blue Book's "Term Expires" where it has
+  # the judge. Next retention: Art. V, Sec. 21(3) ("At the next general
+  # election following the expiration of three years from the date of
+  # appointment ... and every six years thereafter", quoted at the office),
+  # applied to each appointment day or last retention, with the day from Art.
+  # XVII, Sec. 4. No judge was on the 2026 ballot (see the office), so there
+  # are no holders-elect. None of the seven has an Open States file in data/ne
+  # and none is a pass 1 holder here, so each listed judge's id was minted
+  # 2026-12-05.
+  #
+  # Chief Justice: no row. Jeffrey J. Funke holds the statewide Chief
+  # Justice seat ("Took office as Nebraska Supreme Court Chief Justice: Nov.
+  # 1, 2024", Blue Book PDF page 749; Governor's release of 2024-10-25,
+  # https://governor.nebraska.gov/gov-pillen-appoints-jeffrey-j-funke-chief-justice-nebraska-supreme-court:
+  # "He will move to the role of chief justice on Nov. 1"; on the court since
+  # 2016-08-02 in the District 5 seat; next retention 2028-11-07, statewide,
+  # computed from the 2024-10-25 appointment). A row for him would need
+  # `district`, because this office is elected by district, and the Chief
+  # Justice seat has no district (see the office), so the validator would
+  # reject it. He is left out until the rules allow a statewide seat beside
+  # district seats.
+
+  # District 1. "Took office as Nebraska Supreme Court Judge: Sept. 28, 2015,
+  # to replace retiring Judge Kenneth C. Stephan; retained in office 2018 and
+  # 2024" (Blue Book, PDF page 749); "Judicial Oath: September 28, 2015"
+  # (Annual Report). 2024 retention: "Judge of the Supreme Court District 1
+  # Judge Stephanie F. Stacy County Yes✔ No Total 89,834 28,310" (2024 canvass
+  # page 26). Current term 2025-01-09 (stated, "Term Start: January 9, 2025")
+  # to 2031-01-09 (computed; Blue Book "January 2031"). Next retention
+  # 2030-11-05: retained 2024-11-05, "every six years thereafter".
+  - id: 59394cba-b96f-45cf-adcc-1860ecf6a14b
+    office: supreme-court
+    district: "1"
+    name: Stephanie F. Stacy
+    took_office_on: 2015-09-28
+    terms:
+      - began_on: 2025-01-09
+        ends_on: 2031-01-09
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://nebraskajudicial.gov/courts/supreme-court/supreme-court-justices
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2024/2024%20General%20Canvass%20Book.pdf
+
+  # District 2, the one appointment that took effect in 2026. "Judge Derek R.
+  # Vaughn of the Douglas County District Court was appointed to the Nebraska
+  # Supreme Court on November 10, 2025. ... He fills the vacancy created in
+  # the 2nd District for the Supreme Court by the retirement of Justice
+  # Lindsey Miller-Lerman." (court news item of 2025-11-12); Governor's
+  # release of 2025-11-10 ("Today, Governor Jim Pillen announced his
+  # appointment of the Honorable Derek Ray Vaughn ... representing the Second
+  # Judicial District"). took_office_on and the term's start: "JUSTICE DEREK
+  # R. VAUGHN District 2 - Omaha Judicial Oath: January 2, 2026" (Annual
+  # Report, page 6); an appointee's term begins on qualification (Garrotto).
+  # Next retention 2030-11-05, computed from the three-year rule: appointed
+  # 2025-11-10, so his three years end 2028-11-10, three days after the
+  # 2028-11-07 general election, and the next general election after that is
+  # 2030-11-05 (Art. V, Sec. 21(3); counting from his oath gives the same
+  # year). The SoS's 2028 retention filing list will confirm it. Term end
+  # 2031-01-09, computed: the term after a 2030 retention begins then (Art.
+  # XVII, Sec. 5).
+  - id: 00db67ad-1d7a-47dd-bf99-f31035876bcd
+    office: supreme-court
+    district: "2"
+    name: Derek R. Vaughn
+    took_office_on: 2026-01-02
+    terms:
+      - began_on: 2026-01-02
+        ends_on: 2031-01-09
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://nebraskajudicial.gov/courts/supreme-court/supreme-court-justices
+      - https://nebraskajudicial.gov/administration/news/douglas-county-district-court-judge-derek-vaughn-appointed-nebraska-supreme-court
+      - https://governor.nebraska.gov/gov-pillen-appoints-derek-vaughn-associate-supreme-court-justice
+      - https://nebraskajudicial.gov/sites/default/files/publication-report-files/Annual-Report-of-Nebraska-Administrative-Office-of-the-Courts-and-Probation-26.pdf
+      - https://nebraskajudicial.gov/courts/hon-derek-r-vaughn
+
+  # District 3. "Took Office as Nebraska Supreme Court Judge: May 9, 2012, to
+  # replace Judge John M. Gerrard, who was appointed to the federal bench;
+  # retained in office 2016 and 2022" (Blue Book, PDF page 750); "Judicial
+  # Oath: May 9, 2012" (Annual Report). 2022 retention: "District 3 Judge
+  # William B. Cassel ... Total 67,276 25,648" (2022 canvass pages 26-27).
+  # Current term 2023-01-05 to 2029-01-04, both computed from Art. XVII,
+  # Sec. 5 (Blue Book "January 2029"). Next retention 2028-11-07: retained
+  # 2022-11-08 plus six years.
+  - id: 69c41afa-efe6-43dd-9b71-16411c75d50e
+    office: supreme-court
+    district: "3"
+    name: William B. Cassel
+    took_office_on: 2012-05-09
+    terms:
+      - began_on: 2023-01-05
+        ends_on: 2029-01-04
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://nebraskajudicial.gov/courts/supreme-court/supreme-court-justices
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2022/2022%20General%20Canvass%20Book.pdf
+
+  # District 4. "Took office as Nebraska Supreme Court Judge: April 11, 2018,
+  # to replace Judge Max J. Kelch, who resigned; retained in office 2022"
+  # (Blue Book, PDF page 751); "Judicial Oath: April 11, 2018" (Annual
+  # Report). 2022 retention: "District 4 Judge Jonathan J. Papik ... Total
+  # 53,844 26,586" (2022 canvass page 27). Current term 2023-01-05 to
+  # 2029-01-04, computed as for Cassel. Next retention 2028-11-07: retained
+  # 2022 plus six years.
+  - id: 831cee03-f3b3-451a-b373-26a8feb85caa
+    office: supreme-court
+    district: "4"
+    name: Jonathan J. Papik
+    took_office_on: 2018-04-11
+    terms:
+      - began_on: 2023-01-05
+        ends_on: 2029-01-04
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://nebraskajudicial.gov/courts/supreme-court/supreme-court-justices
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2022/2022%20General%20Canvass%20Book.pdf
+
+  # District 5. "Today, Governor Jim Pillen announced his appointment of the
+  # Honorable Jason M. Bergevin of Columbus as an associate justice to the
+  # Nebraska Supreme Court representing the Fifth Judicial District. ... The
+  # vacancy was due to Judge Jeffrey Funke's appointment as chief justice"
+  # (Governor's release of 2025-01-02). "Took office as Nebraska Supreme
+  # Court Judge: Feb. 14, 2025, to replace Judge Jeffery J. Funke, who was
+  # appointed Chief Justice" (Blue Book, PDF page 751); "Judicial Oath:
+  # February 14, 2025" (Annual Report). The term began on qualification
+  # (Garrotto) and ends 2029-01-04, computed for the term after a 2028
+  # retention (Blue Book "January 2029"). Next retention 2028-11-07: appointed
+  # 2025-01-02, three years end 2028-01-02, next general election 2028-11-07
+  # (Art. V, Sec. 21(3)).
+  - id: 1c736d2f-a394-4444-a5ff-671680fecc8e
+    office: supreme-court
+    district: "5"
+    name: Jason M. Bergevin
+    took_office_on: 2025-02-14
+    terms:
+      - began_on: 2025-02-14
+        ends_on: 2029-01-04
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://nebraskajudicial.gov/courts/supreme-court/supreme-court-justices
+      - https://governor.nebraska.gov/gov-pillen-appoints-jason-bergevin-associate-justice-nebraska-supreme-court
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+
+  # District 6. "Took office as Nebraska Supreme Court Judge: July 6, 2018,
+  # to fill a vacancy created by the death of Judge John F. Wright; retained
+  # in office 2022" (Blue Book, PDF page 752); "Judicial Oath: July 6, 2018"
+  # (Annual Report). 2022 retention: "District 6 Judge John R. Freudenberg
+  # County Yes No ... Total 67,676 21,172" (2022 canvass page 27). Current
+  # term 2023-01-05 to 2029-01-04, computed as for Cassel. Next retention
+  # 2028-11-07: retained 2022 plus six years.
+  - id: 667bffef-007d-4fd0-8ec8-b78ed0db3581
+    office: supreme-court
+    district: "6"
+    name: John R. Freudenberg
+    took_office_on: 2018-07-06
+    terms:
+      - began_on: 2023-01-05
+        ends_on: 2029-01-04
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://nebraskajudicial.gov/courts/supreme-court/supreme-court-justices
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+      - https://sos.nebraska.gov/sites/default/files/doc/elections/2022/2022%20General%20Canvass%20Book.pdf

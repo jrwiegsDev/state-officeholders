@@ -95,6 +95,19 @@
 # The constitution names only the Governor, Lieutenant Governor and
 # legislators as chosen at general elections (Art. II, Sec. I, para. 1), so
 # New Jersey has no other elected statewide executive.
+#
+# Pass 2 (commissions and courts) checked on 2026-12-05 from
+# research/incoming/p2-batch06-nj.md: New Jersey elects neither, so no office
+# is added.
+# - Supreme Court: Art. VI, Sec. VI, para. 1, "The Governor shall nominate
+#   and appoint, with the advice and consent of the Senate, the Chief Justice
+#   and associate justices of the Supreme Court"; para. 3 sets "initial terms
+#   of 7 years", after which a reappointed justice serves during good
+#   behavior until 70, with no retention vote
+#   (https://www.njleg.state.nj.us/constitution).
+# - Board of Public Utilities: "The Governor appoints the Commissioners, who
+#   must be confirmed by the Senate, for staggered six-year terms."
+#   (https://www.nj.gov/bpu/about/commissioners/).
 state: NJ
 
 offices:
