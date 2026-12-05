@@ -92,6 +92,8 @@
 #   OFFICERS".
 # Everything else elected statewide is a board or court (State Board of
 # Education, the three university boards, the Supreme Court).
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch05-mi.md.
 state: MI
 
 offices:
@@ -294,3 +296,341 @@ offices:
       - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-173
       - https://house.mi.gov/FAQ
       - https://senate.michigan.gov/information/general-information/
+
+  # Pass 2: commissions and courts, from research/incoming/p2-batch05-mi.md
+  # (read 2026-12-05).
+  #
+  # Michigan elects no commission, so none is an office here. Left out
+  # because it is appointed:
+  # - Michigan Public Service Commission (the utility regulator): "A
+  #   commission to be known and designated as the 'Michigan public service
+  #   commission' is hereby created, which shall consist of 3 members, not
+  #   more than 2 of whom shall be members of the same political party,
+  #   appointed by the governor with the advice and consent of the senate."
+  #   Members "shall be appointed by the governor with the advice and consent
+  #   of the senate, for terms of 6 years each" (MCL 460.1,
+  #   https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-460-1, read
+  #   2026-12-05).
+  # No other utility, energy or resource regulator is elected in Michigan.
+  # No separate criminal high court: "The judicial power of the state is
+  # vested exclusively in one court of justice which shall be divided into
+  # one supreme court, one court of appeals, one trial court of general
+  # jurisdiction known as the circuit court, one probate court, and courts of
+  # limited jurisdiction" (Const. Art. VI, Sec. 1,
+  # https://www.legislature.mi.gov/documents/publications/MIConstitution.pdf).
+  #
+  # Supreme Court, the court of last resort. "The supreme court shall consist
+  # of seven justices elected at non-partisan elections as provided by law.
+  # The term of office shall be eight years and not more than two terms of
+  # office shall expire at the same time." (Art. VI, Sec. 2). "The Supreme
+  # Court is Michigan's court of last resort, consisting of seven justices."
+  # It "is responsible for the general administrative supervision of all
+  # courts in the state" and "establishes rules for practice and procedure in
+  # all courts" (https://www.courts.michigan.gov/courts/supreme-court/about-msc/).
+  # It oversees "Michigan's friend of the court offices, that enforce court
+  # orders regarding child support, parenting time, and child custody"
+  # (Michigan Manual 2025-2026, Chapter V, p. 441,
+  # https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf).
+  # The court's site (www.courts.michigan.gov) serves its page text as JSON
+  # to the site's own front-end request; robots.txt there disallows only
+  # /episerver/, /util/, /UI/ and /ccjcosca2027/.
+  #
+  # Ballot nonpartisan, though parties nominate. Parties nominate at their
+  # fall state conventions: "At its fall state convention, each political
+  # party may nominate the number of candidates for the office of justice of
+  # the supreme court as are to be elected at the next ensuing general
+  # election." (MCL 168.392). A sitting justice runs instead by affidavit:
+  # "Any incumbent justice whose term is to expire may become a candidate for
+  # re-election by filing an affidavit of candidacy ... not less than 180
+  # days prior to the expiration of his term." (Art. VI, Sec. 2; MCL
+  # 168.392a), and a Governor's appointee "shall be considered an incumbent"
+  # (MCL 168.404(1)). But the ballot prints no party: "The name of each
+  # nominee on the list shall be printed upon a nonpartisan judicial ballot
+  # containing no party designation together with the names of incumbent
+  # justices filing an affidavit under section 392a." (MCL 168.393). The
+  # Manual: "Although nominated by political parties, the justices are
+  # elected on a nonpartisan ballot, separate from the ballot for other
+  # elective offices." (p. 441). Detroit's official 2026 results print "NP"
+  # beside every Supreme Court candidate, while the education boards on the
+  # same pages print "DEM" and "REP"
+  # (https://detroitmi.gov/sites/detroitmi.localhost/files/2026-11/offsumDetroit110326.pdf).
+  # So `nonpartisan`, with no party on any justice; the convention step is
+  # this note. (Alternative: `party-nominated`, which would imply a party
+  # label the ballot does not print.)
+  #
+  # Selection contested: Michigan has no retention votes; every seat,
+  # including a sitting justice's, is an open contest. "2 justices of the
+  # supreme court shall be elected at the general election in 1966 and at
+  # the general election every 2 years thereafter" (MCL 168.396); "Two
+  # justices are elected every two years (one in the eighth year)" (Manual
+  # p. 441). When two full terms end together they are one "Vote for 2"
+  # contest (2026); a partial term after a vacancy runs as its own contest
+  # (2024: "INCUMBENT - PARTIAL TERM ENDING JANUARY 1, 2029 (1 POSITION)").
+  # Terms: "The term of office of justice of the supreme court shall be 8
+  # years, beginning on the first day of January next following the election
+  # and shall continue until a successor is elected and qualified." (MCL
+  # 168.399), at "twelve o'clock noon on the first day of January next
+  # succeeding their election" (Art. XI, Sec. 2).
+  #
+  # Elected statewide: no districts, no residency districts, and no numbered
+  # or named seats, so holders carry no seat label.
+  #
+  # Vacancies: the Governor appoints, and the appointee serves "until 12 noon
+  # of the first day of January next succeeding the first general election
+  # held after the vacancy occurs, at which election a successor shall be
+  # elected for the remainder of the unexpired term" (Art. VI, Sec. 23),
+  # elected at "the next general November election held at least 105 days
+  # after the vacancy occurs" (MCL 168.404(2)). Age: "No person shall be
+  # elected or appointed to a judicial office after reaching the age of 70
+  # years" (Art. VI, Sec. 19(3)); that bars election, not service, so it sets
+  # no departure date.
+  #
+  # Chief Justice: a note, not a seat. "One justice of the supreme court
+  # shall be selected by the court as its chief justice as provided by rules
+  # of the court" (Art. VI, Sec. 3); "One justice is selected every two years
+  # by the court as chief justice" (Manual p. 441). Voters do not fill it.
+  #
+  # Action link: the court's search for cases, opinions and orders, loaded
+  # 2026-12-05 (HTTP 200; page title "Cases, Opinions & Orders", court
+  # option "Supreme Court"), linked as "Cases, Opinions & Orders Search" from
+  # the Supreme Court home page. The plain opinions landing page,
+  # https://www.courts.michigan.gov/courts/supreme-court/opinions/, also
+  # answers HTTP 200 but holds no text of its own, so the search page is
+  # linked instead.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: contested
+    term_years: 8
+    holders_from: curated
+    sources:
+      - https://www.legislature.mi.gov/documents/publications/MIConstitution.pdf
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-392
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-393
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-396
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-399
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf
+      - https://www.courts.michigan.gov/courts/supreme-court/about-msc/
+      - https://detroitmi.gov/sites/detroitmi.localhost/files/2026-11/offsumDetroit110326.pdf
+    actions:
+      - label: Search Michigan Supreme Court cases, opinions and orders
+        url: https://www.courts.michigan.gov/case-search/
+
+holders:
+  # Supreme Court (pass 2). All seven justices, from the court's Justices
+  # page, https://www.courts.michigan.gov/courts/supreme-court/justices/
+  # (read 2026-12-05): "Chief Justice Megan K. Cavanagh", "Justice Brian K.
+  # Zahra", "Justice Richard Bernstein", "Justice Elizabeth M. Welch",
+  # "Justice Kyra H. Bolden", "Justice Kimberly A. Thomas", "Justice Noah P.
+  # Hood". No vacancy: the Manual (p. 440) lists the same seven, and no 2026
+  # court news release reports a departure or appointment. No seat labels
+  # and no party (nonpartisan ballot, MCL 168.393; see the office).
+  #
+  # Term ends are the Manual's "Term expires" column (Michigan Manual
+  # 2025-2026, Chapter V, p. 440,
+  # https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf).
+  # Each ends at noon on January 1 ("12 noon of the first day of January",
+  # Art. VI, Sec. 23; MCL 168.404; MCL 168.399), so ends_on is that January
+  # 1. Term starts marked "computed" are the end less eight years (MCL
+  # 168.399: "8 years, beginning on the first day of January next following
+  # the election").
+  #
+  # next_election, computed: the election falls in the November before the
+  # term ends (MCL 168.399: a term begins "on the first day of January next
+  # following the election"), on "the first Tuesday after the first Monday
+  # in November" (MCL 168.641(1)(c)). Terms ending 2029-01-01 give
+  # 2028-11-07; 2031-01-01 gives 2030-11-05; 2033-01-01 gives 2032-11-02.
+  # All contested: Michigan has no retention votes.
+  #
+  # The 2026 race (Cavanagh's and Hood's seats, "Vote for 2"): the Board of
+  # State Canvassers certified the 2026 general election on 2026-11-23:
+  # "Today, the bipartisan Board of State Canvassers voted to certify
+  # Michigan's 2026 General Election results" (Secretary of State release,
+  # "sent this bulletin at 11/23/2026 05:43 PM EST",
+  # https://content.govdelivery.com/accounts/MISOS/bulletins/433dc77). The
+  # release names no winner and points to mi.gov/electionresults; mi.gov and
+  # www.michigan.gov answer robots.txt with HTTP 403, and mielections.us did
+  # not respond, so no official page tools can read names the statewide
+  # winners (hand check). Following the California precedent (data/ca.yaml,
+  # Groban and Evans), Cavanagh's and Hood's current terms carry no ends_on
+  # and no second term or next_election is listed, so both stay listed past
+  # 2027-01-01 until the winners are read. Their current terms end at noon
+  # 2027-01-01 (Manual p. 440), and the term won in 2026 runs 2027-01-01 to
+  # 2035-01-01 (computed, MCL 168.399; Art. XI, Sec. 2). No holder-elect is
+  # listed and no winner is named from news.
+  #
+  # Detroit's official results are city results only, not the statewide
+  # result: "Justice of Supreme Court - (Incumbent) (Vote for 2) ... Megan
+  # Kathleen Cavanagh NP ... 114,117 37.60% Noah P. Hood NP ... 117,435
+  # 38.70% Thomas W. Howe NP ... 9,836 3.24% Casandra Morse-Bills NP ...
+  # 25,299 8.34% Michael Warren NP ... 21,033 6.93% Jody White NP ... 12,334
+  # 4.06%" ("November 3, 2026 General Election ... OFFICIAL RESULTS",
+  # "Precincts Reported: 452 of 452", printed 11/20/2026,
+  # https://detroitmi.gov/sites/detroitmi.localhost/files/2026-11/offsumDetroit110326.pdf).
+  #
+  # Ids: Open States data/mi/executive lists only Nessel, Gilchrist, Whitmer
+  # and Benson; data/mi/retired has Kyra-Bolden-5a6d3949-e6db-4283-9d97-5b5a5bbdd56f.yml
+  # (House district 35, role ended 2023-01-01, the day she joined the court;
+  # her bio: "Prior to her appointment to the Supreme Court, Justice Bolden
+  # served in the Michigan House of Representatives"), so her id is that
+  # UUID. No other justice is in Open States (near-misses Phil Cavanagh,
+  # Rachel Hood, Morris W. Hood III are other people; checked 2026-12-05), and
+  # none was a pass 1 holder here, so the other six ids were minted
+  # 2026-12-05.
+
+  # Chief Justice by the court's choice, not by a separate vote: "She was
+  # unanimously elected by her colleagues as Chief Justice of the Michigan
+  # Supreme Court on March 13, 2025" (her bio), to succeed Elizabeth T.
+  # Clement; the day she took over the role was not read. "Chief
+  # Justice-elect Megan K. Cavanagh was elected to the Michigan Supreme Court
+  # in 2018." (release of 2025-03-13). took_office_on and began_on computed:
+  # "Before joining the Michigan Supreme Court in January of 2019" (bio),
+  # elected 2018, and terms begin at noon January 1 (Art. XI, Sec. 2). "CHIEF
+  # JUSTICE MEGAN KATHLEEN CAVANAGH Term expires January 1, 2027" (Manual p.
+  # 442). On the 2026 ballot as the incumbent; no ends_on, no second term and
+  # no next_election while the statewide winners are unread (see above).
+  - id: ad8010eb-acce-4059-a068-15a48dcfc33c
+    office: supreme-court
+    name: Megan K. Cavanagh
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2019-01-01
+    sources:
+      - https://www.courts.michigan.gov/courts/supreme-court/justices/justice-megan-k.-cavanagh/
+      - https://www.courts.michigan.gov/news-releases/2025/march/statement-from-chief-justice-elect-megan-k.-cavanagh
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf
+      - https://content.govdelivery.com/accounts/MISOS/bulletins/433dc77
+      - https://detroitmi.gov/sites/detroitmi.localhost/files/2026-11/offsumDetroit110326.pdf
+
+  # "Justice Brian K. Zahra was appointed by Governor Rick Snyder to the
+  # Michigan Supreme Court on January 14, 2011. The people of Michigan
+  # subsequently elected him in November 2012 to a partial term and then
+  # re-elected him in November 2014 to a full term." (bio). took_office_on
+  # is that appointment date; no separate first day was read. "BRIAN K.
+  # ZAHRA Term expires January 1, 2031" (Manual p. 448). began_on computed
+  # (2031-01-01 less 8 years, MCL 168.399); the 2022 canvass was not read.
+  # Next election computed (see above).
+  - id: efd63606-9c1e-4bcb-909c-8a5c2185d988
+    office: supreme-court
+    name: Brian K. Zahra
+    took_office_on: 2011-01-14
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.courts.michigan.gov/courts/supreme-court/justices/justice-brian-k.-zahra/
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf
+
+  # "Justice Richard Bernstein became the first blind justice, elected by
+  # voters statewide, to the Michigan Supreme Court in November 2014. ...
+  # Bernstein began his 8-year term in January 2015." (bio). The court's
+  # name; the Manual writes "Richard H. Bernstein". took_office_on computed
+  # (January 2015, terms begin at noon January 1, Art. XI, Sec. 2).
+  # "JUSTICE RICHARD H. BERNSTEIN Term expires January 1, 2031" (Manual p.
+  # 443). began_on computed (2031-01-01 less 8 years, MCL 168.399); the 2022
+  # canvass was not read. Next election computed (see above).
+  - id: 474143b9-4f13-462f-9366-38bae9363e31
+    office: supreme-court
+    name: Richard Bernstein
+    took_office_on: 2015-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.courts.michigan.gov/courts/supreme-court/justices/justice-richard-bernstein/
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf
+
+  # "Justice Elizabeth M. Welch joined the Michigan Supreme Court on January
+  # 1, 2021." (bio). "ELIZABETH M. WELCH Term expires January 1, 2029"
+  # (Manual p. 447): an 8-year term from her first day (MCL 168.399); the
+  # 2020 canvass was not read. Next election computed (see above).
+  - id: b36b84b9-0b93-4fc4-bd48-37b83fbb8bab
+    office: supreme-court
+    name: Elizabeth M. Welch
+    took_office_on: 2021-01-01
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.courts.michigan.gov/courts/supreme-court/justices/justice-elizabeth-m.-welch/
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf
+
+  # "Justice Kyra Harris Bolden joined the Michigan Supreme Court on January
+  # 1, 2023, following her appointment by Governor Gretchen Whitmer" (bio;
+  # the court's card says "Justice Kyra H. Bolden", the bio, Manual and 2024
+  # canvass "Kyra Harris Bolden"). Elected 2024-11-05 to the rest of the
+  # term: "JUSTICE OF THE SUPREME COURT INCUMBENT - PARTIAL TERM ENDING
+  # JANUARY 1, 2029 (1 POSITION) ... Kyra Harris Bolden" (Manual 2024
+  # canvass, pp. 717-718). began_on computed: her appointment ran "until 12
+  # noon of the first day of January next succeeding the first general
+  # election held after the vacancy occurs" (Art. VI, Sec. 23), so the
+  # elected term began 2025-01-01. "KYRA HARRIS BOLDEN Term expires January
+  # 1, 2029" (Manual p. 444). Next election computed (see above). Id from
+  # her Open States file (see above).
+  - id: 5a6d3949-e6db-4283-9d97-5b5a5bbdd56f
+    office: supreme-court
+    name: Kyra Harris Bolden
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.courts.michigan.gov/courts/supreme-court/justices/justice-kyra-h.-bolden/
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0717-p0718.pdf
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf
+
+  # "Justice Kimberly A. Thomas was elected to a full term on the Michigan
+  # Supreme Court in November 2024 and took office on January 1, 2025."
+  # (bio). 2024 canvass: "JUSTICE OF THE SUPREME COURT 8-YEAR TERM (1
+  # POSITION) ... Andrew Fink Kimberly A.Thomas ... Total ... 1,634,510
+  # 2,568,043 4,202,553" (Manual pp. 715-716). "KIMBERLY A. THOMAS Term
+  # expires January 1, 2033" (Manual p. 446). Next election computed (see
+  # above): 2032 is the cycle's one-seat year.
+  - id: 52768b5d-4aad-49e6-801e-3e579b8d9d19
+    office: supreme-court
+    name: Kimberly A. Thomas
+    took_office_on: 2025-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.courts.michigan.gov/courts/supreme-court/justices/justice-kimberly-a.-thomas/
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0715-p0716.pdf
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf
+
+  # "Justice Noah P. Hood was appointed to the Michigan Supreme Court
+  # effective May 27, 2025, for a partial term ending on December 31, 2026."
+  # (bio). He holds Elizabeth T. Clement's seat: "Today, I notified Governor
+  # Whitmer I will be stepping down from the Michigan Supreme Court no later
+  # than April 30, 2025." (Clement's release). The term ends at noon on
+  # 2027-01-01, not December 31: "NOAH P. HOOD Term expires January 1, 2027"
+  # (Manual p. 445), and Art. VI, Sec. 23 and MCL 168.404(1) end an
+  # appointment at "12 noon of the first day of January". Clement's seat's
+  # full term ended the same day, so 2026 elected a full term for it. On the
+  # 2026 ballot as the incumbent (MCL 168.404(1): an appointee "shall be
+  # considered an incumbent"); no ends_on, no second term and no
+  # next_election while the statewide winners are unread (see above).
+  - id: 23f8132e-1943-4a40-a202-52abb8825ac0
+    office: supreme-court
+    name: Noah P. Hood
+    took_office_on: 2025-05-27
+    terms:
+      - began_on: 2025-05-27
+    sources:
+      - https://www.courts.michigan.gov/courts/supreme-court/justices/justice-noah-p.-hood/
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf
+      - https://www.courts.michigan.gov/news-releases/2025/february/statement-from-michigan-supreme-court-chief-justice-elizabeth-t.-clement
+      - https://content.govdelivery.com/accounts/MISOS/bulletins/433dc77
+      - https://detroitmi.gov/sites/detroitmi.localhost/files/2026-11/offsumDetroit110326.pdf

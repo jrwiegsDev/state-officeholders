@@ -132,6 +132,8 @@
 #   public lands are administered by the Secretary of State.
 # - The Legislature elects only "its own officers and State Librarian" (Sec.
 #   99, https://billstatus.ls.state.ms.us/htms/cp_rules.pdf).
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch05-ms.md.
 state: MS
 
 offices:
@@ -449,6 +451,273 @@ offices:
       - https://billstatus.ls.state.ms.us/documents/2022/html/HC/HC0016IN.htm
       - https://billstatus.ls.state.ms.us/documents/20261E/html/HR/HR0002PS.htm
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch05-ms.md
+  # (read 2026-12-05). All three bodies below are elected; none is left out.
+  #
+  # Not elected, so no office here: the Public Utilities Staff, the PSC's
+  # staff arm (named in Miss. Code 77-1-55), and the State Oil and Gas Board,
+  # whose members the Senate confirms ("State Oil and Gas Board, six year
+  # term", 2024 SN 70, a Senate confirmation the notes read; its address was
+  # not recorded, and the Board's appointing statute was not read).
+  #
+  # Districts: one shared map, supreme-court, for all three offices. The
+  # Supreme Court elects three justices from each of three Supreme Court
+  # districts, and the two commissions elect "one (1) from each of the three
+  # (3) Supreme Court districts" (PSC, Miss. Code 77-1-1) and "one (1) from
+  # each of the three (3) Supreme Court Districts of the state" (Highway, now
+  # Transportation, Commission, Miss. Code 65-1-3), both as printed in 2026
+  # SB 2138 (As Passed the Senate, which died in conference, so its text is
+  # the current law;
+  # https://billstatus.ls.state.ms.us/documents/2026/html/SB/2100-2199/SB2138PS.htm).
+  # Voters in each district elect its own seats: these are election
+  # districts, not residency labels. Holders' district codes are "1", "2" and
+  # "3", as Miss. Code 9-3-1 numbers them. The commissions name them by
+  # region: Central is 1, Southern is 2, Northern is 3 (the 2023 official
+  # recapitulation's "Public Service Commissioner-Central District",
+  # "-Southern District", "-Northern District"; MDOT: "three geographic areas
+  # in the state as defined by the Supreme Court Districts: Northern, Central
+  # and Southern", https://mdot.ms.gov/portal/commission).
+  #
+  # County lists, current Miss. Code 9-3-1 as printed (struck text kept) in
+  # 2026 2nd Ex. Sess. HB 1 (As Sent to Governor,
+  # https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm,
+  # read 2026-12-05). Every district is whole counties; the three lists
+  # cover all 82 counties once each.
+  #   District 1 (22 counties, "Central"): "Bolivar, Claiborne, Copiah,
+  #     Hinds, Holmes, Humphreys, Issaquena, Jefferson, Kemper, Lauderdale,
+  #     Leake, Madison, Neshoba, Newton, Noxubee, Rankin, Scott, Sharkey,
+  #     Sunflower, Warren, Washington and Yazoo shall constitute the First
+  #     District."
+  #   District 2 (27 counties, "Southern"): "Adams, Amite, Clarke,
+  #     Covington, Forrest, Franklin, George, Greene, Hancock, Harrison,
+  #     Jackson, Jasper, Jefferson Davis, Jones, Lamar, Lawrence, Lincoln,
+  #     Marion, Pearl River, Perry, Pike, Simpson, Smith, Stone, Walthall,
+  #     Wayne, and Wilkinson shall constitute the Second District."
+  #   District 3 (33 counties, "Northern"): "Alcorn, Attala, Benton,
+  #     Calhoun, Carroll, Chickasaw, Choctaw, Clay, Coahoma, DeSoto, Grenada,
+  #     Itawamba, Lafayette, Lee, Leflore, Lowndes, Marshall, Monroe,
+  #     Montgomery, Oktibbeha, Panola, Pontotoc, Prentiss, Quitman,
+  #     Tallahatchie, Tate, Tippah, Tishomingo, Tunica, Union, Webster,
+  #     Winston and Yalobusha ... shall constitute the Third District."
+  # MDOT's pages give the same counts: the Central commissioner "covers 22
+  # counties", the Southern "27 counties".
+  #
+  # Pending redraw, not law yet: HB 1 itself would reapportion the three
+  # districts, "TO TRANSFER CLARKE, JASPER, SIMPSON AND SMITH COUNTIES FROM
+  # THE SECOND DISTRICT TO THE FIRST DISTRICT; TO TRANSFER ATTALA AND WINSTON
+  # COUNTIES FROM THE THIRD DISTRICT TO THE FIRST DISTRICT; TO TRANSFER
+  # JEFFERSON COUNTY FROM THE FIRST DISTRICT TO THE SECOND DISTRICT; TO
+  # TRANSFER SUNFLOWER COUNTY FROM THE FIRST DISTRICT TO THE THIRD DISTRICT"
+  # (long title), "from and after its passage" (Sec. 32). Because both
+  # commissions are elected from the Supreme Court districts, it would redraw
+  # all three bodies (from the 2027 commission elections). Its history reads
+  # "12/04 Due From Governor 12/10/26"
+  # (https://billstatus.ls.state.ms.us/20262E/pdf/history/HB/HB0001.xml), so
+  # on 2026-12-05 it is not law and the current lists above stand until it
+  # is. No statute read moves a sitting commissioner or justice.
+  #
+  # Holders are curated for all three: Open States has no commissioner or
+  # justice role in data/ms (checked 2026-12-05; see the holders).
+
+  # "A public service commission ... is hereby created, consisting of three
+  # (3) members, one (1) to be elected from each of the three (3) Supreme
+  # Court districts by the qualified electors of such district. Elections for
+  # such officers shall be held in the general election in November 1959, and
+  # every four (4) years thereafter" (Miss. Code 77-1-1, SB 2138, above). Its
+  # election and four-year term are also in 23-15-193(1) ("three (3) public
+  # service commissioners", quoted at the top), so the ballot is
+  # party-nominated with the majority and runoff rules at the top; the 2023
+  # official recapitulation prints a party beside each commissioner
+  # candidate. Qualifications: "PUBLIC SERVICE COMMISSIONER A qualified
+  # elector, at least 25 years old, a resident of the Supreme Court district
+  # in which he/she seeks election" (SOS 2026 Candidate Qualifying Guide).
+  # What it does: "the Public Service Commission shall have exclusive
+  # original jurisdiction over the intrastate business and property of public
+  # utilities and ... such exclusive original jurisdiction extends, but is not
+  # limited to: the establishment of retail rates; challenges, including
+  # customer complaints, to the amount of a retail rate or customer bill"
+  # (Miss. Code 77-3-5, brought forward unchanged by 2026 HB 1632).
+  #
+  # Sunset: "This chapter shall stand repealed as of December 31, ... 2028"
+  # (Miss. Code 77-1-51, as amended by 2024 SB 2283; the Legislature has
+  # extended this repealer before). Noted only; the office is not treated as
+  # ending.
+  #
+  # No action link: the PSC's complaint page is on www.psc.ms.gov, which
+  # answered HTTP 403 (Cloudflare block) on its home page (hand check).
+  - slug: public-service-commission
+    title: Public Service Commissioner
+    category: commission
+    seats: 1
+    districts: supreme-court
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://billstatus.ls.state.ms.us/documents/2026/html/SB/2100-2199/SB2138PS.htm
+      - https://billstatus.ls.state.ms.us/documents/2024/html/SB/2100-2199/SB2144SG.htm
+      - https://www.sos.ms.gov/content/documents/elections/candidate%20qualifying/2026%20Candidate%20Qualifying%20Guide%20revised%20and%20final%20for%20pubs.pdf
+      - https://billstatus.ls.state.ms.us/documents/2026/html/HB/1600-1699/HB1632SG.htm
+      - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+      - https://www.sos.ms.gov/elections/electionresults/2023General/State%20Certified%20Results/2023%20Statewide%20Recapitulation%20Sheet.pdf
+
+  # Added in pass 2 although it is not a utility, energy or resource
+  # regulator (it is a transportation body: roads, airports, ports, transit,
+  # rail), because it is an elected commission and the research was done
+  # (Joe, 2026-12-05).
+  #
+  # "There shall be a State Highway Commission which shall consist of three
+  # (3) members, one (1) from each of the three (3) Supreme Court Districts
+  # of the state. ... State Highway Commissioners shall be elected at the same
+  # time and in the same manner as the Governor is chosen ... they shall serve
+  # for a term of four (4) years" and "From and after July 1, 1992, the State
+  # Highway Commission shall be the Mississippi Transportation Commission and
+  # the members thereof shall be the Mississippi Transportation
+  # Commissioners." (both as printed in SB 2138, above; the first is Miss.
+  # Code 65-1-3). "The laws
+  # governing primary elections and the holding of general elections in this
+  # state shall apply to and govern the nomination and election of State
+  # Highway Commissioners" (65-1-3), and the 2023 official recapitulation
+  # prints a party beside each candidate ("Charles Busby Republican ...
+  # Steven Brian Griffin Independent"), so the ballot is party-nominated.
+  # MDOT: "The State of Mississippi vests oversight of its transportation
+  # resources and operations in a three-member elected Mississippi
+  # Transportation Commission" and "The Commission appoints an Executive
+  # Director of the Mississippi Department of Transportation (MDOT)"
+  # (https://mdot.ms.gov/portal/commission, read in a rendered page).
+  # Chairman: chosen by the commission ("The Commission membership appoints
+  # its Chairman"), now Willie Simmons; not a seat.
+  #
+  # Two start-day rules, and which governs was not found: 65-1-3 says
+  # commissioners "shall enter upon the discharge of the duties of their
+  # respective offices on the first Monday of January" (2028-01-03 for the
+  # next term), while 25-1-3 (2024 HB 1121) says "The term of office of all
+  # state officers elected at a general election ... except the Governor,
+  # shall commence on the Thursday next after the first day of the
+  # legislative session" (2028-01-06). So the next term's start, and the
+  # current term's end, are left out of every holder below.
+  #
+  # Action: linked as "ASK MDOT" from https://mdot.ms.gov/portal/contacts;
+  # loaded 2026-12-05, HTTP 200, title "MDOT Feedback".
+  - slug: transportation-commission
+    title: Transportation Commissioner
+    category: commission
+    seats: 1
+    districts: supreme-court
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://billstatus.ls.state.ms.us/documents/2026/html/SB/2100-2199/SB2138PS.htm
+      - https://billstatus.ls.state.ms.us/documents/2024/html/SB/2100-2199/SB2144SG.htm
+      - https://mdot.ms.gov/portal/commission
+      - https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1121SG.htm
+      - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+      - https://www.sos.ms.gov/elections/electionresults/2023General/State%20Certified%20Results/2023%20Statewide%20Recapitulation%20Sheet.pdf
+    actions:
+      - label: Ask MDOT a question or send a comment
+        url: https://mdot.ms.gov/applications/commentform/
+
+  # The court of last resort. "The Supreme Court is the State's court of last
+  # resort. It is composed of nine elected justices, three from each of the
+  # State's three Supreme Court Districts. Their eight-year terms are
+  # staggered to provide continuity." and "The Supreme Court hears appeals
+  # from Chancery, Circuit, and County Courts as well as the Court of
+  # Appeals. ... Reserved to the Supreme Court are death penalty cases;
+  # appeals involving utility rates, annexations, bond issues, election
+  # contests, statutes held unconstitutional by a lower court, cases
+  # involving attorney discipline" (SOS, Judicial Branch and Legal
+  # Resources).
+  #
+  # Seats: "For the purpose of all elections, each of the nine (9)
+  # judgeships of the Supreme Court shall be considered a separate office.
+  # The three (3) offices in each of the three (3) Supreme Court districts
+  # shall be designated Position Number 1, Position Number 2 and Position
+  # Number 3" (as printed in 2026 2nd Ex. Sess. HB 1, above). Holders carry
+  # "Position 1" to "Position 3" with their district: the statute and the SOS
+  # canvasses say "Position"; the Governor's releases and the SOS Judiciary
+  # Directory say "Place" for the same seats.
+  #
+  # Ballot nonpartisan, every seat contested (no retention votes): "A
+  # judicial office is a nonpartisan office and a candidate for election
+  # thereto is prohibited from ... campaigning or qualifying for such an
+  # office based on party affiliation." (Miss. Code 23-15-976, current text
+  # as printed in 2022 SB 2575, which died in the House). Candidates file
+  # with the State Board of Election Commissioners, not a party (23-15-977).
+  # "If any candidate for such an office receives a majority of the votes
+  # cast for such office in the general election, he shall be declared
+  # elected. If no candidate ... receives a majority ... the names of the two
+  # (2) candidates receiving the highest number of votes ... shall be placed
+  # on the ballot for a second election to be held ... four (4) weeks later"
+  # (23-15-981, as amended by 2024 SB 2144). The SOS 2026 runoff sample
+  # ballot heads judicial races "NONPARTISAN JUDICIAL ELECTION" and labels
+  # each candidate "Nonpartisan". A sitting justice runs against any
+  # challenger like an open-seat candidate, so every holder's
+  # next_election_kind is contested.
+  #
+  # Terms and elections: "The term of office of judges of the Supreme Court
+  # shall be eight (8) years. Concurrently with the regular election for
+  # representatives in Congress, held next preceding the expiration of the
+  # term of an incumbent, and likewise each eighth year thereafter, an
+  # election shall be held in the Supreme Court district from which such
+  # incumbent was elected ... whose term of office shall thereafter begin on
+  # the first Monday of January of the year in which the term of the
+  # incumbent he succeeds expires." (Miss. Code 23-15-991, as printed in HB
+  # 1). Vacancies: if half or more of the term remains, the Governor appoints
+  # and the seat is filled "for the unexpired term ... at the next regular
+  # election for state officers or for representatives in Congress occurring
+  # more than nine (9) months after the vacancy", the winner starting "the
+  # first Monday in January following the election"; with less than half
+  # left, the appointee serves out the term (23-15-849(2)). The SOS certifies
+  # the result: "the State Board of Election Commissioners shall sum up the
+  # whole number of votes given for each candidate for judge of the Supreme
+  # Court ... and thereupon all persons chosen to such office at the election
+  # shall be commissioned by the Governor" (23-15-607(1), as printed in HB 1).
+  #
+  # 2026: no Supreme Court seat was on the 2026-11-03 ballot or the
+  # 2026-12-01 runoff, so there are no holders-elect. The SOS release opening
+  # 2026 judicial qualifying names only "Court of Appeals, Chancery Court
+  # Judge, Circuit Court Judge, County Court Judge, and Mississippi Levee
+  # Commission" (https://www.sos.ms.gov/news/2026-election-qualifying-period-begins);
+  # the official 2026 general summaries of DeSoto County (District 3,
+  # https://www.desotocountyms.gov/DocumentCenter/View/11904/Election-Summary-Official)
+  # and Jackson County (District 2,
+  # https://www.co.jackson.ms.us/ArchiveCenter/ViewFile/Item/280) list no
+  # Supreme Court race; and the runoff sample ballot lists none. Two seats
+  # were due on that ballot under the statutes as read (District 2 Position
+  # 1, and the District 3 Position 2 vacancy); the official sources show no
+  # 2026 election was held for them, and none read says why. See the rows
+  # for District 2 Position 1 and District 3 Positions 1 and 2.
+  #
+  # Chief Justice and the two presiding justices: by seniority, not a seat
+  # voters fill. "The judge of the Supreme Court who has been for the longest
+  # time continuously a member of the court shall be chief justice; and, the
+  # two (2) judges ... who have served continuously for the next longest time
+  # shall be presiding justices" (Miss. Code 9-3-11). Noted on Randolph's,
+  # King's and Coleman's rows.
+  #
+  # No action link: the court's opinions and docket are on courts.ms.gov,
+  # whose robots.txt answered HTTP 403 with a Cloudflare challenge, so the
+  # host is closed (hand check).
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 3
+    districts: supreme-court
+    ballot: nonpartisan
+    selection: contested
+    term_years: 8
+    holders_from: curated
+    sources:
+      - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+      - https://www.sos.ms.gov/content/documents/ed_pubs/pubs/2024SC/Judicial%20Branch%20and%20Legal%20Resources.pdf
+      - https://billstatus.ls.state.ms.us/documents/2022/html/SB/2500-2599/SB2575PS.htm
+      - https://billstatus.ls.state.ms.us/documents/2024/html/SB/2100-2199/SB2144SG.htm
+      - https://www.sos.ms.gov/content/documents/Elections/2026/Run%20Off%20Sample%20Ballot%2012-1-2026.pdf
+      - https://www.sos.ms.gov/sites/default/files/publications/Entire%202026%20Judiciary%20Directory%20and%20Court%20Calendar.pdf
+
 holders:
   # Every current term below began 2024-01-04, the day 2024 SCR 501 set for
   # "all state officials-elect who assume their duties on said date", and
@@ -601,3 +870,447 @@ holders:
       - https://billstatus.ls.state.ms.us/documents/2008/html/SC/SC0501SG.htm
       - https://billstatus.ls.state.ms.us/documents/2024/html/SC/SC0501SG.htm
       - https://www.desotocountyms.gov/Archive.aspx?ADID=442
+
+  # ---- Public Service Commission (pass 2, 2026-12-05) ----
+  # Results: SOS "Official Recapitulation, Statewide General Election, Votes
+  # cast in the State of Mississippi on the 7th day of November 2023"
+  # (cover: "Official Results"),
+  # https://www.sos.ms.gov/elections/electionresults/2023General/State%20Certified%20Results/2023%20Statewide%20Recapitulation%20Sheet.pdf,
+  # TOTAL column on page 17, read as a rendered image (the text layer
+  # scrambles columns). Party as that recapitulation prints it. Names as it
+  # prints them.
+  # Terms: began 2024-01-04, the day 2024 SCR 501 set for "all state
+  # officials-elect who assume their duties on said date" (see the top; the
+  # resolution names no office, so this is the general start day, not a
+  # stated PSC date), and end 2028-01-06, computed from Miss. Code 25-1-3
+  # ("the Thursday next after the first day of the legislative session") and
+  # Sec. 36 (session opens 2028-01-04), as for pass 1's officers. Next
+  # election 2027-11-02, computed from 23-15-193(1) ("At the election in
+  # 2023, and every four (4) years thereafter") and Sec. 140 (first Tuesday
+  # after the first Monday of November), both quoted at the top.
+  # Still serving? The PSC's own site (www.psc.ms.gov) refused (HTTP 403), so
+  # no page read on 2026-12-05 says each still serves. No resignation or
+  # vacancy appears in the Governor's releases (2021-2026) or the
+  # Legislature's 2024-2026 resolutions. Hand check: the PSC commissioners
+  # page.
+  # Ids: Open States has no commissioner role; its retired folder has
+  # earlier House files for Brown and Stamps (used below, same person by
+  # name and matching history). Carr has no Open States file, so his id is
+  # new.
+
+  # District 1 ("Central District"). "Public Service Commissioner-Central
+  # District Brent Bailey Republican ... 132853 DeKeither A. Stamps Democrat
+  # ... 138741" (2023 recapitulation). Name as the recapitulation prints it;
+  # Open States writes "De'Keither A. Stamps". took_office_on is the 2024
+  # start day: Open States' retired file
+  # (DeKeither-Stamps-6ef4eea4-f0df-4a53-a32a-30fbccb60807.yml) ends his
+  # House role (District 66, from 2020-10-13) on 2024-01-02. (That Bailey
+  # was the incumbent is not read on an official page.)
+  - id: 6ef4eea4-f0df-4a53-a32a-30fbccb60807
+    office: public-service-commission
+    district: "1"
+    name: DeKeither A. Stamps
+    party: Democrat
+    took_office_on: 2024-01-04
+    terms:
+      - began_on: 2024-01-04
+        ends_on: 2028-01-06
+    next_election: 2027-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.sos.ms.gov/elections/electionresults/2023General/State%20Certified%20Results/2023%20Statewide%20Recapitulation%20Sheet.pdf
+      - https://billstatus.ls.state.ms.us/documents/2024/html/SC/SC0501SG.htm
+      - https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1121SG.htm
+
+  # District 2 ("Southern District"). "Public Service Commissioner-Southern
+  # District Nelson Wayne Carr Republican ... TOTAL 216698" (2023
+  # recapitulation). took_office_on is the 2024 start day, as the notes give
+  # it. Open States has no file for him in data/ms, so the id is new.
+  - id: 585fc95d-5d48-487f-883a-a3ccc50c03bc
+    office: public-service-commission
+    district: "2"
+    name: Nelson Wayne Carr
+    party: Republican
+    took_office_on: 2024-01-04
+    terms:
+      - began_on: 2024-01-04
+        ends_on: 2028-01-06
+    next_election: 2027-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.sos.ms.gov/elections/electionresults/2023General/State%20Certified%20Results/2023%20Statewide%20Recapitulation%20Sheet.pdf
+      - https://billstatus.ls.state.ms.us/documents/2024/html/SC/SC0501SG.htm
+      - https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1121SG.htm
+
+  # District 3 ("Northern District"). "Public Service Commissioner-Northern
+  # District ... Chris Brown Republican ... TOTAL 215257" (2023
+  # recapitulation). First elected in 2023: Open States' retired file
+  # (Chris-Brown-44a6c11e-df2b-43d5-bce6-4f31c1bc8efe.yml) ends his House
+  # role (District 20) on 2024-01-02, so took_office_on is the 2024 start
+  # day.
+  - id: 44a6c11e-df2b-43d5-bce6-4f31c1bc8efe
+    office: public-service-commission
+    district: "3"
+    name: Chris Brown
+    party: Republican
+    took_office_on: 2024-01-04
+    terms:
+      - began_on: 2024-01-04
+        ends_on: 2028-01-06
+    next_election: 2027-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.sos.ms.gov/elections/electionresults/2023General/State%20Certified%20Results/2023%20Statewide%20Recapitulation%20Sheet.pdf
+      - https://billstatus.ls.state.ms.us/documents/2024/html/SC/SC0501SG.htm
+      - https://billstatus.ls.state.ms.us/documents/2024/html/HB/1100-1199/HB1121SG.htm
+
+  # ---- Transportation Commission (pass 2, 2026-12-05) ----
+  # Current holders: MDOT's commission page (https://mdot.ms.gov/portal/commission,
+  # rendered) lists "John Caldwell NORTHERN COMMISSIONER", "Willie Simmons
+  # CENTRAL COMMISSIONER CHAIRMAN", "Charles Busby SOUTHERN COMMISSIONER".
+  # Results and party: the 2023 official recapitulation (above), page 25
+  # TOTAL column, read as a rendered image.
+  # Terms: the current term's start is 2024-01-04, the general start day of
+  # 2024 SCR 501, as for pass 1's officers; 65-1-3's "first Monday of
+  # January" would give 2024-01-01 (see the office). Its end is left out
+  # because the two start-day rules give 2028-01-03 or 2028-01-06 (see the
+  # office). Next election 2027-11-02, computed from 23-15-193(1) and 65-1-3
+  # ("elected at the same time and in the same manner as the Governor is
+  # chosen") with Sec. 140.
+  # Ids: Open States' retired folder has earlier legislative files for
+  # Simmons and Busby (used below, same person by name and matching
+  # history); none for Caldwell, so his id is new.
+
+  # District 1 ("Central"), chairman (chosen by the commission; see the
+  # office). "Willie Simmons is entering his first term as Central District
+  # Transportation Commissioner which covers 22 counties" (MDOT);
+  # "Transportation Commissioner-Central District Ricky Pennington Jr.
+  # Republican ... 121866 Willie Simmons Democrat ... 150296" (2023
+  # recapitulation). Open States' retired file
+  # (Willie-Simmons-17c5e858-8061-4347-a7b8-ff5552829fcf.yml) is his Senate
+  # role (District 13, ending 2020-01-07); MDOT says he "served as a
+  # Mississippi State Senator for more than 26 years".
+  - id: 17c5e858-8061-4347-a7b8-ff5552829fcf
+    office: transportation-commission
+    district: "1"
+    name: Willie Simmons
+    party: Democrat
+    took_office_on: 2024-01-04
+    terms:
+      - began_on: 2024-01-04
+    next_election: 2027-11-02
+    next_election_kind: contested
+    sources:
+      - https://mdot.ms.gov/portal/central_commissioner
+      - https://mdot.ms.gov/portal/commission
+      - https://www.sos.ms.gov/elections/electionresults/2023General/State%20Certified%20Results/2023%20Statewide%20Recapitulation%20Sheet.pdf
+      - https://billstatus.ls.state.ms.us/documents/2024/html/SC/SC0501SG.htm
+
+  # District 2 ("Southern"). "Charles Busby is entering his first term as
+  # Southern District Transportation Commissioner, covering 27 counties"
+  # (MDOT); "Transportation Commissioner-Southern District Charles Busby
+  # Republican ... 177277 Steven Brian Griffin Independent ... 69685" (2023
+  # recapitulation). Open States' retired file
+  # (Charles-Busby-fbda467a-a2b5-49a7-ab4b-8f184042f17a.yml) is his House
+  # role (District 111, ending 2024-01-02); MDOT says he "previously served
+  # three terms in the Mississippi House of Representatives beginning in
+  # 2012".
+  - id: fbda467a-a2b5-49a7-ab4b-8f184042f17a
+    office: transportation-commission
+    district: "2"
+    name: Charles Busby
+    party: Republican
+    took_office_on: 2024-01-04
+    terms:
+      - began_on: 2024-01-04
+    next_election: 2027-11-02
+    next_election_kind: contested
+    sources:
+      - https://mdot.ms.gov/portal/southern_commissioner
+      - https://mdot.ms.gov/portal/commission
+      - https://www.sos.ms.gov/elections/electionresults/2023General/State%20Certified%20Results/2023%20Statewide%20Recapitulation%20Sheet.pdf
+      - https://billstatus.ls.state.ms.us/documents/2024/html/SC/SC0501SG.htm
+
+  # District 3 ("Northern"). "John Caldwell Northern Commissioner" (MDOT);
+  # "Transportation Commissioner-Northern District John Caldwell Republican
+  # ... TOTAL 214325" (2023 recapitulation). took_office_on is left out: he
+  # served before this term (MDOT calls Simmons and Busby, not him, new to
+  # the office), but no official page read gives his first day. Open States
+  # has no file for him in data/ms, so the id is new.
+  - id: 47dce36a-5331-4109-9baf-f3cc9f4b0638
+    office: transportation-commission
+    district: "3"
+    name: John Caldwell
+    party: Republican
+    terms:
+      - began_on: 2024-01-04
+    next_election: 2027-11-02
+    next_election_kind: contested
+    sources:
+      - https://mdot.ms.gov/portal/northern_commissioner
+      - https://mdot.ms.gov/portal/commission
+      - https://www.sos.ms.gov/elections/electionresults/2023General/State%20Certified%20Results/2023%20Statewide%20Recapitulation%20Sheet.pdf
+      - https://billstatus.ls.state.ms.us/documents/2024/html/SC/SC0501SG.htm
+
+  # ---- Supreme Court (pass 2, 2026-12-05) ----
+  # Roster: SOS "2026 Judiciary Directory and Court Calendar" (PDF created
+  # 2026-04-15), "JUDGES TERM END DATE" table,
+  # https://www.sos.ms.gov/sites/default/files/publications/Entire%202026%20Judiciary%20Directory%20and%20Court%20Calendar.pdf.
+  # It lists seven justices; the two District 3 seats it omits were vacant
+  # then and filled by the Governor from 2026-08-01 and 2026-09-01 (his
+  # releases, below). The SOS warns its directory "should be verified
+  # through the appropriate governmental entity"; the court's own site is
+  # closed (hand check). No party on any row: the ballot is nonpartisan (see
+  # the office).
+  # First days: SOS Blue Book 2024-2028, "9 – Judicial" biographies,
+  # https://www.sos.ms.gov/content/documents/ed_pubs/pubs/BlueBook24-28/9%20%E2%80%93%20Judicial.pdf
+  # (and the 2016-2020 edition for King).
+  # Term days computed from 23-15-991 ("first Monday of January of the year
+  # in which the term of the incumbent he succeeds expires") and the
+  # Directory's term-end month: Jan. 2021 = 2021-01-04, Jan. 2025 =
+  # 2025-01-06, Jan. 2028 = 2028-01-03, Jan. 2029 = 2029-01-01 (New Year's
+  # Day; the rule is applied as written), Jan. 2030 = 2030-01-07, Jan. 2033
+  # = 2033-01-03. Coleman's stated first day, "Jan. 7, 2013", is the first
+  # Monday of 2013, which fits the rule. Next elections computed from
+  # 23-15-991 (the congressional election "next preceding the expiration"):
+  # 2028-11-07 for terms ending January 2029 or 2030, 2032-11-02 for terms
+  # ending January 2033.
+  # Ids: Open States has a retired Senate file for Branning (used below);
+  # none for the other eight justices in data/ms (executive, legislature or
+  # retired; checked 2026-12-05), so their ids are new.
+
+  # District 1, Position 1. "Associate Justice T. Kenneth Griffis ...
+  # Central District 1, Place 1 ... Jan. 2030" (Directory). "Judge Kenny
+  # Griffis was appointed as an Associate Justice of the Mississippi Supreme
+  # Court on Feb. 1, 2019." (Blue Book). Elected 2020-11-03: "Supreme Court
+  # District 1(Central) Position 1 Kenny Griffis Nonpartisan ... 202530
+  # Latrice Westbrooks Nonpartisan ... 190455" (SOS 2020 recapitulation),
+  # to the term beginning 2022-01-03 (computed; the term elected in 2020
+  # began fourteen months later under 23-15-991).
+  - id: 1f2418d3-d879-46c3-9f9d-11577c717cb2
+    office: supreme-court
+    district: "1"
+    seat: Position 1
+    name: T. Kenneth Griffis
+    took_office_on: 2019-02-01
+    terms:
+      - began_on: 2022-01-03
+        ends_on: 2030-01-07
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.sos.ms.gov/sites/default/files/publications/Entire%202026%20Judiciary%20Directory%20and%20Court%20Calendar.pdf
+      - https://www.sos.ms.gov/content/documents/ed_pubs/pubs/BlueBook24-28/9%20%E2%80%93%20Judicial.pdf
+      - https://www.sos.ms.gov/elections/electionresults/2020%20GE%20Statewide%20Recapitulation%20Report.pdf
+      - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+
+  # District 1, Position 2; a Presiding Justice by seniority (9-3-11; see
+  # the office), as the Directory titles him: "Presiding Justice Leslie D.
+  # King ... Central District 1, Place 2 ... Jan. 2029". "Gov. Haley Barbour
+  # appointed him to a vacancy on the Mississippi Supreme Court. He took the
+  # oath of office to serve on the Supreme Court on March 1, 2011." (Blue
+  # Book 2016-2020). Re-elected unopposed 2020-11-03: "Supreme Court
+  # District 1(Central) Position 2 Leslie D. King Nonpartisan ... 334129"
+  # (SOS 2020 recapitulation).
+  - id: 5828b859-71e9-49a4-8db3-e4fb60dd8bfb
+    office: supreme-court
+    district: "1"
+    seat: Position 2
+    name: Leslie D. King
+    took_office_on: 2011-03-01
+    terms:
+      - began_on: 2021-01-04
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.sos.ms.gov/sites/default/files/publications/Entire%202026%20Judiciary%20Directory%20and%20Court%20Calendar.pdf
+      - https://www.sos.ms.gov/content/documents/ed_pubs/pubs/BlueBook16-20/16%20Judicial%20Section%20163-222.pdf
+      - https://www.sos.ms.gov/elections/electionresults/2020%20GE%20Statewide%20Recapitulation%20Report.pdf
+      - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+
+  # District 1, Position 3. "Associate Justice Jenifer B. Branning ...
+  # Central District 1, Place 3 ... Jan. 2033" (Directory). Won the
+  # 2024-11-26 runoff: "Supreme Court District 1(Central) Position 3 Jenifer
+  # B. Branning ... 64087 Jim Kitchens ... 62685" (SOS 2024 runoff
+  # recapitulation). took_office_on is left out: her oath day was not read
+  # (the court's site is closed; Open States ends her Senate role on
+  # 2025-01-23, a lead only). Open States id from its retired folder:
+  # Jenifer-B-Branning-629badc7-5b63-4aae-b19f-d754dbe12e49.yml, her Senate
+  # role (District 18, 2016-01-05 to 2025-01-23).
+  - id: 629badc7-5b63-4aae-b19f-d754dbe12e49
+    office: supreme-court
+    district: "1"
+    seat: Position 3
+    name: Jenifer B. Branning
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2033-01-03
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.sos.ms.gov/sites/default/files/publications/Entire%202026%20Judiciary%20Directory%20and%20Court%20Calendar.pdf
+      - https://www.sos.ms.gov/elections/electionresults/11.26.2024%20General%20Election%20Runoff%20Statewide%20Recap.pdf
+      - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+
+  # District 2, Position 1. "Associate Justice David M. Ishee ... Southern
+  # District 2, Place 1 ... Jan. 2028" (Directory). "Justice David M. Ishee
+  # of Gulfport was appointed to the Mississippi Supreme Court by Gov. Phil
+  # Bryant. He took the oath of office on Sept. 18, 2017." (Blue Book).
+  # Elected unopposed 2018-11-06: "Supreme Court District 2(Southern)
+  # Position 1 ... David M. Ishee NP 31043 99.34%" (Jackson County's
+  # official 2018 canvass, the only candidate), to the term beginning
+  # 2020-01-06 (computed).
+  # No next_election: this seat's regular election was due 2026-11-03 under
+  # 23-15-991 (the congressional election next preceding a January 2028
+  # expiration), but the official sources show no 2026 election was held
+  # for it (see the office). 2026 2nd Ex. Sess. SB 2001 would set "A special
+  # election ... for the office of Supreme Court District Number 2: Position
+  # Number 1 on the first Tuesday in November 2027" (2027-11-02), but its
+  # history reads "Due From Governor 12/10/26", so it is not law on
+  # 2026-12-05. Re-check after 2026-12-10.
+  - id: b85042eb-a93b-48ad-b663-d4578fe7c6d9
+    office: supreme-court
+    district: "2"
+    seat: Position 1
+    name: David M. Ishee
+    took_office_on: 2017-09-18
+    terms:
+      - began_on: 2020-01-06
+        ends_on: 2028-01-03
+    sources:
+      - https://www.sos.ms.gov/sites/default/files/publications/Entire%202026%20Judiciary%20Directory%20and%20Court%20Calendar.pdf
+      - https://www.sos.ms.gov/content/documents/ed_pubs/pubs/BlueBook24-28/9%20%E2%80%93%20Judicial.pdf
+      - https://www.co.jackson.ms.us/ArchiveCenter/ViewFile/Item/187
+      - https://billstatus.ls.state.ms.us/documents/20262E/html/SB/2001-2099/SB2001SG.htm
+      - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+
+  # District 2, Position 2. "Associate Justice David P. Sullivan ...
+  # Southern District 2, Place 2 ... Jan. 2033" (Directory). Elected
+  # 2024-11-05: "Supreme Court District 2(Southern) Position 2 Dawn H. Beam
+  # ... 171625 David P. Sullivan ... 206216" (SOS 2024 official statewide
+  # results). took_office_on is left out: his oath day was not read (the
+  # court's site is closed).
+  - id: 13a2fc19-189b-460c-b9af-75ca17cf0404
+    office: supreme-court
+    district: "2"
+    seat: Position 2
+    name: David P. Sullivan
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2033-01-03
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.sos.ms.gov/sites/default/files/publications/Entire%202026%20Judiciary%20Directory%20and%20Court%20Calendar.pdf
+      - https://www.sos.ms.gov/elections/electionresults/2024%20Official%20Statewide%20Results.pdf
+      - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+
+  # District 2, Position 3; Chief Justice by seniority, not a seat voters
+  # fill (9-3-11: "The judge of the Supreme Court who has been for the
+  # longest time continuously a member of the court shall be chief
+  # justice"). "Chief Justice Michael K. Randolph ... Southern District 2,
+  # Place 3 ... Jan. 2029" (Directory). "Justice Michael K. Randolph was
+  # appointed to the Mississippi Supreme Court by Gov. Haley Barbour on
+  # April 23, 2004. ... He became Chief Justice of the Supreme Court on
+  # February 1, 2019." (Blue Book). Re-elected unopposed 2020-11-03:
+  # "Supreme Court District 2(Southern) Position 3 Mike Randolph Nonpartisan
+  # ... 347143" (SOS 2020 recapitulation).
+  - id: a8af5cc8-8b72-49a7-a814-c7f92155c533
+    office: supreme-court
+    district: "2"
+    seat: Position 3
+    name: Michael K. Randolph
+    took_office_on: 2004-04-23
+    terms:
+      - began_on: 2021-01-04
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.sos.ms.gov/sites/default/files/publications/Entire%202026%20Judiciary%20Directory%20and%20Court%20Calendar.pdf
+      - https://www.sos.ms.gov/content/documents/ed_pubs/pubs/BlueBook24-28/9%20%E2%80%93%20Judicial.pdf
+      - https://www.sos.ms.gov/elections/electionresults/2020%20GE%20Statewide%20Recapitulation%20Report.pdf
+      - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+
+  # District 3, Position 1, appointed. "Governor Tate Reeves today announced
+  # the appointment of the Honorable Celeste Embrey Wilson of Southaven to
+  # the Mississippi Supreme Court, Northern District 3, Place 1. This
+  # appointment fills a vacancy created by the confirmation of the Honorable
+  # Robert P. Chamberlin to the United States District Court ... Judge
+  # Wilson's term will begin on August 1, 2026 and continue until it is
+  # filled by a special election." (Governor's release of 2026-07-27).
+  # took_office_on and began_on are the release's start day; the oath
+  # itself was not read. Chamberlin held the seat on a term to January 2033:
+  # "Supreme Court District 3(Northern) Position 1 Robert P. 'Bobby'
+  # Chamberlin ... 341895" (SOS 2024 official statewide results).
+  # No end and no next_election: she serves "until it is filled by a special
+  # election", and no date for that election was found. 23-15-849(2) (see
+  # the office) would put it at the next regular state or congressional
+  # election more than nine months after the vacancy, but the day
+  # Chamberlin left the court was not read, and no official page sets the
+  # date. SB 2001 covers only District 2, Position 1.
+  - id: c1f024c5-05da-4fee-a5b8-dc20da2f493f
+    office: supreme-court
+    district: "3"
+    seat: Position 1
+    name: Celeste Embrey Wilson
+    took_office_on: 2026-08-01
+    terms:
+      - began_on: 2026-08-01
+    sources:
+      - https://governorreeves.ms.gov/governor-reeves-appoints-celeste-embrey-wilson-to-mississippi-supreme-court/
+      - https://www.sos.ms.gov/elections/electionresults/2024%20Official%20Statewide%20Results.pdf
+
+  # District 3, Position 2, appointed. "Governor Tate Reeves today announced
+  # the appointment of Amanda Jones Tollison of Oxford to the Mississippi
+  # Supreme Court, Northern District 3, Place 2. This appointment fills a
+  # vacancy created by the confirmation of the Honorable James D. Maxwell II
+  # ... Tollison's term will begin on September 1, 2026, and will continue
+  # until it is filled by a special election." (Governor's release of
+  # 2026-08-17). Maxwell "served on the state Supreme Court from January 4,
+  # 2016, until December 18, 2025" (2026 SR 92), on a term to January 2033
+  # ("Supreme Court District 3(Northern) Position 2 Jimmy Maxwell ...
+  # 339411", SOS 2024 official statewide results).
+  # No end and no next_election: she serves "until it is filled by a special
+  # election", and no date for it was found. 23-15-849(2) pointed to
+  # 2026-11-03 for a vacancy of 2025-12-18, but the official sources show no
+  # 2026 election was held for this seat (see the office), and no official
+  # page sets a later date.
+  - id: 28d9256d-fd48-4b6a-89f5-e545777ebc5e
+    office: supreme-court
+    district: "3"
+    seat: Position 2
+    name: Amanda Jones Tollison
+    took_office_on: 2026-09-01
+    terms:
+      - began_on: 2026-09-01
+    sources:
+      - https://governorreeves.ms.gov/governor-reeves-appoints-amanda-jones-tollison-to-mississippi-supreme-court/
+      - https://billstatus.ls.state.ms.us/documents/2026/html/SR/SR0092PS.htm
+      - https://www.sos.ms.gov/elections/electionresults/2024%20Official%20Statewide%20Results.pdf
+
+  # District 3, Position 3; a Presiding Justice by seniority (9-3-11; see
+  # the office), as the Directory titles him: "Presiding Justice Josiah D.
+  # Coleman ... Northern District 3, Place 3 ... Jan. 2029". "Justice Josiah
+  # Dennis Coleman was elected to the Mississippi Supreme Court on Nov. 6,
+  # 2012, and began his term on Jan. 7, 2013." (Blue Book). Re-elected
+  # 2020-11-03: "Supreme Court District 3(Northern) Position 3 Josiah Dennis
+  # Coleman Nonpartisan ... 236070 Percy L. Lynchard Nonpartisan ... 136118"
+  # (SOS 2020 recapitulation).
+  - id: de2a0305-3953-4252-9407-c761bd2b817b
+    office: supreme-court
+    district: "3"
+    seat: Position 3
+    name: Josiah D. Coleman
+    took_office_on: 2013-01-07
+    terms:
+      - began_on: 2021-01-04
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.sos.ms.gov/sites/default/files/publications/Entire%202026%20Judiciary%20Directory%20and%20Court%20Calendar.pdf
+      - https://www.sos.ms.gov/content/documents/ed_pubs/pubs/BlueBook24-28/9%20%E2%80%93%20Judicial.pdf
+      - https://www.sos.ms.gov/elections/electionresults/2020%20GE%20Statewide%20Recapitulation%20Report.pdf
+      - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm

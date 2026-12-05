@@ -117,6 +117,24 @@
 # results list exactly these six statewide state offices, so Massachusetts
 # elects no insurance, agriculture or labor commissioner. The Governor's
 # Council (eight councillors elected by district) is left for a later pass.
+#
+# Pass 2 (commissions and courts) checked on 2026-12-05 from
+# research/incoming/p2-batch05-ma.md: Massachusetts elects neither, so no
+# office is added.
+# - Supreme Judicial Court: Part 2, c. 2, s. 1, art. IX, "All judicial
+#   officers ... shall be nominated and appointed by the governor, by and
+#   with the advice and consent of the council", and Part 2, c. 3, art. I
+#   (Amendments Art. XCVIII), they "shall hold their offices during good
+#   behavior ... upon attaining seventy years of age said judges shall be
+#   retired", so there is no term and no retention vote
+#   (https://malegislature.gov/Laws/Constitution). The Chief Justice is
+#   appointed to that post by the Governor
+#   (https://www.mass.gov/info-details/supreme-judicial-court-justices).
+# - Department of Public Utilities: run by the Commonwealth Utilities
+#   Commission, whose three members are "appointed and may be removed by the
+#   secretary of energy and environmental affairs", with "the approval of the
+#   governor" (G.L. c. 25, s. 2,
+#   https://malegislature.gov/Laws/GeneralLaws/PartI/TitleII/Chapter25/Section2).
 state: MA
 
 offices:
