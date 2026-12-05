@@ -84,6 +84,8 @@
 #   (https://georgia.gov/organization/georgia-department-audits-and-accounts),
 #   and it is not among the elected executives (georgia.gov, above). How its
 #   head is chosen was not read.
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch02-ga.md.
 state: GA
 
 offices:
@@ -352,6 +354,130 @@ offices:
       - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
       - https://results.sos.ga.gov/results/public/Georgia/elections/12012026GeneralElectionRunoff
 
+  # Pass 2. Georgia elects two such bodies, both statewide: the Public
+  # Service Commission and the Supreme Court. No elected commission or court
+  # of last resort was found to be appointed or chosen by the legislature, so
+  # none is left out on that ground. The Court of Appeals is also elected
+  # (nonpartisan, statewide; 2026 contests Brown, Doyle, Gobeil, Markle and
+  # Padgett, per the pass 2 notes), but it is an intermediate court, so it
+  # is out of scope. No pass 3 board
+  # (State Board of Education, regents) was on the 2026 statewide ballots.
+  # The constitution (Art. IV, Sec. I; Art. VI, Sec. VII) and O.C.G.A. 46-2-1
+  # were not read (sos.ga.gov is disallowed; the code is script-only on
+  # LexisNexis): hand checks.
+  #
+  # Public Service Commission. "The five Commissioners of the PSC are elected
+  # statewide and serve staggered six-year terms. The chairman is elected by
+  # the Commission for a two-year term with the opportunity to be re-elected
+  # for an additional two-year term." (https://psc.ga.gov/about-the-psc/,
+  # read 2026-12-05). The Chairman is the commission's own choice, not a
+  # ballot seat: Jason Shaw is Chairman and Lauren "Bubba" McDonald Vice
+  # Chairman today (https://psc.ga.gov/about-the-psc/commissioners/).
+  #
+  # Statewide, not by district: each commissioner is "Commissioner from
+  # District N" and must live there, but every voter votes for every seat.
+  # The official results label the contests "PSC - District 3" and "PSC -
+  # District 5", and each reports "reportingUnits 159 / totalUnits 159",
+  # every county (2026 general, data feed of
+  # https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection;
+  # likewise in 2012, 2020, 2021 and 2025). So there is no districts map; the
+  # residency district is each holder's seat label ("District 1" to
+  # "District 5") and seats is the total, 5. For reference only, the
+  # residency districts are the legislature's PSC-2022 plan, which the PSC
+  # links as "PSC Districts Map":
+  # https://psc.ga.gov/site/assets/files/1116/psc-2022-map-packet.pdf
+  # ("Proposed Public Service Commission Districts of Georgia", page 1;
+  # "Plan Name: PSC-2022 Plan Type: PSC ... Monday, February 7, 2022", page
+  # 2, from the Legislative and Congressional Reapportionment Office). The
+  # statute adopting it, O.C.G.A. 46-2-1, was not read.
+  #
+  # Ballot: parties nominate in primaries ("PSC - District 5 - Rep", "PSC -
+  # District 5 - Dem" on the 2026 General Primary, with a 2026-06-16
+  # Republican runoff), and the general ballot prints the party: "Peter
+  # Hubbard (I) (Dem)", "Josh Tolbert (Rep)".
+  #
+  # Terms: term_years is 6 from "staggered six-year terms", but the delayed
+  # 2022 and 2024 elections (held in 2025 and 2026) left current terms of 1,
+  # 5 and 8 years, per each commissioner's "Serves Through" line: Shaw and
+  # McDonald, elected 2020, through 2028-12-31; Johnson, elected 2025,
+  # 2026-01-01 through 2030-12-31; Hubbard, elected 2025, 2026-01-01 through
+  # 2026-12-31. O.C.G.A. 46-2-1, which sets the schedule, could not be read,
+  # so the end of the terms won in 2026 (Districts 3 and 5) is unknown and is
+  # not computed from "six-year". For the same reason no holder has a next
+  # election: the seats are staggered and the schedule was not read.
+  #
+  # Action link loaded 2026-12-05 (HTTP 200): "Please select the utility
+  # industry your Complaint is in reference to: Electric Gas Non-Jurisdiction
+  # Other Telecom". Every psc.ga.gov page links it as "File a Complaint" (the
+  # link is written http://; the host answers 301 to https).
+  - slug: public-service-commission
+    title: Public Service Commissioner
+    category: commission
+    seats: 5
+    ballot: party-nominated
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://psc.ga.gov/about-the-psc/
+      - https://psc.ga.gov/about-the-psc/commissioners/
+      - https://psc.ga.gov/site/assets/files/1116/psc-2022-map-packet.pdf
+      - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
+      - https://results.sos.ga.gov/results/public/Georgia/elections/06162026GeneralPrimaryRunoff
+      - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+    actions:
+      - label: File a complaint about a utility company
+        url: https://crs.psc.state.ga.us/Consumer/Contact/utilityIndustry.aspx?type=Complaint
+
+  # Supreme Court. "The Supreme Court of Georgia is the highest court in the
+  # state. ... Oral arguments are held 3 to 4 times a month, at which time all
+  # 9 justices sit as a court to hear cases."
+  # (https://georgiacourts.gov/georgia-supreme-court/, read 2026-12-05).
+  #
+  # Ballot: nonpartisan, contested. The justices are elected statewide at the
+  # nonpartisan general election held with the May general primary: "May 21,
+  # 2024 - General Primary - Nonpartisan Election" (2024MayGenPri), "June 9,
+  # 2020 ... Nonpartisan General Election" (2020AugPPP). Justice contests
+  # carry no party suffix or label, unlike "PSC - District 3 - Rep", and
+  # incumbents face challengers ("Jen Auer Jordan 781943 / Sarah Hawkins
+  # Warren (I) 1140524", 2026); no retention vote appears on any 2018-2026
+  # ballot read. The election code's section was not read.
+  #
+  # Seats: nine, all statewide, with no districts and no residency rule
+  # found. They are not numbered: the ballot names each contest after the
+  # sitting justice ("Justice - Supreme Court of Georgia (Bethel)"), and the
+  # label follows the justice, not the seat (Boggs's seat was "(Boggs)" in
+  # 2024 and "(Land)" in 2026), so holders have no seat label. The Chief
+  # Justice and Presiding Justice are chosen by the court, not separate
+  # ballot seats: Chief Justice Peterson ran in 2024 as "Judge - Supreme
+  # Court (Peterson)", and no "Chief Justice" contest is on any 2018-2026
+  # ballot read. The selection rule itself (constitution; the court's FAQ
+  # refused) is a hand check.
+  #
+  # Terms: term_years 6 is read from the official results cycle only (seats
+  # on the ballot 2018 then 2024, 2020 then 2026); Art. VI, Sec. VII is a hand
+  # check. No readable page states when a justice's term begins or ends.
+  #
+  # No action link: the docket search (https://www.gasupreme.gov/docket-search/)
+  # was not confirmed to load, because the host had just refused (HTTP 403)
+  # eight of nine biography pages (hand check).
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 9
+    ballot: nonpartisan
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://georgiacourts.gov/georgia-supreme-court/
+      - https://www.gasupreme.gov/court-information/biographies/
+      - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2024MayGenPri
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2022MayGenPri
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2020AugPPP
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2018GenPri
+
 holders:
   # One row each for the current holders of the four curated offices. All
   # four lost the 2026 general election, so none has a next election in the
@@ -417,3 +543,315 @@ holders:
       - https://dol.georgia.gov/biography-labor-commissioner
       - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
       - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+
+  # ---------------- Public Service Commission (pass 2) ----------------
+  # Dates are from each commissioner's own psc.ga.gov page ("Commissioner
+  # Since", "Serves Through"), read 2026-12-05, unless marked. The pages say
+  # a term runs "through December 31"; a term here serves up to, not
+  # including, ends_on, so each ends_on is the next day (2029-01-01 for
+  # "Serves Through: December 31, 2028"). Party: each page prints it
+  # ("Republican, Lakeland"), and the official ballots print it too. Seat:
+  # the residency district as a label, since every seat is elected statewide
+  # (see the office). No next_election for anyone: the seats are staggered
+  # and O.C.G.A. 46-2-1, which sets the schedule, was not read.
+  #
+  # Certification of the 2026 PSC winners (Hubbard re-elected, Edwards
+  # elected): the Secretary of State's results page,
+  # https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection,
+  # reads "OFFICIAL RESULTS ... Last Updated Friday, November 20, 2026", and
+  # its data feed carries "isOfficialResults": true (asOf
+  # 2026-11-20T15:50:56Z), with both PSC contests at 159 of 159 counties. It
+  # is taken as certification on the strength of that flag on a state domain
+  # (the Rhode Island precedent, data/ri.yaml). The certificate itself is on
+  # sos.ga.gov, which is disallowed (hand check). Both new terms begin
+  # 2027-01-01, computed as the day after the outgoing terms' stated end
+  # ("Serves Through: December 31, 2026" on the Hubbard and Wise pages; "which
+  # expires on December 31 of this year", Governor, 2026-08-21). When they
+  # end is unknown (O.C.G.A. 46-2-1 not read), so they have no ends_on.
+  #
+  # Ids: Open States data/ga/executive lists only Kemp, Jones, Raffensperger
+  # and Carr. data/ga/retired has Jason Shaw (below). No other commissioner
+  # is in data/ga (executive, legislature or retired; checked 2026-12-05 with
+  # gh api), so the others are minted. Lauren-McDonald-7767ee85-7961-45ba-adc2-c3606b1c39b8.yml
+  # in data/ga/legislature is a different person: a sitting House member
+  # (District 26, from Cumming, role starting 2021-01-11 with no end), while
+  # Commissioner McDonald, of Clarkesville, has sat on the PSC since 2009.
+
+  # "Commissioner Since: January 3, 2019 Year Appointed: 2019; Elected: 2020
+  # Serves Through: December 31, 2028 Republican, Lakeland Commissioner from
+  # District 1"; "appointed ... by Governor Nathan Deal and was sworn in on
+  # January 3, 2019". Page heading "Commissioner Jason Shaw"; bio "James S.
+  # "Jason" Shaw Jr.". 2020 results: "Public Service Commission District 1
+  # ... Jason Shaw (I) (Rep) 2445181 ... Robert G. Bryant (Dem) 2255325 ...
+  # Elizabeth Melton (Lib) 179011". The current term was won 2020-11-03; its
+  # first day is not stated, so it has no began_on. ends_on 2029-01-01 is
+  # the day after "Serves Through: December 31, 2028".
+  # Id: Open States' retired Jason-Shaw-1ae9453d-dbed-48a1-a848-875745f8991a.yml
+  # (lower house, District 176, ending 2019-01-03), confirmed by his PSC
+  # page, which says he represented House District 176 from 2010 to 2018.
+  - id: 1ae9453d-dbed-48a1-a848-875745f8991a
+    office: public-service-commission
+    seat: District 1
+    name: Jason Shaw
+    party: Republican
+    took_office_on: 2019-01-03
+    terms:
+      - ends_on: 2029-01-01
+    sources:
+      - https://psc.ga.gov/about-the-psc/commissioners/jason-shaw/
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2020NovGen
+
+  # "Commissioner Since: January 1, 2026 Year Elected: 2025 Serves Through:
+  # December 31, 2030 Democrat, Savannah Commissioner from District 2". Page
+  # heading "Commissioner Alicia M. Johnson, DBA"; the ballot prints "Alicia
+  # M. Johnson". 2025 results: "PSC - District 2 ... Tim Echols (I) (Rep)
+  # 582402 ... Alicia M. Johnson (Dem) 980471" (feed "isOfficialResults":
+  # true, asOf 2025-11-21). ends_on 2031-01-01 is the day after "Serves
+  # Through: December 31, 2030".
+  - id: 7a01e81e-55f3-4cf0-a02d-c61e27b177b8
+    office: public-service-commission
+    seat: District 2
+    name: Alicia M. Johnson
+    party: Democrat
+    took_office_on: 2026-01-01
+    terms:
+      - began_on: 2026-01-01
+        ends_on: 2031-01-01
+    sources:
+      - https://psc.ga.gov/about-the-psc/commissioners/alicia-johnson/
+      - https://results.sos.ga.gov/results/public/Georgia/elections/MunicipalGeneralSpecialElectionPSC11042025
+
+  # "Commissioner Since: January 1, 2026 Year Elected: 2025 Serves Through:
+  # December 31, 2026 Democrat, Atlanta Commissioner from District 3". 2025
+  # results: "PSC - District 3 ... Fitz Johnson (I) (Rep) 578476 ... Peter
+  # Hubbard (Dem) 982157". First term: 2026-01-01 to 2027-01-01, the day
+  # after "Serves Through: December 31, 2026".
+  # Re-elected 2026-11-03, certified 2026-11-20 (see the top of this
+  # section): "PSC - District 3 ... Fitz Johnson (Rep) 1809600 ... Peter
+  # Hubbard (I) (Dem) 2340871" (56.40%). Second term begins 2027-01-01
+  # (computed, as above); no ends_on, since O.C.G.A. 46-2-1 was not read.
+  - id: eab8b5c2-c3f9-40b5-a4d0-bd87ecd46577
+    office: public-service-commission
+    seat: District 3
+    name: Peter Hubbard
+    party: Democrat
+    took_office_on: 2026-01-01
+    terms:
+      - began_on: 2026-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+    sources:
+      - https://psc.ga.gov/about-the-psc/commissioners/peter-hubbard/
+      - https://results.sos.ga.gov/results/public/Georgia/elections/MunicipalGeneralSpecialElectionPSC11042025
+      - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+
+  # "Vice Chairman Commissioner Since: January 1, 2009 Elected: 1998, 2008;
+  # Re-elected: 2014, 2020 Serves Through: December 31, 2028 Republican,
+  # Clarkesville, Georgia Commissioner from District 4". took_office_on is
+  # the start of this unbroken stretch; his earlier 1998-2002 service was a
+  # separate stretch. Name as his page writes it (Lauren "Bubba" McDonald);
+  # the ballot prints "Lauren Bubba McDonald, Jr.". The current term was won
+  # in the 2021-01-05 runoff: "Public Service Commission District 4 ...
+  # Lauren Bubba McDonald, Jr. (I) (Rep) 2234689 ... Daniel Blackman (Dem)
+  # 2200962"; its first day is not stated, so no began_on. ends_on
+  # 2029-01-01 is the day after "Serves Through: December 31, 2028".
+  - id: a9ac9d63-fb64-4899-85ad-a0f59b9186d0
+    office: public-service-commission
+    seat: District 4
+    name: Lauren "Bubba" McDonald
+    party: Republican
+    took_office_on: 2009-01-01
+    terms:
+      - ends_on: 2029-01-01
+    sources:
+      - https://psc.ga.gov/about-the-psc/commissioners/lauren-mcdonald/
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2021JanFedRun
+
+  # "Commissioner Since: September 5, 2026 Elected: 1994; Re-elected: 2000,
+  # 2006, 2012; Appointed: 2026 Serves Through: December 31, 2026
+  # Republican, Cobb County Commissioner from District 5". Governor,
+  # 2026-08-21: "Governor Brian P. Kemp today announced he will appoint Stan
+  # Wise to the District 5 seat of the Georgia Public Service Commission
+  # (PSC), following the resignation of Commissioner Tricia Pridemore,
+  # effective September 4." / "Wise will serve out the remainder of
+  # Pridemore's term on the Georgia Public Service Commission, which expires
+  # on December 31 of this year." The release adds that he "previously
+  # served on the Commission for 24 years, from 1995 to 2018" and that
+  # "Pridemore succeeded him as the District 5 representative"; that was a
+  # separate stretch, so took_office_on is the 2026 appointment. Term:
+  # 2026-09-05 to 2027-01-01, the day after "December 31". He was not on
+  # the 2026 ballot; Shelia Edwards takes the seat 2027-01-01.
+  - id: 73667cac-a691-4566-a2c5-4e3000021a51
+    office: public-service-commission
+    seat: District 5
+    name: Stan Wise
+    party: Republican
+    took_office_on: 2026-09-05
+    terms:
+      - began_on: 2026-09-05
+        ends_on: 2027-01-01
+    sources:
+      - https://psc.ga.gov/about-the-psc/commissioners/stan-wise/
+      - https://gov.georgia.gov/press-releases/2026-08-21/gov-kemp-announces-new-public-service-commissioner
+
+  # Holder-elect, certified 2026-11-20 (see the top of this section): "PSC -
+  # District 5 ... Josh Tolbert (Rep) 1856574 ... Shelia Edwards (Dem)
+  # 2299962" (55.33%). Democratic primary: "PSC - District 5 - Dem ... Craig
+  # Cupid 183989 / Shelia Edwards 557449 / Angelia Pressley 259590". Name as
+  # the official results print it. Term begins 2027-01-01, computed as the
+  # day after the outgoing term ends (Wise, above); no ends_on, since
+  # O.C.G.A. 46-2-1 was not read.
+  - id: ead0d1da-331d-4ebe-a0b9-5b79dd74db38
+    office: public-service-commission
+    seat: District 5
+    name: Shelia Edwards
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+    sources:
+      - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+      - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
+
+  # ---------------- Supreme Court (pass 2) ----------------
+  # The nine justices, from the court's biographies page
+  # (https://www.gasupreme.gov/court-information/biographies/, read
+  # 2026-12-05, page dated 2026-09-25): "NELS S.D. PETERSON, Chief Justice /
+  # SARAH HAWKINS WARREN, Presiding Justice / CHARLES J. BETHEL, Justice /
+  # JOHN J. ELLINGTON, Justice / CARLA WONG MCMILLIAN, Justice / SHAWN ELLEN
+  # LAGRUA, Justice / VERDA M. COLVIN, Justice / ANDREW A. PINSON, Justice /
+  # BENJAMIN A. LAND, Justice". Names are written in normal case. No seat
+  # labels: contests are named after the sitting justice, and the Chief
+  # Justice and Presiding Justice are the court's choice (see the office).
+  # No party: the ballot is nonpartisan. No terms, took_office_on or
+  # next_election: no readable page states a justice's term dates or first
+  # day (eight of nine biography pages answered HTTP 403; hand check), and
+  # staggered dates are never computed from the term length.
+  #
+  # 2026 (May 19 nonpartisan general election,
+  # https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926,
+  # feed "isOfficialResults": true, asOf 2026-06-05T12:37:48Z, 159 of 159
+  # counties): Bethel re-elected, "Charles "Charlie" Bethel (I) 990862 /
+  # Miracle Rankin 947975" (51.11%, a majority, so no runoff); Warren
+  # re-elected, "Jen Auer Jordan 781943 / Sarah Hawkins Warren (I) 1140524"
+  # (59.33%); Land elected unopposed, "Ben Land (I) 1718077". No second term
+  # is listed for any of them: the day their new terms begin is not stated
+  # on any page read (hand check).
+  #
+  # Ids: none of the nine is in Open States' data/ga except Charlie Bethel
+  # (below); checked 2026-12-05 with gh api (executive, legislature,
+  # retired). The rest are minted.
+
+  # Chief Justice by the court's choice. 2024: "Judge - Supreme Court
+  # (Peterson) ... Nels Peterson (I) 1049781"; on the 2018 ballot as "NELS
+  # PETERSON (I)".
+  - id: 4609a82e-c1c2-4bb3-beb9-f402fb32b5ac
+    office: supreme-court
+    name: Nels S.D. Peterson
+    sources:
+      - https://www.gasupreme.gov/court-information/biographies/
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2024MayGenPri
+
+  # Presiding Justice by the court's choice. 2020: "Supreme Court - Warren
+  # ... Hal Moroz 446026 / Sarah Hawkins Warren (I) 1652532". Re-elected
+  # 2026-05-19 (see the top of this section).
+  - id: 1502198e-3837-4a92-ab79-1fb293239f18
+    office: supreme-court
+    name: Sarah Hawkins Warren
+    sources:
+      - https://www.gasupreme.gov/court-information/biographies/
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2020AugPPP
+      - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
+
+  # 2020: "Supreme Court - Bethel ... Elizabeth "Beth" Beskin 1006065 /
+  # Charlie Bethel (I) 1098264". Re-elected 2026-05-19 (see the top of this
+  # section). The ballot prints Charles "Charlie" Bethel.
+  # Id: Open States' retired Charlie-Bethel-3313c030-fc31-436f-81d7-5dde44a608bb.yml
+  # (upper house, District 54, 2011-01-01 to 2016-12-31), matched by name
+  # only. No readable official page confirms that Justice Bethel is the
+  # former senator: the court's biography pages refused (HTTP 403) or have
+  # moved to the new gasupreme.gov domain. This is a hand check.
+  # (Joe approved this call on 2026-12-05: reuse the Open States id.)
+  - id: 3313c030-fc31-436f-81d7-5dde44a608bb
+    office: supreme-court
+    name: Charles J. Bethel
+    sources:
+      - https://www.gasupreme.gov/court-information/biographies/
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2020AugPPP
+      - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
+
+  # "Justice John J. Ellington was elected to the Supreme Court of Georgia
+  # in 2018 and was reelected without opposition in 2024." (his own page, the
+  # one biography that loaded). The day is not stated, so no
+  # took_office_on. 2024: "Judge - Supreme Court (Ellington) ... John J.
+  # Ellington (I) 1059108"; in 2018 the seat was "Supreme Court Justice,
+  # Hunstein".
+  - id: 9896ecf4-3813-4455-accf-f1cbfc04ee60
+    office: supreme-court
+    name: John J. Ellington
+    sources:
+      - https://www.gasupreme.gov/court-information/biographies/justice-john-j-ellington/
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2024MayGenPri
+
+  # Governor, 2020-03-27: "Today Governor Brian P. Kemp announced his
+  # selection of Judge Carla Wong McMillian to serve on the Supreme Court of
+  # Georgia". The swearing-in day was not read, so no took_office_on. 2022:
+  # "Justice - Supreme Court of Georgia (McMillian) ... Carla McMillian (I)
+  # 1626408".
+  - id: 505961fd-a738-40ec-9c14-0009a218c75f
+    office: supreme-court
+    name: Carla Wong McMillian
+    sources:
+      - https://www.gasupreme.gov/court-information/biographies/
+      - https://gov.georgia.gov/press-releases/2020-03-27/gov-kemp-names-appointments-supreme-court-georgia-georgia-court-appeals
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2022MayGenPri
+
+  # Governor, 2020-12-01: "Today, Governor Brian P. Kemp announced his
+  # intention to appoint Fulton County Superior Court Judge Shawn Ellen
+  # LaGrua to serve on the Supreme Court of Georgia." The swearing-in day was
+  # not read, so no took_office_on. 2022: "Justice - Supreme Court of
+  # Georgia (Lagura) ... Shawn Ellen LaGrua (I) 1623542" ("Lagura" is the
+  # results site's spelling of the contest).
+  - id: 5f108309-8141-4b04-83c4-0890330e2153
+    office: supreme-court
+    name: Shawn Ellen LaGrua
+    sources:
+      - https://www.gasupreme.gov/court-information/biographies/
+      - https://gov.georgia.gov/press-releases/2020-12-01/governor-kemp-appoints-judge-shawn-ellen-lagrua-georgia-supreme-court
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2022MayGenPri
+
+  # 2022: "Justice - Supreme Court of Georgia (Colvin) ... Veronica Brinson
+  # 541628 / Verda M. Colvin (I) 1168175". Her appointment release was not
+  # found; first day unknown.
+  - id: a6611a86-4f54-49dd-b3df-f95d7f7ac26e
+    office: supreme-court
+    name: Verda M. Colvin
+    sources:
+      - https://www.gasupreme.gov/court-information/biographies/
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2022MayGenPri
+
+  # 2024: "Judge - Supreme Court (Pinson) ... John Barrow 528468 / Andrew
+  # Pinson (I) 644781". His appointment release was not found; first day
+  # unknown.
+  - id: 5bd5bee3-ced7-4ab1-be4c-0000b9436078
+    office: supreme-court
+    name: Andrew A. Pinson
+    sources:
+      - https://www.gasupreme.gov/court-information/biographies/
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2024MayGenPri
+
+  # Governor, 2025-07-17: "Governor Brian P. Kemp today announced he will
+  # appoint The Honorable Benjamin A. Land to fill the vacancy on the
+  # Supreme Court of Georgia created by the retirement of The Honorable
+  # Michael P. Boggs earlier this year." The swearing-in day was not read,
+  # so no took_office_on. Elected unopposed 2026-05-19 as "Ben Land (I)"
+  # (see the top of this section), his first election; whether that was for
+  # a full six-year term or the rest of Boggs's term was not read (hand
+  # check).
+  - id: 2d301135-a64e-4eb3-af1d-dd7fdcfe1ed9
+    office: supreme-court
+    name: Benjamin A. Land
+    sources:
+      - https://www.gasupreme.gov/court-information/biographies/
+      - https://gov.georgia.gov/press-releases/2025-07-17/gov-kemp-announces-georgia-supreme-court-appointment
+      - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926

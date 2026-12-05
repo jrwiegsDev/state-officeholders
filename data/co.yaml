@@ -67,6 +67,8 @@
 #   by this constitution, or which may be created by law, and whose
 #   appointment or election is not otherwise provided for" (Art. IV, Sec.
 #   6(1)). The statutes that create each of them were not read.
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch02-co.md.
 state: CO
 
 offices:
@@ -239,6 +241,95 @@ offices:
       - https://content.leg.colorado.gov/agencies/house-of-representatives
       - https://olls.info/crs/crs2026-title-00.pdf
       - https://leg.colorado.gov/
+
+  # Pass 2: commissions and courts, from research/incoming/p2-batch02-co.md
+  # (pages read 2026-12-05). Colorado elects no commission; both regulators
+  # are appointed, so neither is an office here:
+  # - Public Utilities Commission, C.R.S. 40-2-101(1)(b): "The public
+  #   utilities commission consists of three members appointed by the
+  #   governor with the consent of the senate. ... Thereafter, appointments
+  #   shall be made for terms of four years." 40-2-101(2): "No more than two
+  #   members of the commission shall be affiliated with the same political
+  #   party ... The governor shall designate one member of the commission as
+  #   chair of the commission." (https://olls.info/crs/crs2026-title-40.pdf,
+  #   read 2026-12-05; the commission's own site, puc.colorado.gov, refused.)
+  # - Energy and Carbon Management Commission (the former Oil and Gas
+  #   Conservation Commission), C.R.S. 34-60-104.3(2)(a): "The commission
+  #   consists of seven members, five of whom shall be appointed by the
+  #   governor with the consent of the senate. The executive director of the
+  #   department of natural resources and the executive director of the
+  #   department of public health and environment, or the executive
+  #   directors' designees, are ex officio nonvoting members."
+  #   (https://olls.info/crs/crs2026-title-34.pdf, read 2026-12-05.)
+  #
+  # Supreme Court, the court of last resort. "The Supreme Court is composed
+  # of seven justices who serve ten-year terms. The Chief Justice is selected
+  # from the membership of the body and serves at the pleasure of a majority
+  # of the justices." (https://www.coloradojudicial.gov/supreme-court). The
+  # constitution sets a floor: "The supreme court shall consist of not less
+  # than seven justices ... the number of justices may be increased to no
+  # more than nine members whenever two-thirds of the members of each house
+  # of the general assembly concur therein." (Art. VI, Sec. 5(1)); no statute
+  # in C.R.S. Title 13 sets a number, so seats is the court's seven. "The
+  # full term of office of justices of the supreme court shall be ten years."
+  # (Art. VI, Sec. 7).
+  #
+  # Merit selection, then retention. "A vacancy in any judicial office in any
+  # court of record shall be filled by appointment of the governor, from a
+  # list of three nominees for the supreme court ... A justice or judge
+  # appointed under the provisions of this section shall hold office for a
+  # provisional term of two years and then until the second Tuesday in
+  # January following the next general election." (Art. VI, Sec. 20(1)).
+  # After that the ballot asks: "Shall Justice (Judge) .... of the Supreme
+  # (or other) Court be retained in office? YES/..../NO/..../." and "If a
+  # majority of those voting on the question vote "Yes", the justice or
+  # judge is thereupon elected to a succeeding full term. ... In the case of
+  # a justice of the supreme court ... the electors of the state at large"
+  # (Art. VI, Sec. 25). No justice ever faces an opponent (the old elected
+  # judges section, Art. VI, Sec. 6, is repealed), so selection is retention.
+  # The ballot is nonpartisan: the question names no party, the certified
+  # 2026 abstract prints "Justice William W. Hood, III of the Colorado
+  # Supreme Court / Yes / No" with no party label, and retention questions
+  # are "ballot issues" (C.R.S. 1-5-403(5)), not nominations that carry a
+  # party name (1-5-403(4)). Statewide, with no districts and no seat
+  # labels: the Secretary of State's directories list every justice with
+  # "District SC" and "Location Denver", which is the court's seat, not a
+  # residency rule.
+  #
+  # Chief justice: a note, not a seat. "The supreme court shall select a
+  # chief justice from its own membership to serve at the pleasure of a
+  # majority of the court" (Art. VI, Sec. 5(2)). "Supreme Court Justice
+  # Monica M. Márquez was sworn in today, Friday, July 26, 2024, as
+  # Colorado's new chief justice"
+  # (https://www.coloradojudicial.gov/media/press-release/new-supreme-court-chief-justice-sworn-justice-monica-marquez-becomes-first).
+  # "Supreme Court Justice William Hood was selected by his fellow justices
+  # to serve as the next chief justice beginning in August 2027, when Chief
+  # Justice Márquez's term concludes." (August 21, 2026,
+  # https://www.coloradojudicial.gov/media/press-release/supreme-court-announces-incoming-chief-justice).
+  #
+  # Retirement: "On attaining the age of seventy-two a justice or judge of a
+  # court of record shall retire and his judicial office shall be vacant"
+  # (Art. VI, Sec. 23(1)). No date is computed from it.
+  #
+  # Action link: the court's opinions page, loaded 2026-12-05 (HTTP 200):
+  # "Below are the Supreme Court Case Opinions issued by the Court July 1,
+  # 2025 through June 30, 2026", newest listing "November 23, 2026 26 CO 70".
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: retention
+    term_years: 10
+    holders_from: curated
+    sources:
+      - https://www.coloradojudicial.gov/supreme-court
+      - https://olls.info/crs/crs2026-title-00.pdf
+      - https://olls.info/crs/crs2026-title-01.pdf
+      - https://www.coloradojudicial.gov/supreme-court/supreme-court-judges-and-staff
+    actions:
+      - label: Read Colorado Supreme Court opinions
+        url: https://www.coloradojudicial.gov/supreme-court/opinions
 
 holders:
   # Every date below is computed from Art. IV, Sec. 1(1) ("commencing on the
@@ -428,3 +519,216 @@ holders:
     sources:
       - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
       - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+
+  # Supreme Court (pass 2). The seven justices, from the court's "Supreme
+  # Court Judges and Staff" page (read 2026-12-05): "Chief Justice of the
+  # Supreme Court Monica M. Márquez ... Supreme Court Justice Brian D.
+  # Boatright ... William W. Hood, III ... Richard L. Gabriel ... Carlos A.
+  # Samour, Jr. ... Maria E. Berkenkotter ... Susan Blanco". No seat is
+  # vacant. Oath dates and term starts come from the Secretary of State's
+  # directories of office holders: the 2024 biennial abstract, PDF page 16
+  # (printed 13), "Colorado Supreme Court" table, which predates Blanco:
+  # "Monica M. Márquez Chief SC Denver 12/10/2010 1/14/2025-1/8/2035 / Maria
+  # E. Berkenkotter SC SC Denver 1/4/2021 1/14/2025-1/8/2035 / Brian D.
+  # Boatright SC SC Denver 11/21/2011 1/14/2025-1/8/2035 / Richard L.
+  # Gabriel SC SC Denver 9/1/2015 1/8/2019-1/8/2029 / Melissa Hart SC SC
+  # Denver 12/20/2017 1/12/2021-1/13/2031 / William W. Hood III SC SC Denver
+  # 1/13/2014 1/10/2017-1/11/2027 / Carlos A. Samour Jr. SC SC Denver
+  # 7/2/2018 1/12/2021-1/13/2031"; and the 2022 and 2018 directories
+  # (https://www.coloradosos.gov/pubs/elections/Results/Abstract/2022/directory/supremeCourt.html,
+  # https://www.coloradosos.gov/pubs/elections/Results/Abstract/2018/directory/supremeCourt.html).
+  #
+  # Term end days. A term here serves up to, not including, ends_on, so
+  # ends_on is the first day of the next term: the second Tuesday of January,
+  # when a term begins under Art. VI, Sec. 20(1) ("until the second Tuesday
+  # in January following the next general election") and Sec. 25 (a
+  # retained justice is "elected to a succeeding full term"). The 2022 and
+  # 2024 directories end each term on the Monday before ("1/14/2025-1/8/2035",
+  # the last day served), and the 2018 directory on the Tuesday
+  # ("1/10/2017-1/12/2027", the next term's first day); under this
+  # convention both say the same thing. Every ends_on below is therefore
+  # computed as the second Tuesday of January: 2027-01-12, 2029-01-09,
+  # 2031-01-14, 2035-01-09 and 2037-01-13. The began_on dates are the
+  # directories' own.
+  #
+  # Next elections: a justice stands at "the general election next prior to
+  # the expiration of his then term of office" (Art. VI, Sec. 25), held "on
+  # the Tuesday succeeding the first Monday of November in every even -
+  # numbered year" (C.R.S. 1-4-201,
+  # https://olls.info/crs/crs2026-title-01.pdf). That gives 2028-11-07,
+  # 2030-11-05, 2034-11-07 and 2036-11-04, all computed; no official page
+  # read states them.
+  #
+  # Ids: Open States lists none of the seven in data/co (executive lists
+  # only Primavera, Polis, Griswold and Weiser; none of the 250 files in
+  # retired matches; checked 2026-12-05), so each id is new.
+
+  # Chief Justice since 2024-07-26 (chosen by the court; see the office).
+  # "Chief Justice Monica M. Márquez was appointed to the Colorado Supreme
+  # Court in 2010 by Governor Bill Ritter, Jr. She began her term as Chief
+  # Justice in July 2024." took_office_on is the directories' "Date of Oath
+  # 12/10/2010". Retained 2024-11-05 (2024 abstract: "Colorado Supreme Court
+  # Justice - Monica M. Márquez ... Total 4,583,280 3,241,155 1,613,684
+  # 905,209"). Term from the 2024 directory; ends_on 2035-01-09 and
+  # next_election 2034-11-07 computed (see above).
+  - id: 4ec27197-570e-4acc-8e67-8e7c125cb038
+    office: supreme-court
+    name: Monica M. Márquez
+    took_office_on: 2010-12-10
+    terms:
+      - began_on: 2025-01-14
+        ends_on: 2035-01-09
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.coloradojudicial.gov/contact/monica-m-marquez
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://www.coloradojudicial.gov/media/press-release/new-supreme-court-chief-justice-sworn-justice-monica-marquez-becomes-first
+
+  # "Brian D. Boatright was sworn in as Justice of the Colorado Supreme Court
+  # on November 21, 2011. He was appointed by Governor John Hickenlooper. He
+  # served as Chief Justice from January 2021 through July 2024." 2024
+  # directory: "Brian D. Boatright SC SC Denver 11/21/2011
+  # 1/14/2025-1/8/2035"; retained 2024 ("Total 4,583,280 3,241,155 1,571,597
+  # 930,272"). ends_on 2035-01-09 and next_election 2034-11-07 computed (see
+  # above).
+  - id: e19a9024-9702-48af-ab14-58d6ff7f5dd6
+    office: supreme-court
+    name: Brian D. Boatright
+    took_office_on: 2011-11-21
+    terms:
+      - began_on: 2025-01-14
+        ends_on: 2035-01-09
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.coloradojudicial.gov/contact/brian-d-boatright
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+
+  # "Justice Berkenkotter was sworn into the Colorado Supreme Court on January
+  # 4, 2021." 2024 directory: "Maria E. Berkenkotter SC SC Denver 1/4/2021
+  # 1/14/2025-1/8/2035"; retained 2024 ("Total 4,583,280 3,241,155 1,685,363
+  # 837,630"). Her provisional term ran past the 2022 election, so her first
+  # vote was in 2024. ends_on 2035-01-09 and next_election 2034-11-07
+  # computed (see above).
+  - id: c2ddd191-1233-4fe5-a190-ca37e8a46f3e
+    office: supreme-court
+    name: Maria E. Berkenkotter
+    took_office_on: 2021-01-04
+    terms:
+      - began_on: 2025-01-14
+        ends_on: 2035-01-09
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.coloradojudicial.gov/contact/maria-e-berkenkotter
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+
+  # took_office_on is his oath: the directories (2018, 2022 and 2024) give
+  # "Date of Oath 9/1/2015" ("Richard L. Gabriel SC SC Denver 9/1/2015
+  # 1/8/2019-1/8/2029"). The court gives his appointment: "Appointed by
+  # Governor John Hickenlooper to the Colorado Supreme Court June 23, 2015."
+  # ends_on 2029-01-09 and next_election 2028-11-07 computed (see above).
+  - id: 9f1c2b4b-6f09-4066-b8b9-728a97d244fd
+    office: supreme-court
+    name: Richard L. Gabriel
+    took_office_on: 2015-09-01
+    terms:
+      - began_on: 2019-01-08
+        ends_on: 2029-01-09
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.coloradojudicial.gov/contact/richard-l-gabriel
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://www.coloradosos.gov/pubs/elections/Results/Abstract/2022/directory/supremeCourt.html
+
+  # "Justice Carlos A. Samour, Jr. was appointed by Governor John
+  # Hickenlooper to the Colorado Supreme Court effective July 2, 2018." 2024
+  # directory: "Carlos A. Samour Jr. SC SC Denver 7/2/2018
+  # 1/12/2021-1/13/2031". ends_on 2031-01-14 and next_election 2030-11-05
+  # computed (see above).
+  - id: e5f120db-070b-46f9-ad76-eaabe8538416
+    office: supreme-court
+    name: Carlos A. Samour, Jr.
+    took_office_on: 2018-07-02
+    terms:
+      - began_on: 2021-01-12
+        ends_on: 2031-01-14
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://www.coloradojudicial.gov/contact/carlos-samour-jr
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+
+  # Chief justice-designate from August 2027 (see the office). "Justice Hood
+  # was sworn in as a member of the Colorado Supreme Court on January 13,
+  # 2014"; 2024 directory: "William W. Hood III SC SC Denver 1/13/2014
+  # 1/10/2017-1/11/2027".
+  #
+  # Retained 2026-11-03, the only justice on the 2026 ballot. The certified
+  # abstract, PDF page 34 (printed "Page 33"), read in a rendered page on
+  # 2026-12-05: "Colorado General Election Results - Judges Retained November
+  # 3, 2026 ... Justice William W. Hood, III of the Colorado Supreme Court Yes
+  # 1,394,602 65.88 % No 722,262 34.12 %". The "Judges Not Retained" page
+  # (PDF page 46, printed "Page 45") lists only three district judges and one
+  # county judge. Certification: the Secretary of State's 2026-11-27 release,
+  # "Secretary of State Jena Griswold today certified the statewide 2026
+  # General Election, making the results of the election official and final."
+  # (re-read 2026-12-05), and the abstract's page 1 certificate, signed "this
+  # twenty seventh day of November 2026" (read in pass 1; see the top).
+  #
+  # Same person, same seat: one row with two terms. Current term ends
+  # 2027-01-12; the new term, 2027-01-12 to 2037-01-13, is computed from Art.
+  # VI, Secs. 20(1) and 25 (second Tuesday of January, see above); no page
+  # states it yet. next_election 2036-11-04, computed (see above).
+  - id: e3c8052a-b279-4734-b11f-1411886028ac
+    office: supreme-court
+    name: William W. Hood, III
+    took_office_on: 2014-01-13
+    terms:
+      - began_on: 2017-01-10
+        ends_on: 2027-01-12
+      - began_on: 2027-01-12
+        ends_on: 2037-01-13
+    next_election: 2036-11-04
+    next_election_kind: retention
+    sources:
+      - https://www.coloradojudicial.gov/contact/william-w-hood-iii
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+      - https://www.coloradojudicial.gov/media/press-release/supreme-court-announces-incoming-chief-justice
+
+  # Appointed 2026-02-17 to the seat Melissa Hart left: "Feb. 17, 2026,
+  # DENVER— After an earlier announcement today of the appointment by
+  # Governor Jared Polis, the Colorado Judicial Department welcomes the
+  # appointment of the Honorable Susan Blanco to the Colorado Supreme Court.
+  # Justice-designate Blanco will fill the vacancy created by the retirement
+  # of Justice Melissa Hart." The nominees PDF: "The vacancy was created by
+  # the retirement of the Honorable Melissa Hart, effective Jan. 5, 2026."
+  # She was sitting by 2026-06-23: "JUSTICE BOATRIGHT delivered the Opinion
+  # of the Court, in which CHIEF JUSTICE MÁRQUEZ, JUSTICE SAMOUR, JUSTICE
+  # BERKENKOTTER, and JUSTICE BLANCO joined." (People v. Jebe, 26 CO 48).
+  #
+  # took_office_on and began_on are left out: no page read gives her first
+  # day (the Governor's release refused, and the court's press releases,
+  # pages 1-4, have no swearing-in release). Her provisional term is "of two
+  # years and then until the second Tuesday in January following the next
+  # general election" (Art. VI, Sec. 20(1)). Any first day from 2026-02-17 to
+  # 2026-06-23 ends the two years between 2028-02-17 and 2028-06-23, before
+  # the 2028-11-07 general election, so she stands then and the term runs to
+  # 2029-01-09, the second Tuesday of January 2029 (both computed; see
+  # above).
+  - id: 9d3f8dc9-b0a2-458a-9556-7adc8842fa2c
+    office: supreme-court
+    name: Susan Blanco
+    terms:
+      - ends_on: 2029-01-09
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.coloradojudicial.gov/media/press-release/colorado-supreme-court-welcomes-new-justice
+      - https://www.coloradojudicial.gov/sites/default/files/2026-02/SupremeCourt_Nominees_February2026.pdf
+      - https://www.coloradojudicial.gov/system/files/opinions-2026-06/25SC53.pdf
+      - https://www.coloradojudicial.gov/supreme-court/supreme-court-judges-and-staff

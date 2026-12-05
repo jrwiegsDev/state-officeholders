@@ -75,6 +75,25 @@
 # (https://www.cga.ct.gov/current/pub/chap_046.htm). Judges are appointed too,
 # Amendments, Art. XXV: "Judges so nominated shall be appointed by the general
 # assembly".
+#
+# Pass 2 (commissions and courts) checked on 2026-12-05 from
+# research/incoming/p2-batch02-ct.md: Connecticut elects neither, so no office
+# is added.
+# - Supreme Court: Amendments, Art. XXV, judges are "nominated by the governor
+#   exclusively from candidates submitted by the judicial selection commission
+#   ... appointed by the general assembly", for eight-year terms, with no
+#   retention vote
+#   (https://portal.ct.gov/sots/register-manual/section-i/constitution-of-the-state-of-connecticut);
+#   reappointment also goes through the Governor and the General Assembly
+#   (CGS 51-44a, https://www.cga.ct.gov/current/pub/chap_872.htm). The only
+#   judges Connecticut elects are probate judges (Art. Fifth, Sec. 4), which
+#   are local.
+# - Public Utilities Regulatory Authority: CGS 16-2(a), 2026 Supplement, "five
+#   electors of this state, appointed by the Governor with the advice and
+#   consent of both houses of the General Assembly"
+#   (https://www.cga.ct.gov/2026/sup/chap_277.htm). The Siting Council's
+#   members are ex officio or appointed (CGS 16-50j,
+#   https://www.cga.ct.gov/current/pub/chap_277a.htm).
 state: CT
 
 offices:
