@@ -37,6 +37,9 @@ offices:
     holders_from: curated
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con5.htm
+      # Readable copies added 2026-12-05 because ilga.gov and lrb.ilga.gov send a TLS certificate without its intermediate; no other official copy of the Constitution or Election Code was found.
+      - https://ltgov.illinois.gov/about/roles-and-responsibilities.html
+      - https://www.illinois.gov/government/executive-branch.html
 
   # Curated: Open States ends Kwame Raoul's term on 2027-01-11 with no
   # successor (checked 2026-12-04).
@@ -68,6 +71,8 @@ offices:
     holders_from: curated
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con5.htm
+      # Readable copies added 2026-12-05 because ilga.gov and lrb.ilga.gov send a TLS certificate without its intermediate; no other official copy of the Constitution or Election Code was found.
+      - https://www.illinois.gov/government/executive-branch.html
 
   - slug: comptroller
     title: Comptroller
@@ -126,6 +131,8 @@ offices:
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con4.htm
       - https://ilga.gov/legislation/ILCS/details?MajorTopic=GOVERNMENT&Chapter=ELECTIONS&ActName=Election%20Code.&ActID=170&ChapterID=3&ChapAct=10%2BILCS%2B5%2F&SeqStart=35600000&SeqEnd=44200000
+      # Readable copies added 2026-12-05 because ilga.gov and lrb.ilga.gov send a TLS certificate without its intermediate; no other official copy of the Constitution or Election Code was found.
+      - https://www.illinois.gov/government/legislative-branch.html
 
   - slug: state-house
     title: State Representative
@@ -139,6 +146,8 @@ offices:
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con4.htm
       - https://ilga.gov/legislation/ILCS/details?MajorTopic=GOVERNMENT&Chapter=ELECTIONS&ActName=Election%20Code.&ActID=170&ChapterID=3&ChapAct=10%2BILCS%2B5%2F&SeqStart=35600000&SeqEnd=44200000
+      # Readable copies added 2026-12-05 because ilga.gov and lrb.ilga.gov send a TLS certificate without its intermediate; no other official copy of the Constitution or Election Code was found.
+      - https://www.illinois.gov/government/legislative-branch.html
 
   # Art. VI, Sec. 2: five Judicial Districts; "The First Judicial District
   # consists of Cook County." Sec. 3: "seven Judges. Three shall be selected
