@@ -199,10 +199,15 @@ offices:
   #   "Katie Anderson of Scott was appointed Chairman of the Arkansas Public
   #   Service Commission by Governor Asa Hutchinson in October 2022." The
   #   statute (A.C.A. 23-2-101) was not read (the Code is on LexisNexis).
-  # - Oil and Gas Commission: no elected resource regulator was found, but
-  #   that its members are appointed is NOT confirmed on an official page: its
-  #   site (https://www.aogc.state.ar.us/) answered HTTP 403 on 2026-12-05.
-  #   Hand check.
+  # - Oil and Gas Commission: appointed. "Governor Sarah Huckabee Sanders
+  #   has announced the following appointments to boards and commissions:
+  #   ... Oil and Gas Commission Randy Lawson, of Bentonville, to the Oil and
+  #   Gas Commission. Term expires on February 20, 2029. Replaces Thomas
+  #   McWilliams." (dated Jun 5, 2023,
+  #   https://governor.arkansas.gov/news_post/sanders-announces-appointments-5/,
+  #   read 2026-12-05). The commission's own site (https://www.aogc.state.ar.us/)
+  #   answered HTTP 403 on 2026-12-05, and the 2026-12-05 robots.txt rule has
+  #   since closed its host.
   #
   # Supreme Court. The court's page (https://arcourts.gov/courts/supreme-court,
   # read 2026-12-05): "The justices of the Supreme Court shall be elected by

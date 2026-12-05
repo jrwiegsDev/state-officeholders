@@ -9,9 +9,12 @@
 # Dahlstrom announced that the Division of Elections will certify Treg
 # Taylor's nomination", https://www.elections.alaska.gov/?p=19939).
 #
-# The constitution was read at https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
-# on 2026-12-04; a second fetch the same day was refused (HTTP 403), so the
-# quotes still missing from it are hand checks.
+# The constitution is cited from the Lieutenant Governor's full text,
+# https://ltgov.alaska.gov/information/alaskas-constitution/ ("The Constitution
+# of the State of Alaska was adopted by the Alaska Constitutional Convention
+# on February 5, 1956."; the full text of every article is on the page),
+# read 2026-12-05. It was first read on 2026-12-04 on akleg.gov, which the
+# 2026-12-05 robots.txt rule has since closed.
 #
 # Ballot: a top-four primary and a ranked-choice general election. "The
 # primary election no longer determines the nominee of a political party or
@@ -32,9 +35,10 @@ offices:
   # December" after the election: the new term begins 2026-12-07, computed
   # from that rule. Sec. 8: "the votes cast for a candidate for governor shall
   # be considered as cast also for the candidate" for lieutenant governor
-  # running with them, so the two are one joint ticket. Sec. 7 gives the
-  # Lieutenant Governor the Governor's term (read as a summary, not quoted;
-  # the quote is a hand check).
+  # running with them, so the two are one joint ticket. Sec. 7: "There shall
+  # be a lieutenant governor. He shall have the same qualifications as the
+  # governor and serve for the same term." (https://ltgov.alaska.gov/information/alaskas-constitution/,
+  # read 2026-12-05).
   #
   # Open States lists Governor Dunleavy and Lieutenant Governor Dahlstrom with
   # terms ending 2026-12-07, and no one after them (checked 2026-12-04), so
@@ -49,7 +53,7 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
-      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+      - https://ltgov.alaska.gov/information/alaskas-constitution/
       - https://www.elections.alaska.gov/election-information/
     actions:
       - label: Contact the Governor's office
@@ -64,16 +68,18 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
-      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+      - https://ltgov.alaska.gov/information/alaskas-constitution/
       - https://www.elections.alaska.gov/?p=19939
     actions:
       # Loaded 2026-12-04 with the heading "Voter Information Lookup".
       - label: Look up your voter registration
         url: https://myvoterportal.alaska.gov/
 
-  # Art. II, Sec. 1: "a senate with a membership of twenty" and a house of
-  # forty members (the house clause read as a summary; the 2026 official
-  # summary report lists House contests in districts 1 through 40). Sec. 3:
+  # Art. II, Sec. 1: "a legislature consisting of a senate with a membership
+  # of twenty and a house of representatives with a membership of forty."
+  # (https://ltgov.alaska.gov/information/alaskas-constitution/, read
+  # 2026-12-05; the 2026 official summary report also lists House contests
+  # in districts 1 through 40). Sec. 3:
   # "The term of representatives shall be two years, and the term of
   # senators, four years. One-half of the senators shall be elected every two
   # years." Senate districts are letters A-T; in 2026, A, C, E ... S were
@@ -90,7 +96,7 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
-      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+      - https://ltgov.alaska.gov/information/alaskas-constitution/
       - https://www.elections.alaska.gov/election-information/
 
   - slug: state-house
@@ -103,25 +109,38 @@ offices:
     term_years: 2
     holders_from: openstates
     sources:
-      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+      - https://ltgov.alaska.gov/information/alaskas-constitution/
       - https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf
 
   # Pass 2. Alaska elects no commission; both regulators are appointed, so
-  # neither is an office here:
-  # - Regulatory Commission of Alaska, AS 42.04.020(a): "The commission
-  #   consists of five commissioners appointed by the governor and confirmed
-  #   by the legislature in joint session."
-  #   (https://www.akleg.gov/basis/statutes.asp?media=print&secStart=42.04.010&secEnd=42.04.030,
-  #   read 2026-12-05; the commission's own site, rca.alaska.gov, refused.)
-  # - Alaska Oil and Gas Conservation Commission, AS 31.05.005(a): "the Alaska
-  #   Oil and Gas Conservation Commission, composed of three commissioners
-  #   appointed by the governor and confirmed by the legislature in joint
-  #   session."
-  #   (https://www.akleg.gov/basis/statutes.asp?media=print&secStart=31.05.005&secEnd=31.05.009,
-  #   read 2026-12-05.)
+  # neither is an office here. Art. III, Sec. 26: "When a board or
+  # commission is at the head of a principal department or a regulatory or
+  # quasi-judicial agency, its members shall be appointed by the governor,
+  # subject to confirmation by a majority of the members of the legislature
+  # in joint session" (https://ltgov.alaska.gov/information/alaskas-constitution/, read
+  # 2026-12-05).
+  # - Regulatory Commission of Alaska: the Governor's release lists an
+  #   appointee, "Regulatory Commission of Alaska Keith Kurber – Fairbanks
+  #   Term: 3/1/2021 – 3/1/2027"
+  #   (https://gov.alaska.gov/governor-dunleavy-announces-boards-and-commissions-appointments-5/,
+  #   read 2026-12-05; the commission's own site, rca.alaska.gov, refused).
+  #   AS 42.04.020(a),
+  #   https://www.akleg.gov/basis/statutes.asp?media=print&secStart=42.04.010&secEnd=42.04.030,
+  #   was read on 2026-12-05 before the 2026-12-05 robots.txt rule closed its
+  #   host; that the commission has five commissioners is now a hand check.
+  # - Alaska Oil and Gas Conservation Commission: "Alaska Governor Michael J.
+  #   Dunleavy today announced the appointment of Jeremy Price to assume the
+  #   Public Commissioner seat on the Alaska Oil and Gas Conservation
+  #   Commission (AOGCC). ... Price ... is subject to legislative
+  #   confirmation in accordance with AS 31.05.005-170."
+  #   (https://gov.alaska.gov/governor-announces-appointment-of-jeremy-price-to-aogcc/,
+  #   read 2026-12-05). AS 31.05.005(a),
+  #   https://www.akleg.gov/basis/statutes.asp?media=print&secStart=31.05.005&secEnd=31.05.009,
+  #   was read on 2026-12-05 before the 2026-12-05 robots.txt rule closed its
+  #   host; that the commission has three commissioners is now a hand check.
   #
-  # Supreme Court. AS 22.05.020(a): "The supreme court is a court of record
-  # and consists of five justices including the chief justice." (The
+  # Supreme Court. "The Supreme Court includes five justices."
+  # (https://courts.alaska.gov/main/ctinfo.htm, read 2026-12-05). (The
   # constitution still says "three justices", Art. IV, Sec. 2(a), which "may
   # be increased by law".) Art. IV, Sec. 5: "The governor shall fill any
   # vacancy in an office of supreme court justice or superior court judge by
@@ -130,12 +149,15 @@ offices:
   # approval or rejection on a nonpartisan ballot at the first general
   # election held more than three years after his appointment. Thereafter,
   # each supreme court justice shall be subject to approval or rejection in a
-  # like manner every tenth year" (constitution read 2026-12-05). So no
+  # like manner every tenth year" (https://ltgov.alaska.gov/information/alaskas-constitution/,
+  # read 2026-12-05). So no
   # justice ever faces an opponent: selection is retention, and the ballot is
   # nonpartisan (the 2026 official summary prints "Supreme Court - Pate" with
   # YES and NO only and no party).
   #
   # term_years 10 is the term after the first retention vote: AS 15.35.030,
+  # as the Judicial Council reprints it
+  # (https://ajc.alaska.gov/retention/retlaw.html, read 2026-12-05):
   # "Each supreme court justice shall be subject to approval or rejection at
   # the first general election held more than three years after the
   # justice's appointment. If approved, the justice shall thereafter be
@@ -145,10 +167,14 @@ offices:
   # read gives the day a retained justice's new term begins, so no holder
   # has term dates.
   #
-  # Statewide, no districts and no seat labels: AS 15.35.050 puts a justice
-  # "on the ballot in each judicial district of the state", and the Judicial
-  # Council lists Pate's 2026 race as "Alaska Supreme Court / Statewide"
-  # (https://ajc.alaska.gov/retention/current2026.html). The "Location"
+  # Statewide, no districts and no seat labels: the Judicial Council lists
+  # Pate's 2026 race as "Alaska Supreme Court / Statewide"
+  # (https://ajc.alaska.gov/retention/current2026.html). AS 15.35.050, which
+  # puts a justice on the ballot in each judicial district, was read on
+  # 2026-12-05 at
+  # https://www.akleg.gov/basis/statutes.asp?media=print&secStart=15.35.010&secEnd=15.35.140
+  # before the 2026-12-05 robots.txt rule closed its host; the Council's page
+  # does not reprint it, so its wording is no longer quoted. The "Location"
   # column on the court's page is where chambers are, not a residency rule.
   #
   # Chief justice: a note, not a seat. "The justices, by majority vote,
@@ -170,9 +196,9 @@ offices:
     term_years: 10
     holders_from: curated
     sources:
-      - https://www.akleg.gov/basis/statutes.asp?media=print&secStart=22.05.010&secEnd=22.05.060
-      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
-      - https://www.akleg.gov/basis/statutes.asp?media=print&secStart=15.35.010&secEnd=15.35.140
+      - https://ltgov.alaska.gov/information/alaskas-constitution/
+      - https://ajc.alaska.gov/retention/retlaw.html
+      - https://ajc.alaska.gov/retention/current2026.html
       - https://courts.alaska.gov/main/ctinfo.htm
     actions:
       - label: Read recent Alaska Supreme Court opinions
@@ -202,7 +228,7 @@ holders:
         ends_on: 2026-12-07
     sources:
       - https://gov.alaska.gov/meet-mike-dunleavy/
-      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+      - https://ltgov.alaska.gov/information/alaskas-constitution/
 
   # Candidate list: "Jonathan S. "JKT" Kreiss-Tomkins / Zac Johnson ...
   # Registered Democrat / Nonpartisan".
@@ -229,7 +255,7 @@ holders:
         ends_on: 2026-12-07
     sources:
       - https://www.elections.alaska.gov/?p=19939
-      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+      - https://ltgov.alaska.gov/information/alaskas-constitution/
 
   # Registered "Nonpartisan" (candidate list), written as Alaska registers it.
   - id: f57a4a58-a9d3-4ba7-b487-600cd0456756
@@ -255,11 +281,13 @@ holders:
   # took_office_on and terms are left out: the court gives only the month
   # each justice began, the appointment date can come earlier ("An
   # appointment to fill an impending vacancy becomes effective upon the
-  # actual occurrence of the vacancy", AS 22.05.080(a)), and no page read
-  # gives the day a retention term begins.
+  # actual occurrence of the vacancy", AS 22.05.080(a), read on akleg.gov
+  # before the 2026-12-05 robots.txt rule closed its host; that quote is now
+  # a hand check), and no page read gives the day a retention term begins.
   # Every next_election day is computed from AS 15.15.020, the general
   # election falls on the "Tuesday after the first Monday in November in
-  # every even numbered year", with the year from AS 15.35.030 ("the first
+  # every even numbered year", with the year from AS 15.35.030
+  # (https://ajc.alaska.gov/retention/retlaw.html: "the first
   # general election held more than three years after the justice's
   # appointment", then "every tenth year"), matching the Judicial Council's
   # "Next Retention" year except where a 2026 retention moved it.

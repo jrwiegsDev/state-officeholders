@@ -269,7 +269,15 @@ offices:
 
   # Art. IV, Sec. 7 (quoted at the top). The SOS 2026 offices page: "...
   # State Treasurer: 4-year term". The Treasurer is the custodian of state
-  # funds and runs unclaimed property (https://sdtreasurer.gov/). 2026
+  # funds and runs unclaimed property. SDCL 1-10-1: "The state treasurer
+  # shall have charge of and safely keep all public moneys which shall be
+  # paid into the state treasury, and pay out the same as directed by law"
+  # (https://sdlegislature.gov/api/Statutes/1-10-1.html). SDCL 43-41B-1, in
+  # the unclaimed property chapter: "Terms in this chapter mean: (1)
+  # "Administrator," the state treasurer"
+  # (https://sdlegislature.gov/api/Statutes/43-41B-1.html). "The State
+  # Treasurer is holding millions of dollars in unclaimed funds for South
+  # Dakotans." (https://cash.sd.gov/). All read 2026-12-05. 2026
   # Amendment K, "Establishing the Trust for Unclaimed Property Fund", passed
   # 178,579-114,481 (canvass); it does not change how the office is filled.
   - slug: treasurer
@@ -283,12 +291,17 @@ offices:
     sources:
       - https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
       - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-offices-to-be-filled.aspx
-      - https://sdtreasurer.gov/
+      - https://sdlegislature.gov/api/Statutes/1-10-1.html
+      - https://sdlegislature.gov/api/Statutes/43-41B-1.html
+      - https://cash.sd.gov/
       - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
     actions:
-      # Vendor-hosted, but linked from sdtreasurer.gov ("Check if you have
-      # Unclaimed Property!") and titled "South Dakota Unclaimed Property -
-      # Official State Site"; loaded 2026-12-04.
+      # Vendor-hosted, but linked from the state's unclaimed property page,
+      # https://cash.sd.gov/, which links
+      # https://southdakota.findyourunclaimedproperty.com/app/claim-search
+      # under "Search for Property" and gives the contact
+      # "unclaimed@sdtreasurer.gov" (read 2026-12-05). Titled "South Dakota
+      # Unclaimed Property - Official State Site"; loaded 2026-12-04.
       - label: Search for unclaimed property held by the state
         url: https://southdakota.findyourunclaimedproperty.com/
 
@@ -538,8 +551,9 @@ holders:
       - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Default.aspx
       - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
 
-  # "As State Treasurer, Josh Haeder is one of South Dakota's seven
-  # state-elected officials." Oaths table: "1/5/2019 Josh Haeder State
+  # https://sdtreasurer.gov/ was read on 2026-12-04 before the 2026-12-05
+  # robots.txt rule closed its host; that he is State Treasurer rests on the
+  # officials page below. Oaths table: "1/5/2019 Josh Haeder State
   # Treasurer ... 1/7/2023 Josh Haeder State Treasurer", so took_office_on
   # 2019-01-05 and his current term 2023-01-07. Officials page: "State
   # Treasurer Josh Haeder (R) ... Term Expires: 2027". Term-limited (Art. IV,
@@ -554,7 +568,6 @@ holders:
     terms:
       - began_on: 2023-01-07
     sources:
-      - https://sdtreasurer.gov/
       - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Default.aspx
       - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
 

@@ -16,7 +16,12 @@
 # The constitution was read in a Tennessee Blue Book reprint on a county
 # clerk's site, the Knox County Criminal Court Clerk's PDF
 # (https://criminalcourt.knoxcounty.org/assets/pdfs/Tennessee-Constitution.pdf),
-# on 2026-12-04. Its pages are headed "TENNESSEE BLUE BOOK" (pp. 536-560) and
+# on 2026-12-04. That host is no longer cited as a source: it is a Knox County
+# site, and Joe decided on 2026-12-05 that a sibling host of a closed site
+# (www.knoxcounty.org) counts as closed. No open official copy exists (the
+# General Assembly's hosts disallow all tools; sos.tn.gov's robots.txt answers
+# 403), so the constitution quotes below are hand checks. Its pages are
+# headed "TENNESSEE BLUE BOOK" (pp. 536-560) and
 # "CONSTITUTION OF THE STATE OF TENNESSEE", and its introduction says
 # amendments "followed in 1960, 1966, 1972, 1978, 1998, and 2006", so it
 # predates the 2014 and 2022 amendments. The text is the Secretary of
@@ -25,35 +30,44 @@
 # confirming on a current official copy (hand check). Art. III, Sec. 12,
 # changed in 2022, is not relied on.
 #
-# Election results and ballot labels come from the Knox County Election
-# Commission, the county election authority, whose "Official Results"
-# cumulative reports are text PDFs
-# (https://www.knoxcounty.org/election/archive/<YYYY-MM-DD>/cumulative.pdf).
-# They are one county's totals of 95, not the statewide canvass.
+# Election results and ballot labels come from county election
+# commissions, the county election authorities, whose official results are
+# text PDFs: the Loudon County Election Commission's summary reports
+# ("Summary Results Report OFFICIAL RESULTS 2026 NOV_LOUDON_ST_FED_GEN
+# November 3, 2026 Loudon County, Tennessee",
+# https://loudoncountyvotes.com/archives/2026/November_2026_OfficialResults_SummaryReport.pdf,
+# read 2026-12-05; the county's site links the commission: "Click here to
+# visit the Loudon County Election Commission's official website",
+# https://loudoncounty-tn.gov/election-commission/) and the Shelby County
+# Election Commission's (https://www.electionsshelbytn.gov/). They are
+# county totals, not the statewide canvass. The Knox County Election
+# Commission's reports, read 2026-12-04, are no longer cited: the
+# 2026-12-05 robots.txt rule closed www.knoxcounty.org.
 #
 # Who runs elections: lead only. The Secretary of State's Division of
 # Elections (Coordinator of Elections) and the State Election Commission;
 # every page that would say so (sos.tn.gov, Tenn. Code Title 2) is closed.
-# The Knox County Election Commission links "TN Division of Elections" to
-# https://sos.tn.gov/elections (https://www.knoxcounty.org/election/).
+# The Montgomery County Election Commission links "State Division of
+# Elections" to http://sos.tn.gov/elections
+# (https://montgomerytn.gov/election/related-links, read 2026-12-05).
 #
 # The Governor is the only executive elected statewide. "The supreme
 # executive power of this state shall be vested in a governor." (Art. III,
 # Sec. 1, Blue Book reprint), and Art. III provides for no other elected
-# executive. The Knox County Election Commission's "Qualifications for
-# Elected Offices in Tennessee"
-# (https://www.knoxcounty.org/election/pdfs/QualificationsforOffice.pdf)
-# lists GOVERNOR as the only statewide executive, before STATE EXECUTIVE
-# COMMITTEE, STATE SENATOR and STATE REPRESENTATIVE. There is no elected
-# Lieutenant Governor, so no joint ticket.
+# executive. The Montgomery County Election Commission's "QUALIFICATIONS
+# FOR ELECTED OFFICES IN TENNESSEE"
+# (https://montgomerytn.gov/storage/departments/election/QUALIFICATIONS%202025.pdf,
+# read 2026-12-05) lists GOVERNOR as the only statewide executive, after
+# U.S. President, U.S. Senator and U.S. Representative and before STATE
+# EXECUTIVE COMMITTEE, STATE SENATOR and STATE REPRESENTATIVE. There is no
+# elected Lieutenant Governor, so no joint ticket.
 #
 # Ballot: parties nominate, by primary in August, with Independents on the
-# November ballot. The county's official primary results print
-# party-specific contests: "Governor - Republican Party - Vote for One (1)
-# ... Governor - Democratic Party - Vote for One (1)"
-# (https://www.knoxcounty.org/election/archive/2026-08-06/cumulative.pdf),
-# and "Tennessee Senate District 5 - Republican Party", "Tennessee House of
-# Representatives District 14 - Republican Party" for the legislature. The
+# November ballot. Loudon County's official primary results print
+# party-specific contests: "REP Governor ... DEM Governor"
+# (https://loudoncountyvotes.com/archives/2026/August_2026_OfficialResults_SummaryReport.pdf,
+# read 2026-12-05), and "REP Tennessee Senate District 5", "REP Tennessee
+# House of Representatives District 21" for the legislature. The
 # qualifications sheet cites "Shall be bona fide members of the political
 # party whose election they seek. (TCA 2-13-104)" for party offices. The
 # election code itself was not readable (hand check).
@@ -112,7 +126,7 @@
 # https://github.com/openstates/people/tree/main/data/tn/executive); neither
 # office is listed here because voters do not elect it. No elected auditor,
 # superintendent, insurance, labor, agriculture or land commissioner appears
-# in Art. III or Art. VII, nor on the Knox qualifications list.
+# in Art. III or Art. VII, nor on the Montgomery County qualifications list.
 state: TN
 
 offices:
@@ -123,10 +137,12 @@ offices:
   # Holders from Open States, which lists Bill Lee from 2019-01-19 to
   # 2027-01-16 (checked 2026-12-04, file
   # Bill-Lee-d94cf7a2-1ba6-46f2-bdbf-54ace20b8dfc.yml). He was the 2022
-  # Republican nominee ("Governor - Republican Party - Vote for One (1) ...
-  # Bill Lee", https://www.knoxcounty.org/election/archive/2022-08-04/cumulative.pdf;
-  # "Governor - Vote for One (1) ... Bill Lee",
-  # https://www.knoxcounty.org/election/archive/2022-11-08/cumulative.pdf)
+  # Republican nominee ("REP Governor <Statewide> ... Bill Lee 46996", the
+  # Shelby County Election Commission's official August 4, 2022 summary,
+  # https://www.electionsshelbytn.gov/wp-content/uploads/2025/09/Final-22-Aug-4-Official-Election-Summary.pdf;
+  # "Governor 1 Bill Lee - Republican", its certified November 8, 2022
+  # summary, https://www.electionsshelbytn.gov/wp-content/uploads/2025/09/Shelby-County-Totals.pdf;
+  # both read 2026-12-05)
   # and is serving a second consecutive term, so he could not run in 2026
   # (Art. III, Sec. 4, quoted at the top).
   #
@@ -138,8 +154,10 @@ offices:
   #
   # The 2026 winner is pending. No official statewide result could be read
   # (sos.tn.gov, tnelectionresults.com and www.tn.gov refused; the only
-  # official count read is one county's,
-  # https://www.knoxcounty.org/election/archive/2026-11-03/cumulative.pdf).
+  # official count read is one county's, Loudon's: "Governor ... REP Marsha
+  # Blackburn 14,681 ... DEM Jerri Green 6,675",
+  # https://loudoncountyvotes.com/archives/2026/November_2026_OfficialResults_SummaryReport.pdf,
+  # read 2026-12-05).
   # The result is declared before both houses in January: "The returns of
   # every election for governor shall be sealed up, and transmitted to the
   # seat of government, by the returning officers, directed to the speaker of
@@ -164,9 +182,8 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
-      - https://criminalcourt.knoxcounty.org/assets/pdfs/Tennessee-Constitution.pdf
-      - https://www.knoxcounty.org/election/archive/2026-08-06/cumulative.pdf
-      - https://www.knoxcounty.org/election/pdfs/QualificationsforOffice.pdf
+      - https://loudoncountyvotes.com/archives/2026/August_2026_OfficialResults_SummaryReport.pdf
+      - https://montgomerytn.gov/storage/departments/election/QUALIFICATIONS%202025.pdf
 
   # The General Assembly "shall consist of a Senate and House of
   # Representatives" (Art. II, Sec. 3, Blue Book reprint). The Senate "shall
@@ -179,10 +196,17 @@ offices:
   # "Representatives shall hold office for two years and senators for four
   # years from the day of the general election" (Art. II, Sec. 3), so the
   # members elected 2026-11-03 took office that day. The Senate is staggered
-  # by district parity: odd-numbered Districts 5 and 7 were on both the 2022
-  # ballot ("Tennessee Senate District 5" and "District 7" Republican
-  # primaries, https://www.knoxcounty.org/election/archive/2022-08-04/cumulative.pdf)
-  # and the 2026 ballot. Only those two districts were seen officially; the
+  # by district parity: odd-numbered Districts 5, 29, 31 and 33 were on the
+  # 2022 ballot ("REP Tennessee Senate District 5", Loudon County,
+  # https://loudoncountyvotes.com/archives/2022/August_2022_OfficalResults_Summary.pdf;
+  # "REP Tennessee Senate District 29 ... REP Tennessee Senate District 31
+  # ... REP Tennessee Senate District 33", Shelby County,
+  # https://www.electionsshelbytn.gov/wp-content/uploads/2025/09/Final-22-Aug-4-Official-Election-Summary.pdf)
+  # and again on the 2026 ballot (District 5 in Loudon's 2026 results,
+  # below; "Tennessee Senate District 29 ... Tennessee Senate District 31
+  # ... Tennessee Senate District 33",
+  # https://www.electionsshelbytn.gov/wp-content/uploads/2026/08/Shelby-County-Election-Commission-8.6.2026-Tabulation-of-Votes-Recorded-FINAL.pdf),
+  # all read 2026-12-05. Only those four districts were seen officially; the
   # full 2026 list is on sos.tn.gov (hand check).
   #
   # Holders from Open States for now, although it does not list the 2026
@@ -191,9 +215,12 @@ offices:
   # https://github.com/openstates/people/tree/main/data/tn/legislature),
   # before the election, and no current role starts 2026-11-03. It still
   # lists Randy McNally, the Senate's Speaker, for District 5, though the
-  # 2026 Republican primary there lists only "Jimmy Matlock" and the general
-  # "Jimmy Matlock ... David Miller"
-  # (https://www.knoxcounty.org/election/archive/2026-11-03/cumulative.pdf).
+  # 2026 Republican primary there lists only "Jimmy Matlock" ("REP Tennessee
+  # Senate District 5 ... Jimmy Matlock 8,996 ... Write-In Totals 37",
+  # https://loudoncountyvotes.com/archives/2026/August_2026_OfficialResults_SummaryReport.pdf)
+  # and the general "REP Jimmy Matlock 17,506 ... DEM David Miller 5,952"
+  # (https://loudoncountyvotes.com/archives/2026/November_2026_OfficialResults_SummaryReport.pdf;
+  # both read 2026-12-05).
   # If Open States has not listed the 2026 class by about 2026-12-15, both
   # chambers turn curated, as decided for New Hampshire, Oklahoma,
   # Pennsylvania and South Carolina (Joe, 2026-12-04;
@@ -209,9 +236,8 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
-      - https://criminalcourt.knoxcounty.org/assets/pdfs/Tennessee-Constitution.pdf
-      - https://www.knoxcounty.org/election/archive/2026-08-06/cumulative.pdf
-      - https://www.knoxcounty.org/election/archive/2026-11-03/cumulative.pdf
+      - https://loudoncountyvotes.com/archives/2026/August_2026_OfficialResults_SummaryReport.pdf
+      - https://loudoncountyvotes.com/archives/2026/November_2026_OfficialResults_SummaryReport.pdf
 
   # "The number of representatives shall be ninety-nine" (Art. II, Sec. 5,
   # Blue Book reprint), in single-member districts (Art. II, Sec. 5, quoted
@@ -236,6 +262,5 @@ offices:
     term_years: 2
     holders_from: openstates
     sources:
-      - https://criminalcourt.knoxcounty.org/assets/pdfs/Tennessee-Constitution.pdf
-      - https://www.knoxcounty.org/election/archive/2026-08-06/cumulative.pdf
-      - https://www.knoxcounty.org/election/archive/2026-11-03/cumulative.pdf
+      - https://loudoncountyvotes.com/archives/2026/August_2026_OfficialResults_SummaryReport.pdf
+      - https://loudoncountyvotes.com/archives/2026/November_2026_OfficialResults_SummaryReport.pdf

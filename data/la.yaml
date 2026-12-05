@@ -161,9 +161,14 @@ offices:
   # Governor.
   #
   # From Open States: its record (Billy Nungesser, lt_governor, 2016-01-11 to
-  # 2028-01-10) matches the notes: "He was elected in 2015 and took office in
-  # January of 2016." (his biography) and "Expiration Date 01/10/2028" (Voter
-  # Portal).
+  # 2028-01-10) matches the notes: the House Fiscal Division's FY 16 deficit
+  # plan for the office, dated 2.18.16, names "Honorable William Nungesser
+  # Lt. Governor (225) 342-7009" (https://www.house.louisiana.gov/housefiscal/2016_ES_INFO/Lieutenant%20Governor%202.18.16.pdf,
+  # read 2026-12-05), so he was in office by 2016-02-18; and "Expiration
+  # Date 01/10/2028" (Voter Portal).
+  # https://www.ltgov.la.gov/lt-governor/biography/ was read on 2026-12-04 before the 2026-12-05 robots.txt rule closed its
+  # host; that he was elected in 2015 and took office in January 2016 is now
+  # a hand check.
   - slug: lieutenant-governor
     title: Lieutenant Governor
     category: statewide
@@ -175,12 +180,12 @@ offices:
     sources:
       - https://legis.la.gov/Legis/Law.aspx?d=206439
       - https://legis.la.gov/Legis/Law.aspx?d=206442
-      - https://www.ltgov.la.gov/lt-governor/biography/
+      - https://www.house.louisiana.gov/housefiscal/2016_ES_INFO/Lieutenant%20Governor%202.18.16.pdf
       - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
-    actions:
-      # Loaded (HTTP 200) on 2026-12-04.
-      - label: Contact the Lieutenant Governor's office
-        url: https://www.ltgov.la.gov/lt-governor/contact/
+    # No action link. https://www.ltgov.la.gov/lt-governor/contact/ was read
+    # on 2026-12-04 before the 2026-12-05 robots.txt rule closed its host
+    # (also served as www.crt.state.la.us and www.crt.louisiana.gov, which
+    # are closed too); a contact page for the office is now a hand check.
 
   # "There shall be a Department of State. The secretary of state shall head
   # the department and shall be the chief election officer of the state."
