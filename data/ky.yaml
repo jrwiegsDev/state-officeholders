@@ -89,6 +89,8 @@
 #   The constitution's "Commissioner of Agriculture, Labor and Statistics" is
 #   elected but runs only the Department of Agriculture (see
 #   agriculture-commissioner below).
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch04-ky.md.
 state: KY
 
 offices:
@@ -340,6 +342,129 @@ offices:
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=34
       - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=144
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch04-ky.md
+  # (pages read 2026-12-05). Kentucky elects no commission. The Public
+  # Service Commission is appointed, so it is left out: "(1) The Public
+  # Service Commission shall consist of five (5) members appointed by the
+  # Governor as follows" and "(2) Appointments and reappointments to the
+  # commission shall be subject to confirmation by the Senate as provided in
+  # KRS 11.160." (KRS 278.038, effective 2026-04-15, created by 2026 Ky. Acts
+  # ch. 185, sec. 1,
+  # https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57092). The
+  # old membership section reads "278.050 Repealed, 2026. Catchline at
+  # repeal: Membership of Public Service Commission -- Appointment -- Terms
+  # -- Chairman -- Vacancies."
+  # (https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57101). No
+  # other elected utility, energy or resource regulator was found.
+  #
+  # Supreme Court. "(1) The Supreme Court shall consist of the Chief Justice
+  # of the Commonwealth and six associate Justices." "The General Assembly
+  # thereafter may redistrict the Commonwealth, by counties, into seven
+  # Supreme Court districts as nearly equal in population and as compact in
+  # form as possible. There shall be one Justice from each Supreme Court
+  # district." (Const. Sec. 110). "Justices of the Supreme Court shall be
+  # elected from the Supreme Court districts established by KRS Chapter
+  # 21A." (KRS 118A.020,
+  # https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=27690).
+  #
+  # Ballot: nonpartisan. "Justices of the Supreme Court and judges of the
+  # Court of Appeals, Circuit and District Court shall be elected from their
+  # respective districts or circuits on a nonpartisan basis as provided by
+  # law." (Sec. 117). The names go on a "Judicial Ballot", and "No party
+  # designation or emblem of any kind, nor any sign indicating any
+  # candidate's political belief or party affiliation, shall be used on any
+  # ballot." (KRS 118A.090(4)). Since 2026-07-15 "A candidate for judicial
+  # office may publicly disclose his or her political party affiliation",
+  # but "This section shall not be construed to authorize partisan elections
+  # for judicial office or to permit political party nomination,
+  # designation, or ballot labeling of candidates for judicial office." (KRS
+  # 118A.065(1), (3)). So no holder carries a party.
+  #
+  # Selection: contested. A nonpartisan primary narrows each district to two
+  # ("The two (2) candidates receiving the highest number of votes for
+  # nomination for justice or judge of a district or circuit ... shall be
+  # nominated", KRS 118A.060(9),
+  # https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57005), and
+  # "The candidate receiving the highest number of votes cast at the regular
+  # election for a district ... shall be elected." (KRS 118A.090(5)).
+  # Kentucky has no retention vote: sitting justices run in the same
+  # contested races, so every holder's next_election_kind is contested.
+  #
+  # Terms: "Justices of the Supreme Court and judges of the Court of Appeals
+  # and circuit court shall severally hold their offices for terms of eight
+  # years ... All terms commence on the first Monday in January next
+  # succeeding the regular election for the office." (Sec. 119). Election
+  # years are fixed per district: "Elections for Justices of the Supreme
+  # Court shall be held at the regular elections, and every eight (8) years
+  # thereafter, as follows: (1) In the fifth district, in 1976; (2) In the
+  # third district, in 1978; (3) In the seventh district, in 1980; and (4) In
+  # the first, second, fourth and sixth districts, in 1982." (KRS 21A.020).
+  # Election day: "All regular elections of State, county, city, town,
+  # urban-county, or district officers shall be held on the first Tuesday
+  # after the first Monday in November." (Sec. 148). So the Seventh District
+  # is next on 2028-11-07, the First, Second, Fourth and Sixth on
+  # 2030-11-05, the Fifth on 2032-11-02, and the Third (on the 2026-11-03
+  # ballot) on 2034-11-07, computed from those two rules.
+  #
+  # Districts: voters in each district elect its one justice (Sec. 110, KRS
+  # 118A.020), so `districts: supreme-court`, codes "1" to "7". Each
+  # district is whole counties. "The Commonwealth is divided into seven (7)
+  # Supreme Court districts composed as follows:" (KRS 21A.010, effective
+  # 2022-01-18,
+  # https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51896; 120
+  # counties in all):
+  #   District 1: "Ballard, Caldwell, Calloway, Carlisle, Christian,
+  #     Crittenden, Daviess, Fulton, Graves, Henderson, Hickman, Hopkins,
+  #     Livingston, Logan, Lyon, Marshall, McCracken, McLean, Muhlenberg,
+  #     Todd, Trigg, Union, and Webster Counties"
+  #   District 2: "Allen, Barren, Breckinridge, Bullitt, Butler, Edmonson,
+  #     Grayson, Hancock, Hardin, Hart, Larue, Meade, Monroe, Simpson,
+  #     Spencer, Ohio, and Warren Counties"
+  #   District 3: "Adair, Anderson, Bell, Boyle, Casey, Clinton, Cumberland,
+  #     Garrard, Green, Harlan, Knox, Laurel, Lincoln, Marion, McCreary,
+  #     Mercer, Metcalfe, Nelson, Pulaski, Rockcastle, Russell, Taylor,
+  #     Washington, Wayne, and Whitley Counties"
+  #   District 4: "Jefferson County"
+  #   District 5: "Bourbon, Clark, Fayette, Franklin, Jessamine, Madison,
+  #     Scott, and Woodford Counties"
+  #   District 6: "Boone, Bracken, Campbell, Carroll, Gallatin, Grant,
+  #     Henry, Kenton, Oldham, Owen, Pendleton, Shelby, and Trimble Counties"
+  #   District 7: "Bath, Boyd, Breathitt, Carter, Clay, Elliott, Estill,
+  #     Fleming, Floyd, Greenup, Harrison, Jackson, Johnson, Knott, Lawrence,
+  #     Lee, Leslie, Letcher, Lewis, Magoffin, Martin, Mason, Menifee,
+  #     Montgomery, Morgan, Nicholas, Owsley, Perry, Pike, Powell, Robertson,
+  #     Rowan, and Wolfe Counties"
+  #
+  # Chief Justice: "(5) (a) The Justices of the Supreme Court shall elect one
+  # of their number to serve as Chief Justice for a term of four years."
+  # (Sec. 110). Not a seat voters fill; noted on Lambert's row.
+  #
+  # Curated: Open States does not track courts. No action link: the court's
+  # opinions and case search are on www.kycourts.gov (robots.txt answered
+  # HTTP 403) and appellatepublic.kycourts.net (closed with kycourts.net,
+  # whose apex timed out, and kcoj.kycourts.net, which disallows all); hand
+  # check.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 1
+    districts: supreme-court
+    ballot: nonpartisan
+    selection: contested
+    term_years: 8
+    holders_from: curated
+    sources:
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=121
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=134
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=136
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=169
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51896
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=20528
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=27690
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54656
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57005
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=58062
+
 holders:
   # No executive office was on the 2026 ballot (Sec. 95), so each row lists
   # only the current term. The Governor's and Lieutenant Governor's run
@@ -503,3 +628,217 @@ holders:
       - https://web.sos.ky.gov/execjournal/jrnl.aspx
       - https://web.sos.ky.gov/execjournalimages/2024-OATH-289645.pdf
       - https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=10
+
+  # Supreme Court (pass 2). The seven justices, one per district, from the
+  # Secretary of State's Executive Journal (oath orders and the Governor's
+  # commission orders, https://web.sos.ky.gov/execjournal/jrnl.aspx, read
+  # 2026-12-05); the court's own roster is on the closed kycourts.gov (hand
+  # check). The scans have no text layer and were read by OCR (hand check:
+  # re-read them in a browser). No seat is vacant: no appointment or
+  # resignation of a justice since 2019 appears in the Journal. No seat
+  # labels (each district has one justice; the Chief Justice is chosen by
+  # the court) and no party (nonpartisan ballot, KRS 118A.090(4)).
+  #
+  # Term ends and next elections are computed: ends_on from Sec. 119 ("the
+  # first Monday in January next succeeding the regular election for the
+  # office"), next_election from KRS 21A.020's schedule and Sec. 148's
+  # election day (both quoted at the office).
+  #
+  # Ids: Open States lists none of the seven (data/ky/executive has only
+  # Beshear, Jacqueline Coleman, Adams and Russell Coleman; data/ky/retired
+  # and data/ky/legislature have no Nickell, Kelly Thompson, Lambert, Bisig,
+  # Goodwine, Keller or Conley; checked 2026-12-05), and none is a pass 1
+  # holder here, so each id was minted 2026-12-05.
+
+  # District 1. Won the rest of the term at the 2019 general election: "The
+  # Honorable Christopher Shea Nickell, having been elected Justice of the
+  # Supreme Court, First Supreme Court District, by the citizens of the
+  # Commonwealth of Kentucky; Whereupon, the Honorable Christopher Shea
+  # Nickell, First Supreme Court District, appeared the 24th day of November,
+  # 2019, in Paducah, Kentucky ... and took the oath" (read by OCR), and he
+  # entered on his duties then; that is took_office_on. Elected to the full
+  # term in 2022: "having been elected Justice of the Supreme Court, First
+  # Supreme Court District ... appeared the 6th day of December, 2022 ... IT
+  # IS ORDERED that the Honorable Christopher Shea Nickell, having taken the
+  # oath as required by law, enter upon the discharge of his duties beginning
+  # January 2, 2023." (read by OCR). That order's next line says "Seventh
+  # Supreme Court District"; the district here is the First, as in the
+  # order's first line, the Clerk's certification ("1st Supreme Court
+  # District") and the Governor's EO 2023-285 ("Supreme Court Justices
+  # Christopher Shea Nickell ... 1st Supreme Court District", for those "duly
+  # elected at the General Election held on November 8, 2022"; read by OCR).
+  # Term ends 2031-01-06, computed from Sec. 119. Next election 2030-11-05,
+  # computed from KRS 21A.020 ("In the first ... districts, in 1982" and
+  # every eight years) and Sec. 148.
+  - id: 609182e2-03ec-46ed-8cb7-b07a834b3d8e
+    office: supreme-court
+    district: "1"
+    name: Christopher Shea Nickell
+    took_office_on: 2019-11-24
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://web.sos.ky.gov/execjournalimages/2019-OATH-264113.pdf
+      - https://web.sos.ky.gov/execjournalimages/2022-OATH-284023.pdf
+      - https://web.sos.ky.gov/execjournalimages/2023-COMM-286306.pdf
+
+  # District 2. "who were duly elected at the General Election held on
+  # November 8, 2022, and who have been properly certified according to law"
+  # / "Supreme Court Justices ... Kelly Thompson Jr. ... 2nd Supreme Court
+  # District" (EO 2023-285, read by OCR). Journal index: "Order #2023-0285
+  # ... SUPREME COURT JUSTICE 2ND SUPREME COURT DISTRICT Kelly Thompson Jr.
+  # Action: ELECTED". No oath order for him is indexed (searched by name and
+  # district; hand check), so took_office_on and the term's start,
+  # 2023-01-02, are computed from Sec. 119, and the end, 2031-01-06, too.
+  # Next election 2030-11-05, computed from KRS 21A.020 and Sec. 148.
+  - id: e80a9ddf-1e29-4e08-88a7-783eef9525c0
+    office: supreme-court
+    district: "2"
+    name: Kelly Thompson Jr.
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://web.sos.ky.gov/execjournalimages/2023-COMM-286306.pdf
+      - https://web.sos.ky.gov/execjournal/jrnl.aspx
+
+  # District 3, Chief Justice since 2025-01-06. "having been elected Justice
+  # of the Supreme Court, Third Supreme Court District ... appeared the 5th
+  # day of January, 2019, in Somerset, Kentucky ... IT IS ORDERED that the
+  # Honorable Debra Hembree Lambert, having taken the oath as required by
+  # law, enter upon the discharge of her duties beginning January 7, 2019."
+  # (read by OCR). That states took_office_on and the term's start.
+  # Chief Justice is chosen by the justices for four years (Sec. 110(5)(a)),
+  # not by voters, so it is a note here, not a seat: "The Honorable Debra
+  # Hembree Lambert, having been duly elected as Chief Justice of the
+  # Commonwealth of Kentucky by the members of the Supreme Court of Kentucky
+  # ... she is hereby invested as the Chief Justice of the Commonwealth of
+  # Kentucky for a four-year term commencing on January 6, 2025, at 12:01
+  # a.m." (read by OCR). That four-year term outlasts her seat's term.
+  # The Third District was on the 2026-11-03 ballot (KRS 21A.020: "In the
+  # third district, in 1978" and every eight years). Its result is unread
+  # and uncertified here: the State Board's certified results (elect.ky.gov)
+  # and the live results (vrsws.sos.ky.gov) are closed to tools, so the
+  # result and its certification are a hand check. As for California and
+  # Georgia, her current term has no ends_on (it would end 2027-01-04,
+  # computed from Sec. 119), she has no next_election, and no holder-elect
+  # row is listed until the certification is read.
+  - id: 5fd86d43-4f8c-4ffe-9f17-35d1d7e649ef
+    office: supreme-court
+    district: "3"
+    name: Debra Hembree Lambert
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2019-01-07
+    sources:
+      - https://web.sos.ky.gov/execjournalimages/2019-OATH-259072.pdf
+      - https://web.sos.ky.gov/execjournalimages/2024-OATH-294096.pdf
+
+  # District 4. "KENTUCKY SUPREME COURT 4th SUPREME COURT DISTRICT ... THE
+  # HONORABLE ANGELA McCORMICK BISIG appeared before the undersigned on the
+  # 29th day of December 2022 and was administered the constitutional oath as
+  # required for the Office of Justice of the Kentucky Supreme Court." (read
+  # by OCR). The Clerk's certification on page 2, and so the Journal index,
+  # say "7th Supreme Court District"; the district here is the Fourth, as in
+  # the oath's heading and EO 2023-285 ("Supreme Court Justices ... Angela
+  # McCormick Bisig ... 4th Supreme Court District", read by OCR), and KRS
+  # 21A.010 puts Jefferson County in the Fourth. The oath gives only the
+  # oath day, so took_office_on and the term's start, 2023-01-02, are
+  # computed from Sec. 119, and the end, 2031-01-06, too. Next election
+  # 2030-11-05, computed from KRS 21A.020 and Sec. 148.
+  - id: 30ef5c96-2229-4667-8f5a-5736f4ad319f
+    office: supreme-court
+    district: "4"
+    name: Angela McCormick Bisig
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://web.sos.ky.gov/execjournalimages/2022-OATH-284209.pdf
+      - https://web.sos.ky.gov/execjournalimages/2023-COMM-286306.pdf
+
+  # District 5. "The Honorable Pamela R. Goodwine, having been elected to the
+  # office of Justice for the 5th Supreme Court District, Supreme Court of
+  # Kentucky ... appeared on December 12, 2024 ... enter upon her duties as
+  # Justice for the 5th Supreme Court District, Supreme Court of Kentucky,
+  # for an eight-year term commencing on January 6, 2025, at 12:01 a.m."
+  # (read by OCR; refiled 2025-01-22 as 2025-OATH-294614, same text). That
+  # states took_office_on and the term's start. The end, 2033-01-03, is
+  # computed from Sec. 119. Next election 2032-11-02, computed from KRS
+  # 21A.020 ("In the fifth district, in 1976" and every eight years) and
+  # Sec. 148.
+  - id: 52ce6b51-7d7b-4b2c-8f0a-daa9f7df2515
+    office: supreme-court
+    district: "5"
+    name: Pamela R. Goodwine
+    took_office_on: 2025-01-06
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2033-01-03
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://web.sos.ky.gov/execjournalimages/2024-OATH-294097.pdf
+
+  # District 6. Appointed to a vacancy: "WHEREAS, the office of a Justice for
+  # the Sixth Supreme Court District of Kentucky is vacant ... I, Steven L.
+  # Beshear ... do hereby appoint the Honorable Michelle M. Keller ... to the
+  # office of Justice for the Sixth Supreme Court District of Kentucky." (EO
+  # 2013-206, April 3, 2013, read by OCR). "there came before the Court
+  # MICHELLE M. KELLER to who was administered the Constitutional Oath of
+  # Office ... ENTERED: April 6 2013." (read by OCR); that is took_office_on,
+  # and her stretch since is unbroken (elected 2014 and 2022). "THIS DAY
+  # CAME MICHELLE M. KELLER who was by me duly sworn to the oath of office of
+  # Justice of the Kentucky Supreme Court, 6th Supreme Court District ...
+  # Done at Covington, Kentucky, this 21st day of December, 2022." (read by
+  # OCR); EO 2023-285 lists her among those elected 2022-11-08 ("Michelle M.
+  # Keller ... 6th Supreme Court District"). The oath gives only the oath
+  # day, so the term's start, 2023-01-02, and end, 2031-01-06, are computed
+  # from Sec. 119. Next election 2030-11-05, computed from KRS 21A.020 and
+  # Sec. 148.
+  - id: 54fb8c1d-3746-412e-9af9-186aef46e8cf
+    office: supreme-court
+    district: "6"
+    name: Michelle M. Keller
+    took_office_on: 2013-04-06
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://web.sos.ky.gov/execjournalimages/2013-COMM-226914.pdf
+      - https://web.sos.ky.gov/execjournalimages/2013-OATH-226991.pdf
+      - https://web.sos.ky.gov/execjournalimages/2022-OATH-284285.pdf
+      - https://web.sos.ky.gov/execjournalimages/2023-COMM-286306.pdf
+
+  # District 7. "The Honorable Robert B. Conley, having been elected Justice
+  # of the Supreme Court, Seventh Supreme Court District ... appeared
+  # remotely the 1st day of January, 2021 ... IT IS ORDERED that the
+  # Honorable Robert B. Conley, having taken the oath as required by law,
+  # enter upon the discharge of his duties beginning January 4, 2021." (read
+  # by OCR). That states took_office_on and the term's start. The end,
+  # 2029-01-01, is computed from Sec. 119. Next election 2028-11-07, computed
+  # from KRS 21A.020 ("In the seventh district, in 1980" and every eight
+  # years) and Sec. 148.
+  - id: ad326895-f8ee-487c-b174-ec78bc3c7c9b
+    office: supreme-court
+    district: "7"
+    name: Robert B. Conley
+    took_office_on: 2021-01-04
+    terms:
+      - began_on: 2021-01-04
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://web.sos.ky.gov/execjournalimages/2020-OATH-270720.pdf
