@@ -351,6 +351,8 @@ offices:
     sources:
       - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
       - https://www.ncdoi.gov/about-doi
+      # Duty sources added 2026-12-05 for DoPolitics: G.S. 58-2-40 (powers and duties of the Commissioner).
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-2-40.html
     actions:
       # Loaded 2026-12-04.
       - label: Get help or file an insurance complaint

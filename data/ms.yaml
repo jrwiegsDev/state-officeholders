@@ -334,6 +334,8 @@ offices:
       - https://billstatus.ls.state.ms.us/documents/2024/html/SB/2100-2199/SB2144SG.htm
       - https://www.mdac.ms.gov/agency-info/
       - https://www.mdac.ms.gov/bureaus-departments/regulatory-services/consumer-protection/
+      # Duty sources added 2026-12-05 for DoPolitics: the Department's page on the Commissioner's other responsibilities (boards the Commissioner heads by virtue of office); Miss. Code 69-1-13 has no open official copy.
+      - https://www.mdac.ms.gov/agency-info/laws-regulations/laws-other-responsibilities/
     actions:
       # Loaded 2026-12-04 (title "Consumer Protection - Complaint Form -
       # MDAC").

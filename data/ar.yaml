@@ -58,6 +58,8 @@ offices:
     sources:
       - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
       - https://ltgovernor.arkansas.gov/
+      # Duty sources added 2026-12-05 for DoPolitics: the office's about page (presides over the Senate with a tie-breaking vote; serves as governor if the governor cannot).
+      - https://ltgovernor.arkansas.gov/meet-leslie-rutledge/about-our-office/
     actions:
       - label: Contact the Lieutenant Governor
         url: https://ltgovernor.arkansas.gov/meet-leslie-rutledge/contact-form/
@@ -77,6 +79,8 @@ offices:
     sources:
       - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
       - https://arkansasag.gov/
+      # Duty sources added 2026-12-05 for DoPolitics: the office's page (the state's lawyer and chief law enforcement officer; represents and defends the state).
+      - https://arkansasag.gov/divisions/office/
     actions:
       # "You may use the fillable form below to submit your consumer complaint
       # electronically." (read 2026-12-04)
@@ -128,6 +132,8 @@ offices:
     sources:
       - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
       - https://www.auditor.ar.gov/
+      # Duty sources added 2026-12-05 for DoPolitics: the Auditor's about page (general accountant and payroll officer for the State; processes state warrants).
+      - https://auditor.ar.gov/about-us/
     actions:
       # Linked from the Auditor's home page. It loads with the title "AR
       # Unclaimed Property", but its body is drawn by script; confirming the
@@ -150,6 +156,8 @@ offices:
     sources:
       - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
       - https://www.cosl.org/
+      # Duty sources added 2026-12-05 for DoPolitics: the office's history page (collects delinquent real estate taxes and auctions parcels certified to the Commissioner).
+      - https://cosl.org/History
     actions:
       # Loaded 2026-12-04 with the heading "Arkansas Lands".
       - label: Look up tax-delinquent land held by the state

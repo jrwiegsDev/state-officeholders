@@ -137,6 +137,9 @@ offices:
     sources:
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+      # Duty sources added 2026-12-05 for DoPolitics: the Senate's copy of Const. Art. VI (Secs. 2 and 8: supreme executive power; faithful execution of the laws) and the Transparent Oklahoma agency overview.
+      - https://oksenate.gov/sites/default/files/2022-05/oc6.pdf
+      - https://oklahoma.gov/top/agency/305.html
     actions:
       # Loaded (HTTP 200) 2026-12-04: "Submit a request for assistance with a
       # state agency or other entity."
@@ -176,6 +179,9 @@ offices:
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
       - https://oklahoma.gov/ltgovpinnell.html
+      # Duty sources added 2026-12-05 for DoPolitics: the Senate's copy of Const. Art. VI (Sec. 15: president of the Senate with a casting vote) and the Transparent Oklahoma agency overview (serves when the Governor is out of state).
+      - https://oksenate.gov/sites/default/files/2022-05/oc6.pdf
+      - https://oklahoma.gov/top/agency/440.html
     actions:
       # Loaded (HTTP 200) 2026-12-04, but its body is mostly drawn by script;
       # the tool saw only "Stay up to date with the Lt. Governor's latest
@@ -216,6 +222,8 @@ offices:
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
       - https://oklahoma.gov/oag/about/divisions/cpu.html
+      # Duty sources added 2026-12-05 for DoPolitics: the Transparent Oklahoma agency overview (chief law officer; duties in Art. VI and 74 O.S. 18b, which is only on oscn.net, a closed host).
+      - https://oklahoma.gov/top/agency/049.html
     actions:
       # Loaded 2026-12-04 with "Consumer Complaint Form". The old link
       # /oag/about/divisions/cpu/consumer-complaints.html redirects here.
@@ -273,6 +281,9 @@ offices:
     sources:
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+      # Duty sources added 2026-12-05 for DoPolitics: the Senate's copy of Const. Art. VI (Sec. 19: examines state and county treasurers' books; prescribes their bookkeeping) and the Transparent Oklahoma agency overview (independent auditor of state and county entities).
+      - https://oksenate.gov/sites/default/files/2022-05/oc6.pdf
+      - https://oklahoma.gov/top/agency/300.html
 
   # Terms PDF: "Supt. of Public Instruction 4 2026 2nd Monday in January
   # January 11, 2027 (b)". 2026 candidate list: "SUPERINTENDENT OF PUBLIC
@@ -303,6 +314,9 @@ offices:
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
       - https://oklahoma.gov/education/about.html
+      # Duty sources added 2026-12-05 for DoPolitics: the Senate's copy of Const. Art. XIII (Sec. 5: the Superintendent is President of the Board of Education) and the Transparent Oklahoma overview of the State Department of Education.
+      - https://oksenate.gov/sites/default/files/2022-05/oc13.pdf
+      - https://oklahoma.gov/top/agency/265.html
 
   # Terms PDF: "Commissioner of Labor 4 2026 2nd Monday in January January
   # 11, 2027 (b)". "As stipulated by the Constitution of Oklahoma, the Labor
@@ -357,6 +371,9 @@ offices:
     sources:
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://www.oid.ok.gov/
+      # Duty sources added 2026-12-05 for DoPolitics: the Senate's copy of Const. Art. VI (Secs. 22 and 23: the Insurance Department executes the insurance laws under the Commissioner) and the Transparent Oklahoma agency overview.
+      - https://oksenate.gov/sites/default/files/2022-05/oc6.pdf
+      - https://oklahoma.gov/top/agency/385.html
     actions:
       # Loaded 2026-12-04 with "File an Online Complaint - Oklahoma Insurance
       # Department". The Consumer Assistance Division "investigates consumer
@@ -400,6 +417,8 @@ offices:
     sources:
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+      # Duty sources added 2026-12-05 for DoPolitics: the Senate's copy of Const. Art. V (Sec. 1: legislative authority vested in the Senate and House; this copy is dated 2019-12, and the 2022-05 path answers 404).
+      - https://oksenate.gov/sites/default/files/2019-12/oc5.pdf
 
   # Terms PDF: "State House of Representatives (101) 2 2026 15th day after
   # General November 22, 2028 (g) ... (g) Title 14 O.S. Section 145". "The

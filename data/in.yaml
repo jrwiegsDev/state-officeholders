@@ -136,6 +136,8 @@ offices:
       # Readable copies added 2026-12-05 because iga.in.gov serves its code and constitution pages through JavaScript, so a plain fetch gets no text.
       - https://www.in.gov/sos/civics/students/explore-your-state-government/
       - https://www.in.gov/gov/files/BillintoLaw.pdf
+      # Duty sources added 2026-12-05 for DoPolitics: the Governor's judicial-appointment power (Art. 5, Sec. 18).
+      - https://www.in.gov/gov/governors-office/judicial-appointments/
     actions:
       # Loaded 2026-12-04: "Please click the button below if you are seeking
       # assistance with a state agency."
@@ -158,6 +160,8 @@ offices:
       - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
       - https://iga.in.gov/laws/2026/ic/titles/3
       - https://www.in.gov/lg/about-the-office/biography/
+      # Duty sources added 2026-12-05 for DoPolitics: the Lieutenant Governor presides over the Senate and oversees a portfolio of agencies.
+      - https://www.in.gov/lg/
     actions:
       # Loaded 2026-12-04: "If you have concerns with a state agency,
       # questions about a state-related matter, or suggestions on how we can
@@ -274,6 +278,8 @@ offices:
       - https://iga.in.gov/laws/2026/ic/titles/4
       - https://iga.in.gov/laws/2026/ic/titles/3
       - https://www.in.gov/attorneygeneral/about-the-office/
+      # Duty sources added 2026-12-05 for DoPolitics: the Attorney General's Advisory Division.
+      - https://www.in.gov/attorneygeneral/about-the-office/advisory/
     actions:
       # Loaded 2026-12-04; lists "Consumer Complaint", "Identity Theft
       # Complaint", "Do Not Call/Text/Fax Complaint" and others. The unclaimed
@@ -308,6 +314,9 @@ offices:
       # Readable copies added 2026-12-05 because iga.in.gov serves its code and constitution pages through JavaScript, so a plain fetch gets no text.
       - https://www.in.gov/core/legislative-courts.html
       - https://www.in.gov/gov/files/BillintoLaw.pdf
+      # Duty sources added 2026-12-05 for DoPolitics: the General Assembly's budget role and its two chambers.
+      - https://www.in.gov/sba/budget-committee/the-budget-process/
+      - https://www.in.gov/sos/civics/students/explore-your-state-government/
 
   # "Indiana is divided into one hundred (100) house districts ... From each
   # of these districts there shall be elected one (1) representative of the
@@ -331,6 +340,9 @@ offices:
       # Readable copies added 2026-12-05 because iga.in.gov serves its code and constitution pages through JavaScript, so a plain fetch gets no text.
       - https://www.in.gov/core/legislative-courts.html
       - https://www.in.gov/gov/files/BillintoLaw.pdf
+      # Duty sources added 2026-12-05 for DoPolitics: the General Assembly's budget role and its two chambers.
+      - https://www.in.gov/sba/budget-committee/the-budget-process/
+      - https://www.in.gov/sos/civics/students/explore-your-state-government/
 
   # Pass 2: commissions and courts, from research/incoming/p2-batch03-in.md
   # (pages read 2026-12-05). Indiana elects no commission. The Indiana

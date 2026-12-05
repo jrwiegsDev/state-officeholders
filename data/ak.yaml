@@ -55,6 +55,8 @@ offices:
     sources:
       - https://ltgov.alaska.gov/information/alaskas-constitution/
       - https://www.elections.alaska.gov/election-information/
+      # Duty sources added 2026-12-05 for DoPolitics: the Governor's boards and commissions page (the State boards the Governor appoints members to).
+      - https://gov.alaska.gov/services/boards-and-commissions/
     actions:
       - label: Contact the Governor's office
         url: https://gov.alaska.gov/contact/
@@ -70,6 +72,9 @@ offices:
     sources:
       - https://ltgov.alaska.gov/information/alaskas-constitution/
       - https://www.elections.alaska.gov/?p=19939
+      # Duty sources added 2026-12-05 for DoPolitics: the office's regulations page (state agencies' adopted regulations are filed and published by the Lieutenant Governor) and notaries page (the Lieutenant Governor commissions notaries).
+      - https://ltgov.alaska.gov/information/regulations/
+      - https://ltgov.alaska.gov/notaries-public/
     actions:
       # Loaded 2026-12-04 with the heading "Voter Information Lookup".
       - label: Look up your voter registration
