@@ -268,9 +268,12 @@ holders:
   # The constitution (Art. V, Sec. 2) could not be re-read: every ilga.gov
   # host answered robots.txt with HTTP 403 on 2026-12-04 (hand check).
   #
-  # Party is left out of all three rows: no official page that could be read
-  # states it. The Governor's page only implies his ("the highest vote share
-  # for any Democratic governor"), and the canvass is unreadable (below).
+  # Party: Democrat for all three, from Joe's 2026-12-04 hand check of the
+  # State Board of Elections' district map
+  # (https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/;
+  # research/manual-checks.md, Checked by hand). No official page tools can
+  # read states it: the Governor's page only implies his ("the highest vote
+  # share for any Democratic governor"), and the canvass is unreadable (below).
   #
   # The 2026 results, for all three offices: no certified result is on file
   # here, and no official count either. The only official statewide canvass is
@@ -345,6 +348,115 @@ holders:
       - https://illinoisattorneygeneral.gov/about/biography/
       - https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/
       - https://www.illinois.gov/government/executive-branch.html
+
+  # ---- Secretary of State, Comptroller, Treasurer (2026-12-05) ----
+  # Added from research/incoming/curated-gap-il-tx.md; every page below was
+  # read 2026-12-05 unless marked.
+  # Term dates for all three: illinois.gov states the start rule only for the
+  # Governor and Lieutenant Governor, "Inauguration takes place on the second
+  # Monday in January following a gubernatorial election in November. A
+  # single term ends four years later."
+  # (https://www.illinois.gov/government/executive-branch.html). Its
+  # Secretary of State, Comptroller and Treasurer sections give
+  # qualifications and duties but no term rule, and Art. V, Sec. 2 could not
+  # be read (lrb.ilga.gov answered robots.txt with HTTP 403, "IIS 10.0
+  # Detailed Error - 403", and www.ilga.gov with 403, "Access Denied", on
+  # 2026-12-05; hand check). So, as for Raoul above, each term, 2023-01-09 to
+  # 2027-01-11, is computed from that rule: the second Mondays of January
+  # 2023 and 2027. Official pages from all three offices fit it: Frerichs
+  # signed an order as Treasurer on 2015-01-12, Mendoza was "sworn in Monday"
+  # 2019-01-14, and the Secretary of State changed hands 2023-01-09, all
+  # second Mondays.
+  # The 2026 results for all three: none could be read (no candidates, no
+  # winners, no certification). The only official statewide canvass is the
+  # State Board of Elections' (https://www.elections.il.gov/), whose
+  # robots.txt is "User-agent: *" / "Disallow: /" (re-read 2026-12-05), and
+  # the Secretary of State's own host (ilsos.gov) gives no robots.txt answer.
+  # So no holder-elect is listed, and each office shows no one after
+  # 2027-01-11 until the canvass is read by hand (research/manual-checks.md).
+  # A 2026 winner's term would run 2027-01-11 to 2031-01-13 (computed).
+
+  # Secretary of State. "Press Release - Monday, January 09, 2023" ...
+  # "Officially retiring today is one of Illinois' finest leaders ever. ...
+  # our inimitable Secretary of State Jesse White." ... "Secretary of
+  # State-elect Alexi Giannoulias, Comptroller Susana Mendoza, Treasurer Mike
+  # Frerichs" (the Governor's inauguration release). took_office_on,
+  # 2023-01-09, is inferred, not stated: Jesse White was "officially retiring
+  # today" and Giannoulias was greeted as "Secretary of State-elect" that day;
+  # no open page states his oath (ilsos.gov, his office's site, is closed:
+  # TLS connects, then the server resets the robots.txt request; hand check).
+  # Name as the Governor's office writes it. Party: checked by hand by Joe on
+  # 2026-12-04 on the State Board of Elections' district map, "Alexi
+  # Giannoulias (D) Illinois" (research/manual-checks.md, "Checked by hand").
+  # Id minted 2026-12-05: Open States has no file for him (data/il/executive,
+  # retired and legislature searched for "Giannoulias" and "Alexi").
+  - id: 94415940-1e8c-42f7-88c7-8f6e8cfb6674
+    office: secretary-of-state
+    name: Alexi Giannoulias
+    party: Democrat
+    took_office_on: 2023-01-09
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://gov.illinois.gov/newsroom/press-release.25879.html
+      - https://www.illinois.gov/government/executive-branch.html
+      - https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/
+
+  # Comptroller. "Susana A. Mendoza (Democrat) took office on Dec. 5, 2016,
+  # serving the last two years of her friend Comptroller Judy Baar Topinka's
+  # term. She was reelected in 2018 and 2022." (her office's biography).
+  # "January 14, 2019 ... Comptroller Susana A. Mendoza was sworn in Monday to
+  # her second term as Comptroller." The Governor's 2023-01-09 inauguration
+  # release greets "Comptroller Susana Mendoza". No 2023 oath release was
+  # found in the office's sitemap (2,108 URLs searched), so the term dates are
+  # computed from the second-Monday rule above. Party from the biography;
+  # Joe's 2026-12-04 hand check also reads "Susana A. Mendoza (D) Illinois".
+  # Whether she ran in 2026 is unknown (no official page read says). Id from
+  # Open States' data/il/retired (Susana-A-Mendoza-...yml), her Illinois House
+  # record (District 1, 2003-01-01 to 2012-12-31).
+  - id: 067a762e-1b3b-4af0-8594-7cff4adc9ddb
+    office: comptroller
+    name: Susana A. Mendoza
+    party: Democrat
+    took_office_on: 2016-12-05
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://illinoiscomptroller.gov/about/susana-a-mendoza
+      - https://illinoiscomptroller.gov/press-releases/comptroller-mendoza-sworn-into-second-term-as-illinois-comptroller
+      - https://gov.illinois.gov/newsroom/press-release.25879.html
+      - https://www.illinois.gov/government/executive-branch.html
+
+  # Treasurer. "Michael W. Frerichs was first elected Illinois State
+  # Treasurer in November 2014. He has been re-elected twice and began his
+  # third term in January 2023." (his office's biography; its heading writes
+  # "Illinois State Treasurer Michael Frerichs", but the first sentence and
+  # his executive order write "Michael W. Frerichs", which matches Open
+  # States' file name). took_office_on, 2015-01-12: Executive Order 15-01 is
+  # signed "IN TESTIMONY WHEREOF, I have hereunto set my hand at the Capitol
+  # in the City of Springfield this 12th day of January, in the year Two
+  # Thousand Fifteen. Michael W. Frerichs Illinois State Treasurer", the
+  # second Monday; no page read states his oath day (hand check). Term dates
+  # computed from the second-Monday rule above. Party: not on his office's
+  # pages; Joe's 2026-12-04 hand check, "Michael Frerichs (D) Illinois"
+  # (research/manual-checks.md, "Checked by hand"). Id from Open States'
+  # data/il/retired (Michael-W-Frerichs-...yml), his Illinois Senate record
+  # (District 52, 2007-01-01 to 2016-12-31).
+  - id: ebc9cd68-4923-47e3-bee8-36f083691501
+    office: treasurer
+    name: Michael W. Frerichs
+    party: Democrat
+    took_office_on: 2015-01-12
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://illinoistreasurer.gov/home/office-of-the-treasurer/treasurer-michael-frerichs/
+      - https://illinoistreasurer.gov/news/executive-order-15-01-employee-bill-of-rights/
+      - https://www.illinois.gov/government/executive-branch.html
+      - https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/
 
   # ---- Supreme Court (pass 2, 2026-12-05) ----
   # The seven justices on "Meet the Justices"

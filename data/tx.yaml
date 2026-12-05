@@ -313,3 +313,152 @@ holders:
       - https://statutes.capitol.texas.gov/Docs/CN/htm/CN.4.htm
       # statutes.capitol.texas.gov serves an empty app page to plain fetches; the same text reads on tcss.legis.texas.gov (checked 2026-12-05).
       - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
+
+  # ---- Comptroller, Land Commissioner, Agriculture Commissioner (2026-12-05) ----
+  # Added from research/incoming/curated-gap-il-tx.md; every page below was
+  # read 2026-12-05.
+  # Term rules, on tcss.legis.texas.gov: Const. Art. IV, Sec. 23, "The
+  # Comptroller of Public Accounts, the Commissioner of the General Land
+  # Office, the Attorney General ... shall each hold office for the term of
+  # four years." Agriculture Code 11.004: "The commissioner is elected for a
+  # term of four years." Gov't Code 601.003(a): "The regular term of an
+  # elective state, district, county, or precinct office begins on January 1
+  # of the year following the general election for state and county
+  # officers." So the current terms run 2023-01-01 to 2027-01-01, computed,
+  # as for Paxton above. Vacancies, Const. Art. IV, Sec. 12(a): "All vacancies
+  # in State or district offices, except members of the Legislature, shall be
+  # filled unless otherwise provided by law by appointment of the Governor."
+  # The 2026 results for all three, from the results page above (Polling
+  # Locations Reporting: 100%), are unofficial and not certified. The
+  # Governor canvasses these offices (Election Code 67.010(a), quoted in
+  # research/incoming/turnover-il-tx.md, not re-read). Advisory 2026-28: "The
+  # state canvass for the November 3, 2026 General Election must be held no
+  # earlier than the 18th day after election day (Saturday, November 21,
+  # 2026) and no later than the 33rd day after election day (Monday,
+  # December 7, 2026)." As of 2026-12-05 16:09 CST sos.texas.gov showed no
+  # canvass notice or result, so no holder-elect is listed. Re-check after
+  # 2026-12-07 (research/manual-checks.md).
+
+  # Comptroller of Public Accounts. The 2026 result is not yet certified.
+  # Latest official count, unofficial, Nov 4 2026: "COMPTROLLER OF PUBLIC
+  # ACCOUNTS ... REPUBLICAN DON HUFFINES 4,511,185 DEMOCRATIC SARAH ECKHARDT
+  # 5,014,496 LIBERTARIAN V. ALONZO ECHAVARRIA-GARZA 185,187 GREEN SHEHLA
+  # FAIZI 63,817" (https://electionresults.sos.state.tx.us/results.html).
+  # The page does not mark Huffines "(I)", though he holds the office by
+  # appointment.
+
+  # "July 2, 2026 | Austin, Texas ... Governor Greg Abbott today appointed
+  # Don Huffines as Comptroller of Public Accounts of Texas. ... Huffines will
+  # begin his service as Comptroller effective August, 1." (the Governor's
+  # release). "August 1, 2026 ... Former state senator and businessman Don
+  # Huffines was sworn in today as the Texas Comptroller of Public Accounts"
+  # ... "Appointed to the position by Gov. Greg Abbott" (the Comptroller's
+  # release); his biography: "Appointed by Gov. Greg Abbott, he was sworn in
+  # as Texas Comptroller of Public Accounts on Aug. 1, 2026." He finishes the
+  # term that began 2023-01-01 (Const. Art. IV, Sec. 12(a), above), so the
+  # term here begins on his own first day, 2026-08-01, as data/fl.yaml does
+  # for appointed CFO Blaise Ingoglia; its end, 2027-01-01, is computed from
+  # Gov't Code 601.003(a). Before him, Acting Comptroller Kelly Hancock served:
+  # the Comptroller's news listing
+  # (https://comptroller.texas.gov/about/media-center/news/) has releases
+  # headed "Acting Comptroller Kelly Hancock ..." as late as 2026-07-08. The
+  # Secretary of State's officeholder table is stale: it still reads
+  # "Comptroller of Public Accounts | Honorable Glenn Hegar | 2026 | R | E"
+  # (https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected),
+  # so it is not used for his party. Party from the results page label,
+  # "REPUBLICAN DON HUFFINES"; no office page states it, and the count is
+  # still unofficial, so re-confirm it from the state canvass. Id from Open
+  # States' data/tx/retired (Don-Huffines-...yml), his Texas Senate record
+  # (District 16, ended 2019-01-07), which the Governor's release confirms
+  # ("served in the Texas Senate representing District 16 from 2015 to
+  # 2019").
+  - id: d51498ab-fe5a-4983-9d1f-8678f6dd28f6
+    office: comptroller
+    name: Don Huffines
+    party: Republican
+    took_office_on: 2026-08-01
+    terms:
+      - began_on: 2026-08-01
+        ends_on: 2027-01-01
+    sources:
+      - https://comptroller.texas.gov/about/media-center/news/20260801-don-huffines-sworn-in-as-texas-comptroller-refuses-salary-calls-for-property-tax-relief-1785512488796
+      - https://comptroller.texas.gov/about/bio.php
+      - https://gov.texas.gov/news/post/governor-abbott-appoints-don-huffines-as-comptroller-of-public-accounts
+      - https://electionresults.sos.state.tx.us/results.html
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
+
+  # Commissioner of the General Land Office. The 2026 result is not yet
+  # certified. Latest official count, unofficial, Nov 4 2026: "COMMISSIONER
+  # OF THE GENERAL LAND OFFICE ... REPUBLICAN DAWN BUCKINGHAM (I) 4,576,883
+  # DEMOCRATIC BENJAMIN FLORES 5,014,714 LIBERTARIAN NEILL SNIDER 155,408"
+  # (https://electionresults.sos.state.tx.us/results.html). The "(I)" marks
+  # the incumbent, not a party.
+
+  # "Jan 10, 2023 ... Today, Dr. Dawn Buckingham was sworn in as the 29th
+  # Commissioner of the Texas General Land Office (GLO), making history as
+  # the first woman to hold this office in Texas." (GLO release). "The agency
+  # is led by an elected commissioner who serves a four-year term. Our
+  # current commissioner is Dawn Buckingham, M.D." (GLO about page).
+  # took_office_on is her oath day, 2023-01-10. The term itself began
+  # 2023-01-01 by statute (computed from Gov't Code 601.003(a)), but a term
+  # here starts on the person's own first day in it and may not start before
+  # took_office_on (state_officeholders/models.py), so began_on is
+  # 2023-01-10, the stated oath day. The term's end, 2027-01-01, is computed
+  # from 601.003(a) with the four-year term of Const. Art. IV, Sec. 23. Party from
+  # the Secretary of State's table: "Commissioner of General Land Office |
+  # Honorable Dawn Buckingham | 2026 | R | E"; the results page labels her
+  # "REPUBLICAN". Id from Open States' data/tx/retired (Dawn-Buckingham-...yml),
+  # her Texas Senate record (ended 2023-01-01).
+  - id: 0f5db39e-4e9f-4ea1-afef-c8b241e8dc96
+    office: land-commissioner
+    name: Dawn Buckingham
+    party: Republican
+    took_office_on: 2023-01-10
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2027-01-01
+    sources:
+      - https://www.glo.texas.gov/about-glo/press-releases/dr-dawn-buckingham-makes-history-first-woman-sworn-texas-oldest-agency
+      - https://www.glo.texas.gov/about-glo
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://electionresults.sos.state.tx.us/results.html
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # Commissioner of Agriculture. Sid Miller is not on the 2026 general
+  # ballot: the Republican nominee is Nate Sheets. The 2026 result is not yet
+  # certified. Latest official count, unofficial, Nov 4 2026: "COMMISSIONER
+  # OF AGRICULTURE ... REPUBLICAN NATE SHEETS 4,538,736 DEMOCRATIC CLAYTON
+  # TUCKER 4,991,896 LIBERTARIAN AUSTIN R. KELLY 199,024"
+  # (https://electionresults.sos.state.tx.us/results.html). How Miller lost
+  # the nomination is a hand check: the primary results host
+  # (goelect.txelections.civixapps.com) is closed by its AI-agent rule.
+
+  # "Sid Miller Takes Oath of Office as Texas Commissioner of Agriculture
+  # (1/7/2015) AUSTIN – Sid Miller today took the oath of office as Texas'
+  # 12th Commissioner of Agriculture" (Department of Agriculture release).
+  # "He was elected statewide as the 12th Texas Agriculture Commissioner in
+  # 2014 and re-elected to his second term in office in 2018; followed by a
+  # third term in 2022" (his biography). took_office_on is his oath day,
+  # 2015-01-07; his first term itself began 2015-01-01 by statute. Both term
+  # dates computed from Gov't Code 601.003(a) with Agriculture Code 11.004's
+  # four-year term. Party from the Secretary of State's table: "Commissioner
+  # of Agriculture | Honorable Sid Miller | 2026 | R | E". Id from Open
+  # States' data/tx/retired (Sid-Miller-...yml), his Texas House record
+  # (District 59, 2009-01-01 to 2012-12-31).
+  - id: 30d14c63-e25a-40f2-9a87-927a1a15c80b
+    office: agriculture-commissioner
+    name: Sid Miller
+    party: Republican
+    took_office_on: 2015-01-07
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://texasagriculture.gov/News-Events/News-Events-Details/Article/2416/Sid-Miller-Takes-Oath-of-Office-as-Texas-Commissioner-of-Agriculture
+      - https://texasagriculture.gov/About/Commissioner-Miller
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://electionresults.sos.state.tx.us/results.html
+      - https://tcss.legis.texas.gov/resources/AG/htm/AG.11.htm
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
