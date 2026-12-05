@@ -121,6 +121,26 @@
 # "all other civil and military officers whose appointment is not by this
 # Constitution, or shall not by law be otherwise provided for" (Art. V, Part
 # First, Sec. 8).
+#
+# Pass 2 (commissions and courts) checked on 2026-12-05 from
+# research/incoming/p2-batch04-me.md: Maine elects neither, so no office is
+# added.
+# - Supreme Judicial Court: Art. V, Part First, Sec. 8, "The Governor shall
+#   nominate, and, subject to confirmation as provided herein, appoint all
+#   judicial officers, except judges of probate and justices of the peace",
+#   and Art. VI, Sec. 4, "All judicial officers appointed by the Governor
+#   shall hold their offices for the term of 7 years from the time of their
+#   respective appointments", with no retention vote
+#   (https://legislature.maine.gov/ros/LawsOfMaine/Content/documents/2024%20Constitution%20of%20Maine.pdf,
+#   pp. 23 and 29). The Chief Justice is appointed to that post by the
+#   Governor (https://courts.maine.gov/courts/sjc/justices.html). Judges of
+#   probate are elected by county (Art. VI, Sec. 6), which is local.
+# - Public Utilities Commission: 35-A MRSA §105(1), "The Governor shall
+#   appoint 3 members to the Public Utilities Commission. The appointments
+#   shall be subject to review by the joint standing committee of the
+#   Legislature having jurisdiction over public utilities and to confirmation
+#   by the Legislature."
+#   (https://legislature.maine.gov/statutes/35-A/title35-Asec105.html).
 state: ME
 
 offices:

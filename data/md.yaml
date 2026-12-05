@@ -113,6 +113,8 @@
 # The constitution's elected officers (Arts. II, V, VI) and the 2026
 # statewide ballot ("Results for State Offices: Governor / Lt. Governor;
 # Comptroller; Attorney General") show no other elected statewide executive.
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch04-md.md.
 state: MD
 
 offices:
@@ -323,6 +325,100 @@ offices:
       - https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gsg&section=2-202&enactments=false
       - https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch04-md.md
+  # (pages read 2026-12-05). Maryland elects no commission. The Public
+  # Service Commission is appointed, so it is left out: "(a) The Commission
+  # consists of five commissioners, appointed by the Governor with the advice
+  # and consent of the Senate." and "(d) (1) The term of a commissioner is 5
+  # years and begins on July 1." (Public Utilities § 2-102,
+  # https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gpu&section=2-102&enactments=false).
+  # No other regulator is elected: the 2026 official results index lists
+  # only Governor / Lt. Governor, Comptroller, Attorney General, Congress,
+  # the General Assembly, circuit court judges, "Justice, Supreme Court of
+  # Maryland" and "Judge, Appellate Court of Maryland At Large"
+  # (https://elections.maryland.gov/elections/2026/general_results/index.html).
+  #
+  # Supreme Court of Maryland (named the Court of Appeals until 2022-12-14).
+  # Seven justices, one from each appellate judicial circuit. "SEC. 14. The
+  # Supreme Court of Maryland shall be composed of seven justices, one from
+  # the First Appellate Judicial Circuit ..." (Art. IV, Sec. 14,
+  # https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html).
+  #
+  # Selection: appointed, then retention only. "(b) Upon the occurrence of a
+  # vacancy the Governor shall appoint, by and with the advice and consent of
+  # the Senate, a person duly qualified to fill said office who shall hold
+  # the same until the election for continuance in office as provided in
+  # subsections (c) and (d)." "(e) The approval or rejection by the
+  # registered voters of a justice or judge as provided for in subsections
+  # (c) and (d) shall be a vote for the justice's or judge's retention in
+  # office for a term of ten years or his removal. The judge's name shall be
+  # on the appropriate ballot, without opposition, and the voters shall vote
+  # yes or no for the justice's or judge's retention in office." (Art. IV,
+  # Sec. 5A). The Manual agrees: "After initial appointment by the Governor
+  # and confirmation by the Senate, members of the Court run for office on
+  # their records without opposition. ... Otherwise, the incumbent judge is
+  # retained in office for a ten-year term."
+  # (https://msa.maryland.gov/msa/mdmanual/29ap/html/apf.html).
+  #
+  # Ballot: nonpartisan. "(3) The names of candidates for judge of the
+  # circuit court or for a county board of education, and the names of
+  # incumbent appellate judges, shall be placed on the ballot without a party
+  # label or other distinguishing mark or location which might indicate
+  # party affiliation." (EL § 9-210(g),
+  # https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gel&section=9-210&enactments=false).
+  #
+  # Districts: the seven circuits are voting districts, not residency labels,
+  # because only the circuit's own voters decide each retention: "(c) The
+  # continuance in office of a justice of the Supreme Court of Maryland is
+  # subject to approval or rejection by the registered voters of the
+  # appellate judicial circuit from which he was appointed at the next
+  # general election following the expiration of one year from the date of
+  # the occurrence of the vacancy which he was appointed to fill, and at the
+  # general election next occurring every ten years thereafter." (Art. IV,
+  # Sec. 5A). The 2026 Circuit 4 results page shows only Prince George's
+  # County. So `districts: supreme-court`, one seat per circuit, codes "1"
+  # to "7". Each circuit is whole counties, as Art. IV, Sec. 14 lists them
+  # (msa.maryland.gov, above; the Manual's apf.html list agrees; Baltimore
+  # City counts as its own county-level jurisdiction):
+  #   Circuit 1: "Caroline, Cecil, Dorchester, Kent, Queen Anne's, Somerset,
+  #     Talbot, Wicomico, and Worcester counties"
+  #   Circuit 2: "Baltimore and Harford counties" (Baltimore County)
+  #   Circuit 3: "Allegany, Carroll, Frederick, Garrett, Howard and
+  #     Washington counties"
+  #   Circuit 4: "Prince George's County"
+  #   Circuit 5: "Anne Arundel, Calvert, Charles, and St. Mary's counties"
+  #   Circuit 6: "Baltimore City"
+  #   Circuit 7: "Montgomery County"
+  # Map image: https://msa.maryland.gov/msa/mdmanual/29ap/html/apmap.html
+  # (not needed, since the circuits follow county lines).
+  #
+  # Term days: "The term of each justice of the Supreme Court of Maryland
+  # shall begin on the date of the justice's qualification. One of the
+  # justices of the Supreme Court of Maryland shall be designated by the
+  # Governor as the Chief Justice." (Art. IV, Sec. 14). Qualification is the
+  # oath taken "before he enters upon the duties of such office" (Art. I,
+  # Sec. 9, https://msa.maryland.gov/msa/mdmanual/43const/html/01art1.html),
+  # so no term has a fixed calendar day. The Chief Justice is a designation,
+  # not a ballot seat.
+  #
+  # Actions: none. Every Judiciary host (the court's own site, its opinions
+  # and Case Search) answers its robots.txt with HTTP 403, so no action link
+  # could be confirmed; hand check in research/manual-checks.md.
+  - slug: supreme-court
+    title: Justice, Supreme Court of Maryland
+    category: court
+    seats: 1
+    districts: supreme-court
+    ballot: nonpartisan
+    selection: retention
+    term_years: 10
+    holders_from: curated
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html
+      - https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gel&section=9-210&enactments=false
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/apf.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/ap.html
+
 holders:
   # Every incumbent was re-elected on 2026-11-03; the results pages headed
   # "Official" are taken as certification (see the top). Term dates are
@@ -439,3 +535,228 @@ holders:
       - https://msa.maryland.gov/msa/mdmanual/08conoff/comptroller/html/msa17084.html
       - https://www.marylandcomptroller.gov/about/brooke-lierman.html
       - https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_2.html
+
+  # Supreme Court (pass 2). The seven justices, from the Manual's court page
+  # ("Copyright November 20, 2026"), which lists all seven under "Appointed
+  # by Governor with Senate consent & elected by Voters to 10-year terms"
+  # (https://msa.maryland.gov/msa/mdmanual/29ap/html/ap.html, read
+  # 2026-12-05). No seat is vacant; the newest justice, Killough, was sworn
+  # in 2024-07-31, so no one was appointed in 2026. No seat labels (the Chief
+  # Justice is a designation; see the office) and no party (the ballot is
+  # nonpartisan).
+  #
+  # took_office_on is the first day in each justice's Manual biography,
+  # which is also the "Sworn in" date on the Manual's Appointments page
+  # (https://msa.maryland.gov/msa/mdmanual/29ap/html/apappoint.html, read
+  # 2026-12-05). Service on the Court of Appeals before the 2022-12-14 rename
+  # counts as the same office: each biography says "prior to Dec. 14, 2022,
+  # Supreme Court of Maryland was named Court of Appeals".
+  #
+  # No terms: a term "shall begin on the date of the justice's
+  # qualification" (Art. IV, Sec. 14), and no official page read gives the
+  # day any retained justice requalified (the Judiciary's site, which may
+  # carry swearing-in releases, is closed to tools). The court page gives
+  # only the year each term ends, noted on each row.
+  #
+  # next_election is computed, not stated. The first vote is "at the next
+  # general election following the expiration of one year from the date of
+  # the occurrence of the vacancy which he was appointed to fill, and at the
+  # general election next occurring every ten years thereafter" (Art. IV,
+  # Sec. 5A(c)), counted from the vacancy day on the Appointments page. The
+  # day is EL § 8-301: "(1) There shall be a statewide general election in
+  # each even–numbered year. (2) A statewide general election shall be held
+  # on the Tuesday following the first Monday in November."
+  # (https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gel&section=8-301&enactments=false).
+  # Presidential-year generals count (three justices were retained on
+  # 2024-11-05). Each computed date matches the term-end year the court page
+  # prints.
+  #
+  # Retirement at 70: "An appellate court justice or judge shall retire when
+  # he attains his seventieth birthday" (Art. IV, Sec. 5A(f)). The Manual
+  # gives birth years only, so no departure date is computed.
+  #
+  # Ids: Open States lists none of the seven (data/md/executive has only
+  # Brown, Miller, Lamone and Moore; data/md/retired has no Fader, Booth,
+  # Eaves, Killough, Biran, Watts or Gould; checked 2026-12-05), and none was
+  # a pass 1 holder here, so each id was minted 2026-12-05.
+
+  # Circuit 1. "BRYNJA McDIVITT BOOTH, Justice, Supreme Court of Maryland,
+  # 1st Appellate Judicial Circuit (Caroline, Cecil, Dorchester, Kent, Queen
+  # Anne's, Somerset, Talbot, Wicomico & Worcester counties), since April 18,
+  # 2019" (biography). "Brynja M. Booth, 1st Appellate Judicial Circuit.
+  # Appointed March 12, 2019. Sworn in April 18, 2019, to replace Sally D.
+  # Adkins, who retired October 30, 2018." (Appointments). First vote:
+  # vacancy 2018-10-30, one year later 2019-10-30, next general 2020-11-03.
+  # Retained then: "Official 2020 Presidential General Election results for
+  # Judge, Court of Appeals ... Appellate Circuit 1 Brynja M. Booth ... Yes
+  # ... 156,548 83.0%". Term ends in 2030 (court page: "Brynja M. Booth,
+  # Justice, 1st Appellate Judicial Circuit, 2030"), day unknown. Next
+  # retention 2030-11-05, computed (2020-11-03 + ten years; EL § 8-301).
+  - id: c4299e96-3039-47d9-bd0f-ee7a9eb31266
+    office: supreme-court
+    district: "1"
+    name: Brynja M. Booth
+    took_office_on: 2019-04-18
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/msa18104.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/apappoint.html
+      - https://elections.maryland.gov/elections/archive/2020/results/General/gen_results_2020_4_03501.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/ap.html
+
+  # Circuit 2. "ANGELA M. EAVES, Justice, Supreme Court of Maryland, 2nd
+  # Appellate Judicial Circuit (Baltimore County & Harford County), since
+  # April 12, 2022" (biography). "Angela M. Eaves, 2nd Appellate Judicial
+  # Circuit. Appointed Feb. 21, 2022. Sworn in April 12, 2022, to replace
+  # Robert N. McDonald, who retired Feb. 23, 2022." (Appointments). First
+  # vote: vacancy 2022-02-23, one year later 2023-02-23, next general
+  # 2024-11-05. Retained then: "Official 2024 Presidential General Election
+  # Results for Justice, Supreme Court of Maryland ... Circuit 2 Angela M.
+  # Eaves ... Yes ... 371,817 80.17%". Term ends in 2034 (court page), day
+  # unknown. Next retention 2034-11-07, computed (2024-11-05 + ten years;
+  # EL § 8-301).
+  - id: 4e56f48d-403f-4479-820c-5e0f255812ef
+    office: supreme-court
+    district: "2"
+    name: Angela M. Eaves
+    took_office_on: 2022-04-12
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/msa13120.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/apappoint.html
+      - https://elections.maryland.gov/elections/archive/2024/general_results/gen_results_2024_5_1.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/ap.html
+
+  # Circuit 3. Chief Justice by the Governor's designation, not a seat:
+  # "One of the justices of the Supreme Court of Maryland shall be
+  # designated by the Governor as the Chief Justice" (Art. IV, Sec. 14);
+  # court page: "Matthew J. Fader, Chief Justice (designated by Governor),
+  # 3rd Appellate Judicial Circuit, 2034". He faces retention only as
+  # Circuit 3's justice. "MATTHEW J. FADER, Chief Justice, Supreme Court of
+  # Maryland, since April 15, 2022 (prior to Dec. 14, 2022, Supreme Court of
+  # Maryland was named Court of Appeals & justices were referred to as
+  # judges). Chief Judge, Court of Appeals, April 15, 2022 to December 13,
+  # 2022." (biography). "Matthew J. Fadar, 3rd Appellate Judicial Circuit.
+  # Appointed Feb. 17, 2022. Sworn in April 15, 2022, to replace Joseph M.
+  # Getty, who retired April 14, 2022." (Appointments, which misspells him
+  # "Fadar"; the court page and biography say "Fader"). First vote: vacancy
+  # 2022-04-14, one year later 2023-04-14, next general 2024-11-05. Retained
+  # then: "Circuit 3 Matthew J. Fader ... Yes ... 365,221 81.30%". Term ends
+  # in 2034, day unknown. Next retention 2034-11-07, computed (2024-11-05 +
+  # ten years; EL § 8-301).
+  - id: 0f703fa3-971c-4a81-8f9b-83250a8838c6
+    office: supreme-court
+    district: "3"
+    name: Matthew J. Fader
+    took_office_on: 2022-04-15
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/msa17517.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/apappoint.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/ap.html
+      - https://elections.maryland.gov/elections/archive/2024/general_results/gen_results_2024_5_2.html
+
+  # Circuit 4, on the 2026 ballot and retained. "PETER K. KILLOUGH, Justice,
+  # Supreme Court of Maryland, 4th Appellate Judicial Circuit (Prince
+  # George's County), since July 31, 2024." (biography). "Peter K. Killough,
+  # 4th Appellate Judicial Circuit. Appointed July 25, 2024. Sworn in July
+  # 31, 2024, to replace Michele D. Hotten, who retired April 21, 2024."
+  # (Appointments). First vote: vacancy 2024-04-21, one year later
+  # 2025-04-21, next general 2026-11-03. Result: "Official 2026
+  # Gubernatorial General Election Results for Justice, Supreme Court of
+  # Maryland Last refreshed: 12/03/2026 10:27:34 AM ... Circuit 4 Peter
+  # Killough Vote Yes or No For continuance in office ... Yes ... 232,316
+  # 86.45% No ... 36,406 13.55%", marked "Winner Selected". Taken as
+  # certified on that page headed "Official", the same basis pass 1 used for
+  # Maryland's executives (see the top); the signed Declaration of Results
+  # is a hand check.
+  # One row, no terms: he keeps serving, and his appointed stretch gives way
+  # to the new ten-year term on the day he next qualifies (Sec. 14; Art. I,
+  # Sec. 9), a day no official page gives. The new term ends in 2036 (court
+  # page: "Peter K. Killough, Justice, 4th Appellate Judicial Circuit,
+  # 2036"), day unknown. Next retention 2036-11-04, computed (2026-11-03 +
+  # ten years; EL § 8-301).
+  - id: f9971775-2836-4706-bf01-4bd29e3717b0
+    office: supreme-court
+    district: "4"
+    name: Peter K. Killough
+    took_office_on: 2024-07-31
+    next_election: 2036-11-04
+    next_election_kind: retention
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/msa17572.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/apappoint.html
+      - https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_8.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/ap.html
+
+  # Circuit 5. "JONATHAN BIRAN, Justice, Supreme Court of Maryland, 5th
+  # Appellate Judicial Circuit (Anne Arundel, Calvert, Charles & St. Mary's
+  # Counties), since December 16, 2019" (biography). "Jonathan Biran, 5th
+  # Appellate Judicial Circuit. Appointed Dec. 6, 2019. Sworn in Dec. 16,
+  # 2019, to replace Clayton Greene, Jr., who retired June 30, 2019."
+  # (Appointments). First vote: vacancy 2019-06-30, one year later
+  # 2020-06-30, next general 2020-11-03 (the clock runs from the vacancy,
+  # not the appointment). Retained then: "Appellate Circuit 5 Jonathan Biran
+  # ... Yes ... 321,333 79.3%". Term ends in 2030 (court page), day unknown.
+  # Next retention 2030-11-05, computed (2020-11-03 + ten years; EL §
+  # 8-301).
+  - id: 77636385-3bf9-4233-bc1d-d91d01b17002
+    office: supreme-court
+    district: "5"
+    name: Jonathan Biran
+    took_office_on: 2019-12-16
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/msa18245.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/apappoint.html
+      - https://elections.maryland.gov/elections/archive/2020/results/General/gen_results_2020_4_03505.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/ap.html
+
+  # Circuit 6. "SHIRLEY M. WATTS, Justice, Supreme Court of Maryland, 6th
+  # Appellate Judicial Circuit (Baltimore City), since July 31, 2013"
+  # (biography). "Shirley M. Watts, 6th Appellate Judicial Circuit.
+  # Appointed July 3, 2013. Sworn in July 31, 2013, to replace Robert M.
+  # Bell, who retired July 6, 2013." (Appointments). First vote by the rule:
+  # vacancy 2013-07-06 gives 2014-11-04 (that result was not read). Retained
+  # 2024-11-05, ten years later: "Circuit 6 Shirley M. Watts ... Yes ...
+  # 162,587 89.26%". Term ends in 2034 (court page), day unknown. Next
+  # retention 2034-11-07, computed (2024-11-05 + ten years; EL § 8-301).
+  - id: 6a7b11d3-6591-4809-b28a-77f500b86f5d
+    office: supreme-court
+    district: "6"
+    name: Shirley M. Watts
+    took_office_on: 2013-07-31
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/msa13752.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/apappoint.html
+      - https://elections.maryland.gov/elections/archive/2024/general_results/gen_results_2024_5_3.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/ap.html
+
+  # Circuit 7. "STEVEN B. GOULD, Justice, Supreme Court of Maryland, 7th
+  # Appellate Judicial Circuit (Montgomery County), since September 11,
+  # 2021" (biography). "Steven B. Gould, 7th Appellate Judicial Circuit.
+  # Appointed Sept. 3, 2021. Sworn in Sept. 11, 2021, to replace Mary Ellen
+  # Barbera, who retired Sept. 10, 2021." (Appointments). First vote:
+  # vacancy 2021-09-10, one year later 2022-09-10, next general 2022-11-08.
+  # Retained then: "Official 2022 Gubernatorial General Election Results for
+  # Judge, Court of Appeals ... Circuit 7 Steven B. Gould ... Yes ...
+  # 232,127 87.31%". Term ends in 2032 (court page), day unknown. Next
+  # retention 2032-11-02, computed (2022-11-08 + ten years; EL § 8-301).
+  - id: c5d8f5ff-3bf9-4c4a-8d0d-752f359be6a9
+    office: supreme-court
+    district: "7"
+    name: Steven B. Gould
+    took_office_on: 2021-09-11
+    next_election: 2032-11-02
+    next_election_kind: retention
+    sources:
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/msa18103.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/apappoint.html
+      - https://elections.maryland.gov/elections/archive/2022/general_results/gen_results_2022_9_1.html
+      - https://msa.maryland.gov/msa/mdmanual/29ap/html/ap.html

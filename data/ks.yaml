@@ -81,6 +81,8 @@
 # K.S.A. 25-101a(a) (above) lists exactly six statewide executives, and the
 # 2026 results have no other statewide executive race, so Kansas has no
 # elected auditor, comptroller, agriculture, labor or land commissioner.
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch04-ks.md.
 state: KS
 
 offices:
@@ -310,6 +312,128 @@ offices:
       - https://www.ksrevisor.gov/statutes/chapters/ch04/004_001_0001.html
       - https://www.ksrevisor.gov/statutes/chapters/ch04/004_003_0860.html
       - https://www.ksrevisor.gov/kanconst/093_002_0002.html
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+
+  # Pass 2: commissions and courts, from research/incoming/p2-batch04-ks.md
+  # (read 2026-12-05).
+  #
+  # Kansas elects no commission, so none is an office here. Left out because
+  # it is appointed:
+  # - Kansas Corporation Commission (utilities, oil and gas, trucking):
+  #   "There is hereby created the state corporation commission, which shall
+  #   consist of three members appointed by the governor, subject to
+  #   confirmation by the senate as provided in K.S.A. 75-4315b ... No more
+  #   than two members of the commission shall belong to the same political
+  #   party. Each member shall be appointed for a term of four years" (K.S.A.
+  #   74-601(a), https://www.ksrevisor.gov/statutes/chapters/ch74/074_006_0001.html).
+  #   No commission race appears in the 2026 general or primary official
+  #   totals. (The Commission's own site, www.kcc.ks.gov, says the same, but
+  #   it is not cited here.)
+  # No other elected utility, energy or resource regulator: none is in K.S.A.
+  # 25-101(a)'s list of offices elected at the general election
+  # (https://www.ksrevisor.gov/statutes/chapters/ch25/025_001_0001.html), and
+  # none in the 2026 official totals. The Supreme Court Nominating Commission
+  # is chosen by the bar and the Governor (Art. 3, Sec. 5(e)), not by voters,
+  # so it is out of scope too.
+  #
+  # Supreme Court, the court of last resort. "The supreme court shall consist
+  # of not less than seven justices who shall be selected as provided by this
+  # article. ... The term of office of the justices shall be six years except
+  # as hereinafter provided." (Art. 3, Sec. 2,
+  # https://www.ksrevisor.gov/kanconst/093_003_0002.html). What it does: it
+  # has original jurisdiction in quo warranto, mandamus and habeas corpus,
+  # "such appellate jurisdiction as may be provided by law", and "shall have
+  # general administrative authority over all courts in this state" (Art. 3,
+  # Secs. 1 and 3, https://www.ksrevisor.gov/kanconst/093_003_0001.html and
+  # https://www.ksrevisor.gov/kanconst/093_003_0003.html); the chief justice
+  # "shall be the spokesman for the supreme court and shall exercise the
+  # court's general administrative authority over all courts of this state"
+  # (K.S.A. 20-101,
+  # https://www.ksrevisor.gov/statutes/chapters/ch20/020_001_0001.html). How
+  # it reaches you: the state's school finance law "was enacted as part of
+  # the Legislature's response to the Gannon v. State court cases, which
+  # started in 2010. The Kansas Supreme Court released jurisdiction of the
+  # Gannon case in February 2024." (Kansas Legislative Research Department,
+  # Briefing Book 2026,
+  # https://klrd.gov/2026/03/02/briefing-book-2026-kansas-school-finance-system-overview/).
+  # KLRD is the legislature's nonpartisan research staff; it is used because
+  # the court's own site is closed to tools (below).
+  #
+  # Appointment, then retention, so selection is retention: no justice ever
+  # runs against an opponent. "Any vacancy occurring in the office of any
+  # justice of the supreme court ... shall be filled by appointment by the
+  # governor of one of three persons possessing the qualifications of office
+  # who shall be nominated and whose names shall be submitted to the
+  # governor by the supreme court nominating commission" (Art. 3, Sec. 5(a),
+  # https://www.ksrevisor.gov/kanconst/093_003_0005.html). "Each justice of
+  # the supreme court appointed pursuant to provisions of subsection (a) of
+  # this section shall hold office for an initial term ending on the second
+  # Monday in January following the first general election that occurs after
+  # the expiration of twelve months in office." A justice who files a
+  # declaration "Not less than sixty days prior to the holding of the general
+  # election next preceding the expiration of his term" goes on the ballot;
+  # "If a majority of those voting on the question vote against retaining him
+  # in office, the position or office which he holds shall be open upon the
+  # expiration of his term of office; otherwise he shall, unless removed for
+  # cause, remain in office for the regular term of six years from the second
+  # Monday in January following such election." (Sec. 5(c)). Holdover: "All
+  # judicial officers shall hold their offices until their successors shall
+  # have qualified." (Art. 3, Sec. 12).
+  #
+  # Ballot nonpartisan: "his name shall be submitted at the next general
+  # election to the electors of the state on a separate judicial ballot,
+  # without party designation, reading substantially as follows: 'Shall ___
+  # ... be retained in office?'" (Sec. 5(c)). The official totals print no
+  # party prefix for justices (other races print "D-", "R-"), and the
+  # Secretary of State's candidate lists leave the Party column blank for
+  # every justice. Elected statewide, with no districts and no residency rule
+  # found. Seats are numbered: the official totals and candidate lists print
+  # "Supreme Court Justice 4" and so on, and the numbers carry from holder to
+  # holder, so holders carry seat labels "Justice 1" to "Justice 7".
+  #
+  # The selection method is unchanged by the August 2026 amendment. SCR 1611
+  # "would abolish the current method of appointing justices to the Kansas
+  # Supreme Court, including the Supreme Court Nominating Commission, and
+  # replace it with direct election of such justices" (KLRD, Legislative
+  # Highlights 2025, https://klrd.gov/2025/05/22/legislative-highlights-2025/).
+  # It failed: 'Constitutional Amendment - "NO" 387,951 61.40%' and
+  # 'Constitutional Amendment - "YES" 243,915 38.60%' (2026 Primary
+  # Official Vote Totals, page 15,
+  # https://sos.ks.gov/elections/26elec/2026-Primary-Election-Official-Vote-Totals.pdf),
+  # certified 2026-09-01
+  # (https://sos.ks.gov/media/press-releases/2026/09-01-26-state-board-of-canvassers-certify-2026-primary-election-results.html).
+  # Art. 3, Secs. 5, 8 and 15 on the Revisor's site still carry only their
+  # 1972 history.
+  #
+  # Chief justice: a note, not a seat. "The justice who is senior in
+  # continuous term of service shall be chief justice, and in case two or
+  # more have continuously served during the same period the senior in age of
+  # these shall be chief justice. A justice may decline or resign from the
+  # office of chief justice without resigning from the court." (Art. 3, Sec.
+  # 2). Who holds it now is not confirmed on an open official page, so no one
+  # is named.
+  #
+  # No action link: the court's opinions and case search are on kscourts.gov,
+  # whose robots.txt has a Cloudflare-managed `User-agent: Claude-Web` group
+  # with `Disallow: /`, closing www.kscourts.gov, kscourts.gov and their
+  # siblings; www.kscourts.org redirects there. The Kansas Judicial Council
+  # (www.kjc.ks.gov) answered robots.txt with HTTP 403. Hand check.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: retention
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://www.ksrevisor.gov/kanconst/093_003_0002.html
+      - https://www.ksrevisor.gov/kanconst/093_003_0005.html
+      - https://www.ksrevisor.gov/kanconst/093_003_0001.html
+      - https://www.ksrevisor.gov/kanconst/093_003_0003.html
+      - https://www.ksrevisor.gov/statutes/chapters/ch20/020_001_0001.html
+      - https://klrd.gov/2026/03/02/briefing-book-2026-kansas-school-finance-system-overview/
+      - https://klrd.gov/2025/05/22/legislative-highlights-2025/
       - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
 
 holders:
@@ -558,3 +682,205 @@ holders:
       - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
       - https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
       - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # Supreme Court (pass 2). The seven justices, from the Secretary of State's
+  # official vote totals and its candidate lists of Supreme Court retention
+  # candidates for every general election from 2002 to 2026
+  # (https://sos.ks.gov/elections/elections_upcoming_candidate.aspx; seat in
+  # the Position column, Party blank for every justice), all linked from
+  # https://sos.ks.gov/elections/election-results.html. Seat history on the
+  # general-election ballot: Justice 1 Beier 2004, 2010, 2016, Standridge
+  # 2022; Justice 2 McFarland 2002, Biles 2010, 2016, 2022; Justice 3 Nuss
+  # 2004, 2010, 2016, Wall 2022; Justice 4 Gernon 2004, Rosen 2008, 2014,
+  # 2020, 2026; Justice 5 Luckert 2004, 2010, 2016, 2022; Justice 6 Johnson
+  # 2008, 2014, Wilson 2022, Walsh 2026; Justice 7 Davis 2006, Moritz 2012,
+  # Stegall 2016, 2022 (no Supreme Court race in 2018 or 2024). Names as the
+  # official totals print them. No party (nonpartisan ballot).
+  #
+  # Still serving? Rosen and Walsh are proven sitting in 2026: each filed a
+  # declaration to succeed himself, which only a sitting justice can do (Sec.
+  # 5(c)), and was retained. Standridge, Biles, Wall, Luckert and Stegall are
+  # carried as current on their 2022 retention: no open official page names
+  # them in 2025 or 2026, and a justice appointed after 2025-11-03 would first
+  # face voters in 2028, so the 2026 ballot cannot show a recent vacancy. The
+  # current roster is a hand check on the court's site, which is closed to
+  # tools (see the office), as are the Judicial Council (www.kjc.ks.gov) and
+  # the Governor's appointment releases (www.governor.ks.gov, robots.txt HTTP
+  # 403).
+  #
+  # took_office_on is left out for all seven: no open official page gives an
+  # appointment or swearing-in date. Each row's comment gives the justice's
+  # first retention year instead.
+  #
+  # Terms, computed from Art. 3, Sec. 5(c): a retained justice serves "the
+  # regular term of six years from the second Monday in January following
+  # such election", and an appointee's initial term ends "on the second
+  # Monday in January following the first general election that occurs after
+  # the expiration of twelve months in office"
+  # (https://www.ksrevisor.gov/kanconst/093_003_0005.html). Retained 2020
+  # gives 2021-01-11 to 2027-01-11; retained 2022 gives 2023-01-09 to
+  # 2029-01-08; retained 2026 gives 2027-01-11 to 2033-01-10. No official page
+  # read states these days for a justice.
+  #
+  # Next elections, computed: the retention vote is at "the general election
+  # next preceding the expiration of his term" (Sec. 5(c)), and "On the
+  # Tuesday succeeding the first Monday in November of each even-numbered
+  # year, there shall be held a general election" (K.S.A. 25-101(a),
+  # https://www.ksrevisor.gov/statutes/chapters/ch25/025_001_0001.html).
+  # Terms ending 2029-01-08 give 2028-11-07; terms ending 2033-01-10 give
+  # 2032-11-02.
+  #
+  # 2026 retentions are certified: the State Board of Canvassers release of
+  # 2026-12-01, "TOPEKA – Today, the State Board of Canvassers certified the
+  # results of the November 3, 2026, general election."
+  # (https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html),
+  # taken as certification as for pass 1 (see the top).
+  #
+  # Ids: Open States lists none of the seven in data/ks (executive lists only
+  # Toland, Kobach, Kelly and Schwab; no file in retired matches; checked
+  # 2026-12-05), so each id is new.
+
+  # Justice 1. 2022 totals: "Supreme Court Justice 1 Melissa Taylor
+  # Standridge - "YES" ... 592,572 66.76% ... 295,029 33.24%" (page 10).
+  # 2022 candidate list: "Supreme Court Justice | Position 1 | Melissa
+  # Standridge | Date Filed 07/13/2022". First retention 2022 (Beier held
+  # Justice 1 on the 2016 ballot). Term and next election computed (see
+  # above).
+  - id: f2b7512a-487c-4b47-84cc-dcb498bcc54b
+    office: supreme-court
+    seat: Justice 1
+    name: Melissa Taylor Standridge
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://sos.ks.gov/elections/22elec/2022-General-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # Justice 2. 2022 totals: "Supreme Court Justice 2 Dan Biles - "YES" ...
+  # 571,967 65.16% ... 305,828 34.84%" (page 10). Candidate lists (2010, 2016,
+  # 2022 General): "Supreme Court Justice | Position 2 | Dan Biles". First
+  # retention 2010 (McFarland held Justice 2 on the 2002 ballot). Term and
+  # next election computed (see above).
+  - id: 5a00fd79-d67f-460e-a843-4a20ad906022
+    office: supreme-court
+    seat: Justice 2
+    name: Dan Biles
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://sos.ks.gov/elections/22elec/2022-General-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # Justice 3. 2022 totals: "Supreme Court Justice 3 K. J. Wall - "YES" ...
+  # 567,079 64.73% ... 308,976 35.27%" (page 10). First retention 2022 (Nuss
+  # held Justice 3 on the 2016 ballot). Term and next election computed (see
+  # above).
+  - id: 470f6e2c-9417-4980-af1d-3aec52d61f21
+    office: supreme-court
+    seat: Justice 3
+    name: K. J. Wall
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://sos.ks.gov/elections/22elec/2022-General-Official-Vote-Totals.pdf
+
+  # Justice 4. Retained in 2026, so his row lists both terms. 2020 totals:
+  # "Supreme Court Justice 4 Eric S. Rosen - "YES" ... 826,318 69.88% ...
+  # 356,239 30.12%" (page 1). 2026 candidate list: "Supreme Court Justice |
+  # Position 4 | Eric Rosen | Date Filed 08/21/2026" (also on the 2008, 2014
+  # and 2020 lists). 2026 totals: "Supreme Court Justice 4 Eric S. Rosen -
+  # "YES" Eric S. Rosen - "NO" 624,113 65.23% 332,727 34.77%" (page 11),
+  # certified 2026-12-01 (see above). First retention 2008 (Gernon held
+  # Justice 4 on the 2004 ballot). Current term 2021-01-11 to 2027-01-11 and
+  # new term 2027-01-11 to 2033-01-10, computed from Sec. 5(c); next election
+  # 2032-11-02 computed (see above).
+  - id: edc40eee-dfdf-4c53-b8f5-a6bea8eb2fce
+    office: supreme-court
+    seat: Justice 4
+    name: Eric S. Rosen
+    terms:
+      - began_on: 2021-01-11
+        ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2033-01-10
+    next_election: 2032-11-02
+    next_election_kind: retention
+    sources:
+      - https://sos.ks.gov/elections/20elec/2020_General_Official_Vote_Totals.pdf
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
+
+  # Justice 5. 2022 totals: "Supreme Court Justice 5 Marla Luckert -
+  # "YES" ... 577,028 65.83% ... 299,524 34.17%" (page 10). Candidate lists
+  # (2004, 2010, 2016, 2022 General): "Supreme Court Justice | Position 5 |
+  # Marla Luckert". First retention 2004. Term and next election computed
+  # (see above).
+  - id: be20218a-af78-4d4f-a106-e971679084fc
+    office: supreme-court
+    seat: Justice 5
+    name: Marla Luckert
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://sos.ks.gov/elections/22elec/2022-General-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+
+  # Justice 6. Retained in 2026, so his row lists both terms. 2026 candidate
+  # list: "Supreme Court Justice | Position 6 | Larkin Walsh | Date Filed
+  # 05/13/2026". 2026 totals: "Supreme Court Justice 6 Larkin E. Walsh -
+  # "YES" Larkin E. Walsh - "NO" 614,581 64.91% 332,199 35.09%" (page
+  # 11), certified 2026-12-01 (see above). The seat's previous holder: "Supreme
+  # Court Justice 6 Evelyn Z. Wilson - "YES" ... 574,938 65.72%" (2022
+  # totals, page 10). First retention 2026. His initial term began with his
+  # appointment, whose date no open page gives (bounded only by computation:
+  # after about 2023-11-05 and before 2025-11-03, from Sec. 5(c)'s
+  # initial-term rule; the Governor's release is on a closed site), so its
+  # began_on is left out. It ends 2027-01-11, the second Monday in January
+  # after the 2026 general election (Sec. 5(c) initial-term rule); new term
+  # 2027-01-11 to 2033-01-10, computed from Sec. 5(c); next election
+  # 2032-11-02 computed (see above).
+  - id: 9fac512c-aabb-4a6e-b0fa-aaa04eca6141
+    office: supreme-court
+    seat: Justice 6
+    name: Larkin E. Walsh
+    terms:
+      - ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2033-01-10
+    next_election: 2032-11-02
+    next_election_kind: retention
+    sources:
+      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+      - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+      - https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
+      - https://sos.ks.gov/elections/22elec/2022-General-Official-Vote-Totals.pdf
+
+  # Justice 7. 2022 totals: "Supreme Court Justice 7 Caleb Stegall -
+  # "YES" 639,624 72.89% Caleb Stegall - "NO" 237,864 27.11%" (page 11;
+  # totals paired by viewing a render of the page, since the text layer lists
+  # them after the names). First retention 2016 (Moritz held Justice 7 on the
+  # 2012 ballot). Term and next election computed (see above).
+  - id: c1ae8318-aa10-4f17-ad00-5843c47ae572
+    office: supreme-court
+    seat: Justice 7
+    name: Caleb Stegall
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://sos.ks.gov/elections/22elec/2022-General-Official-Vote-Totals.pdf

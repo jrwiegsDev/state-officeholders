@@ -47,15 +47,16 @@
 # An unopposed candidate is "declared elected by the people, and their names
 # shall not appear on the ballot in either the primary or the general
 # election." (R.S. 18:511(B)). The ballot prints each candidate's party, or
-# "other" or "no party" (R.S. 18:551(D)(1)). So every office here, both
-# chambers included, is `majority-top-two`: one all-candidate primary with
-# party labels, where a majority ends the race and only otherwise do the top
-# two meet in November (Joe, 2026-12-04; PR #12). Since 2026-01-01 closed
+# "other" or "no party" (R.S. 18:551(D)(1)). So every pass 1 office here,
+# the executives and both chambers, is `majority-top-two`: one all-candidate
+# primary with party labels, where a majority ends the race and only otherwise do the
+# top two meet in November (Joe, 2026-12-04; PR #12). Since 2026-01-01 closed
 # party primaries apply only to a "party primary office": "an office of
 # senator or representative in the United States Congress, justice of the
 # supreme court, the State Board of Elementary and Secondary Education, and
-# the Public Service Commission" (R.S. 18:2(9)). None of those is in this
-# file. Party: the Voter Portal's "Party Republican", written below as
+# the Public Service Commission" (R.S. 18:2(9)). Two of those, the Public
+# Service Commission and the Supreme Court, were added in pass 2 as
+# `party-nominated` (see their comments). Party: the Voter Portal's "Party Republican", written below as
 # Republican.
 #
 # Terms. "Except as provided in Section 20 of this Article, the governor,
@@ -124,6 +125,7 @@
 # executive branch has six statewide elected officials who have various
 # constitutionally dictated responsibilities."
 # (https://www.louisiana.gov/government/executive-branch-elected-officials/).
+# Pass 2 (Public Service Commission, Supreme Court) added 2026-12-05 from research/incoming/p2-batch04-la.md; both are party primary offices, see their comments.
 state: LA
 
 offices:
@@ -375,6 +377,239 @@ offices:
       - https://legis.la.gov/Legis/Law.aspx?d=206419
       - https://legis.la.gov/Legis/Law.aspx?d=206420
 
+  # ---- Pass 2 (2026-12-05): elected commissions and courts of last resort ----
+  # Read 2026-12-05 for research/incoming/p2-batch04-la.md.
+  #
+  # Left out as appointed: none. Both pass 2 bodies are elected: the Public
+  # Service Commission's members "shall be elected for overlapping terms of
+  # six years at the time fixed for congressional elections from single
+  # member districts established by law" (Art. IV, Sec. 21(A),
+  # https://legis.la.gov/Legis/Law.aspx?d=206438), and "Except as otherwise
+  # provided in this Section, all judges shall be elected." (Art. V, Sec.
+  # 22(A), https://legis.la.gov/Legis/Law.aspx?d=206460). The interim
+  # justices the court appoints to a vacancy under Art. V, Sec. 22(B) serve
+  # only until a special election and "shall be ineligible as a candidate at
+  # the election to fill the vacancy". The State Board of Elementary and
+  # Secondary Education, also elected by district, is a board, left for
+  # pass 3.
+  #
+  # Ballot, both offices: closed party primaries from 2026, so
+  # `party-nominated`, unlike pass 1's `majority-top-two` offices.
+  # "'Party primary office' means an office of senator or representative in
+  # the United States Congress, justice of the supreme court, the State Board
+  # of Elementary and Secondary Education, and the Public Service
+  # Commission." (R.S. 18:2(9), https://legis.la.gov/Legis/Law.aspx?d=81529).
+  # "For general elections, political parties shall make all nominations of
+  # candidates for party primary office by direct primary elections held
+  # pursuant to this Part. In party primary elections, each voter voting in
+  # such election may vote only for a candidate who is affiliated with the
+  # same party as the voter." (R.S. 18:410.3(A),
+  # https://legis.la.gov/Legis/Law.aspx?d=1341857). Candidates not
+  # affiliated with a major party reach the general election by petition
+  # (R.S. 18:410.8, https://legis.la.gov/Legis/Law.aspx?d=1341866). The
+  # ballot prints the party: "The political party designation of a candidate
+  # who is registered as being affiliated with a recognized political party
+  # shall be listed on the primary or general election ballot on the same
+  # line and immediately after or below the candidate's name", with "no
+  # party" for unaffiliated candidates (R.S. 18:551(D)(1),
+  # https://legis.la.gov/Legis/Law.aspx?d=81637). A lone candidate "is
+  # declared elected by the people at the close of the polls on the day of
+  # the general election, and his name shall not appear on the ballot in a
+  # party primary and such candidate's name shall not appear on the general
+  # election ballot." (R.S. 18:410.9(B),
+  # https://legis.la.gov/Legis/Law.aspx?d=1341868). The general election is
+  # the November congressional date: "This election date shall also serve as
+  # the general election date for a party primary office to be elected in a
+  # congressional election year." (R.S. 18:402(C)(2)(a),
+  # https://legis.la.gov/Legis/Law.aspx?d=81545), the first Tuesday after
+  # the first Monday in November; every next_election below is computed from
+  # it. In 2026 the Voter Portal's candidate inquiry lists the party
+  # primaries on "05/16/2026" (second party primary "06/27/2026") and the
+  # general election on "11/03/2026".
+  #
+  # Hosts: the Voter Portal (voterportal.sos.la.gov) is cited under its own
+  # robots.txt, which has no AI-agent group and disallows neither
+  # /Registration/Index/ElectedOfficials nor
+  # /CandidateInquiry/StatewideCandidate/ (its rule is
+  # /CandidateInquiry/Statewide/, which by prefix matching does not cover
+  # StatewideCandidate/). www.sos.la.gov is closed ("User-agent: *" /
+  # "Disallow: /") and is not cited; a host closed only by a "User-agent: *"
+  # disallow does not close its siblings (Joe, 2026-12-05). www.lasc.org
+  # answers every page with a script shell that was not rendered, so no
+  # lasc.org fact is used.
+  #
+  # Holders: curated for both offices. Open States has no commissioner or
+  # justice in data/la/executive (Nungesser, Landry, Murrill and Ardoin
+  # only), and only Coussan appears anywhere in data/la (retired; checked
+  # 2026-12-05 with gh api).
+
+  # "There shall be a Public Service Commission in the executive branch. It
+  # shall consist of five members, who shall be elected for overlapping terms
+  # of six years at the time fixed for congressional elections from single
+  # member districts established by law. The commission annually shall elect
+  # one member as chairman." (Art. IV, Sec. 21(A)). "The members shall be
+  # elected at the congressional elections for overlapping terms of six
+  # years, and shall take office and begin their terms on the first day of
+  # January following election." (R.S. 45:1161.1(C),
+  # https://legis.la.gov/Legis/Law.aspx?d=99804). The chairman is elected by
+  # the members each year, so it is not a seat. Term limit: "No person who
+  # has served as a member of the commission for more than two and one-half
+  # terms in three consecutive terms shall be elected to the commission for
+  # the succeeding term" (Art. IV, Sec. 21(A)(2)). The LPSC: "the LPSC
+  # consists of five elected Commissioners who serve overlapping six-year
+  # terms" (https://lpsc.louisiana.gov/).
+  #
+  # Districts: the map public-service-commission, five single-member
+  # districts coded "1" to "5", whose voters each elect their own
+  # commissioner: "The state shall be divided into the following five Public
+  # Service Commission districts, and one commissioner shall be elected from
+  # each district" (R.S. 45:1161.4, Acts 2022, 1st Ex. Sess., No. 2,
+  # https://legis.la.gov/Legis/Law.aspx?d=99807, read 2026-12-05). Sitting
+  # commissioners kept their designations: "Each commissioner in office on
+  # January 1, 2023, shall be the commissioner for the district as composed
+  # in this Section having the same designation as the district from which
+  # the commissioner was elected". Parishes per district from R.S.
+  # 45:1161.4 (the LPSC district pages give the same lists, with "*" on split
+  # parishes); ten parishes are split by precinct, so the map is not a union
+  # of parishes:
+  #   District 1: Plaquemines, St. Bernard, St. Helena, St. Tammany,
+  #     Tangipahoa, Washington; parts of Jefferson, Livingston, Orleans and
+  #     St. Charles.
+  #   District 2: East Feliciana, Lafayette, Lafourche, Pointe Coupee,
+  #     Terrebonne, West Feliciana; parts of Ascension, Assumption, East
+  #     Baton Rouge, Iberville, Livingston, St. Martin and West Baton Rouge.
+  #   District 3: St. James, St. John the Baptist; parts of Ascension,
+  #     Assumption, East Baton Rouge, Iberville, Jefferson, Orleans, St.
+  #     Charles and West Baton Rouge.
+  #   District 4: Acadia, Allen, Avoyelles, Beauregard, Calcasieu, Cameron,
+  #     Evangeline, Grant, Iberia, Jefferson Davis, LaSalle, Rapides, St.
+  #     Landry, St. Mary, Vermilion, Vernon; part of St. Martin ("Precincts 1
+  #     and 2 of St. Martin Parish").
+  #   District 5, all whole parishes: "Bienville Parish; Bossier Parish;
+  #     Caddo Parish; Caldwell Parish; Catahoula Parish; Claiborne Parish;
+  #     Concordia Parish; DeSoto Parish; East Carroll Parish; Franklin Parish;
+  #     Jackson Parish; Lincoln Parish; Madison Parish; Morehouse Parish;
+  #     Natchitoches Parish; Ouachita Parish; Red River Parish; Richland
+  #     Parish; Sabine Parish; Tensas Parish; Union Parish; Webster Parish;
+  #     West Carroll Parish; and Winn Parish."
+  # 54 whole parishes plus 10 split = 64. Official map source: the
+  # Legislature's page "Public Service Commission ACT 2 (HB2)"
+  # (https://redist.legis.la.gov/2023_07/2023PSE) and its shapefile,
+  # https://redist.legis.la.gov/2023_07/Adopted%20Plans%20From%20the%202022%201st%20Extraordinary%20Session/Public%20Service%20Commssion/Shapefiles%20and%20KML%20Files/HB2_PSC_221ES.zip
+  # (the LPSC's own map image is
+  # https://lpsc.louisiana.gov/images/districts2022_wparishes_b.jpg, on
+  # https://lpsc.louisiana.gov/Commissioners).
+  - slug: public-service-commission
+    title: Public Service Commissioner
+    category: commission
+    seats: 1
+    districts: public-service-commission
+    ballot: party-nominated
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://legis.la.gov/Legis/Law.aspx?d=206438
+      - https://legis.la.gov/Legis/Law.aspx?d=99804
+      - https://legis.la.gov/Legis/Law.aspx?d=99807
+      - https://lpsc.louisiana.gov/
+      - https://lpsc.louisiana.gov/About
+      - https://legis.la.gov/Legis/Law.aspx?d=81529
+      - https://legis.la.gov/Legis/Law.aspx?d=1341857
+      - https://legis.la.gov/Legis/Law.aspx?d=81637
+    actions:
+      # Loaded (HTTP 200) on 2026-12-05: "Submitting a Complaint with the
+      # Louisiana Public Service Commission ... you should contact your
+      # Commissioner's office."
+      - label: File a complaint about a utility, mover or tow company
+        url: https://lpsc.louisiana.gov/Complaints
+
+  # "The supreme court shall be composed of a chief justice and six
+  # associate justices, four of whom must concur to render judgment. The term
+  # of a supreme court judge shall be ten years." (Art. V, Sec. 3,
+  # https://legis.la.gov/Legis/Law.aspx?d=206468). "Election shall be at the
+  # regular congressional election." (Art. V, Sec. 22(A)). Terms run through
+  # December 31 of their last year (Art. V, Sec. 22(C), "serve through
+  # December thirty-first of the last year of his term"), so a new term is
+  # computed to begin January 1; no statute naming the start day was found.
+  # "The supreme court has general supervisory jurisdiction over all other
+  # courts." (Art. V, Sec. 5, https://legis.la.gov/Legis/Law.aspx?d=206475).
+  # Mandatory retirement: "a judge shall not remain in office beyond his
+  # seventieth birthday. A judge who attains seventy years of age while
+  # serving a term of office shall be allowed to complete that term of
+  # office." (Art. V, Sec. 23(B), https://legis.la.gov/Legis/Law.aspx?d=206461).
+  #
+  # Chief Justice: by seniority, not a seat voters fill. "The judge oldest in
+  # point of service on the supreme court shall be chief justice." (Art. V,
+  # Sec. 6, https://legis.la.gov/Legis/Law.aspx?d=206476). Who holds it now
+  # was not read (lasc.org not rendered; hand check). The Voter Portal labels
+  # all seven "Associate Justice - Nth Supreme Court District", hence the
+  # title.
+  #
+  # Districts: the map supreme-court, seven single-justice districts coded
+  # "1" to "7", whose voters each elect their own justice: "The state shall
+  # be divided into seven supreme court districts. The supreme court shall be
+  # composed of one justice elected from each of the seven districts as set
+  # forth below" (R.S. 13:101.2, Act 7 of the 2024 Regular Session, "eff. May
+  # 1, 2024", https://legis.la.gov/Legis/Law.aspx?d=1387456, read
+  # 2026-12-05). "Each justice of the supreme court in office on May 1, 2024,
+  # shall be assigned to the district composed as provided by R.S. 13:101.2
+  # having the same designation as the district from which the justice was
+  # elected and may complete the term for which the justice was elected."
+  # (R.S. 13:101.3(A), https://legis.la.gov/Legis/Law.aspx?d=1387461).
+  # Parishes per district from R.S. 13:101.2; twelve parishes are split by
+  # precinct, so the map is not a union of parishes:
+  #   District 1: Livingston, St. Bernard, St. Tammany, Tangipahoa,
+  #     Washington; part of Orleans ("Precincts 9-41C, 9-41D, 9-45, and
+  #     9-45A of Orleans Parish").
+  #   District 2: Avoyelles, Concordia, East Carroll, East Feliciana,
+  #     Iberville, Madison, Pointe Coupee, Richland, St. Helena, Tensas, West
+  #     Baton Rouge, West Feliciana; parts of East Baton Rouge, Lafayette,
+  #     Ouachita, Rapides and St. Landry.
+  #   District 3: Allen, Beauregard, Calcasieu, Cameron, DeSoto, Evangeline,
+  #     Jefferson Davis, Natchitoches, Sabine, Vernon; parts of Caddo and St.
+  #     Landry.
+  #   District 4: Bienville, Bossier, Caldwell, Catahoula, Claiborne,
+  #     Franklin, Grant, Jackson, LaSalle, Lincoln, Morehouse, Red River,
+  #     Union, Webster, West Carroll, Winn; parts of Caddo, Ouachita and
+  #     Rapides.
+  #   District 5: Acadia, Iberia, Lafourche, St. Martin, St. Mary,
+  #     Terrebonne, Vermilion; part of Lafayette.
+  #   District 6: Assumption, Plaquemines; parts of Ascension, East Baton
+  #     Rouge, Jefferson, Orleans, St. Charles, St. James and St. John the
+  #     Baptist.
+  #   District 7: no whole parish; parts of Ascension, Jefferson, Orleans,
+  #     St. Charles, St. James and St. John the Baptist.
+  # 52 whole parishes plus 12 split = 64. Official map source: the
+  # Legislature's page "LA Supreme Court (SB255)"
+  # (https://redist.legis.la.gov/2024_Files/2024LASSCAct7) and its
+  # shapefile,
+  # https://redist.legis.la.gov/2024_Files/2024_RS/2024LASSCAct7/Shapefile/Act_7_-__RS_(2024)_-_LASC.zip
+  # (block equivalency file beside it).
+  #
+  # No action link: https://www.lasc.org/Opinions answers HTTP 200 with a
+  # script shell that was not rendered, so it was not confirmed to show
+  # opinions (hand check).
+  - slug: supreme-court
+    title: Associate Justice of the Supreme Court
+    category: court
+    seats: 1
+    districts: supreme-court
+    ballot: party-nominated
+    selection: contested
+    term_years: 10
+    holders_from: curated
+    sources:
+      - https://legis.la.gov/Legis/Law.aspx?d=206468
+      - https://legis.la.gov/Legis/Law.aspx?d=206474
+      - https://legis.la.gov/Legis/Law.aspx?d=1387456
+      - https://legis.la.gov/Legis/Law.aspx?d=206460
+      - https://legis.la.gov/Legis/Law.aspx?d=206476
+      - https://legis.la.gov/Legis/Law.aspx?d=206475
+      - https://legis.la.gov/Legis/Law.aspx?d=81529
+      - https://legis.la.gov/Legis/Law.aspx?d=1341857
+      - https://legis.la.gov/Legis/Law.aspx?d=81637
+
 holders:
   # Every term below ends 2028-01-10, computed from Art. IV, Sec. 3(A) ("The
   # term of each such official shall begin at noon on the second Monday in
@@ -475,3 +710,338 @@ holders:
       - ends_on: 2028-01-10
     sources:
       - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
+
+  # ---- Pass 2 (2026-12-05): Public Service Commission and Supreme Court ----
+  # Party, district and term end for every row come from the Voter Portal's
+  # "Elected Officials" page for a parish in the district
+  # (https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=<parish>,
+  # reached by choosing the parish at
+  # https://voterportal.sos.la.gov/Home/ParishLogin; read 2026-12-05). Each
+  # record reads "<title> | <name> | ... | Expiration Date | <date> | ... |
+  # Party | <party>". Party is written as the portal prints it: "Republican",
+  # "Democrat" or "No Party", the ballot's own labels (R.S. 18:551(D)(1),
+  # quoted above the offices). Its "Expiration Date 12/31/<year>" is the last
+  # day served, so ends_on is the next day, January 1 (a term runs up to, not
+  # including, ends_on). Races and statuses ("Unopposed", "Advances") come
+  # from the portal's candidate inquiry,
+  # https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+  # (posted with an electionId and office ids, noted beside each quote).
+  # Computed dates: PSC terms begin "on the first day of January following
+  # election" (R.S. 45:1161.1(C)) and last six years; Supreme Court terms run
+  # ten years (Art. V, Sec. 3) through December 31 (Art. V, Sec. 22(C)), so
+  # are computed to begin January 1. next_election is the November
+  # congressional election of the term's last year (R.S. 18:402(C)(2)(a),
+  # first Tuesday after the first Monday). No seat is vacant. Ids are minted
+  # except Coussan's (Open States).
+
+  # PSC District 1. LPSC: "Republican, born October 1, 1958 ... Assumed
+  # Commissionership January 1, 2009; current term ends December 31, 2026."
+  # Voter Portal (St. Tammany): "Public Service Commission - District 1 |
+  # Eric Skrmetta | ... | Expiration Date | 12/31/2026 | ... | Party |
+  # Republican". The current term's start, 2021-01-01, is computed (six
+  # years ending 2026-12-31; R.S. 45:1161.1(C)). He was not on the 2026
+  # ballot.
+  # 2026 race pending (Georgia precedent): the term would end 2027-01-01
+  # (the day after "12/31/2026"), but no ends_on is given while the
+  # 2026-11-03 winner is uncertified, so he stays listed. The candidate
+  # inquiry for 11/03/2026 (electionId=344, office 67989) lists "PSC
+  # District 1 | 1 to be elected | ... Stephanie Hilferty | 02/12/2026 |
+  # Republican | ... Christopher \"Chris\" Justin | 02/13/2026 | No Party |
+  # ... Connie Norris | 02/11/2026 | Democrat". The official result and the
+  # Secretary of State's promulgation are on www.sos.la.gov (closed) and the
+  # portal's disallowed results data, so no winner is listed (hand check).
+  # Once certified, end this term 2027-01-01 and add the winner's row: term
+  # 2027-01-01 to 2033-01-01 (through 2032-12-31), next election 2032-11-02.
+  - id: a59caa15-7d88-40ab-9502-7cb36306c0c9
+    office: public-service-commission
+    district: "1"
+    name: Eric Skrmetta
+    party: Republican
+    took_office_on: 2009-01-01
+    terms:
+      - began_on: 2021-01-01
+    sources:
+      - https://lpsc.louisiana.gov/District1
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=53
+      - https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+
+  # PSC District 2. LPSC: "Jean-Paul was elected to the Louisiana Public
+  # Service Commission in November of 2024 and his current term ends
+  # December 31, 2030." Voter Portal (Lafayette): "Public Service Commission
+  # - District 2 | Jean-Paul Coussan | ... | Expiration Date | 12/31/2030 |
+  # ... | Party | Republican". Name as the LPSC writes it. took_office_on and
+  # the term's start, 2025-01-01, are computed from the November 2024
+  # election and R.S. 45:1161.1(C); ends_on 2031-01-01 is the day after
+  # "12/31/2030"; next election 2030-11-05 (R.S. 18:402(C)(2)(a)).
+  # Id: Open States has him in two retired files, one person.
+  # data/la/retired/JP-Coussan-302255c1-3261-4cc5-bdcd-4cea1aaa8f1a.yml
+  # ("J.P. Coussan", Republican, state senate district 23, 2024-01-08 to
+  # 2025-01-23, other name "Jean-Paul Coussan") is the most recent office
+  # record, so its id is used. The other is
+  # data/la/retired/Jean-Paul-P-Coussan-22a76ea6-caa2-4b90-b7eb-3d1d2c9331d5.yml
+  # (state house district 45, ending 2024-01-01).
+  - id: 302255c1-3261-4cc5-bdcd-4cea1aaa8f1a
+    office: public-service-commission
+    district: "2"
+    name: Jean-Paul P. Coussan
+    party: Republican
+    took_office_on: 2025-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://lpsc.louisiana.gov/District2
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=29
+
+  # PSC District 3. LPSC: "Davante was elected in 2022 to serve as Public
+  # Service Commissioner for Louisiana's Third District ... Assumed
+  # Commissionership January 1, 2023; current term ends December 31, 2028."
+  # Voter Portal (St. James): "Public Service Commission - District 3 |
+  # Davante Lewis | ... | Expiration Date | 12/31/2028 | ... | Party |
+  # Democrat". ends_on 2029-01-01 is the day after; next election 2028-11-07
+  # (R.S. 18:402(C)(2)(a)).
+  - id: 8c8d89e1-272d-4675-b921-3434e3390b47
+    office: public-service-commission
+    district: "3"
+    name: Davante Lewis
+    party: Democrat
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://lpsc.louisiana.gov/District3
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=48
+
+  # PSC District 4. LPSC: "Mike was elected to the Public Service Commission
+  # in November of 2016; current term ends December 31, 2028." Voter Portal
+  # (Calcasieu): "Public Service Commission - District 4 | \"Mike\" Francis
+  # | ... | Expiration Date | 12/31/2028 | ... | Party | Republican". Name
+  # without the portal's quotes. took_office_on, 2017-01-01, is computed
+  # from the November 2016 election and R.S. 45:1161.1(C). The current
+  # term's start, 2023-01-01, is computed (six years ending 2028-12-31; he
+  # was on the 11/08/2022 ballot, candidate inquiry electionId=318). ends_on
+  # 2029-01-01 is the day after "12/31/2028"; next election 2028-11-07.
+  - id: 1c11da65-5b1f-42b9-a69b-14a3a4969f0a
+    office: public-service-commission
+    district: "4"
+    name: Mike Francis
+    party: Republican
+    took_office_on: 2017-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://lpsc.louisiana.gov/District4
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=11
+      - https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+
+  # PSC District 5. LPSC: "Democrat; born January 6, 1947 ... Assumed
+  # Commissionership January 1, 2003; current term ends December 31, 2026."
+  # Voter Portal (Bossier): "Public Service Commission - District 5 | Foster
+  # Campbell | ... | Expiration Date | 12/31/2026 | ... | Party | Democrat".
+  # Name as the LPSC writes it. The current term's start, 2021-01-01, is
+  # computed (six years ending 2026-12-31; R.S. 45:1161.1(C)). He was not on
+  # the 2026 ballot.
+  # 2026 race pending (Georgia precedent): the term would end 2027-01-01,
+  # but no ends_on is given while the 2026-11-03 winner is uncertified. The
+  # candidate inquiry for 11/03/2026 (electionId=344, office 67990) lists
+  # "PSC District 5 | 1 to be elected | ... John E. Atkins | 02/11/2026 |
+  # Republican | ... James Edward Green | 02/11/2026 | Democrat". No winner
+  # is listed until the result is read (hand check, as District 1). Once
+  # certified, end this term 2027-01-01 and add the winner's row: term
+  # 2027-01-01 to 2033-01-01, next election 2032-11-02.
+  - id: 570f0dd4-4fe3-4fe9-8490-740784881298
+    office: public-service-commission
+    district: "5"
+    name: Foster L. Campbell
+    party: Democrat
+    took_office_on: 2003-01-01
+    terms:
+      - began_on: 2021-01-01
+    sources:
+      - https://lpsc.louisiana.gov/District5
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=9
+      - https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+
+  # Supreme Court District 1. Voter Portal (St. Tammany): "Associate Justice
+  # - 1st Supreme Court District of Louisiana | William \"Billy\" Burris |
+  # ... | Expiration Date | 12/31/2028 | ... | Party | Republican". Name as
+  # the portal writes it. He holds the rest of a term after a vacancy: the
+  # 2026 District 1 race (office 70064) carries a later office id than the
+  # regular District 3 and 4 seats and a term ending 2028, not 2036. 05/16/2026
+  # primaries (electionId=342, offices 70061-70062): "Associate Justice
+  # Supreme Court, 1st District - Democratic Party | ... | No candidates |
+  # Associate Justice Supreme Court, 1st District - Republican Party | ... |
+  # William \"Billy\" Burris | 02/11/2026 | Republican | ... | Advances |
+  # ... | Blair Downing Edwards | 02/11/2026 | Republican". 11/03/2026
+  # (electionId=344, office 70064): "Associate Justice Supreme Court, 1st
+  # Supreme Court District | 1 to be elected | ... William \"Billy\" Burris |
+  # 02/11/2026 | Republican | ... | Unopposed". His first day on the court is
+  # on no official page read (lasc.org not rendered; hand check), so no
+  # took_office_on and no began_on. ends_on 2029-01-01 is the day after
+  # "12/31/2028"; next election 2028-11-07 (R.S. 18:402(C)(2)(a)).
+  - id: 4f1c8b2f-883c-4a4c-85d8-fb1b1e905356
+    office: supreme-court
+    district: "1"
+    name: William "Billy" Burris
+    party: Republican
+    terms:
+      - ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=53
+      - https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+
+  # Supreme Court District 2. Voter Portal (East Carroll): "Associate Justice
+  # - 2nd Supreme Court District of Louisiana | John Michael Guidry | ... |
+  # Expiration Date | 12/31/2034 | ... | Party | Democrat". 11/05/2024
+  # (electionId=331, office 67194): "Associate Justice Supreme Court, 2nd
+  # Supreme Court District | ... John Michael Guidry | 07/17/2024 | Democrat
+  # | ... | Unopposed". took_office_on and the term's start, 2025-01-01, are
+  # computed: elected unopposed in 2024 to the ten-year term (Art. V, Sec. 3)
+  # ending 2034-12-31 (Art. V, Sec. 22(C)); his court biography would
+  # confirm (hand check). ends_on 2035-01-01 is the day after "12/31/2034";
+  # next election 2034-11-07.
+  - id: 29d2ec8a-e5d2-4cd0-a79c-c8c33be8e72d
+    office: supreme-court
+    district: "2"
+    name: John Michael Guidry
+    party: Democrat
+    took_office_on: 2025-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2035-01-01
+    next_election: 2034-11-07
+    next_election_kind: contested
+    sources:
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=19
+      - https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+
+  # Supreme Court District 3. Voter Portal (Calcasieu): "Associate Justice -
+  # 3rd Supreme Court District of Louisiana | Cade R. Cole | ... |
+  # Expiration Date | 12/31/2026 | ... | Party | Republican". Elected to the
+  # rest of a term in the 2025-03-29 special election (electionId=334,
+  # office 67210): "Associate Justice Supreme Court, 3rd Supreme Court
+  # District | 1 to be elected | ... Cade R. Cole | 01/29/2025 | Republican |
+  # ... | Unopposed". His first day is unread (lasc.org; hand check).
+  # Re-elected 2026, awaiting certification (California precedent): the
+  # 05/16/2026 primaries (electionId=342, offices 67518-67519) read
+  # "Associate Justice Supreme Court, 3rd District - Democratic Party | ...
+  # | No candidates | Associate Justice Supreme Court, 3rd District -
+  # Republican Party | ... | Cade R. Cole | 02/11/2026 | Republican | ... |
+  # Unopposed", so he was "declared elected by the people at the close of
+  # the polls on the day of the general election" (R.S. 18:410.9(B)),
+  # 2026-11-03. The Secretary of State's promulgation is on www.sos.la.gov
+  # (closed) and is unread, so the current term has no ends_on and the new
+  # term is not listed. Computed: current term through 2026-12-31 (ends_on
+  # 2027-01-01); new term 2027-01-01 to 2036-12-31 (ends_on 2037-01-01),
+  # next election 2036-11-04. Once the promulgation is read, add both
+  # terms and the next election.
+  - id: 492048d9-a68c-49cb-8b3d-f1e1dcdd3b13
+    office: supreme-court
+    district: "3"
+    name: Cade R. Cole
+    party: Republican
+    sources:
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=11
+      - https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+      - https://legis.la.gov/Legis/Law.aspx?d=1341868
+
+  # Supreme Court District 4. Voter Portal (Bossier): "Associate Justice -
+  # 4th Supreme Court District of Louisiana | Jay McCallum | ... |
+  # Expiration Date | 12/31/2026 | ... | Party | Republican". Name as the
+  # officials page writes it (the 2026 candidate list has "Jay B.
+  # McCallum"). His first day is unread (lasc.org; hand check).
+  # Re-elected 2026, awaiting certification (California precedent): the
+  # 05/16/2026 primaries (electionId=342, offices 67520-67521) read
+  # "Associate Justice Supreme Court, 4th District - Democratic Party | ...
+  # | No candidates | ... Jay B. McCallum | 02/11/2026 | Republican | ... |
+  # Unopposed", and 11/03/2026 (electionId=344, office 67726) "Associate
+  # Justice Supreme Court, 4th Supreme Court District | 1 to be elected |
+  # ... Jay B. McCallum | 02/11/2026 | Republican | ... | Unopposed", so he
+  # was declared elected on 2026-11-03 (R.S. 18:410.9(B)). The promulgation
+  # is unread, so the current term has no ends_on and the new term is not
+  # listed. Computed: current term through 2026-12-31 (ends_on 2027-01-01);
+  # new term 2027-01-01 to 2036-12-31 (ends_on 2037-01-01), next election
+  # 2036-11-04.
+  - id: 0d88aaf0-abe8-41b8-a3e1-d92201b64ead
+    office: supreme-court
+    district: "4"
+    name: Jay McCallum
+    party: Republican
+    sources:
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=9
+      - https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+      - https://legis.la.gov/Legis/Law.aspx?d=1341868
+
+  # Supreme Court District 5. Voter Portal (Acadia): "Associate Justice -
+  # 5th Supreme Court District of Louisiana | Jeff Hughes | ... | Expiration
+  # Date | 12/31/2028 | ... | Party | Republican". The term's start,
+  # 2019-01-01, is computed (ten years ending 2028-12-31; Art. V, Secs. 3
+  # and 22(C)) and assumes a full term, not the rest of one; his first day
+  # is unread (lasc.org; hand check). ends_on 2029-01-01 is the day after
+  # "12/31/2028"; next election 2028-11-07.
+  - id: c493165f-5b92-4db0-bf13-d1b384285121
+    office: supreme-court
+    district: "5"
+    name: Jeff Hughes
+    party: Republican
+    terms:
+      - began_on: 2019-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=2
+
+  # Supreme Court District 6. Voter Portal (Plaquemines): "Associate Justice
+  # - 6th Supreme Court District of Louisiana | John L. Weimer | ... |
+  # Expiration Date | 12/31/2032 | Race | Other | Party | No Party".
+  # 11/08/2022 (electionId=318, office 63275): "Associate Justice Supreme
+  # Court, 6th Supreme Court District | ... John L. Weimer | 07/20/2022 | No
+  # Party | ... | Unopposed". Party "No Party" exactly as the portal prints
+  # it, the ballot's label for an unaffiliated candidate (R.S. 18:551(D)(1)).
+  # The term's start, 2023-01-01, is computed (re-elected 2022, ten years
+  # ending 2032-12-31); his first day is unread (lasc.org; hand check).
+  # ends_on 2033-01-01 is the day after "12/31/2032"; next election
+  # 2032-11-02.
+  - id: 5106eb02-424c-47a6-a0c3-d6225cc13717
+    office: supreme-court
+    district: "6"
+    name: John L. Weimer
+    party: No Party
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=39
+      - https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+
+  # Supreme Court District 7. Voter Portal (Orleans): "Associate Justice -
+  # 7th Supreme Court District of Louisiana | Piper Griffin | ... |
+  # Expiration Date | 12/31/2030 | ... | Party | Democrat". The term's
+  # start, 2021-01-01, is computed (ten years ending 2030-12-31) and assumes
+  # a full term; her first day is unread (lasc.org; hand check). ends_on
+  # 2031-01-01 is the day after "12/31/2030"; next election 2030-11-05.
+  - id: 9712b3f9-c18c-46e4-b437-30148b8fafc2
+    office: supreme-court
+    district: "7"
+    name: Piper Griffin
+    party: Democrat
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=37
