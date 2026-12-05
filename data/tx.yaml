@@ -25,6 +25,9 @@ offices:
     holders_from: curated
     sources:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
+      # Duty sources added 2026-12-05 for DoPolitics: Const. Art. 4 on tcss.legis.texas.gov (Secs. 1 and 10: chief executive; faithful execution of the laws) and the Governor's duties page (veto, commander-in-chief, special sessions).
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
+      - https://gov.texas.gov/governor-abbott/duties
 
   # Curated: Open States ends Dan Patrick's term on 2027-01-19 with no
   # successor (checked 2026-12-04).
@@ -38,6 +41,9 @@ offices:
     holders_from: curated
     sources:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
+      # Duty sources added 2026-12-05 for DoPolitics: Const. Art. 4 on tcss.legis.texas.gov (Sec. 16(b): President of the Senate with a casting vote) and the Legislative Budget Board's about page (co-chaired by the Lieutenant Governor, who appoints its senators).
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
+      - https://www.lbb.texas.gov/About_LBB.aspx
 
   # Curated: Open States ends Ken Paxton's term on 2027-01-01 with no
   # successor (checked 2026-12-04).
@@ -51,6 +57,9 @@ offices:
     holders_from: curated
     sources:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
+      # Duty sources added 2026-12-05 for DoPolitics: Const. Art. 4 on tcss.legis.texas.gov (Sec. 22: represents the State in the Supreme Court) and Gov't Code ch. 402 (subchapter B, the Attorney General's duties).
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.402.htm
 
   - slug: comptroller
     title: Comptroller of Public Accounts
@@ -63,6 +72,9 @@ offices:
     sources:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
       - https://comptroller.texas.gov/
+      # Duty sources added 2026-12-05 for DoPolitics: Gov't Code ch. 403 (Sec. 403.011, general powers; sole accounting officer of the state) and the Comptroller's about page (tax collector, chief accountant, revenue estimator and treasurer).
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.403.htm
+      - https://comptroller.texas.gov/about/
     actions:
       # The Comptroller's site links here; claimittexas.org redirects to it.
       - label: Search for unclaimed property
@@ -78,6 +90,9 @@ offices:
     holders_from: curated
     sources:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
+      # Duty sources added 2026-12-05 for DoPolitics: Natural Resources Code ch. 31 (Sec. 31.051, the commissioner's general duties) and the General Land Office's about page (manages 13 million acres of state lands).
+      - https://tcss.legis.texas.gov/resources/NR/htm/NR.31.htm
+      - https://www.glo.texas.gov/about-glo
 
   - slug: agriculture-commissioner
     title: Commissioner of Agriculture
@@ -89,6 +104,9 @@ offices:
     holders_from: curated
     sources:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
+      # Duty sources added 2026-12-05 for DoPolitics: Agriculture Code ch. 11 (Sec. 11.001: the department is under the commissioner's direction) and ch. 12 (the department's powers and duties).
+      - https://tcss.legis.texas.gov/resources/AG/htm/AG.11.htm
+      - https://tcss.legis.texas.gov/resources/AG/htm/AG.12.htm
 
   # Candidate guide: "Railroad Commissioner ... 6 years". The Secretary of
   # State's list of elected officers names three commissioners. The
@@ -136,6 +154,8 @@ offices:
     holders_from: openstates
     sources:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
+      # Duty sources added 2026-12-05 for DoPolitics: Const. Art. 3 on tcss.legis.texas.gov (Secs. 1, 2 and 33: legislative power; 150 members; revenue bills originate in the House).
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.3.htm
 
   # Texas courts: "Composed of the chief justice and eight justices, the
   # Supreme Court of Texas is the court of last resort for civil matters" and
@@ -190,12 +210,11 @@ holders:
   # notice or result was posted on 2026-12-04, so certification is expected
   # by 2026-12-07.
 
-  # The House General Investigating Committee's report in the House
-  # Journal: "In January of 2015, the same month that General Paxton was
-  # sworn in as attorney general, the case was referred to Collin County."
-  # (https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY71SUPPLEMENT.HTM,
-  # read 2026-12-05). That gives the month, not the day, so took_office_on is
-  # left out. https://www.texasattorneygeneral.gov/about-office was read on
+  # journals.house.texas.gov is not cited: it is under house.texas.gov, whose
+  # robots.txt has `User-agent: Claude-Web` / `Disallow: /`, so it is closed
+  # under the sibling-host rule Joe chose on 2026-12-05; Paxton's first day
+  # is a hand check. took_office_on is left out.
+  # https://www.texasattorneygeneral.gov/about-office was read on
   # 2026-12-04 before the 2026-12-05 robots.txt rule closed its host; his
   # first day, 2015-01-05 (after his 2014 election; re-elected 2018 and
   # 2022), is now a hand check (research/manual-checks.md). Party from the
@@ -212,9 +231,10 @@ holders:
       - began_on: 2023-01-01
         ends_on: 2027-01-01
     sources:
-      - https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY71SUPPLEMENT.HTM
       - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
       - https://statutes.capitol.texas.gov/Docs/GV/htm/GV.601.htm
+      # statutes.capitol.texas.gov serves an empty app page to plain fetches; the same text reads on tcss.legis.texas.gov (checked 2026-12-05).
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
 
   # Governor. The 2026 result is not yet certified. Latest official count,
   # unofficial, Nov 4 2026: Greg Abbott (incumbent, Republican) 4,524,527,
@@ -255,6 +275,9 @@ holders:
       - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
       - https://statutes.capitol.texas.gov/Docs/CN/htm/CN.4.htm
       - https://statutes.capitol.texas.gov/Docs/GV/htm/GV.301.htm
+      # statutes.capitol.texas.gov serves an empty app page to plain fetches; the same text reads on tcss.legis.texas.gov (checked 2026-12-05).
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.301.htm
 
   # Lieutenant Governor. The 2026 result is not yet certified. Latest official
   # count, unofficial, Nov 4 2026: Dan Patrick (incumbent, Republican)
@@ -288,3 +311,5 @@ holders:
       - https://www.ltgov.texas.gov/about/
       - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
       - https://statutes.capitol.texas.gov/Docs/CN/htm/CN.4.htm
+      # statutes.capitol.texas.gov serves an empty app page to plain fetches; the same text reads on tcss.legis.texas.gov (checked 2026-12-05).
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm

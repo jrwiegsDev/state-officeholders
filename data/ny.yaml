@@ -187,6 +187,8 @@ offices:
       - https://www.nysenate.gov/legislation/laws/CNS/A4S6
       - https://www.nysenate.gov/legislation/laws/PBO/43
       - https://www.governor.ny.gov/lt-governor-antonio-delgado
+      # Duty sources added 2026-12-05 for DoPolitics: the Department of State's constitution PDF (Art. IV, Secs. 5 and 6: acts as governor; president of the senate with a casting vote).
+      - https://dos.ny.gov/system/files/documents/2025/12/constitution-january-1-2026.pdf
     actions:
       # The Lieutenant Governor's page has no action of its own; its
       # "Contact" link goes to the Governor's form (answered HTTP 200 on
@@ -318,6 +320,9 @@ offices:
       - https://www.nysenate.gov/legislation/laws/CNS/A3S5
       - https://www.nysenate.gov/legislation/laws/CNS/A13S4
       - https://nyassembly.gov/mem/
+      # Duty sources added 2026-12-05 for DoPolitics: the Department of State's constitution PDF (Art. III, Secs. 1, 9 and 12: legislative power, each house's rules and officers, bills) and the Assembly's brochure on how a bill becomes law.
+      - https://dos.ny.gov/system/files/documents/2025/12/constitution-january-1-2026.pdf
+      - https://nyassembly.gov/write/upload/req/legislative_process.pdf
 
 holders:
   # The current term, 2023-01-01 to 2027-01-01, is computed from Art. XIII,

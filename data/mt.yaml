@@ -311,6 +311,8 @@ offices:
     sources:
       - https://mca.legmt.gov/bills/mca/title_0000/article_0060/part_0010/section_0010/0000-0060-0010-0010.html
       - https://opi.mt.gov/Superintendent/Office/index
+      # Duty sources added 2026-12-05 for DoPolitics: MCA 20-3-106 (general supervision of the public schools; the Superintendent's powers and duties).
+      - https://mca.legmt.gov/bills/mca/title_0200/chapter_0030/part_0010/section_0060/0200-0030-0010-0060.html
     actions:
       # Linked from OPI's licensure page
       # (https://opi.mt.gov/Educator-Effectiveness/Educator-Licensure/index)

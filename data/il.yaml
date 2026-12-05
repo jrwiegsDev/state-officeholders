@@ -59,6 +59,9 @@ offices:
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con5.htm
       - https://www.illinoisattorneygeneral.gov/
+      # Duty sources added 2026-12-05 for DoPolitics: the Attorney General's about page and illinois.gov's executive-branch summary.
+      - https://www.illinoisattorneygeneral.gov/about/
+      - https://www.illinois.gov/government/executive-branch.html
     actions:
       - label: File a complaint with the Attorney General
         url: https://www.illinoisattorneygeneral.gov/File-A-Complaint/
@@ -107,6 +110,9 @@ offices:
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con5.htm
       - https://www.illinoistreasurer.gov/
+      # Duty sources added 2026-12-05 for DoPolitics: the Treasurer's about page and illinois.gov's executive-branch summary.
+      - https://illinoistreasurer.gov/about/
+      - https://www.illinois.gov/government/executive-branch.html
     actions:
       # "Search ICash for unclaimed money belonging to you, your family, or
       # your organization."

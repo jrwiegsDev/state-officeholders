@@ -155,6 +155,8 @@ offices:
       - https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2026/2026-general-election-calendar.pdf
       - https://vote.phila.gov/voting/candidates-for-office/
       - https://www.pa.gov/agencies/vote/elections/post-election-audits
+      # Duty sources added 2026-12-05 for DoPolitics: the General Assembly's constitution page (Art. IV, Secs. 2 and 9: supreme executive power; pardons and commutations).
+      - https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/00/00.HTM
     actions:
       # Loaded 2026-12-04: "Contact the Governor's Office ... Call the
       # Governor's Office: 717-787-2500".
@@ -191,6 +193,9 @@ offices:
       - https://www.pa.gov/agencies/dos/newsroom/secretary-of-the-commonwealth-certifies-2026-primary-election-re
       - https://www.pa.gov/ltgovernor/about/lt-governor-austin-davis
       - https://vote.phila.gov/voting/candidates-for-office/
+      # Duty sources added 2026-12-05 for DoPolitics: the General Assembly's constitution page (Art. IV, Sec. 4: President of the Senate with a tie vote) and the Board of Pardons page (the Lieutenant Governor chairs the board).
+      - https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/00/00.HTM
+      - https://www.pa.gov/agencies/bop/about-the-board
     actions:
       # Loaded 2026-12-04: "Apply for Clemency ... Apply online". The
       # Lieutenant Governor chairs the Board of Pardons (office page).

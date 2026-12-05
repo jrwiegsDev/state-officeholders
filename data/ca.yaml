@@ -45,6 +45,9 @@ offices:
     holders_from: openstates
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+      # Duty sources added 2026-12-05 for DoPolitics: the Department of Finance's enacted-budget chapter (Art. V vests the supreme executive power in the Governor) and the Governor's clemency page (power to grant pardons and commutations).
+      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/0010/0500.pdf
+      - https://www.gov.ca.gov/clemency/
     actions:
       # "Use this form to send a message to the Governor." (read 2026-12-04)
       - label: Contact the Governor's office
@@ -63,6 +66,9 @@ offices:
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
       - https://ltg.ca.gov/
+      # Duty sources added 2026-12-05 for DoPolitics: the office's about page (Acting Governor when the Governor is absent; President of the Senate with a tie vote) and the Department of Finance's enacted-budget chapter (voting member of the UC, CSU and community college boards).
+      - https://ltg.ca.gov/about-the-office-of-lt-governor/
+      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/0010/0750.pdf
     actions:
       - label: Contact the Lieutenant Governor
         url: https://ltg.ca.gov/contact/
@@ -78,6 +84,8 @@ offices:
     holders_from: openstates
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+      # Duty sources added 2026-12-05 for DoPolitics: the Department of Finance's enacted-budget chapter (chief elections officer; business filings); no sos.ca.gov page is added.
+      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/0010/0890.pdf
     actions:
       # "Check if you are registered to vote." (read 2026-12-04)
       - label: Check the status of your voter registration
@@ -95,6 +103,9 @@ offices:
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
       - https://oag.ca.gov/
+      # Duty sources added 2026-12-05 for DoPolitics: the office's page (the state's top lawyer and law enforcement official) and the Department of Finance's enacted-budget chapter (chief law officer who sees the laws enforced; represents the people before the appellate courts).
+      - https://oag.ca.gov/office
+      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/0010/0820.pdf
     actions:
       # oag.ca.gov sets Crawl-delay: 10.
       - label: File a consumer complaint with the Attorney General
@@ -121,6 +132,8 @@ offices:
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
       - https://www.ftb.ca.gov/about-ftb/bios/Controller.html
+      # Duty sources added 2026-12-05 for DoPolitics: the Department of Finance's enacted-budget chapter (chief fiscal officer; audits agencies spending state funds, holds unclaimed property, runs state payroll).
+      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/0010/0840.pdf
     actions:
       # ucpi.sco.ca.gov redirects here. It loads with the title "California
       # Unclaimed Property", but its body is drawn by script; confirming the
@@ -159,6 +172,9 @@ offices:
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
       - https://www.insurance.ca.gov/
+      # Duty sources added 2026-12-05 for DoPolitics: the Department of Finance's enacted-budget chapter (regulates the state's insurance market) and the Department's about page (rates, insurer solvency, agent and broker licensing).
+      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/0010/0845.pdf
+      - https://www.insurance.ca.gov/0500-about-us/02-department/index.cfm
     actions:
       # "Getting Help": "File a Complaint - Consumers" (read 2026-12-04).
       - label: Ask a question or file a complaint about insurance
@@ -180,6 +196,8 @@ offices:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
       - https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-certifies-candidate-list-june-2-2026-primary-election
       - https://www.cde.ca.gov/
+      # Duty sources added 2026-12-05 for DoPolitics: the Department of Finance's enacted-budget chapter (the Department of Education runs under the State Board and, until 2027-01-01, the Superintendent); the LAO report https://lao.ca.gov/Publications/Report/5165 is left out because it predates that change.
+      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/6000/6100.pdf
     actions:
       # www.cde.ca.gov/schooldirectory/ redirects here. "Use the field below
       # to search by county, district, or school name" (read 2026-12-04).
@@ -202,6 +220,8 @@ offices:
     holders_from: openstates
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+      # Duty sources added 2026-12-05 for DoPolitics: the Department of Finance's enacted-budget chapter (the Legislature enacts laws; 40 senators with 4-year terms).
+      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/0010/0110.pdf
 
   - slug: state-house
     title: Member of the State Assembly
@@ -214,6 +234,8 @@ offices:
     holders_from: openstates
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+      # Duty sources added 2026-12-05 for DoPolitics: the Department of Finance's enacted-budget chapter (the Legislature enacts laws; 80 members with 2-year terms).
+      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/0010/0120.pdf
 
   # Pass 2. California elects no commission. The Public Utilities Commission
   # is appointed, so it is not an office here: "The Governor appoints the
