@@ -72,6 +72,8 @@
 #   comprised of the Superintendent of Public Instruction and seven members
 #   appointed by the governor to five-year terms."
 #   (https://www.sde.idaho.gov/about-us/).
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch03-id.md.
 state: ID
 
 offices:
@@ -303,6 +305,105 @@ offices:
       - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-614A/
       - https://results.voteidaho.gov/results/public/id/elections/nov2026
 
+  # Pass 2: commissions and courts (read 2026-12-05).
+  #
+  # Idaho has no elected commission. Left out because it is appointed:
+  # - Public Utilities Commission. Idaho Code 61-201
+  #   (https://legislature.idaho.gov/statutesrules/idstat/Title61/T61CH2/SECT61-201/):
+  #   "The commission shall be comprised of three (3) members appointed by
+  #   the governor, with the approval of the senate. Not more than two (2)
+  #   members of said commission shall belong to the same political party."
+  #   The PUC's About page (https://puc.idaho.gov/Page/Info/35): "The
+  #   Governor appoints the three commissioners with confirmation by the
+  #   Idaho Senate. No more than two commissioners may be of the same
+  #   political party. The commissioners serve staggered six-year terms."
+  #   Idaho Code 59-904(c) lists "Members of the Idaho public utilities
+  #   commission" among offices filled "by the governor subject to the advice
+  #   and consent of the senate"; the same list makes the water resource
+  #   board, the fish and game commission and the board of environmental
+  #   quality governor-appointed too. Idaho has no elected energy,
+  #   oil-and-gas, railroad or corporation commission.
+
+  # Supreme Court. Const. Art. V, Sec. 6
+  # (https://legislature.idaho.gov/statutesrules/idconst/ArtV/Sect6/): "The
+  # Supreme Court shall consist of five justices ... The justices of the
+  # Supreme Court shall be elected by the electors of the state at large. The
+  # terms of office of the justices of the Supreme Court, except as in this
+  # article otherwise provided, shall be six years." Idaho Code 1-201 says
+  # the same. So five seats, statewide, with no districts and no residency
+  # rule; term_years 6.
+  #
+  # Ballot: nonpartisan. "There shall be a single nonpartisan ballot for the
+  # election of justices of the supreme court, judges of the court of
+  # appeals, and district judges." (34-905,
+  # https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH9/SECT34-905/).
+  # The SOS officials page: "All Judicial Positions are Non-Partisan"
+  # (https://voteidaho.gov/idaho-elected-officials/), and the 2026 canvass
+  # labels each candidate "NON".
+  #
+  # Selection: contested, with no retention votes; incumbents run like
+  # anyone else. Justices are chosen at a "judicial nominating election"
+  # that "shall be held on the date of the statewide primary election"
+  # (34-117); "At the primary election, 1972, and every alternate year
+  # thereafter ... there shall be elected justices of the supreme court to
+  # fill any vacancy or vacancies occasioned by the expiration of the term"
+  # (34-615). A majority wins outright; otherwise "the two (2) candidates
+  # receiving the greater number of votes ... shall be declared to be
+  # nominees ... on the official judicial ballot at the general election
+  # next following" (34-1217). Every 2022 and 2026 Supreme Court race was
+  # unopposed, but the statute provides a contest and a runoff, not a
+  # retention vote.
+  #
+  # Seats: lettered "Seat A" to "Seat E", from the Secretary of State's
+  # "Judicial Seat Information Update" PDF
+  # (https://archive.voteidaho.gov/download/2026_Judicial_Office_Information.pdf,
+  # linked from https://voteidaho.gov/how-to-run-for-office/; undated):
+  # "Robyn M Brody Seat A No / G. Richard Bevan Seat B No / Gregory W.
+  # Moeller Seat C Yes / Colleen D. Zahn Seat D No / Cynthia K.C. Meyer Seat
+  # E Yes". 2026 is the first ballot to use the letters ("Justice of the
+  # Supreme Court - Seat C"); the 2024 and 2022 canvasses named the
+  # incumbent instead ("To Succeed: G. Richard Bevan"). No statute read
+  # assigns the letters.
+  #
+  # Chief Justice: not a seat. "The chief justice shall be selected from
+  # among the justices of the Supreme Court by a majority vote of the
+  # justices. His term of office shall be four years." (Art. V, Sec. 6).
+  # Robyn Brody has been Chief Justice since 2026-10-01
+  # (https://isc.idaho.gov/news-article/brody-named-next-idaho-chief-justice).
+  #
+  # Vacancies: filled by the Governor from Judicial Council nominees
+  # (59-904(a), 1-2102(3)); the appointee serves "for the term designated in
+  # the order of appointment" (59-914). No special election mid-term.
+  # No mandatory retirement age was found (1-2001 sets only pension ages).
+  #
+  # Curated: Open States does not track Idaho's courts (checked 2026-12-05).
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 5
+    ballot: nonpartisan
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtV/Sect6/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title1/T1CH2/SECT1-201/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-615/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH1/SECT34-117/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH12/SECT34-1217/
+      - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH9/SECT34-905/
+      - https://isc.idaho.gov/about-the-courts/sc-justices
+      - https://voteidaho.gov/idaho-elected-officials/
+      - https://archive.voteidaho.gov/download/2026_Judicial_Office_Information.pdf
+    actions:
+      # Loaded 2026-12-05, HTTP 200: "Idaho Supreme Court cited opinions are
+      # made available online as a public service. All cited opinions are
+      # posted on the day they are released." It has a search form and an
+      # email sign-up for new opinions. isc.idaho.gov, not courts.idaho.gov,
+      # whose robots.txt closes it to Claude-Web.
+      - label: Read Idaho Supreme Court opinions
+        url: https://isc.idaho.gov/cases-opinions/isc-opinions
+
 holders:
   # Term dates are computed from Art. IV, Sec. 1 ("four years beginning on the
   # first Monday in January next after his election"; see the top), except
@@ -495,6 +596,169 @@ holders:
       - https://voteidaho.gov/idaho-elected-officials/
       - https://results.voteidaho.gov/results/public/id/elections/nov2026
       - https://press.sos.idaho.gov/press-release/2026-results-certified-and-audit-report/
+
+  # ---------------- Supreme Court (pass 2) ----------------
+  # The five justices and their term-end months, from the SOS officials page
+  # (https://voteidaho.gov/idaho-elected-officials/, read 2026-12-05): "Chief
+  # Justice: Robyn Brody – Jan. 2029 Justices: Gregory Moeller – Jan. 2033
+  # Colleen Zahn – Jan. 2029 Cynthia K.C. Meyer – Jan. 2033 Jason D. Scott –
+  # Jan. 2031". Names are written as on the court's own pages
+  # (https://isc.idaho.gov/about-the-courts/sc-justices). Seat letters from
+  # the SOS seat list (quoted under the office). No party: the ballot is
+  # nonpartisan (34-905).
+  #
+  # No terms: every official page gives only the month a term ends ("Jan.
+  # 2029"), and no statute read (Const. Art. V; Idaho Code 1-201, 34-117,
+  # 34-601, 34-615, 34-905, 34-1217, 59-904, 59-914) sets the day, so each
+  # term's month is in the comment and no dates are given.
+  #
+  # Next elections are computed only where the term-end month and the
+  # statutes fix the year: justices are elected "At the primary election"
+  # in the year a term expires (34-615), held "on the third Tuesday in May"
+  # (34-601(1)), contested in form, with a November runoff only if no one
+  # wins a majority (34-1217).
+  #
+  # 2026: Seats C and E were on the 2026-05-19 primary ballot, and both
+  # incumbents were re-elected unopposed. Certified: "Secretary of State Phil
+  # McGrane, Controller Brandon Woolf, and Treasurer Julie Ellsworth, as the
+  # Idaho Board of Canvassers, canvassed the results of the 2026 Idaho
+  # Primary Election today at the Idaho State Capitol." (SOS release
+  # "Board of Canvassers Certifies Election Results; Audit Results
+  # Reported", dated June 9, 2026,
+  # https://press.sos.idaho.gov/press-release/2026-primary-election-canvass/),
+  # and the official results feed marks the May 2026 election
+  # "isOfficialResults": true
+  # (https://results.voteidaho.gov/results/public/id/elections/may2026). No
+  # Supreme Court contest was on the 2026-11-03 general ballot, so no runoff.
+  # As for Georgia, each re-elected justice keeps one row with no terms,
+  # since the day the new term begins is not stated.
+  #
+  # Ids: none of the five is in Open States' data/id executive, legislature
+  # or retired folders (checked 2026-12-05 with gh api; the only "Scott"
+  # files are legislators Scott-A-Syme, Scott-Herndon, Heather-Scott and
+  # C-Scott-Grow, other people). All five are minted.
+
+  # Seat A. Chief Justice by the justices' choice since 2026-10-01 (not a
+  # seat; see the office). "Chief Justice Robyn M. Brody Robyn M. Brody was
+  # first elected to the Idaho Supreme Court in November 2016. She became its
+  # chief justice on October 1, 2026" (court page). "Justice Brody was
+  # elected to the Supreme Court after a statewide race in 2016 and is now in
+  # her second six-year term in elected office." (court release, 2026-08-13).
+  # Her first day is not stated (first term began January 2017, day
+  # unknown), so no took_office_on. Re-elected unopposed 2022-05-17 (2022
+  # primary canvass, "SUPREME COURT JUSTICE To Succeed: Robyn M. Brody ...
+  # TOTAL 221501"). Term ends January 2029 (day not stated). Next election
+  # computed: 2028-05-16, the third Tuesday in May 2028 (34-601(1)), the
+  # primary before a "Jan. 2029" expiry (34-615).
+  - id: 74d0c58c-31e2-446b-a4fc-2eb31eebac21
+    office: supreme-court
+    seat: Seat A
+    name: Robyn M. Brody
+    next_election: 2028-05-16
+    next_election_kind: contested
+    sources:
+      - https://isc.idaho.gov/about-the-courts/sc-justices
+      - https://isc.idaho.gov/news-article/brody-named-next-idaho-chief-justice
+      - https://archive.sos.idaho.gov/elections/data/results/2022/2022_Primary_Canvass.zip
+      - https://voteidaho.gov/idaho-elected-officials/
+      - https://archive.voteidaho.gov/download/2026_Judicial_Office_Information.pdf
+
+  # Seat B. "Jason D. Scott was appointed by Governor Brad Little as the 61st
+  # justice of the Idaho Supreme Court. Justice Scott took office on November
+  # 2, 2026." (court page). That states took_office_on. Governor's release
+  # dated "Tuesday August 18, 2026": "Governor Brad Little announced today
+  # his appointment of Judge Jason Scott to serve on the Idaho Supreme
+  # Court." / "Scott will fill the vacancy on the Idaho Supreme Court created
+  # by the upcoming retirement of Chief Justice Richard Bevan, effective Oct.
+  # 30, 2026." Bevan retired 2026-10-30 (Chief Justice until 2026-09-30, when
+  # Brody took over). Seat B: the SOS seat list predates Scott ("G. Richard
+  # Bevan Seat B No"), and he succeeded Bevan (releases above). "He was
+  # sworn in last month in a private ceremony and has been hearing cases";
+  # public investiture set for 2026-12-16 (court release, 2026-12-02).
+  # Term ends January 2031 (day not stated), Bevan's term: "Jason D. Scott –
+  # Jan. 2031" (SOS). No next_election: a 2030-05-21 primary is only
+  # inferred, because the Governor's order of appointment, which sets the
+  # appointee's term (59-914), was not read.
+  - id: 28176b27-f946-409e-9e1b-521655c1e37a
+    office: supreme-court
+    seat: Seat B
+    name: Jason D. Scott
+    took_office_on: 2026-11-02
+    sources:
+      - https://isc.idaho.gov/about-the-courts/sc-justices/justice-jason-scott
+      - https://gov.idaho.gov/pressrelease/gov-little-appoints-judge-jason-scott-to-idaho-supreme-court/
+      - https://isc.idaho.gov/news-article/investiture-for-justice-scott-set-for-december-16
+      - https://voteidaho.gov/idaho-elected-officials/
+      - https://archive.voteidaho.gov/download/2026_Judicial_Office_Information.pdf
+
+  # Seat C. "Justice Gregory W. Moeller was appointed as the 58th justice of
+  # the Idaho Supreme Court on November 30, 2018, by Governor C. L. “Butch”
+  # Otter. He was reelected to a third term of office in May 2026 and assumed
+  # the role of Vice Chief Justice of the Court in October 2026." (court
+  # page). Appointed 2018-11-30; an appointment date is not a first day, and
+  # no swearing-in date was found, so no took_office_on. Current term ends
+  # January 2027 (day not stated). Re-elected unopposed 2026-05-19:
+  # "Justice of the Supreme Court - Seat C Vote For 1 ... Gregory W. Moeller
+  # NON ... Contest Total 216,640" (2026 primary canvass report, pages
+  # 257-259), certified (see the top of this section). New term to January
+  # 2033: "Gregory Moeller – Jan. 2033" (SOS); its start day is not stated.
+  # No next_election: his next race follows a term whose start day is
+  # unstated.
+  - id: f6a6f588-eec1-4060-a2c4-6dbae68c5a78
+    office: supreme-court
+    seat: Seat C
+    name: Gregory W. Moeller
+    sources:
+      - https://isc.idaho.gov/about-the-courts/sc-justices/gregory-w-moeller
+      - https://archive.voteidaho.gov/results/2026/primary/canvass_report_2026_primary.pdf
+      - https://results.voteidaho.gov/results/public/id/elections/may2026
+      - https://press.sos.idaho.gov/press-release/2026-primary-election-canvass/
+      - https://voteidaho.gov/idaho-elected-officials/
+      - https://archive.voteidaho.gov/download/2026_Judicial_Office_Information.pdf
+
+  # Seat D. "Colleen Zahn was appointed as the 59th justice of the Idaho
+  # Supreme Court by Gov. Brad Little on June 1, 2021. She was sworn in on
+  # July 1, 2021" (court page). That states took_office_on. Elected unopposed
+  # 2022-05-17 (2022 primary canvass, "SUPREME COURT JUSTICE To Succeed:
+  # Colleen D. Zahn ... TOTAL 221658"). Term ends January 2029 (day not
+  # stated): "Colleen Zahn – Jan. 2029" (SOS). Next election computed:
+  # 2028-05-16, the third Tuesday in May 2028 (34-601(1)), the primary
+  # before a "Jan. 2029" expiry (34-615).
+  - id: c7230a98-d8d9-4639-a445-471b3d3d401e
+    office: supreme-court
+    seat: Seat D
+    name: Colleen D. Zahn
+    took_office_on: 2021-07-01
+    next_election: 2028-05-16
+    next_election_kind: contested
+    sources:
+      - https://isc.idaho.gov/about-the-courts/sc-justices/colleen-d-zahn
+      - https://archive.sos.idaho.gov/elections/data/results/2022/2022_Primary_Canvass.zip
+      - https://voteidaho.gov/idaho-elected-officials/
+      - https://archive.voteidaho.gov/download/2026_Judicial_Office_Information.pdf
+
+  # Seat E. "Cynthia Meyer was appointed as the 60th justice of the Idaho
+  # Supreme Court by Gov. Brad Little on Nov. 6, 2023." (court page).
+  # Appointed 2023-11-06; an appointment date is not a first day, and no
+  # swearing-in date was found, so no took_office_on. Current term (the
+  # rest of her predecessor's) ends January 2027 (day not stated).
+  # Re-elected unopposed 2026-05-19: "Justice of the Supreme Court - Seat E
+  # Vote For 1 ... Cynthia K.C. Meyer NON ... Contest Total 214,856" (2026
+  # primary canvass report, pages 260-262), certified (see the top of this
+  # section). New term to January 2033: "Cynthia K.C. Meyer – Jan. 2033"
+  # (SOS); its start day is not stated. No next_election: her next race
+  # follows a term whose start day is unstated.
+  - id: c9fc6dd6-89e1-4370-81cd-98251e125dbc
+    office: supreme-court
+    seat: Seat E
+    name: Cynthia K.C. Meyer
+    sources:
+      - https://isc.idaho.gov/about-the-courts/sc-justices/cynthia-kc-meyer
+      - https://archive.voteidaho.gov/results/2026/primary/canvass_report_2026_primary.pdf
+      - https://results.voteidaho.gov/results/public/id/elections/may2026
+      - https://press.sos.idaho.gov/press-release/2026-primary-election-canvass/
+      - https://voteidaho.gov/idaho-elected-officials/
+      - https://archive.voteidaho.gov/download/2026_Judicial_Office_Information.pdf
 
 # Districts Open States writes as names. It writes each House seat as the
 # district number and seat letter ("10A"); the Census draws Idaho's 35

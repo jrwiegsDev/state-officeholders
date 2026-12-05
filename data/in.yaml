@@ -106,6 +106,8 @@
 # - State Board of Education: "The state board consists of the following
 #   members:(1) The secretary of education.(2) Eight (8) members appointed by
 #   the governor." (IC 20-19-2-2.2).
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch03-in.md.
 state: IN
 
 offices:
@@ -330,6 +332,117 @@ offices:
       - https://www.in.gov/core/legislative-courts.html
       - https://www.in.gov/gov/files/BillintoLaw.pdf
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch03-in.md
+  # (pages read 2026-12-05). Indiana elects no commission. The Indiana
+  # Utility Regulatory Commission is appointed, so it is not an office here:
+  # "(a) There is created the Indiana utility regulatory commission which
+  # shall consist of five (5) members, at least one (1) of whom shall be an
+  # attorney ... and not more than three (3) of whom belong to the same
+  # political party. (b) The members of the commission and all vacancies
+  # occurring on the commission shall be appointed by the governor from among
+  # persons nominated by the nominating committee in accordance with IC
+  # 8-1-1.5. ... (d) The governor shall appoint one (1) member as chairman.
+  # (e) The members of the commission shall be appointed for a term of four
+  # (4) years" (IC 8-1-1-2, https://iga.in.gov/laws/2026/ic/titles/8, read in
+  # a rendered page 2026-12-05). The agency agrees: "The IURC is comprised of
+  # five appointed commissioners"
+  # (https://www.in.gov/iurc/about-us/commission-chairman-and-commissioners/).
+  #
+  # Supreme Court, the court of last resort. "The Supreme Court shall consist
+  # of the Chief Justice of the State and not less than four nor more than
+  # eight associate justices; a majority of whom shall form a quorum." (Const.
+  # Art. 7, Sec. 2). "The supreme court consists of five (5) justices." (IC
+  # 33-24-1-1(a), https://iga.in.gov/laws/2026/ic/titles/33). "Today, the
+  # Court consists of five justices: one chief justice and four associate
+  # justices." (https://www.in.gov/courts/supreme/about/).
+  #
+  # Appointment, then retention. "A vacancy in a judicial office in the
+  # Supreme Court or Court of Appeals shall be filled by the Governor, without
+  # regard to political affiliation, from a list of three nominees presented
+  # to him by the judicial nominating commission." (Art. 7, Sec. 10). "A
+  # justice of the Supreme Court or Judge of the Court of Appeals shall serve
+  # until the next general election following the expiration of two years
+  # from the date of appointment, and subject to approval or rejection by the
+  # electorate, shall continue to serve for terms of ten years, so long as he
+  # retains his office. In the case of a justice of the Supreme Court, the
+  # electorate of the entire state shall vote on the question of approval or
+  # rejection." (Art. 7, Sec. 11). "Justices of the supreme court and judges
+  # of the court of appeals shall stand for approval or rejection by their
+  # respective electorates:(1) at the first general election that occurs at
+  # least two (2) years after their appointments; and(2) at the general
+  # election every ten (10) years thereafter;in accordance with Article 7,
+  # Section 11 of the Constitution of the State of Indiana." (IC 3-10-2-8,
+  # https://iga.in.gov/laws/2026/ic/titles/3). No justice ever faces an
+  # opponent, so selection is retention. Ten-year terms: Art. 7, Sec. 15
+  # lifts the four-year cap of Art. 15, Sec. 2 for justices and judges.
+  #
+  # Ballot: nonpartisan. The question "must state "Shall Justice (insert
+  # name (as permitted under IC 3-5-7) here) be retained in office?"." (IC
+  # 33-24-2-5), with no party, and the certified 2024 results file shows yes
+  # and no columns with no party field
+  # (https://enr.indianavoters.in.gov/archive/2024General/download/AllRefResults.csv).
+  #
+  # Statewide, with no districts and no seat labels: the whole state votes
+  # (Art. 7, Sec. 11, above), and the domicile rule of Art. 7, Sec. 10
+  # applies to Court of Appeals districts only. No seat is numbered or named.
+  #
+  # Chief Justice: a note, not a seat. The Chief Justice is "selected by the
+  # judicial nominating commission from the members of the Supreme Court and
+  # he shall retain that office for a period of five years, subject to
+  # reappointment in the same manner" (Art. 7, Sec. 3). The ballot reads
+  # "Shall Justice ...", not Chief Justice (IC 33-24-2-5).
+  #
+  # Retirement: "Every justice of the supreme court and judge of the court of
+  # appeals shall retire at seventy-five (75) years of age." (IC
+  # 33-38-13-8(a)). No departure date is computed from it.
+  #
+  # Term days: no constitution section or statute read (Art. 7, Sec. 11; IC
+  # 3-10-2-8; IC 33-24-2) states the day a ten-year term begins or ends, so
+  # no holder below has terms. Lead only: "The term of a justice expires
+  # December 31 of the year in which the question of the justice's retention
+  # would have been placed on the ballot" for one who does not file (IC
+  # 33-24-2-3) suggests terms from January 1 after the vote to December 31,
+  # but that is not a stated rule.
+  #
+  # 2026: no Supreme Court justice was on the 2026-11-03 ballot. The Election
+  # Division's 2026 results download
+  # (https://enr.indianavoters.in.gov/site/download/AllRefResults.csv, "2026
+  # General Election") has only "Court Of Appeals Judge Retention", "Local
+  # Judge Retention", "Local Public Question", "Ratification Of State
+  # Constitutional Amendment" and "Tax Court Judge Retention" questions, with
+  # no "Supreme Court Justice Retention". The Judicial Nominating Commission
+  # page says "Vacancies None" (https://www.in.gov/courts/ojar/about/members/,
+  # read 2026-12-05), so there are no holders-elect and no vacancy.
+  #
+  # How the constitution was read: an in-browser fetch of the "Constitution
+  # (as amended 2026)" PDF on 2026-12-05 returned HTTP 200, application/pdf,
+  # 171,420 bytes, SHA-256
+  # 661405313dac326834243071292a98e1b557ea4402dd47f49cb3c286e2a4ec80, which
+  # matched pass 1's download of the same URL; the text was read from that
+  # byte-identical copy, as the notes record. The IC sections were read in a
+  # rendered page on 2026-12-05.
+  #
+  # Action link: the court's opinions page, loaded 2026-12-05 (HTTP 200,
+  # plain HTML): "Read appellate opinions New and archived opinions from the
+  # Supreme Court, Court of Appeals, and Tax Court".
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 5
+    ballot: nonpartisan
+    selection: retention
+    term_years: 10
+    holders_from: curated
+    sources:
+      - https://www.in.gov/courts/supreme/about/
+      - https://www.in.gov/courts/supreme/justices/
+      - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
+      - https://iga.in.gov/laws/2026/ic/titles/33
+      - https://iga.in.gov/laws/2026/ic/titles/3
+    actions:
+      - label: Read and search Indiana Supreme Court opinions
+        url: https://www.in.gov/courts/public-records/appellate-decisions/
+
 holders:
   # Each current term ends 2027-01-01, computed from "shall take office on
   # January 1 following the individual's election" (IC 4-5-1-1(a), 4-7-1-1(a)
@@ -429,3 +542,147 @@ holders:
       - https://www.in.gov/tos/about-the-office/about-the-treasurer/
       - https://enr.indianavoters.in.gov/archive/2022General/data/OffCatC_1036_A.json
       - https://enr.indianavoters.in.gov/site/data/OffCatC_1037_B.json
+
+  # Supreme Court (pass 2). The five justices, from About the Court: "The
+  # current members of the Court are Chief Justice Loretta H. Rush, Justice
+  # Mark S. Massa, Justice Geoffrey G. Slaughter, Justice Christopher M.
+  # Goff, and Justice Derek R. Molter." (https://www.in.gov/courts/supreme/about/,
+  # read 2026-12-05). No seat is vacant (see the office). No party and no
+  # seat labels: the office is nonpartisan and its seats are neither
+  # numbered nor named.
+  #
+  # took_office_on is the first day in the bracket on the Justice
+  # Biographies page: "Current Justices Chief Justice Loretta H. Rush (108)
+  # [November 7, 2012 -] Justice Mark S. Massa (107) [April 2, 2012 -]
+  # Justice Geoffrey G. Slaughter (109) [June 13, 2016 -] Justice
+  # Christopher M. Goff (110) [July 24, 2017 -] Justice Derek R. Molter (111)
+  # [September 1, 2022 -]" (https://www.in.gov/courts/supreme/justices/,
+  # read 2026-12-05). For Slaughter, Goff and Molter it matches the oath day
+  # in their biographies; for Rush and Massa the biographies give only the
+  # month, so it is not confirmed that the bracket day is the oath day.
+  #
+  # No terms: no page read states the day a ten-year term begins (see the
+  # office). The January 1 lead from IC 33-24-2-3 is given per justice
+  # below as a lead only.
+  #
+  # next_election is computed, kind retention: a justice stands "at the
+  # general election every ten (10) years thereafter" (IC 3-10-2-8(2)),
+  # counted from the last retention vote, on "the first Tuesday after the
+  # first Monday in November in each even-numbered year" (IC 3-10-2-1, quoted
+  # in pass 1). That gives 2028-11-07, 2030-11-05 and 2034-11-07.
+  #
+  # Each last retention is from the Election Division's results download
+  # (https://enr.indianavoters.in.gov/archive/<year>General/download/AllRefResults.csv),
+  # summed over the 92 counties. Each archive counts as certified: its
+  # data/settings.json says "Certified":"T" (2018, 2020, 2024), and "the
+  # secretary of state shall issue a certificate certifying ... (2) Each
+  # justice or judge retained or removed" "Not later than the third Friday
+  # after the election" (IC 3-12-5-1(d)).
+  #
+  # Ids: Open States does not track courts. None of the five is in
+  # openstates/people data/in: executive lists only Diego Morales, Micah
+  # Beckwith, Mike Braun and Todd Rokita; none of the 190 files in retired
+  # and no file in legislature matches (checked 2026-12-05). Each id is new.
+
+  # Chief Justice by Judicial Nominating Commission selection (Art. 7, Sec.
+  # 3; see the office), not a ballot seat. "Loretta H. Rush took the oath of
+  # office as Indiana's 108th Supreme Court Justice in November 2012 after
+  # being appointed by Governor Mitch Daniels. She was retained by voters in
+  # 2014 and 2024. The Judicial Nominating Commission named her Indiana's
+  # first female Chief Justice in August 2014, and she was reappointed in
+  # 2019 and 2024." Five-year Chief Justice terms would put the current one's
+  # end in 2029, but the 2024 reappointment day was not read (the court's
+  # historical listing on mycourts.in.gov is closed by robots.txt), so no
+  # date is given. Retained 2024-11-05 (2024 results: "Retention of Justice
+  # of the Supreme Court of Indiana - Rush", "Shall Justice Loretta H. Rush
+  # be retained in office?", Yes 1,636,577, No 655,549). Term lead only:
+  # 2025-01-01 to 2034-12-31. next_election 2034-11-07 computed (see above).
+  - id: dc18b6be-8bbb-4fce-a559-51b7a117c10b
+    office: supreme-court
+    name: Loretta H. Rush
+    took_office_on: 2012-11-07
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.in.gov/courts/supreme/justices/loretta-rush/
+      - https://www.in.gov/courts/supreme/justices/
+      - https://enr.indianavoters.in.gov/archive/2024General/download/AllRefResults.csv
+      - https://www.in.gov/courts/ojar/about/members/
+
+  # "Mark S. Massa was appointed to the Indiana Supreme Court by Governor
+  # Mitch Daniels in March 2012. He was retained by voters in 2014 and again
+  # in 2024." Retained 2024-11-05 (2024 results: "Retention of Justice of the
+  # Supreme Court of Indiana - Massa", "Shall Justice Mark S. Massa be
+  # retained in office?", Yes 1,561,879, No 697,445). Term lead only:
+  # 2025-01-01 to 2034-12-31. next_election 2034-11-07 computed (see above).
+  - id: 4040aa58-8dfb-45db-a7a0-403313bfb406
+    office: supreme-court
+    name: Mark S. Massa
+    took_office_on: 2012-04-02
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.in.gov/courts/supreme/justices/mark-massa/
+      - https://www.in.gov/courts/supreme/justices/
+      - https://enr.indianavoters.in.gov/archive/2024General/download/AllRefResults.csv
+
+  # "Geoffrey G. Slaughter was appointed to the Indiana Supreme Court by
+  # Governor Mike Pence in May 2016. He took the oath of office as Indiana's
+  # 109th Supreme Court Justice on June 13, 2016. He was retained by voters
+  # in 2018." Retained 2018-11-06 (2018 results: Type of Referendum "Supreme
+  # Court Justice", "Shall Justice Geoffrey G. Slaughter be retained in
+  # office?", Yes 1,246,183, No 476,882; archive settings "Certified":"T",
+  # "CurrentElection":"11/06/2018"). Term lead only: 2019-01-01 to
+  # 2028-12-31. next_election 2028-11-07 computed (see above).
+  - id: 367e41ea-6c37-4dec-97da-b2c2e33976d7
+    office: supreme-court
+    name: Geoffrey G. Slaughter
+    took_office_on: 2016-06-13
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.in.gov/courts/supreme/justices/geoffrey-slaughter/
+      - https://www.in.gov/courts/supreme/justices/
+      - https://enr.indianavoters.in.gov/archive/2018General/download/AllRefResults.csv
+
+  # "Christopher M. Goff was appointed to the Indiana Supreme Court by
+  # Governor Eric J. Holcomb and took the oath of office as Indiana's 110th
+  # justice on July 24, 2017. He was retained by voters in 2020." Retained
+  # 2020-11-03 (2020 results: "Supreme Court Justice Retention", "Shall
+  # Justice Christopher M. Goff be retained in office?", Yes 1,740,922, No
+  # 536,791). Term lead only: 2021-01-01 to 2030-12-31. next_election
+  # 2030-11-05 computed (see above).
+  - id: 9ac481eb-56f0-43aa-8eb5-a12f28dc855e
+    office: supreme-court
+    name: Christopher M. Goff
+    took_office_on: 2017-07-24
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://www.in.gov/courts/supreme/justices/christopher-goff/
+      - https://www.in.gov/courts/supreme/justices/
+      - https://enr.indianavoters.in.gov/archive/2020General/download/AllRefResults.csv
+
+  # "Derek R. Molter was appointed to the Indiana Supreme Court by Governor
+  # Eric Holcomb on June 10, 2022, and was sworn in on September 1."
+  # took_office_on is the oath, 2022-09-01 (the roster's bracket day too):
+  # an appointee "shall commence the duties of the individual's office
+  # immediately upon the effective date of the appointment. An appointment
+  # to a judicial office does not take effect until a vacancy for the office
+  # exists." (IC 33-27-3-5). His first retention vote was 2024-11-05, the
+  # first general election at least two years after the 2022-06-10
+  # appointment (IC 3-10-2-8(1)). His biography does not mention it; the
+  # certified results file does: "Retention of Justice of the Supreme Court
+  # of Indiana - Molter", "Shall Justice Derek Read Molter be retained in
+  # office?", Yes 1,571,882, No 687,028. Term lead only: 2025-01-01 to
+  # 2034-12-31. next_election 2034-11-07 computed (see above).
+  - id: 95e309e1-ae83-4a9a-bba1-5d8c3afa99fa
+    office: supreme-court
+    name: Derek R. Molter
+    took_office_on: 2022-09-01
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.in.gov/courts/supreme/justices/derek-molter/
+      - https://www.in.gov/courts/supreme/justices/
+      - https://enr.indianavoters.in.gov/archive/2024General/download/AllRefResults.csv

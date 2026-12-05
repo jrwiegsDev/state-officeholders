@@ -3,6 +3,8 @@
 # The offices, terms and districts come from the Illinois Constitution, as
 # published by the Legislative Reference Bureau; the partisan ballot for the
 # General Assembly comes from the Election Code.
+# Pass 2 (commissions and courts) added on 2026-12-05 from
+# research/incoming/p2-batch03-il.md.
 state: IL
 
 offices:
@@ -158,6 +160,61 @@ offices:
   # Districts." Sec. 10: terms "shall be ten years". Illinois Courts:
   # "Justices are elected in partisan elections for 10 years and may be
   # retained in office for additional terms of 10 years."
+  #
+  # Pass 2 (2026-12-05). Districts: the map supreme-court is the five
+  # Judicial Districts, numbered 1 to 5. Voters in each district elect its
+  # justices: 3 in District 1, 1 in each of Districts 2 to 5. Each district is
+  # made of whole counties. The county lists below come from the court's own
+  # appellate district pages, all read 2026-12-05. Supreme and Appellate
+  # judges are chosen from the same five districts: the court's column quotes
+  # Art. VI, Sec. 2, "The State is divided into five Judicial Districts for
+  # the selection of Supreme and Appellate Court Judges. The First Judicial
+  # District consists of Cook County. The remainder of the State shall be
+  # divided by law into four Judicial Districts of substantially equal
+  # population, each of which shall be compact and composed of contiguous
+  # counties."
+  # (https://www.illinoiscourts.gov/News/1000/Redistricting-a-Monumental-Shift-for-Our-State-Courts/news-detail/,
+  # 2021-07-27). The counts add up to all 102 counties (1 + 5 + 7 + 41 + 48).
+  # The map in force since 2022-01-01 is Public Act 102-0011, the Judicial
+  # Districts Act of 2021 (705 ILCS 21/;
+  # https://www.illinoiscourts.gov/public/illinois-judicial-redistricting/),
+  # but its text could not be read (ilga.gov answers robots.txt with HTTP
+  # 403), and neither could the court's "Illinois Judicial District Map
+  # 2022" PDF (its host, ilcourtsaudio.blob.core.windows.net, answers
+  # robots.txt with HTTP 401). Both are hand checks.
+  #   District 1 (1 county): Cook.
+  #     https://www.illinoiscourts.gov/courts/appellate-court/districts-first-district/
+  #     ("hears cases appealed from trial courts in Cook County")
+  #   District 2 (5 counties): Kane, Lake, McHenry, DeKalb, Kendall.
+  #     https://www.illinoiscourts.gov/courts/appellate-court/districts-second-district/
+  #   District 3 (7 counties): Will, Bureau, Grundy, LaSalle, DuPage,
+  #     Iroquois, Kankakee.
+  #     https://www.illinoiscourts.gov/courts/appellate-court/districts-third-district/
+  #   District 4 (41 counties): Greene, Jersey, Macoupin, Morgan, Sangamon,
+  #     Scott, Adams, Brown, Calhoun, Cass, Mason, Menard, Pike, Schuyler,
+  #     Fulton, Hancock, Henderson, Knox, McDonough, Warren, Marshall, Peoria,
+  #     Putnam, Stark, Tazewell, Ford, Livingston, Logan, McLean, Woodford,
+  #     Henry, Mercer, Rock Island, Whiteside, Carroll, Jo Daviess, Lee, Ogle,
+  #     Stephenson, Boone, Winnebago.
+  #     https://www.illinoiscourts.gov/courts/appellate-court/districts-fourth-district/
+  #   District 5 (48 counties): Alexander, Jackson, Johnson, Massac, Pope,
+  #     Pulaski, Saline, Union, Williamson, Crawford, Edwards, Franklin,
+  #     Gallatin, Hamilton, Hardin, Jefferson, Lawrence, Richland, Wabash,
+  #     Wayne, White, Bond, Madison, Christian, Clay, Clinton, Effingham,
+  #     Fayette, Jasper, Marion, Montgomery, Shelby, Clark, Coles, Cumberland,
+  #     Edgar, Vermilion, Champaign, DeWitt, Douglas, Macon, Moultrie, Piatt,
+  #     St. Clair, Monroe, Perry, Randolph, Washington.
+  #     https://www.illinoiscourts.gov/courts/appellate-court/districts-fifth-district/
+  # The three District 1 seats are not numbered; each is known by the justice
+  # who holds it (Tailor fills "Justice Theis’ seat"), so holders carry no
+  # seat.
+  # Chief Justice: chosen by the justices for three years, so it is not a
+  # seat voters fill ("A chief justice is elected by the other justices for a
+  # term of three years", https://www.illinoiscourts.gov/courts/supreme-court/).
+  # P. Scott Neville, Jr. since 2025-10-26: "His three-year term begins on
+  # October 26, 2025, succeeding Chief Justice Mary Jane Theis"
+  # (https://www.illinoiscourts.gov/News/1615/Justice-P-Scott-Neville-Jr-selected-as-next-Chief-Justice-of-the-Illinois-Supreme-Court/news-detail/,
+  # 2025-09-24).
   - slug: supreme-court
     title: Justice of the Supreme Court
     category: court
@@ -172,6 +229,22 @@ offices:
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con6.htm
       - https://www.illinoiscourts.gov/courts/supreme-court/
+    # Linked as "Opinions" from the Supreme Court page; loaded 2026-12-05
+    # (HTTP 200): "Illinois Supreme Court opinions and Illinois Appellate
+    # Court opinions and Rule 23 orders are available on this page".
+    actions:
+      - label: Read Illinois Supreme Court opinions
+        url: https://www.illinoiscourts.gov/top-level-opinions?type=supreme
+
+  # Pass 2: Illinois has no elected commission. The Illinois Commerce
+  # Commission is appointed by the Governor and confirmed by the Senate for
+  # five-year terms, so it is left out: "Today, the Illinois State Senate
+  # confirmed Doug Scott as Chairman of the Illinois Commerce Commission
+  # (ICC). Scott was reappointed to a five-year term by Governor JB Pritzker
+  # in January 2024" (Governor's release of 2025-02-26,
+  # https://gov.illinois.gov/news/press-release.30972.html, read 2026-12-05).
+  # The statute (220 ILCS 5/2-101, ilga.gov) and the ICC's own site
+  # (icc.illinois.gov, robots.txt "Disallow: /") could not be read.
 
 holders:
   # Party for Pritzker, Stratton and Raoul: checked by hand on 2026-12-04
@@ -266,6 +339,175 @@ holders:
       - https://illinoisattorneygeneral.gov/about/biography/
       - https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/
       - https://www.illinois.gov/government/executive-branch.html
+
+  # ---- Supreme Court (pass 2, 2026-12-05) ----
+  # The seven justices on "Meet the Justices"
+  # (https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/,
+  # read 2026-12-05): "Justice Mary K. O'Brien, Justice Joy V. Cunningham,
+  # Justice David K. Overstreet, Chief Justice P. Scott Neville, Jr., Justice
+  # Lisa Holder White, Justice Elizabeth M. Rochford, Justice Sanjay T.
+  # Tailor". No vacancy.
+  # Party is left out of every row: the ballot for open seats is partisan,
+  # but no official page that could be read states any justice's party (the
+  # State Board of Elections' canvass is "Disallow: /"; hand check), and
+  # Tailor was appointed by the court, not elected.
+  # Terms and next elections: only Tailor's term is stated by an official
+  # page. Every other term start and end, and every election date, would be
+  # computed from rules that could not be quoted (Const. Art. VI, Sec. 12,
+  # "first Monday in December", and the November general-election day; the
+  # constitution and Election Code are on ilga.gov, whose robots.txt answers
+  # HTTP 403). So those rows carry no terms and no next_election; each
+  # comment gives the expected dates, marked "expected, not stated". The
+  # court's own dates fit both rules (appointments ending Monday 2024-12-02
+  # and 2028-12-04; oaths on Monday 2022-12-05). Retention: a justice who was
+  # elected runs on a yes-or-no question for each later 10-year term, while
+  # a seat held by appointment is filled at a contested election (the
+  # court's history column, 2022-11-29: "In 2020, the 5th and 1st districts
+  # had an election, and the 3rd district had a retention election",
+  # https://www.illinoiscourts.gov/News/1181/Illinois-Supreme-Court-history-Election-of-judges/news-detail/).
+  # 2026: no seat was on the 2026-11-03 ballot as far as the term dates read
+  # show, so there is no holder-elect (the State Board's 2026 contest list
+  # could not be read to confirm it; hand check). Justice Mary Jane Theis
+  # (District 1) retired effective 2026-01-29 and is not listed.
+  # Ids: Open States lists none of these justices except Mary K. O'Brien (in
+  # data/il/retired, from her Illinois House service). The others' ids were
+  # minted 2026-12-05 after checking data/il/executive, legislature and
+  # retired.
+
+  # District 1, Chief Justice since 2025-10-26 (chosen by the court; see the
+  # office). "Justice Neville was appointed to the Illinois Supreme Court on
+  # June 15, 2018, and elected to a 10-year term on Nov. 3, 2020" (Meet the
+  # Justices). "On June 15, 2018, Justice P. Scott Neville, Jr. was elevated
+  # from the Appellate Court ... On December 4, 2020, after his November 3,
+  # 2020 election, Justice Neville ... was sworn in" (release 960). The
+  # stretch since 2018-06-15 is unbroken. Expected, not stated: term
+  # 2020-12-07 to 2030-12-02 (first Monday in December), next election a
+  # retention vote on 2030-11-05.
+  - id: 25b04104-9eb9-4155-8c4c-0406a6509476
+    office: supreme-court
+    district: "1"
+    name: P. Scott Neville, Jr.
+    took_office_on: 2018-06-15
+    sources:
+      - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
+      - https://www.illinoiscourts.gov/News/960/Justice-P-Scott-Neville-Jr-swornin-to-the-Illinois-Supreme-Court/news-detail/
+      - https://www.illinoiscourts.gov/News/1615/Justice-P-Scott-Neville-Jr-selected-as-next-Chief-Justice-of-the-Illinois-Supreme-Court/news-detail/
+
+  # District 1. "The Supreme Court ... has appointed First District Appellate
+  # Justice Joy V. Cunningham to fill the seat vacated by Chief Justice Burke.
+  # Justice Cunningham, whose term is effective December 1, 2022, through
+  # December 2, 2024" (release 1140, 2022-09-27); "sworn-in on Dec. 1"
+  # (release 1185). The history page lists "Joy V. Cunningham - 2022-Present"
+  # and Meet the Justices lists her for the First District. Her 2024
+  # election is inferred, not read: her appointment "concludes on December
+  # 2, 2024" and she still sits; the 2024 canvass is a hand check. Expected,
+  # not stated: term 2024-12-02 to 2034-12-04, next election a retention vote
+  # on 2034-11-07 (both rest on that inference).
+  - id: f1fe83e6-2edd-49b8-81c8-b51e6c9ac6db
+    office: supreme-court
+    district: "1"
+    name: Joy V. Cunningham
+    took_office_on: 2022-12-01
+    sources:
+      - https://www.illinoiscourts.gov/News/1140/Chief-Justice-Anne-M-Burke-announces-retirement-from-Illinois-Supreme-Court/news-detail/
+      - https://www.illinoiscourts.gov/News/1185/Justice-Joy-V-Cunningham-joins-Illinois-Supreme-Court/news-detail/
+      - https://www.illinoiscourts.gov/courts/supreme-court/illinois-supreme-court-justices/
+      - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
+
+  # District 1, Justice Theis's seat. "Illinois Supreme Court Justice Mary
+  # Jane Theis has announced her retirement from the Illinois Supreme Court
+  # effective January 29, 2026. ... The Supreme Court has constitutional
+  # authority to fill interim judicial vacancies and has appointed First
+  # District Appellate Court Justice Sanjay T. Tailor to fill Justice Theis’
+  # seat. Justice Tailor, whose term is effective January 30, 2026, through
+  # December 4, 2028" (release 1672, 2026-01-28). "Through" is the court's
+  # wording; ends_on is the day it gives. Sworn in at an installation
+  # ceremony (release 1692, 2026-02-24; no date given). His seat goes to a
+  # contested election in 2028, not a retention vote: a seat held by
+  # appointment is filled at an election. Expected, not stated: that
+  # election on 2028-11-07 (the November 2028 general election; the
+  # election-day rule was not quoted, so no next_election).
+  - id: 9f4bbb1b-790e-419e-8259-973b89679772
+    office: supreme-court
+    district: "1"
+    name: Sanjay T. Tailor
+    took_office_on: 2026-01-30
+    terms:
+      - began_on: 2026-01-30
+        ends_on: 2028-12-04
+    sources:
+      - https://www.illinoiscourts.gov/News/1672/Justice-Mary-Jane-Theis-announces-retirement-from-Illinois-Supreme-Court-Justice-Sanjay-Tailor-to-fill-vacancy/news-detail/
+      - https://www.illinoiscourts.gov/News/1692/Justice-Sanjay-Tailor-sworn-in-as-newest-member-of-the-Illinois-Supreme-Court/news-detail/
+      - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
+
+  # District 2. "Nineteenth Circuit Associate Judge Elizabeth M. Rochford was
+  # sworn-in on Dec. 5 at 9:30 a.m. as the Justice representing the Second
+  # District ... Both Justices join the court following victories in the
+  # November 2022 elections" (release 1186, 2022-12-02). "Justice Rochford
+  # was elected to the Illinois Supreme Court from the Second Judicial
+  # District in 2022" (Meet the Justices). Expected, not stated: term
+  # 2022-12-05 to 2032-12-06, next election a retention vote on 2032-11-02.
+  - id: 873fdc28-6326-4fc0-9c0e-4324a28e797d
+    office: supreme-court
+    district: "2"
+    name: Elizabeth M. Rochford
+    took_office_on: 2022-12-05
+    sources:
+      - https://www.illinoiscourts.gov/News/1186/Judge-Elizabeth-M-Rochford-and-Justice-Mary-K-OBrien-join-Illinois-Supreme-Court/news-detail/
+      - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
+
+  # District 3. "Third District Appellate Court Justice Mary K. O’Brien was
+  # sworn-in on Dec 5. at 3:30 p.m. as the Justice representing the Third
+  # District" (release 1186); "Justice O’Brien was elected to the Supreme
+  # Court on November 8, 2022" (Meet the Justices). Id from Open States'
+  # retired file Mary-K-OBrien-d3f7fb56-ae56-40e6-88c6-b84e10e9a5f0.yml (file
+  # name confirmed 2026-12-05), her Illinois House record (district 75),
+  # which her court bio confirms. Its end date, 2004-12-31, does not match
+  # the bio's "until December 2003". Expected, not stated: term 2022-12-05 to
+  # 2032-12-06, next election a retention vote on 2032-11-02.
+  - id: d3f7fb56-ae56-40e6-88c6-b84e10e9a5f0
+    office: supreme-court
+    district: "3"
+    name: Mary K. O'Brien
+    took_office_on: 2022-12-05
+    sources:
+      - https://www.illinoiscourts.gov/News/1186/Judge-Elizabeth-M-Rochford-and-Justice-Mary-K-OBrien-join-Illinois-Supreme-Court/news-detail/
+      - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
+
+  # District 4. "She fills the vacancy created by the retirement of Justice
+  # Rita B. Garman ... The appointment of Justice Holder White to the Court is
+  # effective July 8, 2022, and concludes on December 2, 2024, when the seat
+  # will be filled by the November 2024 General Election" (release 1101,
+  # 2022-06-28). Still "Justice on the Supreme Court of Illinois from the
+  # Fourth Judicial District" on 2025-02-07 (release 1498) and on Meet the
+  # Justices. Her 2024 election is inferred, not read: her appointment
+  # "concludes on December 2, 2024" and she still sits; the 2024 canvass is a
+  # hand check. Expected, not stated: term 2024-12-02 to 2034-12-04, next
+  # election a retention vote on 2034-11-07 (both rest on that inference).
+  - id: 27b192f5-41a1-4278-a2b3-5f80709578ea
+    office: supreme-court
+    district: "4"
+    name: Lisa Holder White
+    took_office_on: 2022-07-08
+    sources:
+      - https://www.illinoiscourts.gov/News/1101/Justice-Lisa-Holder-White-to-become-newest-member-of-Supreme-Court-of-Illinois/news-detail/
+      - https://www.illinoiscourts.gov/News/1498/Celebrating-Black-History-Month-with-Justice-Holder-White/news-detail/
+      - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
+
+  # District 5. "On December 3, 2020, Fifth District Appellate Justice David
+  # K. Overstreet was sworn-in as the newest Justice of the Illinois Supreme
+  # Court" (release 961); "elected to the Illinois Supreme Court from the
+  # Fifth Judicial District in 2020" (Meet the Justices). took_office_on is
+  # the oath day the court states. Expected, not stated: term 2020-12-07 to
+  # 2030-12-02, next election a retention vote on 2030-11-05.
+  - id: 17e33c19-3fb2-4035-ac91-66ebdc508557
+    office: supreme-court
+    district: "5"
+    name: David K. Overstreet
+    took_office_on: 2020-12-03
+    sources:
+      - https://www.illinoiscourts.gov/News/961/Justice-David-K-Overstreet-SwornIn/news-detail/
+      - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
 
 # Official contacts that take the place of Open States'.
 contacts:

@@ -76,6 +76,25 @@
 #   of Hawai'i and is responsible for the authentication of Hawai'i state
 #   documents that are used overseas."
 #   (https://ltgov.hawaii.gov/application-for-apostille-or-certification-of-documents/).
+#
+# Pass 2 (commissions and courts) checked on 2026-12-05 from
+# research/incoming/p2-batch03-hi.md: Hawaii elects neither, so no office is
+# added.
+# - Supreme Court: Const. Art. VI, Sec. 3, "The governor, with the consent of
+#   the senate, shall fill a vacancy in the office of the chief justice,
+#   supreme court" from the Judicial Selection Commission's list; terms are
+#   "ten years", and at a term's end the commission, not the voters, decides
+#   whether to renew it (https://lrb.hawaii.gov/constitution/). The Judiciary:
+#   "Justices are nominated by the Governor from a list of not less than four
+#   and not more than six names submitted by the Judicial Selection
+#   Commission" (https://www.courts.state.hi.us/courts/supreme/justices/justices).
+#   The Judiciary calls the renewal "retention", but it is no vote of the
+#   people.
+# - Public Utilities Commission: three commissioners for six-year terms (HRS
+#   269-2,
+#   https://data.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0269/HRS_0269-0002.htm),
+#   appointed by the Governor with the Senate's advice and consent (HRS 26-34,
+#   https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0026/HRS_0026-0034.htm).
 state: HI
 
 offices:
