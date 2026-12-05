@@ -73,6 +73,23 @@
 # Open States lists the Secretary of State (David M. Scanlan, role ended
 # 2025-01-06) and the Attorney General (John Formella, role ended
 # 2025-03-31) as executives; both are out of scope here.
+#
+# Pass 2 (commissions and courts) checked on 2026-12-05 from
+# research/incoming/p2-batch06-nh.md: New Hampshire elects neither, so no
+# office is added.
+# - Supreme Court: "5 justices appointed and commissioned as prescribed by
+#   the constitution" (RSA 490:1, https://gc.nh.gov/rsa/html/LI/490/490-mrg.htm),
+#   that is, by the Governor with the Executive Council (Part II, Art. 46;
+#   RSA 4:44, https://gc.nh.gov/rsa/html/I/4/4-mrg.htm). Justices serve
+#   during good behavior to age 70 (Part II, Arts. 73 and 78, read as
+#   reprinted in https://gc.nh.gov/legislation/2010/CACR0032.html), with no
+#   retention vote. RSA 653:1 lists every office elected at the state
+#   general election and names no judge
+#   (https://gc.nh.gov/rsa/html/LXIII/653/653-1.htm).
+# - Public Utilities Commission: "In each odd numbered year, the governor,
+#   with the advice and consent of the council ... shall appoint one
+#   commissioner to take office on July 1" (RSA 363:3,
+#   https://gc.nh.gov/rsa/html/XXXIV/363/363-mrg.htm).
 state: NH
 
 offices:

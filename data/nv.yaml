@@ -111,6 +111,8 @@
 # Attorney General", Sec. 19(1)), and Clark County's 2026 list has exactly
 # these six under "STATEWIDE PARTISAN OFFICES", so Nevada has no elected
 # auditor, insurance, labor, agriculture or land commissioner.
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch06-nv.md.
 state: NV
 
 offices:
@@ -401,6 +403,103 @@ offices:
       - https://leg.state.nv.us/Division/Research/Documents/2025LegManual_Ch3.pdf
       - https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch06-nv.md
+  # (read 2026-12-05).
+  #
+  # Nevada elects no commission, so none is an office here. Left out because
+  # it is appointed:
+  # - Public Utilities Commission of Nevada: "The Commission consists of
+  #   three Commissioners appointed by the Governor for terms of 4 years."
+  #   (NRS 703.030(1), https://www.leg.state.nv.us/NRS/NRS-703.html). Not
+  #   more than two may be of the same party (703.030(3)). The Commission's
+  #   own site (www.puc.nv.gov) disallows every tool and was not read.
+  # No other elected utility, energy or resource regulator was found: Clark
+  # County's list of every office on its 2026 ballot
+  # (https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:3ed65e70-a9c1-4933-8e51-ffd768802ea2/original/as/officesup-all-2026.pdf)
+  # has no commission among the statewide offices, only the six executives,
+  # then the legislature, the Supreme Court and lower courts.
+  #
+  # Supreme Court, the court of last resort. "The Supreme Court shall
+  # consist of a Chief Justice and six associate justices." (NRS 2.010,
+  # https://www.leg.state.nv.us/NRS/NRS-002.html). "The justices of the
+  # Supreme Court must be chosen at general elections by the qualified
+  # electors of this State. Except as provisionally limited in subsections 2
+  # and 4, each justice holds office for a term of 6 years from and including
+  # the first Monday of January next after the election." (NRS 2.030(1));
+  # the same rule in Const. Art. 6, Sec. 3
+  # (https://www.leg.state.nv.us/Const/NvConst.html). Clark County: "Supreme
+  # Court Justices take office on the first Monday of January next following
+  # their election. (Nevada Const. Art. 6, §3, NRS 2.030(1))"
+  # (https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges).
+  # What it does: with the Court of Appeals it hears appeals "in all civil
+  # cases arising in district courts, and also on questions of law alone in
+  # all criminal cases", and it "shall fix by rule the jurisdiction of the
+  # court of appeals" (Art. 6, Sec. 4); its chief justice "is the
+  # administrative head of the court system" (Art. 6, Sec. 19). How it
+  # reaches you: the justices canvass the statewide vote with the Secretary
+  # of State on the fourth Tuesday of November (NRS 293.395(2),
+  # https://www.leg.state.nv.us/NRS/NRS-293.html).
+  #
+  # Ballot nonpartisan: "\"Nonpartisan office\" means an elected office for
+  # which a political party may not nominate a candidate." (NRS 293.0675);
+  # "Judicial offices ... are hereby designated nonpartisan offices. 2. No
+  # words designating the party affiliation of a candidate for nonpartisan
+  # offices may be printed upon the ballot." (NRS 293.195). The ballot
+  # prints "NP" instead: "Immediately following the name of each candidate
+  # for a nonpartisan office must appear the word \"nonpartisan\" or the
+  # abbreviation \"NP.\"" (NRS 293.267(3)(b)). Every statewide contest also
+  # carries "None of these candidates" (NRS 293.269(1)), which cannot win:
+  # "Only votes cast for the named candidates shall be counted in
+  # determining nomination or election to any statewide office" (NRS
+  # 293.269(2)). All on https://www.leg.state.nv.us/NRS/NRS-293.html.
+  #
+  # Selection contested, for every seat: there are no retention votes. A
+  # vacancy is filled by the Governor "from among three nominees selected for
+  # such individual vacancy by the Commission on Judicial Selection" (Art. 6,
+  # Sec. 20(1)), and "The term of office of any justice or judge so appointed
+  # expires on the first Monday of January following the next general
+  # election" (Sec. 20(2)), "at which election a justice must be chosen for
+  # the balance of the unexpired term" (NRS 2.040,
+  # https://www.leg.state.nv.us/NRS/NRS-002.html). So an appointee faces a
+  # contested election, never a retention vote.
+  #
+  # Statewide, no districts. Seats A to G are seat labels as the county
+  # ballots and lists print them ("Seat A, Justice of the Nevada Supreme
+  # Court" on Clark's list, "SUPREME COURT JUSTICE, SEAT A" on Washoe's,
+  # https://www.washoecounty.gov/voters/electeds/index.php). No statute or
+  # constitutional section read creates districts or residency areas for
+  # them, so each holder's letter is a `seat`. Staggering is set seat by seat
+  # (NRS 2.030(3)-(5)): two seats elected in 1998 "and every sixth year
+  # respectively thereafter" (A and E), three in 2000 (C, F and G) and two in
+  # 2002 (B and D).
+  #
+  # Chief justice: a note, not a seat. "The senior justice in commission is
+  # the Chief Justice, and in case the commissions of two or more of the
+  # justices bear the same date, the justices shall determine by lot who is
+  # the Chief Justice." (NRS 2.030(1)). Voters do not fill it separately. The
+  # LCB's Directory of State and Local Government (updated April 30, 2025,
+  # page 141,
+  # https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_Ongoing.pdf)
+  # lists Douglas W. Herndon as "Chief Justice"; the chief for 2026-2027
+  # could not be read (the court's site is closed).
+  #
+  # No action link: the court's opinions and case search are on nvcourts.gov
+  # (robots.txt HTTP 403, Cloudflare challenge) and caseinfo.nvsupremecourt.us
+  # (no answer), so none could be checked to load. Hand check.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://www.leg.state.nv.us/NRS/NRS-002.html
+      - https://www.leg.state.nv.us/Const/NvConst.html
+      - https://www.leg.state.nv.us/NRS/NRS-293.html
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges
+
 holders:
   # Current terms run 2023-01-02 to 2027-01-04, computed from the
   # first-Monday rule (Clark County's statement of it, and NRS 282.010; see
@@ -460,3 +559,302 @@ holders:
       - https://www.controller.nv.gov/
       - https://www.leg.state.nv.us/Division/Research/Documents/MajorElectedOfficers.pdf
       - https://www.washoecounty.gov/voters/electeds/index.php
+
+  # Supreme Court (pass 2). The seven justices, from the LCB's Directory of
+  # State and Local Government (updated April 30, 2025, page 141,
+  # https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_Ongoing.pdf):
+  # "The Honorable Douglas W. Herndon, Chief Justice ... The Honorable Ron D.
+  # Parraguirre, Associate Chief Justice ... The Honorable Linda Marie Bell,
+  # Associate Justice ... The Honorable Elissa F. Cadish, Associate Justice
+  # ... The Honorable Patricia Lee, Associate Justice ... The Honorable
+  # Kristina Pickering, Associate Justice ... The Honorable Lidia S.
+  # Stiglich, Associate Justice". Names are spelled as the directory writes
+  # them (the court's own site, nvcourts.gov, is closed). Seat letters and
+  # term-expiry years come from Clark County's justices page ("Last Updated
+  # March 16, 2026",
+  # https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges);
+  # Washoe's elected officials page ("Last Updated as of 5/11/2026",
+  # https://www.washoecounty.gov/voters/electeds/index.php) gives the same
+  # seven in the same seats, with term start and end days. No party: the
+  # ballot is nonpartisan (see the office).
+  #
+  # No vacancy and no 2026 appointment was found: Clark (2026-03-16) and
+  # Washoe (2026-05-11) list all seven seats filled by the same justices as
+  # the 2025 directory, and Clark's 2026 offices-up list (4/6/2026) names
+  # Pickering and Herndon as the Seat B and D incumbents. The Governor's
+  # press releases (2023-01-09 to 2026-11-19, www.gov.nv.gov, not cited)
+  # carry district-court appointments but none to the Supreme Court. No
+  # official page states "no vacancy" outright; the court's own notices are
+  # on its closed site.
+  #
+  # Seat history, from Clark County's official results for the 2004-2024
+  # generals (the "Past Elections" form,
+  # https://elections.clarkcountynv.gov/electionresultsTV/results.aspx;
+  # county figures only): A Hardesty 2004, 2010, 2016, Bell 2022; B
+  # Pickering 2008, 2014, 2020, 2026; C Cherry 2006, 2012, Cadish 2018,
+  # 2024; D Gibbons 2008, 2014, Herndon 2020, 2026; E Parraguirre 2004,
+  # 2010, 2016, 2022; F Douglas 2004, 2006, 2012, Silver 2018, Lee 2024; G
+  # Saitta 2006, 2012, Stiglich 2018, 2024. This, with the LCB directory
+  # editions, fixes each justice's first election and whether the seat was
+  # open.
+  #
+  # Dates computed from the first-Monday rule: terms run "from and including
+  # the first Monday of January next after the election" (NRS 2.030(1),
+  # https://www.leg.state.nv.us/NRS/NRS-002.html; Art. 6, Sec. 3), and a term
+  # ends on the next term's first day. First Mondays: 2005-01-03, 2009-01-05,
+  # 2019-01-07, 2021-01-04, 2023-01-02, 2025-01-06, 2027-01-04, 2029-01-01,
+  # 2031-01-06, 2033-01-03. For a justice first elected to an open seat,
+  # took_office_on is the first Monday of January after that election.
+  # Washoe states the 2023, 2025, 2027, 2029 and 2031 days exactly; its
+  # "Term Start: 1/5/2021" for Seats B and D is a day off the first Monday
+  # (2021-01-04), so 2021-01-04 is used.
+  #
+  # Next elections computed, all contested (no retention votes; see the
+  # office): NRS 2.030(3)-(5)'s seat schedule (A and E in 1998 "and every
+  # sixth year respectively thereafter", C, F and G in 2000, B and D in
+  # 2002) plus "A general election must be held throughout the State on the
+  # first Tuesday after the first Monday of November in each even-numbered
+  # year." (NRS 293.12755, https://www.leg.state.nv.us/NRS/NRS-293.html).
+  # That gives 2028-11-07 for Seats A and E and 2030-11-05 for C, F and G,
+  # matching Clark's "6-year term expires in 2028" and "2030".
+  #
+  # 2026 (Seats B and D): both incumbents were unopposed. The statewide
+  # canvass (the justices and the Secretary of State, due 2026-11-24 under
+  # NRS 293.395(2), computed from the fourth-Tuesday rule) and the
+  # Governor's certificates of election (NRS 293.395(3)) could not be read:
+  # the Secretary of State (www.nvsos.gov), its results site
+  # (silverstateelection.nv.gov) and the court refuse tools. Following the
+  # California precedent (data/ca.yaml, Groban and Evans: no ends_on while
+  # certification is pending), their current terms carry no ends_on, no
+  # second term and no next_election, so each stays listed past 2027-01-04
+  # until the canvass is read. Hand check.
+  #
+  # Ids: Open States lists none of the seven in data/nv (executive has five
+  # files: Ford, Aguilar, Lombardo, Anthony, Sisolak; legislature and retired
+  # match none; the only surname hit, John J. Lee in retired, is a different
+  # person; checked 2026-12-05), so each id is new.
+
+  # Seat A. Clark: "Seat A, Justice of the Nevada Supreme Court Linda Bell
+  # 6-year term expires in 2028". Washoe: "SUPREME COURT JUSTICE, SEAT A 6
+  # Year Term LINDA M. BELL Elected Term Start: 1/2/2023 Term End: 1/1/2029".
+  # First elected 2022 to the open Seat A: "JUSTICE OF SUPREME COURT SEAT A
+  # VOTE FOR 1 ... NP - Bell, Linda 451,383 75.49% None of These Candidates
+  # 146,528 24.51%" (Clark, 2022 General Election, OFFICIAL ELECTION
+  # RESULTS; county only). The April 2021 directory
+  # (https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_2021-04.pdf)
+  # lists Hardesty, who won Seat A in 2004, 2010 and 2016, as Chief Justice
+  # and Bell as an Eighth Judicial District Court judge. took_office_on
+  # 2023-01-02 is computed (first Monday after the 2022 election); term
+  # matches Washoe; next election computed (see above).
+  - id: 63a2f5db-e8d0-443f-a311-4d7df84431a7
+    office: supreme-court
+    seat: Seat A
+    name: Linda Marie Bell
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges
+      - https://www.washoecounty.gov/voters/electeds/index.php
+      - https://elections.clarkcountynv.gov/electionresultsTV/results.aspx
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_2021-04.pdf
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_Ongoing.pdf
+
+  # Seat B. Clark: "Seat B, Justice of the Nevada Supreme Court Kristina
+  # Pickering 6-year term expires in 2026". Washoe: "SUPREME COURT JUSTICE,
+  # SEAT B 6 Year Term KRISTINA PICKERING Elected Term Start: 1/5/2021 Term
+  # End: 1/4/2027". First elected 2008 to the open Seat B: "JUSTICE OF THE
+  # SUPREME COURT, SEAT B ... Pickering, Mary 'Kris' 235,238 42.62%
+  # Schumacher, Deborah 204,851 37.11%" (Clark, 2008 General Election); the
+  # 2009 directory lists "The Honorable Kristina Pickering, Associate
+  # Justice" and the 2007 edition does not
+  # (https://www.leg.state.nv.us/Division/Research/Documents/Directory2009.pdf).
+  # took_office_on 2009-01-05 and the current term's start 2021-01-04 are
+  # computed from the first-Monday rule.
+  # 2026: unopposed ("Justice of the Supreme Court Seat B Pickering Kristina
+  # NP 6", Clark's 2026 offices-up list). County results only, not
+  # statewide: Clark's "2026 General Election Official Results Updated
+  # 11/13/26 01:39 PM": "JUSTICE OF THE SUPREME COURT SEAT B ... Pickering,
+  # Kristina 436,673 74.9% None of these candidates 146,325 25.1% Total
+  # 582,998" (https://elections.clarkcountynv.gov/ElectionResults_NV/EnrEng/EnrMain);
+  # Washoe's "FINAL OFFICIAL RESULTS": "SUPREME COURT JUSTICE SEAT B (Vote
+  # for 1) ... Pickering, Kristina NP ... 121,803 ... None of these
+  # candidates ... 37,022" (page 11,
+  # https://www.washoecounty.gov/voters/results/datafiles/Washoe2026GENERALSummaryFinal.pdf).
+  # The statewide canvass is unread (see above), so the current term has no
+  # ends_on and no new term or next election is listed. Computed for when it
+  # is read: the current term ends 2027-01-04, and the new term runs
+  # 2027-01-04 to 2033-01-03 (first-Monday rule), with the next election
+  # 2032-11-02 (NRS 2.030(5) and NRS 293.12755).
+  - id: 517deb62-c7b7-4589-ae2f-5d83e849c049
+    office: supreme-court
+    seat: Seat B
+    name: Kristina Pickering
+    took_office_on: 2009-01-05
+    terms:
+      - began_on: 2021-01-04
+    sources:
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges
+      - https://www.washoecounty.gov/voters/electeds/index.php
+      - https://elections.clarkcountynv.gov/electionresultsTV/results.aspx
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory2009.pdf
+      - https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:3ed65e70-a9c1-4933-8e51-ffd768802ea2/original/as/officesup-all-2026.pdf
+      - https://elections.clarkcountynv.gov/ElectionResults_NV/EnrEng/EnrMain
+      - https://www.washoecounty.gov/voters/results/datafiles/Washoe2026GENERALSummaryFinal.pdf
+
+  # Seat C. Clark: "Seat C, Justice of the Nevada Supreme Court Elissa
+  # Cadish 6-year term expires in 2030". Washoe: "SUPREME COURT JUSTICE,
+  # SEAT C 6 Year Term ELISA F. CADISH Elected Term Start: 1/6/2025 Term
+  # End: 1/6/2031" (Washoe's spelling; the directory's "Elissa F. Cadish" is
+  # used). First elected 2018 to the open Seat C: "JUSTICE OF SUPREME COURT
+  # SEAT C ... NP - Cadish, Elissa 260,795 43.65% NP - Tao, Jerry 198,745
+  # 33.27%" (Clark, 2018 General Election); the February 2019 directory
+  # lists her, and the February 2017 edition lists Michael A. Cherry, who
+  # won Seat C in 2006 and 2012
+  # (https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_2019PrintVersion.pdf).
+  # took_office_on 2019-01-07 is computed (first Monday after the 2018
+  # election); term matches Washoe; next election computed (see above).
+  - id: 14052c74-9c3f-4760-91f3-f4a8d071fe42
+    office: supreme-court
+    seat: Seat C
+    name: Elissa F. Cadish
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges
+      - https://www.washoecounty.gov/voters/electeds/index.php
+      - https://elections.clarkcountynv.gov/electionresultsTV/results.aspx
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_2019PrintVersion.pdf
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_Ongoing.pdf
+
+  # Seat D. Clark: "Seat D, Justice of the Nevada Supreme Court Douglas
+  # Herndon 6-year term expires in 2026". Washoe: "SUPREME COURT JUSTICE,
+  # SEAT D 6 Year Term DOUGLAS W. HERNDON Elected Term Start: 1/5/2021 Term
+  # End: 1/4/2027". First elected 2020 to the open Seat D: "JUSTICE OF
+  # SUPREME COURT SEAT D VOTE FOR 1 ... Fumo, Ozzie 321,588 38.28% Herndon,
+  # Douglas 362,822 43.19% None of These Candidates 155,679 18.53%" (Clark,
+  # 2020 General Election); the February 2019 directory lists Mark Gibbons,
+  # who won Seat D in 2008 and 2014, and the April 2021 edition lists
+  # Herndon. The directory of April 30, 2025 lists him as "Chief Justice"
+  # (a note; see the office). took_office_on and the current term's start,
+  # 2021-01-04, are computed from the first-Monday rule.
+  # 2026: unopposed ("Justice of the Supreme Court Seat D Herndon Douglas NP
+  # 6", Clark's 2026 offices-up list). County results only, not statewide:
+  # Clark's "2026 General Election Official Results Updated 11/13/26 01:39
+  # PM": "JUSTICE OF THE SUPREME COURT SEAT D ... Herndon, Douglas 434,620
+  # 74.65% None of these candidates 147,558 25.35% Total 582,178"; Washoe's
+  # "FINAL OFFICIAL RESULTS": "SUPREME COURT JUSTICE SEAT D (Vote for 1) ...
+  # Herndon, Douglas NP ... 123,402 77.64% None of these candidates ...
+  # 35,532 22.36%" (page 12). The statewide canvass is unread (see above),
+  # so the current term has no ends_on and no new term or next election is
+  # listed. Computed for when it is read: the current term ends 2027-01-04,
+  # and the new term runs 2027-01-04 to 2033-01-03 (first-Monday rule), with
+  # the next election 2032-11-02 (NRS 2.030(5) and NRS 293.12755).
+  - id: 628f5dd0-3be4-4708-9b55-7a0ac1dfd3db
+    office: supreme-court
+    seat: Seat D
+    name: Douglas W. Herndon
+    took_office_on: 2021-01-04
+    terms:
+      - began_on: 2021-01-04
+    sources:
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges
+      - https://www.washoecounty.gov/voters/electeds/index.php
+      - https://elections.clarkcountynv.gov/electionresultsTV/results.aspx
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_Ongoing.pdf
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_2019PrintVersion.pdf
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_2021-04.pdf
+      - https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:3ed65e70-a9c1-4933-8e51-ffd768802ea2/original/as/officesup-all-2026.pdf
+      - https://elections.clarkcountynv.gov/ElectionResults_NV/EnrEng/EnrMain
+      - https://www.washoecounty.gov/voters/results/datafiles/Washoe2026GENERALSummaryFinal.pdf
+
+  # Seat E. Clark: "Seat E, Justice of the Nevada Supreme Court Ron D.
+  # Parraguirre 6-year term expires in 2028". Washoe: "SUPREME COURT
+  # JUSTICE, SEAT E 6 Year Term RON PARRAGUIRRE Elected Term Start: 1/2/2023
+  # Term End: 1/1/2029". First elected 2004 to the open Seat E: "JUSTICE OF
+  # THE SUPREME COURT, SEAT E ... Mason, John E. 131,644 27.38% Parraguirre,
+  # Ron 256,665 53.38%" (Clark, 2004 General Election); the 2005 directory
+  # lists "The Honorable Ronald D. Parraguirre, Associate Justice", and the
+  # edition revised October 2004 does not
+  # (https://www.leg.state.nv.us/Division/Research/Documents/Directory2005.pdf).
+  # The directory of April 30, 2025 lists him as "Associate Chief Justice".
+  # took_office_on 2005-01-03 is computed (first Monday after the 2004
+  # election); term matches Washoe; next election computed (see above).
+  - id: 87135b90-9fdc-4a78-855d-9280a51cfae3
+    office: supreme-court
+    seat: Seat E
+    name: Ron D. Parraguirre
+    took_office_on: 2005-01-03
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges
+      - https://www.washoecounty.gov/voters/electeds/index.php
+      - https://elections.clarkcountynv.gov/electionresultsTV/results.aspx
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory2005.pdf
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_Ongoing.pdf
+
+  # Seat F. Clark: "Seat F, Justice of the Nevada Supreme Court Patty Lee
+  # 6-year term expires in 2030". Washoe: "SUPREME COURT JUSTICE, SEAT F 6
+  # Year Term PATRICIA LEE Elected Term Start: 1/6/2025 Term End: 1/6/2031".
+  # Elected 2024: "JUSTICE OF SUPREME COURT SEAT F ... NP - Lee, Patty
+  # 603,285 70.53%" (Clark, 2024 General Election). First appointed: the
+  # April 2021 directory lists "The Honorable Abbi Silver, Associate
+  # Justice" (Silver won Seat F in 2018), and the 2025 directory lists Lee.
+  # Her first day is on no readable official page (her court bio is on the
+  # closed nvcourts.gov; hand check), so took_office_on is left out. Term
+  # matches Washoe; next election computed (see above).
+  - id: 54bfaf31-27d5-484c-bc71-8c22c702b816
+    office: supreme-court
+    seat: Seat F
+    name: Patricia Lee
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges
+      - https://www.washoecounty.gov/voters/electeds/index.php
+      - https://elections.clarkcountynv.gov/electionresultsTV/results.aspx
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_2021-04.pdf
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_Ongoing.pdf
+
+  # Seat G. Clark: "Seat G, Justice of the Nevada Supreme Court Lidia
+  # Stiglich 6-year term expires in 2030". Washoe: "SUPREME COURT JUSTICE,
+  # SEAT G 6 Year Term LIDIA S. STIGLICH Elected Term Start: 1/6/2025 Term
+  # End: 1/6/2031". Elected 2018 and 2024: "JUSTICE OF SUPREME COURT SEAT G
+  # ... NP - Harter, Mathew 179,936 30.41% NP - Stiglich, Lidia 266,331
+  # 45.02%" (Clark, 2018 General Election); "NP - Stiglich, Lidia 599,150
+  # 70.64%" (2024). First appointed: she was not on the 2016 ballot, and the
+  # February 2017 directory lists "The Honorable Lidia Stiglich, Associate
+  # Justice"
+  # (https://www.leg.state.nv.us/Division/Research/Documents/Directory2017.pdf).
+  # Her first day is on no readable official page (court bio on the closed
+  # nvcourts.gov; hand check), so took_office_on is left out. Term matches
+  # Washoe; next election computed (see above).
+  - id: 1a695dbe-a214-4ff1-9094-25791678d8ab
+    office: supreme-court
+    seat: Seat G
+    name: Lidia S. Stiglich
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges
+      - https://www.washoecounty.gov/voters/electeds/index.php
+      - https://elections.clarkcountynv.gov/electionresultsTV/results.aspx
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory2017.pdf
+      - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_Ongoing.pdf
