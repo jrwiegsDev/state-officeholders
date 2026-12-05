@@ -66,6 +66,23 @@
 # Art. III elects no superintendent, comptroller, or agriculture, labor or
 # land commissioner: its only statewide elected officers are the Governor,
 # Lieutenant Governor (Secs. 2, 19) and the four in Sec. 21.
+#
+# Pass 2 (commissions and courts) checked on 2026-12-05 from
+# research/incoming/p2-batch02-de.md: Delaware elects neither, so no office
+# is added.
+# - Public Service Commission: 26 Del. C. Sec. 103(a), five members "each of
+#   whom shall have been or shall be appointed by the Governor and confirmed
+#   by a majority of the members elected to the Senate"
+#   (https://delcode.delaware.gov/title26/c001/sc01/index.html); the
+#   commission: "The commissioners are appointed by the Delaware Governor"
+#   (https://depsc.delaware.gov/public-service-commission/delaware-psc-the-commissioners/).
+# - Supreme Court: Const. Art. IV, Sec. 3(a), justices "shall be appointed by
+#   the Governor, by and with the consent of a majority of all the members
+#   elected to the Senate, for a term of 12 years each", with no retention
+#   vote (https://delcode.delaware.gov/constitution/constitution-05.html,
+#   the page for Art. IV); the court: "nominated by the Governor and
+#   confirmed by the Delaware State Senate ... appointed for 12-year terms"
+#   (https://courts.delaware.gov/supreme/justices.aspx).
 state: DE
 
 offices:

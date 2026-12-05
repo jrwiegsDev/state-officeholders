@@ -64,6 +64,8 @@
 #   serve at its pleasure" (https://www.leg.state.fl.us/statutes/index.cfm?submenu=3).
 # The Treasurer and Comptroller are no longer separate offices: the Chief
 # Financial Officer took their place (see that office below).
+#
+# Pass 2 (commissions and courts) added 2026-12-05 from p2-batch02-fl.md.
 state: FL
 
 offices:
@@ -212,6 +214,88 @@ offices:
       - https://www.flsenate.gov/Session/Redistricting
       - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
 
+  # Pass 2: commissions and courts (read 2026-12-05).
+  #
+  # Florida has no elected commission. Left out because it is appointed:
+  # - Public Service Commission. Fla. Stat. 350.01(1): "The Florida Public
+  #   Service Commission shall consist of five commissioners appointed
+  #   pursuant to s. 350.031."
+  #   (https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0350/Sections/0350.01.html)
+  #   Fla. Stat. 350.031(6)-(8): "It is the responsibility of the council to
+  #   nominate to the Governor no fewer than three persons for each vacancy
+  #   occurring on the Public Service Commission." "The Governor shall fill a
+  #   vacancy occurring on the Public Service Commission by appointment of one
+  #   of the applicants nominated by the council". "Each appointment to the
+  #   Public Service Commission shall be subject to confirmation by the Senate
+  #   during the next regular session after the vacancy occurs." The
+  #   nominating council is appointed by the Speaker of the House and the
+  #   President of the Senate (350.031(1)(a))
+  #   (https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0350/Sections/0350.031.html).
+
+  # Art. V, Sec. 3(a): "The supreme court shall consist of seven justices. Of
+  # the seven justices, each appellate district shall have at least one
+  # justice elected or appointed from the district to the supreme court who
+  # is a resident of the district at the time of the original appointment or
+  # election." Fla. Stat. 35.01
+  # (https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0035/Sections/0035.01.html):
+  # "Six district courts of appeal are created, and the state is divided into
+  # six appellate districts of contiguous circuits". That is a residency rule at appointment only, not
+  # an election district or a seat label: the retention vote is "within the
+  # territorial jurisdiction of the court" (Art. V, Sec. 10(a)), so statewide,
+  # and no seat is numbered or named. So no districts and no seat labels.
+  # (https://www.leg.state.fl.us/statutes/index.cfm?submenu=3, read 2026-12-05.)
+  #
+  # Selection: retention only. "Whenever a vacancy occurs in a judicial
+  # office to which election for retention applies, the governor shall fill
+  # the vacancy by appointing for a term ending on the first Tuesday after
+  # the first Monday in January of the year following the next general
+  # election occurring at least one year after the date of appointment, one
+  # of not fewer than three persons nor more than six persons nominated by
+  # the appropriate judicial nominating commission." (Art. V, Sec. 11(a)).
+  # "If a majority of the qualified electors voting within the territorial
+  # jurisdiction of the court vote to retain, the justice or judge shall be
+  # retained for a term of six years. The term of the justice or judge
+  # retained shall commence on the first Tuesday after the first Monday in
+  # January following the general election." (Art. V, Sec. 10(a); also Fla.
+  # Stat. 105.051.)
+  #
+  # Ballot: nonpartisan. Fla. Stat. 105.041(3): "No reference to political
+  # party affiliation shall appear on any ballot with respect to any
+  # nonpartisan office or candidate." Miami-Dade's ballot contents list the
+  # court under "Nonpartisan Offices" as "Justice of the Supreme Court
+  # (6-Year Term-Retention)"
+  # (https://www.miamidade.gov/elections/library/qualifying-handbook/2026-ballot-contents.pdf).
+  #
+  # Chief justice: "shall be chosen by a majority of the members of the
+  # court" (Art. V, Sec. 2(b)), so it is not a seat voters fill. John D.
+  # Couriel was Chief Justice on 2026-11-17 (Senate Journal,
+  # https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf)
+  # and Carlos G. Muñiz on 2026-01-13 (Senate Journal,
+  # https://www.flsenate.gov/usercontent/session/archive/journals/2026/2026-sj-bound-vI.pdf).
+  # The day Couriel's turn began is a hand check (court site closed).
+  #
+  # Mandatory retirement: "No justice or judge shall serve after attaining
+  # the age of seventy-five years except upon temporary assignment." (Art. V,
+  # Sec. 8). No departure date is computed here.
+  #
+  # Curated: Open States has no justice (data/fl/executive and data/fl/retired
+  # checked 2026-12-05). No action link: the court's sites
+  # (supremecourt.flcourts.gov, www.flcourts.gov) disallow tools in
+  # robots.txt, and the docket app https://acis.flcourts.gov/ is an empty
+  # script shell, so no case lookup was confirmed to load (hand check).
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: retention
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+      - https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0105/Sections/0105.041.html
+      - https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0105/Sections/0105.051.html
+
 holders:
   # The current term of the Governor, Lieutenant Governor and Cabinet began
   # 2023-01-03 and ends 2027-01-05, computed from Art. IV, Sec. 5(a) (see the
@@ -260,4 +344,186 @@ holders:
       - https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-and-florida-cabinet-protect-over-55000-acres-across-florida
       - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
       - https://www.flsenate.gov/Senators/2020-2022/S10
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+
+  # Supreme Court. How the dates below were built: each justice's
+  # appointment date is from the Governor's release (except Labarga's, not
+  # read). An appointment date is the day it was announced, not a first day
+  # in office, so it stays in the comment and took_office_on is left out
+  # unless a page gives the first day. The end of a first appointed term is
+  # computed from Art. V, Sec. 11(a) (January after "the next general
+  # election occurring at least one year after the date of appointment");
+  # each later six-year term from Art. V, Sec. 10(a) (retention "in the
+  # general election next preceding the expiration" and a new term "on the
+  # first Tuesday after the first Monday in January following the general
+  # election") (https://www.leg.state.fl.us/statutes/index.cfm?submenu=3).
+  # Calendar: first Tuesday after the first Monday of January 2021 =
+  # 2021-01-05, 2023 = 2023-01-03, 2025 = 2025-01-07, 2027 = 2027-01-05,
+  # 2029 = 2029-01-02, 2031 = 2031-01-07, 2033 = 2033-01-04; of November
+  # (Art. VI, Sec. 5(a)) 2022-11-08, 2024-11-05, 2028-11-07, 2030-11-05.
+  # That each justice was retained at each past vote is inferred from their
+  # still serving (Senate Journals of 2026-01-13 and 2026-11-17); the past
+  # results are on Department of State hosts that refuse tools (hand check).
+  # No party: the ballot names none (Fla. Stat. 105.041(3)).
+
+  # "May 26 2020 Miami, Fla. – Today, Governor Ron DeSantis announced the
+  # appointment of John Couriel to the Florida Supreme Court." Appointed
+  # 2020-05-26 (release); first day not read, so no took_office_on. "Senator
+  # Grall recognized Supreme Court Chief Justice John D. Couriel" (Senate
+  # Journal, 2026-11-17). Chief Justice by the court's choice, not a seat
+  # (see the office). Term computed: the first general election at least a
+  # year after appointment was 2022-11-08 (Art. V, Sec. 11(a)); retained then
+  # (inferred), so a six-year term 2023-01-03 to 2029-01-02 (Art. V, Sec.
+  # 10(a)). Next retention vote computed: 2028-11-07, "the general election
+  # next preceding the expiration" (Art. V, Sec. 10(a)).
+  - id: 492959dc-3a4b-423a-906b-4d96b08fc09a
+    office: supreme-court
+    name: John D. Couriel
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2029-01-02
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.flgov.com/eog/news/press/2020/governor-ron-desantis-appoints-john-d-couriel-florida-supreme-court
+      - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+
+  # "January 22 2019 Tallahassee, Fla. – Today, Governor Ron DeSantis
+  # appointed Carlos Muñiz, of Tallahassee, to the Florida Supreme Court."
+  # Appointed 2019-01-22 (release); first day not read, so no
+  # took_office_on. Name as in the Senate Journal ("Chief Justice Carlos G.
+  # Muñiz", 2026-01-13) and on the Miami-Dade ballot list. Current term
+  # computed: first general election at least a year after appointment was
+  # 2020-11-03 (Art. V, Sec. 11(a)); retained then (inferred), so the term
+  # began 2021-01-05 (Art. V, Sec. 10(a)) and would end 2027-01-05.
+  # 2026: on the 2026-11-03 retention ballot: "Justice of the Supreme Court
+  # (6-Year Term-Retention): Retention of one (1) Justice -- Muñiz, Carlos
+  # G." (Miami-Dade County's official ballot contents, "As of August 27,
+  # 2026 – Subject to Change"). The statewide result and the Elections
+  # Canvassing Commission's certificate (Fla. Stat. 102.111) are on
+  # Department of State hosts that refuse tools, so the result is
+  # unconfirmed; news is not used. He still sat on 2026-11-17 (Senate
+  # Journal). So the current term has no ends_on and no next_election is
+  # listed, and he stays listed past 2027-01-05 while the result is
+  # unconfirmed. Follow-up: once an official page confirms retention, end
+  # the current term 2027-01-05 and add the term 2027-01-05 to 2033-01-04
+  # with next_election 2032-11-02 (retention), all computed from Art. V,
+  # Sec. 10(a). If not retained, the seat falls vacant on 2027-01-05 ("upon
+  # the expiration of the term being served", Art. V, Sec. 10(a)).
+  # (Joe approved this call for California on 2026-12-05: no ends_on while
+  # certification is pending.)
+  - id: d200e5e9-a15b-45db-9be4-2379bbd74b81
+    office: supreme-court
+    name: Carlos G. Muñiz
+    terms:
+      - began_on: 2021-01-05
+    sources:
+      - https://www.flgov.com/eog/news/press/2019/governor-ron-desantis-appoints-carlos-muniz-florida-supreme-court
+      - https://www.miamidade.gov/elections/library/qualifying-handbook/2026-ballot-contents.pdf
+      - https://www.flsenate.gov/usercontent/session/archive/journals/2026/2026-sj-bound-vI.pdf
+      - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+
+  # "September 14 2020 Tallahassee, Fla. – Today, Governor Ron DeSantis
+  # announced the appointment of Judge Jamie Grosshans to the Florida
+  # Supreme Court." Appointed 2020-09-14 (release); first day not read, so
+  # no took_office_on. "Justice Jamie R.Grosshans" (Senate Journal,
+  # 2026-11-17). Term computed: first general election at least a year
+  # after appointment was 2022-11-08 (Art. V, Sec. 11(a)); retained then
+  # (inferred), so 2023-01-03 to 2029-01-02 (Art. V, Sec. 10(a)). Next
+  # retention vote computed: 2028-11-07.
+  - id: fba72f10-0081-4bd3-834b-beb222d596ff
+    office: supreme-court
+    name: Jamie R. Grosshans
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2029-01-02
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.flgov.com/eog/news/press/2020/governor-ron-desantis-appoints-judge-jamie-grosshans-florida-supreme-court
+      - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+
+  # "MUÑIZ, C.J., and CANADY, LABARGA, COURIEL, GROSSHANS, FRANCIS, and
+  # SASSO, JJ., concur." (the Court's opinion certifying the need for judges,
+  # printed in the Journal of the Senate, January 13, 2026, p. 145). That is
+  # the only official mention read. He was appointed before 2019 by an
+  # earlier Governor, so his appointment date, term and next retention vote
+  # are on the court's own pages, which disallow tools: no dates and no
+  # next_election here (hand check). Mandatory retirement at 75 (Art. V,
+  # Sec. 8); no departure date computed. That he still sits is also a hand
+  # check: no 2026 appointment other than Tanenbaum's was found.
+  # (Joe approved this call on 2026-12-05: list him as sitting until a hand
+  # check says otherwise.)
+  - id: 023360f0-2c2e-42e7-a766-6897e71c333c
+    office: supreme-court
+    name: Jorge Labarga
+    sources:
+      - https://www.flsenate.gov/usercontent/session/archive/journals/2026/2026-sj-bound-vI.pdf
+
+  # "Today, Governor Ron DeSantis announced the appointment of Judge Renatha
+  # Francis to the Florida Supreme Court. ... Francis will officially take
+  # her seat on the Supreme Court on September 1, 2022." (release dated
+  # 2022-08-05): took_office_on 2022-09-01. Term computed: first general
+  # election at least a year after appointment was 2024-11-05 (Art. V, Sec.
+  # 11(a)); retained then (inferred), so 2025-01-07 to 2031-01-07 (Art. V,
+  # Sec. 10(a)). Next retention vote computed: 2030-11-05.
+  - id: fad87760-c54e-4715-944e-513603a501bd
+    office: supreme-court
+    name: Renatha Francis
+    took_office_on: 2022-09-01
+    terms:
+      - began_on: 2025-01-07
+        ends_on: 2031-01-07
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://www.flgov.com/eog/news/press/2022/governor-ron-desantis-appoints-judge-renatha-francis-serve-florida-supreme-court
+      - https://www.flsenate.gov/usercontent/session/archive/journals/2026/2026-sj-bound-vI.pdf
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+
+  # "May 23 2023 TALLAHASSEE, Fla. — Today, Governor Ron DeSantis appointed
+  # Judge Meredith Sasso to the Florida Supreme Court." Appointed 2023-05-23
+  # (release); first day not read, so no took_office_on. "Justice Meredith
+  # L. Sasso" (Senate Journal, 2026-01-13). Term computed: first general
+  # election at least a year after appointment was 2024-11-05 (Art. V, Sec.
+  # 11(a)); retained then (inferred), so 2025-01-07 to 2031-01-07 (Art. V,
+  # Sec. 10(a)). Next retention vote computed: 2030-11-05.
+  - id: 5276469e-e9aa-41d0-b0df-0467699a65d2
+    office: supreme-court
+    name: Meredith L. Sasso
+    terms:
+      - began_on: 2025-01-07
+        ends_on: 2031-01-07
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://www.flgov.com/eog/news/press/2023/governor-ron-desantis-appoints-judge-meredith-sasso-florida-supreme-court
+      - https://www.flsenate.gov/usercontent/session/archive/journals/2026/2026-sj-bound-vI.pdf
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+
+  # "January 14 2026 SEMINOLE, Fla. —Today, Governor Ron DeSantis announced
+  # the appointment of the Honorable Judge Adam Tanenbaum, of the state's
+  # First District Court of Appeal, to fill the current vacancy on the
+  # Supreme Court of Florida." Appointed 2026-01-14 (release); first day not
+  # read, so no took_office_on and no began_on. The release does not name
+  # the justice he replaced (leads say Charles Canady; hand check). "Justice
+  # Adam Tanenbaum" (Senate Journal, 2026-11-17). Term end computed: 2026-11-03
+  # was under a year after appointment, so the first general election at
+  # least a year later is 2028-11-07, and the term ends "on the first
+  # Tuesday after the first Monday in January of the year following" it,
+  # 2029-01-02 (Art. V, Sec. 11(a)). Next election computed: 2028-11-07, his
+  # first retention vote.
+  - id: 57c2a0df-9aca-4d71-93fd-d3c24ceb30e9
+    office: supreme-court
+    name: Adam Tanenbaum
+    terms:
+      - ends_on: 2029-01-02
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-announces-appointment-judge-adam-tanenbaum-supreme-court
+      - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
       - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3

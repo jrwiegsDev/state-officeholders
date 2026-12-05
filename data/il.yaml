@@ -24,6 +24,9 @@ offices:
     holders_from: curated
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con5.htm
+      # Readable copy added 2026-12-05 because lrb.ilga.gov sends a TLS certificate
+      # without its intermediate; this page states the Governor's term rule.
+      - https://www.illinois.gov/government/executive-branch.html
 
   # Curated: Open States ends Juliana Stratton's term on 2027-01-11 with no
   # successor (checked 2026-12-04).
