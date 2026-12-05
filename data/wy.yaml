@@ -1,0 +1,515 @@
+# Wyoming: its elected state offices.
+#
+# The constitution was read in the Secretary of State's edition
+# (https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf, "Includes All
+# Amendments Through November 18, 2024", "Published by: Chuck Gray, Secretary
+# of State"), linked from the Secretary of State's Publications page as
+# "Wyoming Constitution", on 2026-12-04. Statutes were read in the
+# Legislative Service Office's whole-title PDFs
+# (https://wyoleg.gov/statutes/compress/Title22.pdf for Elections,
+# Title09.pdf for Administration of the Government, Title28.pdf for the
+# Legislature), whose URLs are listed in the wyoleg.gov app's script bundle
+# ("Wyoming Statutes-Files in Download Format"); wyoleg.gov itself is drawn by
+# script.
+#
+# The 2026 results come from the Secretary of State's "2026 Official General
+# Election Results" page
+# (https://sos.wyo.gov/Elections/Docs/2026/2026GeneralResults.aspx), linked
+# from the 2026 Election page as "2026 General Election Official Results",
+# and its statewide summary, headed "Statewide Candidates Official Summary
+# Wyoming General Election - November 3, 2026"
+# (https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf).
+# Certification: the State Canvassing Board certified the 2026 general
+# election on 2026-11-10. Its minutes: "Auditor Kristi Racines moved to
+# certify the statewide abstract for the 2026 General Election, as the
+# official State Canvass. Treasurer Curt Meier seconded the motion, and the
+# motion to certify the statewide abstract passed unanimously." The
+# certificate (page 6): "do hereby certify that the attached is a full, true
+# and correct summary of said canvass ... We hereby affix our signatures this
+# 10th day of November", signed by Chuck Gray, Mark Gordon, Kristi Racines
+# and Curtis E. Meier, Jr.
+# (https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf;
+# a scanned PDF with no text layer, read by eye in a rendered page; hand
+# check). "There were no mandatory recounts triggered by W.S. 22-16-109, or
+# recounts requested by candidates" (page 3). The board "shall review the
+# state abstracts prepared by the secretary of state, compare them with the
+# tabulation and materials prepared by the secretary of state, resolve any
+# tie votes, and certify the abstract as the official state canvass." (W.S.
+# 22-16-118). Wyoming has no runoff.
+#
+# Who runs elections: the elected Secretary of State. "The secretary of state
+# is the chief election officer for the state and shall maintain uniformity
+# in the applications and operations of the election laws of Wyoming. Each
+# county clerk is the chief election officer for the county." (W.S.
+# 22-2-103).
+#
+# No Lieutenant Governor and no joint ticket. The Secretary of State is first
+# in line: "If the governor be impeached, displaced, resign or die, or from
+# mental or physical disease or otherwise become incapable of performing the
+# duties of his office or be absent from the state, the secretary of state
+# shall act as governor until the vacancy is filled or the disability
+# removed." (Const. Art. 4, Sec. 6).
+#
+# Elected statewide executives: five. "There shall be chosen by the qualified
+# electors of the state at the times and places of choosing members of the
+# legislature, a secretary of state, auditor, treasurer, and superintendent
+# of public instruction ... They shall severally hold their offices at the
+# seat of government, for the term of four (4) years and until their
+# successors are elected and duly qualified." (Art. 4, Sec. 11), plus the
+# Governor (Art. 4, Secs. 1 and 3). "At the general election in 1974 and in
+# every fourth (4th) year thereafter, there shall be elected the following
+# officers: one (1) governor, one (1) secretary of state, one (1) state
+# treasurer, one (1) state auditor, one (1) superintendent of public
+# instruction" (W.S. 22-2-105(a)(ii)). The Secretary of State's "2026
+# General Election Statewide Offices on the Ballot" sheet lists "Wyoming
+# Officials – (4 year term) Governor Secretary of State State Auditor State
+# Treasurer Superintendent of Public Instruction"
+# (https://sos.wyo.gov/Elections/Docs/2026/2026_Offices_Up_for_Election.pdf).
+#
+# Ballot: parties nominate. "Major political parties shall participate in the
+# primary election and each shall have a separate party ballot." (W.S.
+# 22-5-202). "On each party ballot the candidate or candidates equal in
+# number to the number to be elected to each office who receive the largest
+# number of votes shall be nominated" (22-5-215). "Minor parties may nominate
+# candidates to be placed on the general election ballot only by party
+# convention." (22-4-303). Independents by petition (22-5-101). Party: the
+# canvass prints "(R)", "(D)", "(C)"; the canvass minutes spell them out
+# ("Republican Eric Barlow defeating Democrat Kenneth R. Casner and
+# Constitution Party candidate Rebecca Bextel", page 3), written below as
+# Republican. The Constitution Party passed 10% for Governor and becomes a
+# major party, nominating by primary from 2028 (minutes, page 4).
+#
+# Terms. Four years for all five offices (Art. 4, Secs. 1 and 11, above). "All
+# state and county officers elected at a general election shall assume their
+# offices on the first Monday in January next following their election."
+# (W.S. 22-2-107). Applied to the calendar that gives 2019-01-07,
+# 2023-01-02, 2027-01-04 and 2031-01-06. The next regular election,
+# 2030-11-05, is computed from "A general election shall be held for all the
+# precincts of this state on the Tuesday next following the first Monday in
+# November of each even-numbered year." (22-2-104(a)) and 22-2-105(a)(ii)
+# (above). No page read announces the 2027 inauguration. Term limit: the
+# Governor only. A person may not "be elected nor serve in that office if ...
+# The person, by the end of the current term of office will have served, or
+# but for resignation, would have served eight (8) or more years in any
+# sixteen (16) year period in the office ... This provision shall apply to the
+# office of governor." (22-5-103(a)(i)); the paragraphs for the other offices
+# were "Repealed By Laws 2005, ch. 241, § 1."
+#
+# Left out because it is appointed:
+# - Attorney General: "The attorney general of the state of Wyoming shall be
+#   appointed by the governor with the advice and consent of the senate"
+#   (W.S. 9-1-601(a), https://wyoleg.gov/statutes/compress/Title09.pdf). "The
+#   Attorney General of the State of Wyoming is appointed by the Governor,
+#   pursuant to Wyo. Stat. Ann. § 9-1-601." (https://ag.wyo.gov/). Open
+#   States files the appointed Attorney General, Keith Kautz (from
+#   2025-07-07), in its executive folder; he is not listed here.
+# Only the five offices above are in Art. 4, Secs. 1 and 11 and W.S.
+# 22-2-105(a)(ii), so Wyoming has no elected lieutenant governor, attorney
+# general, comptroller (the Auditor serves as comptroller), or insurance,
+# agriculture, labor or land commissioner.
+state: WY
+
+offices:
+  # "The executive power shall be vested in a governor, who shall hold his
+  # office for the term of four (4) years and until his successor is elected
+  # and duly qualified." (Art. 4, Sec. 1). "The governor shall be elected by
+  # the qualified electors of the state at the time and place of choosing
+  # members of the legislature." (Art. 4, Sec. 3). W.S. 22-2-107 (quoted at
+  # the top).
+  #
+  # Curated, like the other four: every 2026 result was certified on
+  # 2026-11-10, Open States lists none of the 2027 holders, and it has no
+  # State Auditor, State Treasurer or Superintendent of Public Instruction
+  # (checked 2026-12-04: its executive folder holds only Mark Gordon, Chuck
+  # Gray and the appointed Attorney General).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf
+      - https://wyoleg.gov/statutes/compress/Title22.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf
+    actions:
+      # Linked from the Governor's home page (read in a rendered page). The
+      # URL answers HTTP 200 with the app shell (title "Wyoming Governor Mark
+      # Gordon"); the form itself is drawn by script and was not seen (hand
+      # check).
+      - label: Contact the Governor's office
+        url: https://governor.wyo.gov/contact/governor
+
+  # Art. 4, Sec. 11 (quoted at the top). "The Wyoming Secretary of State is a
+  # Wyoming constitutional elected official holding office for a term of four
+  # years as per Article 4, Section 11 of the Wyoming Constitution."
+  # (https://sos.wyo.gov/AboutUs/DutiesoftheOffice.aspx). The chief election
+  # officer (W.S. 22-2-103) and first in line for governor (Art. 4, Sec. 6),
+  # both quoted at the top.
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf
+      - https://sos.wyo.gov/AboutUs/DutiesoftheOffice.aspx
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf
+    actions:
+      # Linked from the 2026 Election page as "Polling Place Locator". Loaded
+      # HTTP 200 on 2026-12-04: "Wyoming Voter Information Tool", to "Find
+      # out where to vote", "View statewide ballot information" and "Contact
+      # your County Clerk" (the vendor page also shows a leftover heading,
+      # "Missouri's Voter Outreach Center").
+      - label: Find your polling place and ballot information
+        url: https://myelectionday.sos.wyo.gov/WYVOTES/Pages/VOSearch.aspx
+
+  # Art. 4, Sec. 11 (quoted at the top). "One of the five elected officials
+  # for the State of Wyoming, the Auditor serves as the chief comptroller and
+  # payroll officer." (https://sao.wyo.gov/about/). Despite the title, it is
+  # the state's comptroller and payroll office, not an auditor of agencies.
+  - slug: auditor
+    title: State Auditor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf
+      - https://sao.wyo.gov/about/
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf
+    actions:
+      # Linked from the Auditor's home page as "Transparency". Loaded HTTP 200
+      # on 2026-12-04 with the title "State of Wyoming Transparency Site".
+      - label: Search state spending on WyOpen.gov
+        url: https://www.wyopen.gov/
+
+  # Art. 4, Sec. 11 (quoted at the top). "As one of the five statewide
+  # elected officials, the State Treasurer responds to the needs of the
+  # citizens of Wyoming through the various programs and activities required
+  # of the office" (https://statetreasurer.wyo.gov/office/).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf
+      - https://statetreasurer.wyo.gov/office/
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf
+    actions:
+      # The Unclaimed Property Program involves "collecting and holding
+      # unclaimed funds and returning them to the rightful owners or heirs."
+      # Its "Search Unclaimed Property" link goes to a vendor-hosted search,
+      # https://wyoming.findyourunclaimedproperty.com/app/claim-search
+      # (loaded HTTP 200, title "Wyoming Unclaimed Property – Official State
+      # Site").
+      - label: Search for unclaimed property
+        url: https://statetreasurer.wyo.gov/unclaimed-property/
+
+  # "The general supervision of the public schools shall be entrusted to the
+  # state superintendent of public instruction, whose powers and duties shall
+  # be prescribed by law." (Art. 7, Sec. 14). Elected under Art. 4, Sec. 11
+  # (quoted at the top), on a party ballot. "The Wyoming Department of
+  # Education is led by the State Superintendent of Public Instruction, which
+  # is one of five statewide elected officials in Wyoming. The Superintendent
+  # serves for four years" (https://edu.wyoming.gov/about/leadership/).
+  - slug: superintendent-of-public-instruction
+    title: Superintendent of Public Instruction
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf
+      - https://edu.wyoming.gov/about/leadership/
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf
+    actions:
+      # Loaded HTTP 200 on 2026-12-04: "A school accountability system
+      # provides information about the quality of education received by
+      # Wyoming students".
+      - label: Look up your school's performance report
+        url: https://edu.wyoming.gov/data/accountability-reports/
+
+  # "The legislative power shall be vested in a senate and house of
+  # representatives, which shall be designated 'the legislature of the State
+  # of Wyoming.'" (Art. 3, Sec. 1). "Senators shall be elected for the term of
+  # four (4) years and representatives for the term of two (2) years." (Art.
+  # 3, Sec. 2). "There shall be one (1) senator elected from each legislative
+  # district as specified in subsection (b) of this section. ... (xxxi)
+  # Senate District 31 – House Districts 43 and 61." (W.S. 28-2-118): 31
+  # single-member districts, each made of two House districts except Senate
+  # Districts 21 and 22, which 28-2-118(b) lists alone. Staggered by district
+  # number: "Members for senate districts designated as odd-numbered
+  # districts in W.S. 28-2-118(b) shall be elected for a term of four (4)
+  # years at the 2022 general election. ... Members for senate districts
+  # designated as even-numbered districts ... shall be elected for a term of
+  # four (4) years at the 2024 general election." (28-2-117(b)). So 2026
+  # elected the odd-numbered districts, plus Senate District 6 for the rest of
+  # its term ("Wyoming State Senate Odd Numbered Districts * (4 year term) ...
+  # * The Sixth Senate District will hold an election to fill the remainder of
+  # an unexpired term.", Offices on the Ballot sheet); the canvass minutes
+  # count "the 17 State Senate races". "their term of office shall begin on
+  # the first Monday of January thereafter" (Art. 3, Sec. 5), so the members
+  # elected 2026-11-03 take office 2027-01-04, computed from that rule. Open
+  # States names the districts "1" to "31", plain numbers. Governor-elect
+  # Barlow holds Senate District 23, an odd district on the 2026 ballot, so
+  # his Senate term ends as his term as Governor begins.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf
+      - https://wyoleg.gov/statutes/compress/Title28.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/2026_Offices_Up_for_Election.pdf
+
+  # "Two Year Term.-At every general election there shall be elected the
+  # number of representatives in congress to which this state is entitled and
+  # members of the Wyoming house of representatives" (W.S. 22-2-105(a)(i)).
+  # "There shall be one (1) representative elected from each legislative
+  # district as specified in subsection (b) of this section." (28-2-119(a)):
+  # 62 single-member districts, all elected every even year (the canvass
+  # minutes count "the 62 State House races"). Terms as for the Senate (Art.
+  # 3, Sec. 5), so the members elected 2026-11-03 take office 2027-01-04,
+  # computed from that rule. "The Wyoming Legislature is a 93-member citizen
+  # legislature" (https://wyoleg.gov/Legislature/LegislatureAbout, read in a
+  # rendered page). Open States names the districts "1" to "62", plain
+  # numbers. Open States lists Superintendent-elect Harshman as the
+  # representative for District 37; every House term elected in 2024 ends
+  # 2027-01-04, as his term as Superintendent begins.
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf
+      - https://wyoleg.gov/statutes/compress/Title22.pdf
+      - https://wyoleg.gov/statutes/compress/Title28.pdf
+
+holders:
+  # Term dates are computed from W.S. 22-2-107 ("on the first Monday in
+  # January next following their election"; see the top), except where a
+  # quote below states them: current terms run 2023-01-02 to 2027-01-04, and
+  # the terms won on 2026-11-03 run 2027-01-04 to 2031-01-06. Every 2026
+  # result was certified by the State Canvassing Board on 2026-11-10 (minutes
+  # quoted at the top). The next election, 2030-11-05, is computed from W.S.
+  # 22-2-104(a) and 22-2-105(a)(ii). Ids are Open States' where it lists the
+  # person, in any folder (an id is the person); otherwise new.
+
+  # "Mark Gordon was elected Wyoming's 33rd Governor on Nov. 6, 2018. He was
+  # sworn into office on January 7, 2019, and re-elected on November 8, 2022"
+  # (Governor's biography, read in a rendered page). That states
+  # took_office_on; Open States also starts his role 2019-01-07. His current
+  # term, 2023-01-02 to 2027-01-04, is computed from W.S. 22-2-107. Still
+  # serving: "Governor Mark Gordon (R-WY) has signed Executive Order 2026-012"
+  # (release of December 03, 2026, read in a rendered page). 2022 results:
+  # "Wyoming General Election - November 8, 2022 Governor Mark Gordon (R)".
+  # Term-limited (W.S. 22-5-103(a)(i), quoted at the top), so no next
+  # election. Open States id from its executive folder.
+  - id: d832b435-0a83-49ba-abd8-6ce265eb52ef
+    office: governor
+    name: Mark Gordon
+    party: Republican
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+    sources:
+      - https://governor.wyo.gov/markgordon
+      - https://governor.wyo.gov/news-releases
+      - https://sos.wyo.gov/Elections/Docs/2022/Results/General/2022_General_Statewide_Candidates_Summary.pdf
+
+  # Open seat. 2026 results: "Governor Eric Barlow (R) Kenneth R. Casner (D)
+  # Rebecca Bextel (C) Write-Ins ... Total 128,496 27,472 31,444 1,212"
+  # (page 3 of 7). Canvass minutes: "for Wyoming Governor, with Republican
+  # Eric Barlow defeating Democrat Kenneth R. Casner and Constitution Party
+  # candidate Rebecca Bextel" (page 3). Certified 2026-11-10. took_office_on
+  # and the term, 2027-01-04 to 2031-01-06, are computed from W.S. 22-2-107.
+  # He is the sitting senator for District 23 ("Senate: District 23,
+  # 2023-Present", https://wyoleg.gov/Legislators/2026/S/1995, read in a
+  # rendered page). Open States id from its legislature folder, his current
+  # Senate record; it also has a retired duplicate for him (d54d2b39-...).
+  - id: afa67bb0-3191-4dce-94ab-ddb3a9e7475c
+    office: governor
+    name: Eric Barlow
+    party: Republican
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf
+
+  # "Chuck Gray was elected Wyoming's 24th Secretary of State in 2022." The
+  # page gives only the year, so took_office_on and the current term,
+  # 2023-01-02 to 2027-01-04, are computed from W.S. 22-2-107. 2022 results:
+  # "Secretary of State Chuck Gray (R) Write-Ins Overvotes Undervotes". He did
+  # not run for the office in 2026: he won the U.S. House seat ("for United
+  # States Representative, with Republican Chuck Gray defeating Democrat Lisa
+  # Kinney", canvass minutes, page 3). That federal term begins 2027-01-03, a
+  # day before his successor takes office under 22-2-107, so the office may be
+  # vacant for a day; no resignation was found (the Secretary of State's media
+  # list through 2026-11-30 has none). A vacancy in a state office other than
+  # governor is filled by the Governor from three names chosen by the last
+  # incumbent's party state central committee (W.S. 22-18-111(a)(i)); if
+  # anyone is appointed, add a row. Open States id from its executive folder,
+  # his current-office record; it also has a retired duplicate for him
+  # (11bc0b6a-...).
+  - id: fc4a66ba-5fc1-47e2-8e8a-4fec762c7af6
+    office: secretary-of-state
+    name: Chuck Gray
+    party: Republican
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+    sources:
+      - https://sos.wyo.gov/AboutUs/AboutSecretary.aspx
+      - https://sos.wyo.gov/Elections/Docs/2022/Results/General/2022_General_Statewide_Candidates_Summary.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf
+
+  # Open seat. 2026 results: "Secretary of State Robert Short (R) Bryan
+  # McCarty (D) Tamara Trujillo (C) Write-Ins ... Total 124,940 43,877 15,507
+  # 452" (page 4 of 7). Canvass minutes: "for Wyoming Secretary of State,
+  # with Republican Robert Short defeating Democrat Bryan McCarty and
+  # Constitution Party candidate Tamara Trujillo" (page 3). Certified
+  # 2026-11-10. took_office_on and the term, 2027-01-04 to 2031-01-06, are
+  # computed from W.S. 22-2-107. Open States has no record of him in data/wy,
+  # so the id is new.
+  - id: 0963ef12-e589-4ba7-aec5-9cb09f2a5855
+    office: secretary-of-state
+    name: Robert Short
+    party: Republican
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf
+
+  # Re-elected unopposed, so her row lists both terms. 2018 results:
+  # "Wyoming General Election - November 6, 2018 State Auditor Kristi Racines
+  # (R) Jeff Dockter (D)"; the Auditor's page lists her predecessor as
+  # "Cynthia Cloud, 2011–2019". took_office_on, 2019-01-07, is computed from
+  # W.S. 22-2-107 for the 2018 win; her pages give no day. 2022 results:
+  # "State Auditor Kristi Racines (R) Write-Ins Overvotes Undervotes". 2026
+  # results: "State Auditor Kristi Racines (R) ... Total 155,806 2,522 25
+  # 33,360" (page 5 of 7); canvass minutes: "for State Auditor, with
+  # Republican Kristi Racines winning election unopposed" (page 3). Certified
+  # 2026-11-10. Both terms are computed from 22-2-107. Open States has no
+  # record of her in data/wy, so the id is new.
+  - id: 4cb40648-c9bf-4edd-9f50-ab47e8696478
+    office: auditor
+    name: Kristi Racines
+    party: Republican
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sao.wyo.gov/
+      - https://sao.wyo.gov/about/
+      - https://sos.wyo.gov/Elections/Docs/2018/Results/General/2018_Statewide_Candidates_Summary.pdf
+      - https://sos.wyo.gov/Elections/Docs/2022/Results/General/2022_General_Statewide_Candidates_Summary.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf
+
+  # Re-elected, so his row lists both terms. "The Honorable Curtis E. Meier,
+  # Jr. was sworn in as the 31st Treasurer of the State of Wyoming on January
+  # 7th, 2019." That states took_office_on, matching W.S. 22-2-107; both terms
+  # are computed from that rule. 2022 results: "State Treasurer Curt Meier (R)
+  # Write-Ins Overvotes Undervotes". 2026 results: "State Treasurer Curt
+  # Meier (R) ... Total 155,028 3,230 21 33,434" (page 6 of 7). Certified
+  # 2026-11-10. The name is written as his office writes it; the ballot
+  # prints "Curt Meier". Open States id from its retired folder: "Curt
+  # Meier", a Republican Wyoming senator (District 3) whose role ends
+  # 2019-01-06, the day before he became Treasurer.
+  - id: 232462b1-3d3f-4131-a8ce-040c1f336528
+    office: treasurer
+    name: Curtis E. Meier, Jr.
+    party: Republican
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://statetreasurer.wyo.gov/office/
+      - https://sos.wyo.gov/Elections/Docs/2022/Results/General/2022_General_Statewide_Candidates_Summary.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf
+
+  # "Megan Degenfelder was elected Wyoming's State Superintendent of Public
+  # Instruction in 2022". The page gives only the year, so took_office_on and
+  # the current term, 2023-01-02 to 2027-01-04, are computed from W.S.
+  # 22-2-107. 2022 results: "Superintendent of Public Instruction Megan
+  # Degenfelder (R) Sergio A. Maldonado, Sr. (D)". She was not on the 2026
+  # ballot for the office, so no next election. Open States has no record of
+  # her in data/wy, so the id is new.
+  - id: 0ff650c5-dfee-4b47-8dae-0c98da1e0602
+    office: superintendent-of-public-instruction
+    name: Megan Degenfelder
+    party: Republican
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+    sources:
+      - https://edu.wyoming.gov/about/leadership/
+      - https://sos.wyo.gov/Elections/Docs/2022/Results/General/2022_General_Statewide_Candidates_Summary.pdf
+
+  # Open seat. 2026 results: "Superintendent of Public Instruction Steve
+  # Harshman (R) Ana Cordova (D) Write-Ins ... Total 136,763 45,322 1,649"
+  # (page 7 of 7). Canvass minutes: "Superintendent of Public Instruction,
+  # with Republican Steve Harshman Defeating Democrat Ana Cordova" (page 3).
+  # Certified 2026-11-10. took_office_on and the term, 2027-01-04 to
+  # 2031-01-06, are computed from W.S. 22-2-107. Open States id from its
+  # legislature folder (a sitting representative, House District 37).
+  - id: 1f6a3489-e152-487f-852a-23fc40a22185
+    office: superintendent-of-public-instruction
+    name: Steve Harshman
+    party: Republican
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf
