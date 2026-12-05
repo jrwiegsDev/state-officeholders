@@ -117,6 +117,8 @@
 # Code 39.9 (above) lists exactly seven elected state officers, and the 2026
 # canvass has no other statewide executive race, so Iowa has no elected
 # comptroller, labor or land commissioner.
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch03-ia.md.
 state: IA
 
 offices:
@@ -362,6 +364,99 @@ offices:
       - https://www.legis.iowa.gov/docs/code/41.1.pdf
       - https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch03-ia.md.
+  #
+  # Iowa elects no commission, so none is an office here. The Iowa Utilities
+  # Commission (the Iowa Utilities Board until 2024-07-01) is appointed: "The
+  # commission shall consist of three members appointed by the governor and
+  # subject to confirmation by the senate, not more than two of whom shall be
+  # from the same political party. Each member appointed shall serve for
+  # six-year staggered terms" (Iowa Code 474.1(1),
+  # https://www.legis.iowa.gov/docs/code/474.1.pdf, read 2026-12-05). The
+  # commission's own page: "IUC Commissioners are appointed by the governor
+  # and subject to confirmation by the senate."
+  # (https://iuc.iowa.gov/about/commissioners, read 2026-12-05). Its history
+  # page dates the change from the old Railroad Commission's "three elected
+  # commissioners": "Also in 1963, the commission terms were extended from
+  # two years to six years and the positions became appointed rather than
+  # elected." and "The name change to IUC became effective July 1, 2024"
+  # (https://iuc.iowa.gov/about/iuc-history, read 2026-12-05). The 2026
+  # canvass packet has no commission race, and Code 39.9 lists only the seven
+  # executive officers (see the top).
+  #
+  # Supreme Court, the court of last resort. "The supreme court consists of
+  # seven justices. ... Justices of the supreme court shall be nominated and
+  # appointed and shall stand for retention in office as provided in chapter
+  # 46." (Code 602.4101). "The Supreme Court is the highest court in the
+  # state with jurisdiction to review the decisions of all inferior courts."
+  # (Iowa Official Register 2025-2026, Register p. 101,
+  # https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf).
+  #
+  # Merit selection, then retention, so selection is retention: no justice
+  # ever runs against an opponent. "Vacancies in the supreme court and
+  # district court shall be filled by appointment by the governor from lists
+  # of nominees submitted by the appropriate judicial nominating commission.
+  # Three nominees shall be submitted for each supreme court vacancy" (Const.
+  # Art. V, Sec. 15). "Judges shall serve for one year after appointment and
+  # until the first day of January following the next judicial election
+  # after the expiration of such year. They shall at such judicial election
+  # stand for retention in office on a separate ballot ... they shall, at the
+  # judicial election next before the end of each term, stand again for
+  # retention on such ballot." (Art. V, Sec. 17). A justice "must receive
+  # more affirmative than negative votes to be retained in office" (Code
+  # 46.24(1)). Term: "The regular term of office of judges of the supreme
+  # court retained at a judicial election shall be eight years ... from the
+  # expiration of their initial or previous regular term as the case may
+  # be." (Code 46.16(1)(b)).
+  #
+  # Ballot nonpartisan: a separate judicial ballot with no party and no
+  # opponents, "STATE OF IOWA JUDICIAL BALLOT ... SUPREME COURT Shall the
+  # following judges of the supreme court be retained in office? CANDIDATE'S
+  # NAME YES ☐ NO ☐" (Code 46.21), on a separate ballot or a distinct heading
+  # of the optical scan ballot (Code 46.22). Judicial elections are held "at
+  # the time of the general election" (Code 46.17). Statewide, with no
+  # districts and no seat labels: the State Commissioner certifies the
+  # justices "to be voted on in each county" (Code 46.21).
+  #
+  # Chief justice: a note, not a seat. "At the first meeting in each
+  # odd-numbered year, the justices of the supreme court by majority vote
+  # shall designate one justice as chief justice, to serve for a two-year
+  # term" (Code 602.4103, https://www.legis.iowa.gov/docs/code/602.4103.pdf).
+  # Susan K. Christensen is chief justice in the 2025 State Roster; the next
+  # designation falls at the court's first meeting of 2027.
+  #
+  # Retirement: "The mandatory retirement age is seventy-eight years for all
+  # justices of the supreme court" (Code 602.1610(1)(a), as amended by 2025
+  # Acts, ch. 101, for judicial officers retiring on or after July 1, 2025;
+  # https://www.legis.iowa.gov/docs/code/602.1610.pdf). No date is computed
+  # from it.
+  #
+  # No action link. The court's own sites, www.iowacourts.gov and
+  # iowacourts.gov, are closed to tools: their robots.txt
+  # (https://www.iowacourts.gov/robots.txt) has a Cloudflare-managed
+  # `User-agent: Claude-Web` group with `Disallow: /`. The Iowa Courts
+  # Online docket search (www.iowacourts.state.ia.us) is on another domain,
+  # so it is open under the sibling-host rule Joe chose on 2026-12-05, but
+  # it is not used: its search page answered HTTP 500 and it was not
+  # confirmed to cover Supreme Court cases. The opinions page the Register
+  # names (Register p. 104) is a hand check.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: retention
+    term_years: 8
+    holders_from: curated
+    sources:
+      - https://www.legis.iowa.gov/docs/code/602.4101.pdf
+      - https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf
+      - https://www.legis.iowa.gov/docs/code/46.16.pdf
+      - https://www.legis.iowa.gov/docs/code/46.21.pdf
+      - https://www.legis.iowa.gov/docs/code/46.22.pdf
+      - https://www.legis.iowa.gov/docs/code/46.17.pdf
+      - https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf
+
 holders:
   # Term dates are computed from the rules quoted at the top (Art. IV, Sec.
   # 15 for the Governor and Lieutenant Governor; Art. IV, Sec. 22 for the
@@ -571,3 +666,212 @@ holders:
     next_election_kind: contested
     sources:
       - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-735aa708046246fcbb1031936f9d70a0.pdf
+
+  # Supreme Court (pass 2). The seven justices, from the 2025 State Roster,
+  # Judicial Branch, "JUSTICES OF THE SUPREME COURT ... (Judges listed
+  # according to seniority) Name City Term Ending"
+  # (https://www.legis.iowa.gov/docs/publications/ROSTR/1594670.pdf, PDF page
+  # 14, read 2026-12-05). The same list is in the 2025-2026 Official Register
+  # (Register p. 112, https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf),
+  # with a biography of each justice on Register pp. 104-107. Names are
+  # spelled as the Roster writes them. No party (nonpartisan ballot) and no
+  # seat labels (no numbered seats; the chief justice is chosen by the
+  # justices, so it is not a seat).
+  #
+  # Still serving? The newest official list of justices, the 2025 Roster,
+  # "reflects appointments generally reported through November 2025", so
+  # confirming that all seven still sit in December 2026, with no seat
+  # vacant, is a hand check (the court's site is closed to tools; see the
+  # office). The Governor's releases show no Supreme Court appointment since
+  # 2022-07-27.
+  #
+  # No justice was on the 2026 ballot: the 2026-11-24 Board of Canvass packet
+  # (https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-735aa708046246fcbb1031936f9d70a0.pdf)
+  # holds 87 retention certificates, all for lower-court judges ("Court of
+  # Appeals Judge - John M. Sandy" is the first), and none for the Supreme
+  # Court. So there is no holder-elect.
+  #
+  # took_office_on is left out for all seven: the pages read give only the
+  # appointment year or month, or the Governor's announcement date, and an
+  # announcement is not a first day.
+  #
+  # Terms. A term serves up to, not including, ends_on, so each ends_on is
+  # the day after the Roster's "Term Ending" date ("December 31, 2028" gives
+  # ends_on 2029-01-01). Each began_on is the day after the previous term
+  # ended, computed from Code 46.16(1)(b): the regular term runs "from the
+  # expiration of their initial or previous regular term"
+  # (https://www.legis.iowa.gov/docs/code/46.16.pdf). The earlier Rosters
+  # give the previous term ends: 2019
+  # (https://www.legis.iowa.gov/docs/publications/ROSTR/1124988.pdf), 2021
+  # (.../1286556.pdf), 2022 (.../1368477.pdf), 2023 (.../1446146.pdf). Only
+  # May's start is stated (on his 2024 retention certificate), and it matches
+  # the rule.
+  #
+  # Next elections, computed: a justice stands "at the judicial election next
+  # before the end of each term" (Const. Art. V, Sec. 17), held "at the time
+  # of the general election" (Code 46.17), which "shall be held throughout
+  # the state on the first Tuesday after the first Monday in November of each
+  # even-numbered year" (Code 39.1,
+  # https://www.legis.iowa.gov/docs/code/39.1.pdf). With terms ending
+  # 2028-12-31, 2030-12-31 and 2032-12-31, that gives 2028-11-07, 2030-11-05
+  # and 2032-11-02. No official page read states them.
+  #
+  # Ids: Open States lists none of the seven in data/ia (executive lists only
+  # Bird, Cournoyer, Reynolds and Pate; none of the 257 files in retired
+  # matches; checked 2026-12-05), so each id is new.
+
+  # "Justice Waterman, Davenport, was appointed to the Supreme Court in 2011.
+  # ... His current term expires December 31, 2028." (Register). 2025
+  # Roster: "Thomas D. Waterman ... Davenport ... December 31, 2028". His
+  # previous term ended "December 31, 2020" (2019 Roster), and the 2021
+  # Roster shows "December 31, 2028", so he was retained in 2020. began_on
+  # 2021-01-01 computed from Code 46.16(1)(b); ends_on 2029-01-01 and
+  # next_election 2028-11-07 computed (see above).
+  - id: c6c4263d-e01a-477e-800f-67545b6c91b2
+    office: supreme-court
+    name: Thomas D. Waterman
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1594670.pdf
+      - https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1124988.pdf
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1286556.pdf
+
+  # "Justice Mansfield, Des Moines, was appointed to the Supreme Court in
+  # 2011. ... His current term expires December 31, 2028." (Register). 2025
+  # Roster: "Edward M. Mansfield ... Des Moines ... December 31, 2028". His
+  # previous term ended "December 31, 2020" (2019 Roster). began_on
+  # 2021-01-01 computed from Code 46.16(1)(b); ends_on 2029-01-01 and
+  # next_election 2028-11-07 computed (see above).
+  - id: d629ef11-8530-4ed9-be02-aba3c3bc0d22
+    office: supreme-court
+    name: Edward M. Mansfield
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1594670.pdf
+      - https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1124988.pdf
+
+  # Chief Justice (chosen by the justices under Code 602.4103; see the
+  # office). 2025 Roster: "Susan K. Christensen, Chief Justice ... Harlan
+  # ... December 31, 2028". "Chief Justice Christensen, Harlan, was appointed
+  # to the Supreme Court in 2018. ... Her current term expires December 31,
+  # 2028." (Register). Her initial term ended "December 31, 2020" (2019
+  # Roster). began_on 2021-01-01 computed from Code 46.16(1)(b); ends_on
+  # 2029-01-01 and next_election 2028-11-07 computed (see above).
+  - id: 55a94c5b-2350-4694-b18b-fb3f13a3c03b
+    office: supreme-court
+    name: Susan K. Christensen
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1594670.pdf
+      - https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1124988.pdf
+
+  # "In 2013, he was appointed to the Iowa Court of Appeals. In 2019, he was
+  # appointed to the Supreme Court. ... His current term expires December
+  # 31, 2028." (Register). 2025 Roster: "Christopher L. McDonald ... Des
+  # Moines ... December 31, 2028". His initial term ended "December 31,
+  # 2020" (2019 Roster). began_on 2021-01-01 computed from Code 46.16(1)(b);
+  # ends_on 2029-01-01 and next_election 2028-11-07 computed (see above).
+  - id: fcac8cdd-a953-47b2-bef2-53e24876c283
+    office: supreme-court
+    name: Christopher L. McDonald
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1594670.pdf
+      - https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1124988.pdf
+
+  # Appointment announced 2020-01-28 (an announcement, not her first day):
+  # "Gov. Kim Reynolds today announced her appointment of Dana Oxley as a
+  # justice of the Iowa Supreme Court ... She fills the vacancy that arose
+  # because of the death of Chief Justice Mark Cady." "Justice Oxley, Iowa
+  # City, was appointed to the Supreme Court in January 2020. ... Her
+  # current term expires December 31, 2030." (Register). 2025 Roster: "Dana
+  # L. Oxley ... Iowa City ... December 31, 2030". Her initial term ended
+  # "December 31, 2022" (2021 and 2022 Rosters), so she was retained in 2022.
+  # began_on 2023-01-01 computed from Code 46.16(1)(b); ends_on 2031-01-01
+  # and next_election 2030-11-05 computed (see above).
+  - id: 6ac82c19-0741-45dc-b268-402f3d0c520b
+    office: supreme-court
+    name: Dana L. Oxley
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1594670.pdf
+      - https://governor.iowa.gov/press-release/2020-01-28/gov-reynolds-appoints-dana-oxley-supreme-court
+      - https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1368477.pdf
+
+  # Appointment announced 2020-04-03 (an announcement, not his first day):
+  # "Gov. Kim Reynolds today announced her appointment of Matthew McDermott
+  # as a justice of the Iowa Supreme Court. ... He fills the vacancy that
+  # arose because of the retirement of Justice David Wiggins." "Justice
+  # McDermott, Des Moines, was appointed to the Supreme Court in April 2020.
+  # ... His current term expires December 31, 2030." (Register). 2025
+  # Roster: "Matthew C. McDermott ... Des Moines ... December 31, 2030". His
+  # initial term ended "December 31, 2022" (2021 and 2022 Rosters). began_on
+  # 2023-01-01 computed from Code 46.16(1)(b); ends_on 2031-01-01 and
+  # next_election 2030-11-05 computed (see above).
+  - id: 0330c472-229b-420e-a9fe-d20674b23ab9
+    office: supreme-court
+    name: Matthew C. McDermott
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1594670.pdf
+      - https://governor.iowa.gov/press-release/2020-04-03/gov-reynolds-appoints-matthew-mcdermott-ia-supreme-court
+      - https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf
+
+  # Appointment announced 2022-07-27 (an announcement, not his first day):
+  # "Gov. Kim Reynolds today announced her appointment of David May as a
+  # justice of the Iowa Supreme Court ... He fills the vacancy that arose
+  # because of the retirement of Justice Brent Appel." Retained 2024-11-05,
+  # certified: the 2024-12-02 Board of Canvass packet's Certificate of
+  # Election (PDF page 665): "It is hereby certified that, at an election
+  # held on Tuesday, November 05, 2024, Supreme Court Justice - David May was
+  # retained to the office for the term of 8 years, from Wednesday, January
+  # 01, 2025." Abstract of Votes (PDF page 465): "Supreme Court Justice -
+  # David May Yes No Received Seven Hundred and Seventy-Six Thousand Four
+  # Hundred and Seventy-Two (776,472) votes Received Four Hundred and Fifty
+  # Thousand Three Hundred and Seventy-Three (450,373) votes". The minutes
+  # record the Board's adoption of the canvass ("Nays: None", 2024-12-02).
+  # 2025 Roster: "David N. May ... Des Moines ... December 31, 2032".
+  # began_on is the certificate's; ends_on 2033-01-01 and next_election
+  # 2032-11-02 computed (see above).
+  - id: 3e501ea4-33a3-4334-9348-9491414f420b
+    office: supreme-court
+    name: David N. May
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: retention
+    sources:
+      - https://www.legis.iowa.gov/docs/publications/ROSTR/1594670.pdf
+      - https://governor.iowa.gov/press-release/2022-07-27/gov-reynolds-appoints-david-may-supreme-court
+      - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-970af300230e49f4a38af865c7c6f3e2.pdf
+      - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Minutes-970af300230e49f4a38af865c7c6f3e2.pdf
