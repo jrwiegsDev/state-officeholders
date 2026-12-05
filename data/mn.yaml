@@ -118,9 +118,17 @@ offices:
   # 2027 term for anyone (checked 2026-12-04). The Governor-elect is named on
   # an official page, so both rows are listed below.
   #
-  # No action link: mn.gov's robots.txt sets "Visit-time: 0000-1200" (GMT),
-  # and the research ran outside that window, so the Governor's site was not
-  # fetched (hand check).
+  # The office's own site, read 2026-12-05 inside mn.gov's robots.txt
+  # Visit-time window (0000-1200 GMT), describes the two offices together:
+  # "Governor Walz and Lieutenant Governor Flanagan are working to make
+  # Minnesota the best state in the country for kids, invest in our state's
+  # economic future, protect Minnesotans' health and safety, and provide tax
+  # cuts to Minnesotans across the state." (https://mn.gov/governor/).
+  #
+  # No action link: the home page links "Contact Us" to
+  # https://mn.gov/governor/connect/contact-us/contact-form.jsp, but that
+  # page and every page past the home page answered with a Radware bot
+  # CAPTCHA, so it was not confirmed to load (hand check).
   - slug: governor
     title: Governor
     category: statewide
@@ -155,7 +163,8 @@ offices:
   # see the top). Once read, this office should turn `curated`, with
   # Flanagan's row ending 2027-01-04 and the winner's row from 2027-01-04.
   #
-  # No action link (mn.gov not fetched, as for the Governor).
+  # No action link: the Governor's site serves both offices, and its contact
+  # page answered with a CAPTCHA (see the Governor).
   - slug: lieutenant-governor
     title: Lieutenant Governor
     category: statewide

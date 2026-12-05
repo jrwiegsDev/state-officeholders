@@ -1,0 +1,442 @@
+# Utah: its elected state offices.
+#
+# The constitution and the Utah Code were read on the Legislature's site,
+# le.utah.gov, as whole-document XML (the section pages under /xcode/ load
+# their text by script): the constitution at
+# https://le.utah.gov/xcode/UC_1800010118000101.xml and each code title at
+# https://le.utah.gov/xcode/Title<N>/C<N>_1800010118000101.xml (Title 20A,
+# the Election Code; Title 36, Legislature; Title 67, State Officers), on
+# 2026-12-04.
+#
+# Who runs elections: the elected Lieutenant Governor. Utah has no Secretary
+# of State. The Lieutenant Governor shall "serve as the chief election
+# officer of the state", and "As the chief election officer, the lieutenant
+# governor shall: exercise oversight, and general supervisory authority, over
+# all elections; exercise direct authority over the conduct of elections for
+# federal, state, and multicounty officers and statewide or multicounty
+# ballot propositions" (Utah Code 67-1a-2). "When required by local, state,
+# federal, or international law, the lieutenant governor is hereby
+# designated the secretary of state of Utah ... Any reference in the laws of
+# the state to the office of the secretary of state is a reference to the
+# office of lieutenant governor." (67-1a-6). "The lieutenant governor is the
+# election official for all statewide elections and the county clerk of each
+# county is the election official for elections in that county."
+# (https://vote.utah.gov/current-election-information/).
+#
+# Results are certified by the State Board of Canvassers: "The state
+# auditor, the state treasurer, and the attorney general are the state board
+# of canvassers", meeting "on the fourth Monday of November, at noon"; the
+# Lieutenant Governor, "as secretary of the board", files the report and
+# issues certificates of election (20A-4-306). The 2026 state canvass
+# (https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf):
+# "The undersigned members of the State Board of Canvassers certify that
+# they met pursuant to Utah Code Annotated section 20A-4-306 at noon on
+# Monday, November 23, 2026 ... and that the attached report contains the
+# official number of votes cast in the 2026 General Election." Signed "Derek
+# Brown, Attorney General", "Tina M. Cannon, State Auditor", "Marlo M. Oaks,
+# State Treasurer" (page 1, read in a rendered page). The Lieutenant
+# Governor's news item of 2026-11-23: "the state board of canvassers met to
+# review, and voted unanimously to certify the 2026 General Election
+# results." (https://ltgovernor.utah.gov/uncategorized/2026-general-election-canvass/).
+# The results site's JSON (electionresults.utah.gov) still said
+# "isOfficialResults":false on 2026-11-30; the signed canvass, not that flag,
+# is the certification. Utah has no runoff: "The candidates respectively
+# having the highest number of votes cast for the office voted for shall be
+# elected" (Const. Art. VII, Sec. 2).
+#
+# No statewide executive office was on the 2026 ballot. The Lieutenant
+# Governor's certified candidate list has only the sections "FEDERAL
+# OFFICE", "STATE SENATOR", "STATE REPRESENTATIVE", "STATE BOARD OF
+# EDUCATION MEMBER", "NON-PARTISAN JUDICIAL RETENTION ELECTIONS" and
+# "PROPOSED CONSTITUTIONAL AMENDMENTS"
+# (https://vote.utah.gov/wp-content/uploads/2026/09/2026-General-Election-Certification-Amended-09-21.pdf,
+# certified "this 21st day of September, 2026"), and the state canvass
+# "contains the final results of the November 3, 2026, General Election for
+# federal, legislative, and state board of education offices". No vacancy
+# election was held: all five executives elected in 2024 still hold office.
+# So there are no holders-elect for any statewide office.
+#
+# Governor and Lieutenant Governor: a joint ticket, formed before the
+# primary. "In the election the names of the candidates for Governor and
+# Lieutenant Governor for each political party shall appear together on the
+# ballot and the votes cast for a candidate for Governor shall be considered
+# as also cast for the candidate for Lieutenant Governor." (Art. VII, Sec.
+# 2). Each lieutenant governor candidate must "submit a letter from a
+# candidate for governor who has received certification for the
+# primary-election ballot under Section 20A-9-403 that names the lieutenant
+# governor candidate as a joint-ticket running mate" (20A-9-202).
+#
+# Ballot: parties nominate. "Candidates for elective office that are to be
+# filled at the next regular general election shall be nominated in a
+# regular primary election by direct vote of the people" (20A-9-403(1)(a)),
+# reached by convention, signatures or both: "an individual may only seek
+# the nomination of the qualified political party by using a method
+# described in Section 20A-9-407, Section 20A-9-408, or both" (20A-9-406).
+# A ballot may not denote "affiliation between a registered political party
+# ... and a candidate for elective office who is not nominated in the manner
+# prescribed in this section" (20A-9-403). Party: the 2024 state canvass
+# prints "(REP)" and "(DEM)" beside names
+# (https://vote.utah.gov/wp-content/uploads/2025/02/2024-General-Election-Statewide-Canvass-2.pdf),
+# written below as Republican.
+#
+# Terms. "The elective constitutional officers of the Executive Department
+# shall consist of Governor, Lieutenant Governor, State Auditor, State
+# Treasurer, and Attorney General. Each officer shall: hold office for four
+# years beginning on the first Monday of January next after their election"
+# (Art. VII, Sec. 1). The Election Code's list agrees: at the regular general
+# election voters choose "governor, lieutenant governor, attorney general,
+# state treasurer, and state auditor" (20A-1-201), held "on the first Tuesday
+# after the first Monday in November of each even-numbered year". All five
+# were elected 2024-11-05. Applied to the calendar that gives current terms
+# of 2025-01-06 to 2029-01-01 (the first Monday of January 2029 is New Year's
+# Day) and a next election of 2028-11-07, each computed from those rules. The
+# 2025-01-06 start is also stated: "Monday, Jan. 6 10:45 a.m. Private Oath of
+# Office Ceremony" on the Governor's schedule
+# (https://governor.utah.gov/press/news-release-gov-spencer-j-cox-and-lt-gov-deidre-m-henderson-public-schedule-1-6-25-1-10-25/).
+# No term limit for the executives was found in Art. VII.
+#
+# Vacancies: an Auditor, Treasurer or Attorney General vacancy is filled by
+# the Governor "from the same political party as the removed person" (Art.
+# VII, Sec. 10), choosing "from three persons nominated by the state central
+# committee of the same political party as the prior officeholder", and "the
+# vacancy shall be filled for the unexpired term at the next regular general
+# election" (20A-1-504).
+#
+# Left out because there is none or it is appointed:
+# - Secretary of State: none. The Lieutenant Governor "is hereby designated
+#   the secretary of state of Utah" (67-1a-6, quoted above,
+#   https://le.utah.gov/xcode/Title67/C67_1800010118000101.xml).
+# - State Superintendent of Public Instruction: "The State Board of
+#   Education shall appoint a State Superintendent of Public Instruction who
+#   shall be the executive officer of the board." (Const. Art. X, Sec. 3,
+#   https://le.utah.gov/xcode/UC_1800010118000101.xml).
+# - Insurance Commissioner: "The commissioner shall be appointed by the
+#   governor with the advice and consent of the Senate." (31A-2-102,
+#   https://le.utah.gov/xcode/Title31A/C31A_1800010118000101.xml).
+# - Commissioner of Agriculture and Food: "Administration of the department
+#   is under the direction, control, and management of a commissioner
+#   appointed by the governor with the advice and consent of the Senate."
+#   (4-2-104, https://le.utah.gov/xcode/Title4/C4_1800010118000101.xml).
+# - Labor Commissioner: the commissioner "shall be appointed by the governor
+#   with the advice and consent of the Senate. The commissioner shall serve
+#   at the pleasure of the governor." (34A-1-201,
+#   https://le.utah.gov/xcode/Title34A/C34A_1800010118000101.xml).
+# Art. VII, Sec. 1 (quoted above) names exactly five elected officers, so
+# Utah has no elected comptroller or land commissioner.
+state: UT
+
+offices:
+  # "The executive power of the state shall be vested in the Governor who
+  # shall see that the laws are faithfully executed" (Art. VII). Art. VII,
+  # Secs. 1 and 2 (quoted at the top). 2024 canvass: "Governor,
+  # Lieutenant Governor ... SPENCER J. COX, DEIDRE M. HENDERSON (REP) ...
+  # 781,431 ... 52.89%" (page 9).
+  #
+  # Open States lists Governor Spencer Cox, 2021-01-04 to 2029-01-01 (checked
+  # 2026-12-04), which matches the record: "He was sworn in as governor on
+  # Jan. 4, 2021." (https://governor.utah.gov/about-utah-gov-spencer-j-cox/),
+  # and 2029-01-01 is computed from Art. VII, Sec. 1. Not on the 2026 ballot,
+  # so holders come from Open States.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://le.utah.gov/xcode/UC_1800010118000101.xml
+      - https://le.utah.gov/xcode/Title20A/C20A_1800010118000101.xml
+      - https://vote.utah.gov/wp-content/uploads/2025/02/2024-General-Election-Statewide-Canvass-2.pdf
+      - https://vote.utah.gov/wp-content/uploads/2026/09/2026-General-Election-Certification-Amended-09-21.pdf
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, title "Contact | Governor Spencer J.
+      # Cox").
+      - label: Contact the Governor's office
+        url: https://governor.utah.gov/contact/
+
+  # The Lieutenant Governor shall "serve as the chief election officer of
+  # the state as required by Subsection (2); keep custody of the Great Seal
+  # of the State of Utah; keep a register of, and attest, the official acts
+  # of the governor" (67-1a-2), and is designated the secretary of state
+  # (67-1a-6, quoted at the top). "Utah code enumerates certain
+  # responsibilities to the Office of the Lieutenant Governor, including:
+  # authentications, elections, notary, municipal incorporations, and more."
+  # (https://ltgovernor.utah.gov/duties/). Secretary of the State Board of
+  # Canvassers (20A-4-306). A vacancy is filled by the Governor with the
+  # Senate's consent (Art. VII, Sec. 10(3); 20A-1-504(2)). Joint ticket (see
+  # the top).
+  #
+  # Open States lists Lieutenant Governor Deidre M. Henderson, 2021-01-04 to
+  # 2029-01-01 (checked 2026-12-04), which matches the record: "Deidre M.
+  # Henderson took office as Utah's ninth lieutenant governor on January 4,
+  # 2021." (https://ltgovernor.utah.gov/about-lt-governor-deidre-henderson/),
+  # and the term end computed from Art. VII, Sec. 1. Not on the 2026 ballot,
+  # so holders come from Open States.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://le.utah.gov/xcode/UC_1800010118000101.xml
+      - https://le.utah.gov/xcode/Title67/C67_1800010118000101.xml
+      - https://le.utah.gov/xcode/Title20A/C20A_1800010118000101.xml
+      - https://ltgovernor.utah.gov/duties/
+      - https://vote.utah.gov/current-election-information/
+    actions:
+      # Loaded 2026-12-04 (HTTP 200); the form is drawn by script and was
+      # read in a rendered page: "Find my voter registration info Enter your
+      # personal information and address below: First Name Last Name Date of
+      # Birth".
+      - label: Check your voter registration
+        url: https://votesearch.utah.gov/voter-search/search/search-by-voter/voter-info
+
+  # "The Attorney General shall be the legal adviser of the State officers,
+  # except as otherwise provided by this Constitution, and shall perform such
+  # other duties as provided by law." (Art. VII, Sec. 16). The Attorney
+  # General shall "prosecute or defend all causes to which the state or any
+  # officer, board, or commission of the state in an official capacity is a
+  # party" (67-5-1). "Since the admission of Utah as a state on January 4,
+  # 1896, the Attorney General has been an independently elected
+  # constitutional officer of the executive department and serves four-year
+  # terms." (https://attorneygeneral.utah.gov/utah-attorney-generals-office-history/).
+  # Member of the State Board of Canvassers (20A-4-306). 2024 canvass:
+  # "Attorney General ... DEREK BROWN (REP) ... 838,445 ... 57.84%" (page
+  # 10).
+  #
+  # Open States lists Attorney General Derek E Brown, 2025-01-07 to
+  # 2029-01-01 (checked 2026-12-04). The term end matches Art. VII, Sec. 1.
+  # The start is a day after the constitutional start (2025-01-06); no
+  # official page read states his oath day (the Lieutenant Governor's
+  # 2025-01-09 schedule reads "Attend Attorney General-elect Derek Brown's
+  # Inauguration"; hand check). Not on the 2026 ballot, so holders come from
+  # Open States.
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://le.utah.gov/xcode/UC_1800010118000101.xml
+      - https://le.utah.gov/xcode/Title67/C67_1800010118000101.xml
+      - https://attorneygeneral.utah.gov/utah-attorney-generals-office-history/
+      - https://attorneygeneral.utah.gov/office-of-the-utah-attorney-general/
+      - https://vote.utah.gov/wp-content/uploads/2025/02/2024-General-Election-Statewide-Canvass-2.pdf
+    actions:
+      # Loaded 2026-12-04 (HTTP 200): "To submit a criminal complaint to the
+      # Office of the Utah Attorney General (OAG), please contact the
+      # Criminal Investigations Division (CID)."
+      - label: File a criminal complaint with the Attorney General
+        url: https://attorneygeneral.utah.gov/file-a-criminal-complaint-utah-ag/
+
+  # "The State Treasurer shall be the custodian of public moneys." (Art.
+  # VII, Sec. 15). "The state treasurer shall: receive and maintain custody
+  # of all state funds; unless otherwise provided by law, invest all funds
+  # delivered into the state treasurer's custody" (67-4-1). The unclaimed
+  # property "Administrator" is "the deputy state treasurer assigned by the
+  # state treasurer" (67-4a-102). Member of the State Board of Canvassers
+  # (20A-4-306). Slug `treasurer`, titled as Utah titles it.
+  #
+  # Curated: Open States has no State Treasurer for Utah, in its executive
+  # or retired folder (checked 2026-12-04).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://le.utah.gov/xcode/UC_1800010118000101.xml
+      - https://le.utah.gov/xcode/Title67/C67_1800010118000101.xml
+      - https://treasurer.utah.gov/up-overview/
+      - https://vote.utah.gov/wp-content/uploads/2025/02/2024-General-Election-Statewide-Canvass-2.pdf
+    actions:
+      # Loaded 2026-12-04 (HTTP 200); the search is drawn by script and was
+      # read in a rendered page: "Find Your Unclaimed Property Now: Last or
+      # Business Name First Name (Optional) SEARCH".
+      - label: Search for unclaimed property owed to you
+        url: https://mycash.utah.gov/
+
+  # "The State Auditor shall perform financial post audits of public
+  # accounts except as otherwise provided by this Constitution." (Art. VII,
+  # Sec. 15). "The state auditor is the auditor of public accounts and is
+  # independent of any executive or administrative officers of the state."
+  # (67-3-1). "The State Auditor is a Constitutional Officer of the Executive
+  # Branch of government for the State of Utah, elected directly by the
+  # state's citizens every four years."
+  # (https://auditor.utah.gov/about-us/about-the-state-auditor/). Member of
+  # the State Board of Canvassers (20A-4-306).
+  #
+  # Curated: Open States has no State Auditor for Utah; its retired folder
+  # has only the former Auditor John Dougall (checked 2026-12-04).
+  - slug: auditor
+    title: State Auditor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://le.utah.gov/xcode/UC_1800010118000101.xml
+      - https://le.utah.gov/xcode/Title67/C67_1800010118000101.xml
+      - https://auditor.utah.gov/about-us/about-the-state-auditor/
+      - https://vote.utah.gov/wp-content/uploads/2025/02/2024-General-Election-Statewide-Canvass-2.pdf
+    actions:
+      # Loaded 2026-12-04 (HTTP 200): "To report concerns about potentially
+      # improper state or local governmental activities, please submit a
+      # complaint using the applicable Hotline Reporting Form." The form's
+      # own host, hotlineform.utah.gov, was not fetched (hand check).
+      - label: Report improper government activity to the State Auditor's hotline
+        url: https://auditor.utah.gov/hotline/
+
+  # "The Utah State Senate shall consist of 29 members, with one member to be
+  # elected from each Utah State Senate district." (36-1-101.5). "Their term
+  # of office shall be four years from the first day of January next after
+  # their election. As nearly one-half as may be practicable shall be
+  # elected in each biennium as the Legislature shall determine by law with
+  # each apportionment." (Art. VI, Sec. 4). The classes are fixed district by
+  # district: "at the 2022 General Election, Senate Districts 1, 5, 6, 7, 9,
+  # 11, 12, 13, 14, 18, 19, 20, 21, 23, and 28; and at the 2024 General
+  # Election, Senate Districts 2, 3, 4, 8, 10, 15, 16, 17, 22, 24, 25, 26,
+  # 27, and 29" (36-1-102). So the 2022 class (15 seats) was on the 2026
+  # ballot, exactly those districts in the 2026 canvass, and the 2024 class
+  # (14 seats) is up in 2028. The members elected 2026-11-03 take office
+  # 2027-01-01, the day the rule states ("the first day of January next after
+  # their election"); the session opens later, on "Tuesday, 19 Jan 2027"
+  # (https://le.utah.gov/sessionSchedule/sessdates.jsp; 36-3-201). The
+  # Senate map is drawn by shapefile (36-1-101.1, amended 2025), not whole
+  # counties.
+  #
+  # Open States does not list the 2026 class yet: its last Utah legislators
+  # update, on 2026-11-19 ("People legislators update ut",
+  # https://github.com/openstates/people/tree/main/data/ut/legislature), only
+  # ended Jill Koford's House 10 term on 2026-12-31, and the newcomers ("CJ"
+  # Christina Hernandez, Senate 5; Silvia Catten, Senate 13; Shana Anderson,
+  # Senate 19, who beat Kirk Cullimore; Rosemary T Lesser, House 10) have no
+  # files (checked 2026-12-04). Check again by 2027-01-01; if they are still
+  # missing, both chambers turn curated. Its district names are plain
+  # numbers, "1" to "29" (upper) and "1" to "75" (lower), so no
+  # district_names are needed.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: openstates
+    sources:
+      - https://le.utah.gov/xcode/Title36/C36_1800010118000101.xml
+      - https://le.utah.gov/xcode/UC_1800010118000101.xml
+      - https://senate.utah.gov/about-the-senate/
+      - https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+
+  # "The Utah State House of Representatives shall consist of 75 members,
+  # with one member to be elected from each Utah House of Representative
+  # district." (36-1-201.5). "The members of the House of Representatives
+  # shall be chosen biennially on even-numbered years by the qualified voters
+  # of the respective representative districts, on the first Tuesday after
+  # the first Monday in November. Their term of office shall be two years
+  # from the first day of January next after their election." (Art. VI, Sec.
+  # 3). All 75 seats were on the 2026 ballot, and the members elected
+  # 2026-11-03 take office 2027-01-01, as for the Senate. Districts from the
+  # 2021 block equivalency file (36-1-201.1).
+  #
+  # House District 16 has no member in the legislature's own feed
+  # (https://le.utah.gov/data/legislators.json lists 74 representatives,
+  # read 2026-12-04), and Open States has no current member there either
+  # (checked 2026-12-04), so the seat may be vacant. Not researched (hand
+  # check).
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://le.utah.gov/xcode/Title36/C36_1800010118000101.xml
+      - https://le.utah.gov/xcode/UC_1800010118000101.xml
+      - https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+
+holders:
+  # Term dates are computed from Art. VII, Sec. 1 ("four years beginning on
+  # the first Monday of January next after their election"; see the top),
+  # except where a quote below states them: current terms run 2025-01-06 to
+  # 2029-01-01. The term is written as ending 2029-01-01, the day the next
+  # term begins; no page states whether it ends at the start of that day or
+  # the day before. The next election, 2028-11-07, is computed from
+  # 20A-1-201. Neither office was on the 2026 ballot, so there are no
+  # holders-elect. Both holders signed the 2026 canvass certificate as
+  # sitting officers on 2026-11-23 (see the top). Ids are Open States' where
+  # it lists the person, in any folder (an id is the person).
+
+  # "Marlo Oaks is Utah's 26th State Treasurer. He was appointed in July 2021
+  # and then elected in November 2022 to finish his predecessor's term."
+  # (Treasurer's bio). The Treasurer's release: "Gov. Spencer J. Cox
+  # appointed Oaks to the office on June 29th. Oaks replaces David Damschen,
+  # who recently resigned ... When: Tuesday, July 20, 2021 | 8:45 a.m. -
+  # 9:15 a.m." (the public swearing-in). took_office_on is 2021-07-20, the
+  # oath, the first day an official page ties to his taking office: the
+  # appointment was announced 2021-06-29, his bio says "appointed in July
+  # 2021", and no earlier private oath was found (hand check). 2022 canvass:
+  # "STATE TREASURER ... MARLO M. OAKS (REP) 726,482 74.11%" (page 8, read in
+  # a rendered page). 2024 canvass: "State Treasurer ... MARLO M OAKS (REP)
+  # 920,760 64.94%" (page 11, read in a rendered page), so his current full
+  # term, 2025-01-06 to 2029-01-01, is computed from Art. VII, Sec. 1. Party:
+  # "(REP)" in both canvasses. Open States has no record of him in data/ut,
+  # so the id is new.
+  - id: d813cb84-9d8e-46ff-b0ff-a3201b1fc201
+    office: treasurer
+    name: Marlo Oaks
+    party: Republican
+    took_office_on: 2021-07-20
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://treasurer.utah.gov/about/state-treasurer-marlo-oaks/
+      - https://treasurer.utah.gov/featured-news/utah-treasurer-marlo-m-oaks-to-take-oath-of-office-during-swearing-in-ceremony-at-845-a-m-on-tuesday-july-20-in-capitol-rotunda/
+      - https://vote.utah.gov/wp-content/uploads/2022/12/Signed-2022-General-Election-State-Canvass-Certification.pdf
+      - https://vote.utah.gov/wp-content/uploads/2025/02/2024-General-Election-Statewide-Canvass-2.pdf
+      - https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+
+  # "Tina M. Cannon serves as Utah's 26th State Auditor, having been sworn
+  # into office on January 6, 2025. She holds the historic distinction of
+  # being the first woman elected to the position" (Auditor's bio). That
+  # states took_office_on and the term's start, matching Art. VII, Sec. 1;
+  # the term's end, 2029-01-01, is computed from that rule. 2024 canvass:
+  # "State Auditor TINA CANNON (REP) 906,531 63.53%" (page 11, read in a
+  # rendered page). Party: "(REP)". The name is written as she signs the
+  # 2026 canvass, "Tina M. Cannon, State Auditor". Open States has no record
+  # of her in data/ut, so the id is new.
+  - id: ab12432f-5852-4ad1-8bc1-20c9a539f7f9
+    office: auditor
+    name: Tina M. Cannon
+    party: Republican
+    took_office_on: 2025-01-06
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://auditor.utah.gov/about-us/meet-auditor-tina-cannon/
+      - https://vote.utah.gov/wp-content/uploads/2025/02/2024-General-Election-Statewide-Canvass-2.pdf
+      - https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf

@@ -1,0 +1,845 @@
+# Vermont: its elected state offices.
+#
+# The constitution was read on the General Assembly's site as one page, both
+# chapters (https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont/),
+# and the Vermont Statutes (V.S.A.) as full-chapter pages
+# (https://legislature.vermont.gov/statutes/fullchapter/<title>/<chapter>),
+# on 2026-12-04. The General Assembly's Joint Assembly journals, which print
+# its own canvass and declaration of the State officers, were read as text
+# PDFs (https://legislature.vermont.gov/Documents/<biennium end year>/Docs/JOURNAL/ja<yymmdd>.pdf).
+# Every executive-branch host (sos, governor, ltgov, auditor and ago
+# .vermont.gov, www.vermonttreasurer.gov, www.vermont.gov) answered even
+# robots.txt with HTTP 403 Amazon CloudFront "Request blocked", so nothing
+# here comes from the offices' own sites (hand checks).
+#
+# Who runs elections: the elected Secretary of State. "\"Secretary\" means
+# the Secretary of State. The Secretary of State shall be the chief State
+# election official for purposes of the National Voter Registration Act of
+# 1993." (17 V.S.A. § 2103(40), https://legislature.vermont.gov/statutes/fullchapter/17/041).
+# Statewide results are canvassed by a committee she chairs: "For all State
+# and national offices and statewide public questions, the Secretary of State
+# and the chair of the State committee of each major political party (or
+# designee) shall constitute a canvassing committee to receive and tally
+# returns and issue certificates." (17 V.S.A. § 2592(a),
+# https://legislature.vermont.gov/statutes/fullchapter/17/051). It meets "at
+# 10:00 a.m. one week after the day of the election" (§ 2592(g)).
+#
+# The General Assembly, not the canvassing committee, has the last word on
+# the six State officers. "In the case of the State offices, the canvassing
+# committee shall prepare a certificate of election but shall not sign it.
+# ... The prepared certificate shall be presented to the official canvassing
+# committee appointed by the General Assembly, pursuant to Chapter II, § 47
+# of the Constitution" (§ 2592(k)). That joint committee canvasses again and
+# reports to a Joint Assembly in January, which declares each winner
+# "elected ... for the two years next ensuing" (ja250109,
+# https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf).
+# The Governor, Lieutenant Governor and Treasurer need "the major part of the
+# votes" (Const. Ch. II, § 47); the other three need only a plurality ("Plurality,
+# not a major part of the vote, is required", ja250109). Without a majority,
+# "the Senate and House of Representatives shall by a joint ballot, elect to
+# fill the office ... one of the three candidates for such office (if there
+# be so many) for whom the greatest number of votes shall have been
+# returned" (Ch. II, § 47); that happened for Lieutenant Governor in 2025
+# (John S. Rodgers, 158 to 18, ja250109).
+#
+# Governor and Lieutenant Governor: elected separately. "The
+# Lieutenant-Governor and the Treasurer shall be chosen in the manner above
+# directed." (Ch. II, § 47). The 2026 canvass has one report per office, and
+# the two offices went to different parties.
+#
+# Ballot: parties nominate. "A primary election shall be held on the second
+# Tuesday in August in each even-numbered year for the nomination of
+# candidates of major political parties for all offices to be voted for at
+# the succeeding general election" (17 V.S.A. § 2351,
+# https://legislature.vermont.gov/statutes/fullchapter/17/049); others are
+# nominated by statement (§ 2401). One candidate can carry several party
+# lines: the ballot lists "the party or parties by which the candidate has
+# been nominated" (17 V.S.A. § 2472). Party below is the label on the
+# official canvass (the Joint Assembly's for current terms, the State
+# canvassing committee's for 2026), "Democratic" written as Democrat; for a
+# fusion line ("Democratic/Progressive") the first party named is given, and
+# the row says so. Names are as printed on the most recent official canvass
+# of each person's election; the journals' legal names are in the comments.
+#
+# Terms: two years for all six offices and both chambers, all elected every
+# even year. "The Governor, Lieutenant-Governor, Treasurer, Secretary of
+# State, Auditor of Accounts, ... shall be elected biennially on the first
+# Tuesday next after the first Monday of November" (Ch. II, § 43); the
+# Attorney General "shall be elected at the same time and in the same manner
+# as provided for the election of other State officers" (3 V.S.A. § 151,
+# https://legislature.vermont.gov/statutes/fullchapter/03/007). The next
+# election, 2028-11-07, is computed from Ch. II, § 43. No term limits were
+# found.
+#
+# The day the 2027 executive terms begin is not yet known, so no 2027 date is
+# written as a field. Governor, Lieutenant Governor and Treasurer: "The term
+# of office ... shall commence when they shall be chosen and qualified, and
+# shall continue for the term of two years, or until their successors shall
+# be chosen and qualified" (Ch. II, § 49). Attorney General: "His or her term
+# of office shall commence when his or her election is declared by the
+# committee appointed by the Senate and House of Representatives to canvass
+# the votes" (3 V.S.A. § 151). Secretary of State and Auditor: no start rule
+# was found; each is declared "elected ... for the two years next ensuing".
+# The declaration comes at a Joint Assembly whose day each session sets by
+# joint resolution ("That the two Houses meet in Joint Assembly on Thursday,
+# January 9, 2025", J.R.S. 2, ja250109). It has been the Thursday after the
+# session convenes every year read (2011 to 2025), but the 2027 resolution
+# has not passed, so that is a pattern, not a rule, and is not used. As in
+# data/ga.yaml and data/sd.yaml, each current holder's current term has a
+# began_on and no ends_on, so the holder stays shown until the successor
+# qualifies, and no holder-elect is listed yet. Current terms began on the
+# day the Joint Assembly declared (or elected) each holder, 2025-01-09; for
+# the Attorney General that is the rule (3 V.S.A. § 151), for the others the
+# oath may have followed and was not read (hand check).
+#
+# Holders-elect, certified 2026-11-10, to be added once the General
+# Assembly's canvassing committee declares them at the January 2027 Joint
+# Assembly (its date then gives the term start; the next update is quick).
+# Each signed "OFFICIAL REPORT OF THE CANVASSING COMMITTEE FOR <OFFICE> 2026
+# GENERAL ELECTION, NOVEMBER 3, 2026" reads "We completed the canvass of
+# votes for this office on November 10, 2026 and certify that the
+# candidate(s) who received the greatest number of votes are as marked with a
+# check mark", signed by Sarah Copeland Hanzas (Secretary of State) and
+# designees of the Democratic, Progressive and Republican chairs. They are
+# served by the results site's Reports tab (https://electionresults.vermont.gov/,
+# Canvass Report, Statewide; POST https://api.electionresults.vermont.gov/api/Report/GetCanvasReport
+# with reportName "11-03-2026_<OFFICE>_SIGNED", electionId 7100, officeId 5
+# to 10), and together in the archive as "November 3, 2026 General Election
+# Official Report of the Canvassing Committee - Statewide Offices and Public
+# Questions" (https://electionarchive.vermont.gov/document/3224). The results
+# site reads "247 OF 247 TOWNS REPORTING OFFICIAL 11/17/2026 06:58 PM".
+# - Governor: Phil Scott (Republican) re-elected, "PHIL SCOTT | REPUBLICAN |
+#   162,048 | 52.02%" against "AMANDA JANOO | DEM/PROG | 141,631".
+# - Lieutenant Governor: Molly Gray (Democrat) defeats the incumbent, John S.
+#   Rodgers: "MOLLY GRAY, DEMOCRATIC, 190988, isWinner: true; JOHN S.
+#   RODGERS, REPUBLICAN, 112754" (statewide data file,
+#   https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-s-20261117185828.json).
+#   Open States has no record of her in data/vt. She was Lieutenant Governor
+#   once before (declared 2021-01-07, ja210107a), so 2027 starts a new
+#   stretch.
+# - Treasurer: Mike Pieciak (Democrat) re-elected, "MIKE PIECIAK |
+#   DEMOCRATIC | 185,802 | 59.65%".
+# - Secretary of State: Sarah Copeland Hanzas (Democrat) re-elected, "SARAH
+#   COPELAND HANZAS | DEMOCRATIC | 174,741 | 56.09%".
+# - Auditor of Accounts: Tim Ashe (Democrat) wins the open seat, "TIM ASHE |
+#   DEMOCRATIC | 203,376 | 65.29%"; the incumbent, Doug Hoffer, was not on
+#   the ballot. Open States id 9d216dcc-3db0-4a0f-82c2-68ddc6bca247 (retired
+#   folder, Tim-Ashe-9d216dcc-....yml, a former senator), for when he is
+#   added.
+# - Attorney General: Charity R. Clark (Democrat) re-elected, "CHARITY R.
+#   CLARK | DEMOCRATIC | 200,480 | 64.36%".
+# Each majority race had a majority, so the General Assembly has no election
+# to hold under Ch. II, § 47. Computed from the canvass totals by the joint
+# committee's method (candidate votes plus write-ins): Governor 309,055 votes,
+# majority 154,528, Scott 162,048; Lieutenant Governor 304,298, majority
+# 152,150, Gray 190,988; Treasurer 298,280, majority 149,141, Pieciak
+# 185,802. These sums are computed, not stated on a page.
+#
+# Left out because voters do not elect them. The complete list of elected
+# State offices is "the office of Governor, Lieutenant Governor, State
+# Treasurer, Secretary of State, Auditor of Accounts, and Attorney General"
+# (17 V.S.A. § 2103(33)(A)).
+# - Secretary of Education: "With the advice and consent of the Senate, the
+#   Governor shall appoint a Secretary of Education from among not fewer than
+#   three candidates proposed by the State Board of Education." (3 V.S.A.
+#   § 2702, https://legislature.vermont.gov/statutes/fullchapter/03/049).
+# - Secretary of Agriculture, Food and Markets: "The Commissioner of
+#   Agriculture, Food and Markets is hereby elevated to a Secretary who shall
+#   be a member of the Governor's cabinet." (3 V.S.A. § 2350(a),
+#   https://legislature.vermont.gov/statutes/fullchapter/03/046).
+# - Insurance, labor and land commissioners: not among the six elected State
+#   offices above.
+state: VT
+
+offices:
+  # "The Supreme Executive power shall be exercised by a Governor" (Ch. II,
+  # § 3). Election, majority rule and term start: Ch. II, §§ 43, 47 and 49
+  # (quoted at the top); "declare the person who has the major part of the
+  # votes, to be Governor for the two years ensuing" (Ch. II, § 47).
+  #
+  # Curated, like the other five: Open States lists only four of Vermont's
+  # six executives (no Treasurer or Auditor), labels John Rodgers
+  # "Democratic" though the 2025 journal declares him "John S. Rodgers,
+  # Republican", and ends the four terms it has on 2027-01-04 (Copeland
+  # Hanzas), 2027-01-07 (Rodgers) and 2027-01-14 (Scott, Clark), days no
+  # official page states (checked 2026-12-04,
+  # `gh api repos/openstates/people/contents/data/vt/executive`). Curating
+  # keeps the holders shown until their successors qualify.
+  #
+  # No action link: governor.vermont.gov answered robots.txt with HTTP 403
+  # (CloudFront), so the host was not fetched (hand check).
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: curated
+    sources:
+      - https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont/
+      - https://legislature.vermont.gov/statutes/fullchapter/17/049
+      - https://legislature.vermont.gov/statutes/fullchapter/17/051
+      - https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf
+      - https://electionarchive.vermont.gov/document/3224
+
+  # "The Lieutenant-Governor shall be President of the Senate, except when
+  # exercising the office of Governor ... And the President of the Senate
+  # shall have a casting vote, but no other." (Ch. II, § 19). Chosen
+  # separately from the Governor, by majority (Ch. II, § 47), term as for the
+  # Governor (Ch. II, § 49).
+  #
+  # No action link: ltgov.vermont.gov answered robots.txt with HTTP 403
+  # (CloudFront) (hand check).
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: curated
+    sources:
+      - https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont/
+      - https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf
+      - https://electionarchive.vermont.gov/contest/162779
+      - https://electionarchive.vermont.gov/document/3224
+
+  # "The term of office of the Governor, Lieutenant-Governor and Treasurer of
+  # the State, respectively, shall commence when they shall be chosen and
+  # qualified" (Ch. II, § 49). "In the management of funds and securities
+  # belonging to the State or held in the Treasury, with approval of the
+  # Governor, he or she may change the form of investment thereof" (32 V.S.A.
+  # § 432). Majority office (Ch. II, § 47). Not in Open States, so curated
+  # in any case.
+  #
+  # No action link: www.vermonttreasurer.gov answered robots.txt with HTTP
+  # 403 (CloudFront) (hand check: unclaimed property search).
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: curated
+    sources:
+      - https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont/
+      - https://legislature.vermont.gov/statutes/fullchapter/32/007
+      - https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf
+      - https://electionarchive.vermont.gov/document/3224
+
+  # "The Secretary of State and the Auditor of Accounts shall be elected by
+  # the voters of the State upon the same ticket with the Governor,
+  # Lieutenant-Governor and Treasurer" (Ch. II, § 48). The chief election
+  # official and chair of the State canvassing committee (17 V.S.A.
+  # §§ 2103(40), 2592(a), quoted at the top). "The Office of Professional
+  # Regulation is created within the Office of the Secretary of State." (3
+  # V.S.A. § 122). Plurality office (ja250109).
+  #
+  # The Secretary of State's own site (sos.vermont.gov) is closed (HTTP 403),
+  # but two of its election sites loaded.
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: curated
+    sources:
+      - https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont/
+      - https://legislature.vermont.gov/statutes/fullchapter/17/041
+      - https://legislature.vermont.gov/statutes/fullchapter/03/005
+      - https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf
+      - https://electionarchive.vermont.gov/document/3224
+    actions:
+      # Loaded 2026-12-04 (HTTP 200, redirected to /public/dashboard, heading
+      # "Welcome to the Vermont Voter Portal"), offering "Voter registration
+      # status", "Polling place information", "Sample ballots" (read in a
+      # rendered page).
+      - label: Check your registration, polling place and sample ballot (Vermont Voter Portal)
+        url: https://vote.vermont.gov/
+      # Loaded 2026-12-04 with "OFFICIAL" in its header; footer "128 State
+      # Street, Montpelier, Vermont 05633 sos.vermont.gov".
+      - label: See official election results
+        url: https://electionresults.vermont.gov/
+
+  # Ch. II, § 48 (quoted above). "In addition to any other duties prescribed
+  # by law, the Auditor of Accounts shall: (1) Annually perform or contract
+  # for: (A) an audit of the basic financial statements of the State of
+  # Vermont" (32 V.S.A. § 163). The title is "Auditor of Accounts" in the
+  # constitution, statutes, canvass and journals. Plurality office
+  # (ja250109). Not in Open States, so curated in any case.
+  #
+  # No action link: auditor.vermont.gov answered robots.txt with HTTP 403
+  # (CloudFront) (hand check).
+  - slug: auditor
+    title: Auditor of Accounts
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: curated
+    sources:
+      - https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont/
+      - https://legislature.vermont.gov/statutes/fullchapter/32/003
+      - https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf
+      - https://electionarchive.vermont.gov/document/3224
+
+  # A statutory office: "An Attorney General shall be elected at the same
+  # time and in the same manner as provided for the election of other State
+  # officers. ... His or her term of office shall commence when his or her
+  # election is declared by the committee appointed by the Senate and House
+  # of Representatives to canvass the votes" (3 V.S.A. § 151). "The Attorney
+  # General may represent the State in all civil and criminal matters as at
+  # common law and as allowed by statute." (§ 152). Plurality office; the
+  # Joint Assembly declares it "Pursuant to 3 V.S.A. §151" (ja250109).
+  #
+  # No action link: ago.vermont.gov answered robots.txt with HTTP 403
+  # (CloudFront) (hand check: consumer complaint page).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: curated
+    sources:
+      - https://legislature.vermont.gov/statutes/fullchapter/03/007
+      - https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf
+      - https://electionarchive.vermont.gov/document/3224
+
+  # "The Senate shall be composed of thirty Senators to be of the senatorial
+  # district from which they are elected. The voters of each senatorial
+  # district established by law shall elect one or more Senators from that
+  # district" (Ch. II, § 18). "The term of office of Senators and
+  # Representatives shall be two years, commencing on the first Wednesday
+  # next after the first Monday of January following their election." (Ch.
+  # II, § 46), so the senators elected 2026-11-03 take office 2027-01-06,
+  # computed from that rule. All seats are elected together, at large within
+  # each district, with no seat labels. "Senatorial districts and the number
+  # of Senators to be elected from each are as follows: (1) Addison
+  # Senatorial District ... two" (17 V.S.A. § 1881,
+  # https://legislature.vermont.gov/statutes/fullchapter/17/033): 16 named
+  # districts, 7 electing one senator, 4 two (Addison, Bennington, Franklin,
+  # Windham) and 5 three (Chittenden-Central, Chittenden-Southeast, Rutland,
+  # Washington, Windsor), 30 in all. Open States' current senators match
+  # those counts district by district. seats_by_district is keyed by the
+  # district as Open States writes it, which drops the statute's hyphen
+  # ("Chittenden Central"). The districts are town lists, not counties, and
+  # three split towns by streets, so they need their own map; see
+  # district_names below.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    seats_by_district:
+      "Addison": 2
+      "Bennington": 2
+      "Chittenden Central": 3
+      "Chittenden Southeast": 3
+      "Franklin": 2
+      "Rutland": 3
+      "Washington": 3
+      "Windham": 2
+      "Windsor": 3
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont/
+      - https://legislature.vermont.gov/statutes/fullchapter/17/033
+
+  # "The House of Representatives shall be composed of one hundred fifty
+  # Representatives. The voters of each representative district established
+  # by law shall elect one or two Representatives from that district" (Ch.
+  # II, § 13). "for the 2022 reapportionment of the House of
+  # Representatives, the State is divided into the following districts for
+  # the House of Representatives, each of which shall be entitled to the
+  # indicated number of Representatives" (17 V.S.A. § 1893b,
+  # https://legislature.vermont.gov/statutes/fullchapter/17/034): 109 named
+  # districts, 68 electing one and 41 electing two, 150 in all, at large
+  # with no seat labels. The 2026 results match (109 contests, 68 vote-for-1
+  # and 41 vote-for-2), and so do Open States' current members district by
+  # district. Terms as for the Senate (Ch. II, § 46), so 2027-01-06,
+  # computed. seats_by_district lists the 41 two-seat districts as Open
+  # States writes them (the statute writes them in capitals, "ADDISON-1").
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 1
+    districts: lower
+    seats_by_district:
+      "Addison-1": 2
+      "Addison-3": 2
+      "Addison-4": 2
+      "Bennington-2": 2
+      "Bennington-4": 2
+      "Bennington-5": 2
+      "Caledonia-3": 2
+      "Caledonia-Essex": 2
+      "Chittenden-2": 2
+      "Chittenden-3": 2
+      "Chittenden-13": 2
+      "Chittenden-14": 2
+      "Chittenden-15": 2
+      "Chittenden-16": 2
+      "Chittenden-18": 2
+      "Chittenden-19": 2
+      "Chittenden-20": 2
+      "Chittenden-21": 2
+      "Chittenden-22": 2
+      "Chittenden-23": 2
+      "Chittenden-Franklin": 2
+      "Franklin-1": 2
+      "Franklin-4": 2
+      "Franklin-5": 2
+      "Grand Isle-Chittenden": 2
+      "Lamoille-2": 2
+      "Lamoille-Washington": 2
+      "Orange-Washington-Addison": 2
+      "Orleans-Lamoille": 2
+      "Rutland-2": 2
+      "Washington-1": 2
+      "Washington-2": 2
+      "Washington-3": 2
+      "Washington-4": 2
+      "Washington-Chittenden": 2
+      "Washington-Orange": 2
+      "Windham-3": 2
+      "Windsor-1": 2
+      "Windsor-3": 2
+      "Windsor-6": 2
+      "Windsor-Orange-2": 2
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont/
+      - https://legislature.vermont.gov/statutes/fullchapter/17/034
+      - https://static.electionresults.vermont.gov/elections/elections.json
+
+holders:
+  # One row each for the current holders. Their current terms have no
+  # ends_on: each runs until the successor is declared or qualifies at a
+  # January 2027 Joint Assembly whose date is not yet set (see the top). The
+  # 2025 terms began on the day the Joint Assembly declared (or elected) the
+  # holder, 2025-01-09 (ja250109); took_office_on is the first such day in an
+  # unbroken run of declarations. Party: the Joint Assembly's canvass labels.
+  # The next election, 2028-11-07, is computed from Ch. II, § 43 for those
+  # re-elected in 2026. Ids are Open States' where it lists the person, in
+  # any folder (an id is the person); otherwise new.
+
+  # "Philip B. Scott, Republican ... 266,439 ... the Committee hereby
+  # declares that PHILIP B. SCOTT received a major part of the votes, and
+  # therefore was elected Governor of the State of Vermont for the two years
+  # next ensuing." (ja250109). First declared "IN JOINT ASSEMBLY, January 5,
+  # 2017 ... PHILIP B. SCOTT received a major part of the votes, and
+  # therefore was elected Governor" (ja170105), and again 2019-01-10,
+  # 2021-01-07 and 2023-01-05, so took_office_on is 2017-01-05; Open States
+  # agrees. Re-elected 2026, "PHIL SCOTT | REPUBLICAN | 162,048 | 52.02%"
+  # (canvass, certified 2026-11-10, quoted at the top); the new term waits on
+  # the 2027 Joint Assembly. Named as on the 2026 ballot and canvass. Open
+  # States id from its executive folder.
+  - id: f3e613ff-3cd6-4b2c-b268-f6460d029f05
+    office: governor
+    name: Phil Scott
+    party: Republican
+    took_office_on: 2017-01-05
+    terms:
+      - began_on: 2025-01-09
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf
+      - https://legislature.vermont.gov/Documents/2018/Docs/JOURNAL/ja170105.pdf
+      - https://electionarchive.vermont.gov/document/3224
+
+  # "it hereby declares that no person has received the major part of the
+  # votes cast for Lieutenant Governor ... John S. Rodgers,
+  # Republican ... 158 ... JOHN S. RODGERS, of Glover, VT having received the
+  # majority of the total votes cast was duly elected to the office of the
+  # Lieutenant Governor for the two years next ensuing." (ja250109). Elected
+  # by the Joint Assembly under Ch. II, § 47, so took_office_on and the
+  # term's start are that day; Open States agrees on the date but labels him
+  # "Democratic" (from his years as a Democratic senator). Lost in 2026 to
+  # Molly Gray (see the top), so no next election. Open States id from its
+  # executive folder.
+  - id: 2cb218ea-52a4-4d1f-9732-217940ba260e
+    office: lieutenant-governor
+    name: John S. Rodgers
+    party: Republican
+    took_office_on: 2025-01-09
+    terms:
+      - began_on: 2025-01-09
+    sources:
+      - https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf
+      - https://electionarchive.vermont.gov/contest/162779
+
+  # "Michael S. Pieciak, Democratic ... 211,134 ... MICHAEL S. PIECIAK
+  # received a major part of the votes, and therefore was elected Treasurer
+  # of the State of Vermont for the two years next ensuing." (ja250109).
+  # First declared at the Joint Assembly of 2023-01-05: "Michael S. Pieciak,
+  # Democrat ... 182,571 ... MICHAEL S. PIECIAK" (ja230105). Re-elected 2026,
+  # "MIKE PIECIAK | DEMOCRATIC | 185,802 | 59.65%" (canvass, certified
+  # 2026-11-10). Named as on the 2026 ballot and canvass. Open States has no
+  # record of him in data/vt (executive, legislature, retired), so the id is
+  # new.
+  - id: 4858f49b-7721-4727-8e58-9f5fca145e50
+    office: treasurer
+    name: Mike Pieciak
+    party: Democrat
+    took_office_on: 2023-01-05
+    terms:
+      - began_on: 2025-01-09
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf
+      - https://legislature.vermont.gov/Documents/2024/Docs/JOURNAL/ja230105.pdf
+      - https://electionarchive.vermont.gov/document/3224
+
+  # "Sarah Copeland Hanzas, Democratic ... 205,378 ... SARAH COPELAND HANZAS
+  # received the greatest number of the votes, and therefore was elected
+  # Secretary of State of the State of Vermont for the two years next
+  # ensuing." (ja250109). First declared 2023-01-05: "Sarah Copeland Hanzas,
+  # Democratic ... 179,087 ... SARAH L. COPELAND HANZAS" (ja230105). Open
+  # States has no start date for her. Re-elected 2026, "SARAH COPELAND
+  # HANZAS | DEMOCRATIC | 174,741 | 56.09%" (canvass, certified 2026-11-10),
+  # a report she signed as Secretary of State. Open States id from its
+  # executive folder (Sarah-L-Copeland-Hanzas).
+  - id: 19d6cf01-f77c-4db7-8765-af838a00bc75
+    office: secretary-of-state
+    name: Sarah Copeland Hanzas
+    party: Democrat
+    took_office_on: 2023-01-05
+    terms:
+      - began_on: 2025-01-09
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf
+      - https://legislature.vermont.gov/Documents/2024/Docs/JOURNAL/ja230105.pdf
+      - https://electionarchive.vermont.gov/document/3224
+
+  # "Douglas R. Hoffer, Democratic/Progressive ... 207,195 ... DOUGLAS R.
+  # HOFFER received the greatest number of the votes, and therefore was
+  # elected Auditor of Accounts of the State of Vermont for the two years
+  # next ensuing." (ja250109). Party: Democrat, the first line of his fusion
+  # label. First declared "IN JOINT ASSEMBLY, JANUARY 10, 2013 ... Douglas R.
+  # Hoffer, Democratic ... 140,805" (ja130110), and again at every Joint
+  # Assembly through 2025 (all read), so took_office_on is 2013-01-10. Named
+  # as on his ballots ("Doug Hoffer"). Not on the 2026 ballot; successor Tim
+  # Ashe (see the top). Open States has no record of him in data/vt
+  # (executive, legislature, retired), so the id is new.
+  - id: 2b9502b4-36f9-46c6-87af-6c0b05bac019
+    office: auditor
+    name: Doug Hoffer
+    party: Democrat
+    took_office_on: 2013-01-10
+    terms:
+      - began_on: 2025-01-09
+    sources:
+      - https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf
+      - https://legislature.vermont.gov/Documents/2014/Docs/JOURNAL/ja130110.pdf
+
+  # "Charity R. Clark, Democratic ... 200,711 ... Pursuant to 3 V.S.A. §151,
+  # the Committee hereby declares that CHARITY R. CLARK received the
+  # greatest number of the votes, and therefore was elected Attorney
+  # General" (ja250109). Her term begins "when his or her election is
+  # declared by the committee" (3 V.S.A. § 151), so took_office_on
+  # (2023-01-05, "Charity R. Clark, Democratic ... 179,098", ja230105) and the
+  # current term's start (2025-01-09) are computed from that rule and the
+  # journals; Open States agrees on 2023-01-05. Re-elected 2026, "CHARITY R.
+  # CLARK | DEMOCRATIC | 200,480 | 64.36%" (canvass, certified 2026-11-10);
+  # the new term begins when the 2027 Joint Assembly declares it. Open States
+  # id from its executive folder.
+  - id: 5ff8e24a-93df-4bc3-a669-7ea42d42c59b
+    office: attorney-general
+    name: Charity R. Clark
+    party: Democrat
+    took_office_on: 2023-01-05
+    terms:
+      - began_on: 2025-01-09
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://legislature.vermont.gov/statutes/fullchapter/03/007
+      - https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/ja250109.pdf
+      - https://legislature.vermont.gov/Documents/2024/Docs/JOURNAL/ja230105.pdf
+      - https://electionarchive.vermont.gov/document/3224
+
+# Districts Open States writes as names. Its Vermont files (sparse clone of
+# openstates/people, commit dc7154a, 2026-12-04) write every Senate district
+# by name ("Chittenden Central") and every House district as
+# "<County>-<N>" or joined county names ("Orange-Washington-Addison"); its
+# 180 current members cover all 16 Senate and 109 House districts. Each name
+# is matched to its map district in the Census Bureau's 2024 Gazetteer files
+# for state legislative districts
+# (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_sldu_national.zip
+# and 2024_Gaz_sldl_national.zip), which name them "<name> Senatorial
+# District" and "<name> State House District". Every name matched exactly
+# one district, spelled the same, except one Senate district the Census
+# writes "Chittenden South East" for Open States' "Chittenden Southeast".
+# Codes are the GEOID without the state's "50": letters for Senate districts
+# ("ADD" Addison, "CHS" Chittenden Southeast) and House codes such as "A-1"
+# (Addison-1), "C10" (Chittenden-10) and "OWA" (Orange-Washington-Addison).
+district_names:
+  upper:
+    - name: Addison
+      codes: ["ADD"]
+    - name: Bennington
+      codes: ["BEN"]
+    - name: Caledonia
+      codes: ["CAL"]
+    - name: Chittenden Central
+      codes: ["CHC"]
+    - name: Chittenden North
+      codes: ["CHN"]
+    - name: Chittenden Southeast
+      codes: ["CHS"]
+    - name: Essex
+      codes: ["ESX"]
+    - name: Franklin
+      codes: ["FRA"]
+    - name: Grand Isle
+      codes: ["GRI"]
+    - name: Lamoille
+      codes: ["LAM"]
+    - name: Orange
+      codes: ["ORA"]
+    - name: Orleans
+      codes: ["ORL"]
+    - name: Rutland
+      codes: ["RUT"]
+    - name: Washington
+      codes: ["WAS"]
+    - name: Windham
+      codes: ["WDH"]
+    - name: Windsor
+      codes: ["WSR"]
+  lower:
+    - name: Addison-1
+      codes: ["A-1"]
+    - name: Addison-2
+      codes: ["A-2"]
+    - name: Addison-3
+      codes: ["A-3"]
+    - name: Addison-4
+      codes: ["A-4"]
+    - name: Addison-5
+      codes: ["A-5"]
+    - name: Addison-Rutland
+      codes: ["A-R"]
+    - name: Bennington-1
+      codes: ["B-1"]
+    - name: Bennington-2
+      codes: ["B-2"]
+    - name: Bennington-3
+      codes: ["B-3"]
+    - name: Bennington-4
+      codes: ["B-4"]
+    - name: Bennington-5
+      codes: ["B-5"]
+    - name: Bennington-Rutland
+      codes: ["B-R"]
+    - name: Chittenden-1
+      codes: ["C-1"]
+    - name: Chittenden-2
+      codes: ["C-2"]
+    - name: Chittenden-3
+      codes: ["C-3"]
+    - name: Chittenden-4
+      codes: ["C-4"]
+    - name: Chittenden-5
+      codes: ["C-5"]
+    - name: Chittenden-6
+      codes: ["C-6"]
+    - name: Chittenden-7
+      codes: ["C-7"]
+    - name: Chittenden-8
+      codes: ["C-8"]
+    - name: Chittenden-9
+      codes: ["C-9"]
+    - name: Chittenden-Franklin
+      codes: ["C-F"]
+    - name: Chittenden-10
+      codes: ["C10"]
+    - name: Chittenden-11
+      codes: ["C11"]
+    - name: Chittenden-12
+      codes: ["C12"]
+    - name: Chittenden-13
+      codes: ["C13"]
+    - name: Chittenden-14
+      codes: ["C14"]
+    - name: Chittenden-15
+      codes: ["C15"]
+    - name: Chittenden-16
+      codes: ["C16"]
+    - name: Chittenden-17
+      codes: ["C17"]
+    - name: Chittenden-18
+      codes: ["C18"]
+    - name: Chittenden-19
+      codes: ["C19"]
+    - name: Chittenden-20
+      codes: ["C20"]
+    - name: Chittenden-21
+      codes: ["C21"]
+    - name: Chittenden-22
+      codes: ["C22"]
+    - name: Chittenden-23
+      codes: ["C23"]
+    - name: Chittenden-24
+      codes: ["C24"]
+    - name: Chittenden-25
+      codes: ["C25"]
+    - name: Caledonia-1
+      codes: ["CA1"]
+    - name: Caledonia-2
+      codes: ["CA2"]
+    - name: Caledonia-3
+      codes: ["CA3"]
+    - name: Caledonia-Essex
+      codes: ["CAE"]
+    - name: Caledonia-Washington
+      codes: ["CAW"]
+    - name: Essex-Caledonia
+      codes: ["E-C"]
+    - name: Essex-Orleans
+      codes: ["E-O"]
+    - name: Franklin-1
+      codes: ["F-1"]
+    - name: Franklin-2
+      codes: ["F-2"]
+    - name: Franklin-3
+      codes: ["F-3"]
+    - name: Franklin-4
+      codes: ["F-4"]
+    - name: Franklin-5
+      codes: ["F-5"]
+    - name: Franklin-6
+      codes: ["F-6"]
+    - name: Franklin-7
+      codes: ["F-7"]
+    - name: Franklin-8
+      codes: ["F-8"]
+    - name: Grand Isle-Chittenden
+      codes: ["GIC"]
+    - name: Lamoille-1
+      codes: ["L-1"]
+    - name: Lamoille-2
+      codes: ["L-2"]
+    - name: Lamoille-3
+      codes: ["L-3"]
+    - name: Lamoille-Washington
+      codes: ["L-W"]
+    - name: Orleans-1
+      codes: ["O-1"]
+    - name: Orleans-2
+      codes: ["O-2"]
+    - name: Orleans-3
+      codes: ["O-3"]
+    - name: Orleans-4
+      codes: ["O-4"]
+    - name: Orleans-Lamoille
+      codes: ["O-L"]
+    - name: Orange-1
+      codes: ["OR1"]
+    - name: Orange-2
+      codes: ["OR2"]
+    - name: Orange-3
+      codes: ["OR3"]
+    - name: Orange-Caledonia
+      codes: ["ORC"]
+    - name: Orange-Washington-Addison
+      codes: ["OWA"]
+    - name: Rutland-1
+      codes: ["R-1"]
+    - name: Rutland-2
+      codes: ["R-2"]
+    - name: Rutland-3
+      codes: ["R-3"]
+    - name: Rutland-4
+      codes: ["R-4"]
+    - name: Rutland-5
+      codes: ["R-5"]
+    - name: Rutland-6
+      codes: ["R-6"]
+    - name: Rutland-7
+      codes: ["R-7"]
+    - name: Rutland-8
+      codes: ["R-8"]
+    - name: Rutland-9
+      codes: ["R-9"]
+    - name: Rutland-Bennington
+      codes: ["R-B"]
+    - name: Rutland-Windsor
+      codes: ["R-W"]
+    - name: Rutland-10
+      codes: ["R10"]
+    - name: Rutland-11
+      codes: ["R11"]
+    - name: Windham-1
+      codes: ["W-1"]
+    - name: Windham-2
+      codes: ["W-2"]
+    - name: Windham-3
+      codes: ["W-3"]
+    - name: Windham-4
+      codes: ["W-4"]
+    - name: Windham-5
+      codes: ["W-5"]
+    - name: Windham-6
+      codes: ["W-6"]
+    - name: Windham-7
+      codes: ["W-7"]
+    - name: Windham-8
+      codes: ["W-8"]
+    - name: Windham-9
+      codes: ["W-9"]
+    - name: Washington-1
+      codes: ["WA1"]
+    - name: Washington-2
+      codes: ["WA2"]
+    - name: Washington-3
+      codes: ["WA3"]
+    - name: Washington-4
+      codes: ["WA4"]
+    - name: Washington-5
+      codes: ["WA5"]
+    - name: Washington-6
+      codes: ["WA6"]
+    - name: Washington-Chittenden
+      codes: ["WAC"]
+    - name: Washington-Orange
+      codes: ["WAO"]
+    - name: Windham-Windsor-Bennington
+      codes: ["WWB"]
+    - name: Windsor-1
+      codes: ["Y-1"]
+    - name: Windsor-2
+      codes: ["Y-2"]
+    - name: Windsor-3
+      codes: ["Y-3"]
+    - name: Windsor-4
+      codes: ["Y-4"]
+    - name: Windsor-5
+      codes: ["Y-5"]
+    - name: Windsor-6
+      codes: ["Y-6"]
+    - name: Windsor-Addison
+      codes: ["Y-A"]
+    - name: Windsor-Windham
+      codes: ["Y-W"]
+    - name: Windsor-Orange-1
+      codes: ["YO1"]
+    - name: Windsor-Orange-2
+      codes: ["YO2"]

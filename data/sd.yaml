@@ -1,0 +1,584 @@
+# South Dakota: its elected state offices.
+#
+# The constitution was read in the Secretary of State's 2026 print edition
+# (https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf,
+# cover "Monae L. Johnson Secretary of State June 2026"), on 2026-12-04.
+# Statutes (SDCL) were read through the Legislature's plain-HTML API, one page
+# per section (https://sdlegislature.gov/api/Statutes/<section>.html; the
+# site's own pages are drawn by script), and Title 12 also in the Secretary of
+# State's compiled "2026 Election Code - Codified Laws" ("Last Updated: June
+# 12, 2026",
+# https://sdsos.gov/elections-voting/assets/2026%20Documents/2026%20Election%20Code.pdf).
+#
+# The 2026 results come from the signed "2026 General Election State Canvass
+# and Certificate"
+# (https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf),
+# linked from the Secretary of State's "2026 Election Information" page
+# (https://sdsos.gov/elections-voting/upcoming-elections/general-information/default.aspx).
+# It is a scan with no text layer; its pages were rendered and read. Page 1:
+# "We, Robert Perry, Shirley Jameson-Fergel, Grant Flynn, Monae L. Johnson,
+# the Board of Canvassers in the State of South Dakota for the General
+# Election held in said state on November 3, 2026, hereby certify that the
+# attached is a true and correct record of the votes for the candidates as
+# shown by returns certified to the Secretary of State of South Dakota."
+# "Sworn to before me this 10 day of November, 2026"; "Filed this 10th day of
+# November 2026". So every 2026 result was certified on 2026-11-10. Its totals
+# match the Election Night Reporting site
+# (https://electionresults.sd.gov/resultsSW.aspx?type=SWR&map=CTY), which
+# still reads "Unofficial Results". No statewide contest is on the site's
+# "Possible Recounts" page, and South Dakota has no runoff in the general.
+#
+# Who runs elections: the elected Secretary of State. "The secretary of state
+# is the chief state election official pursuant to section 10 of the National
+# Voter Registration Act of 1993." (SDCL 12-4-33). "There is created a State
+# Board of Elections to be composed of seven members, one of whom shall be
+# the secretary of state who is chairman." (12-1-5). Results are certified by
+# the State Canvassing Board: "The Governor, or the Governor's designee, the
+# chief justice of the Supreme Court, or the chief justice's designee, and the
+# secretary of state, in the presence of the attorney general shall
+# constitute a board of canvassers to canvass the returns of the votes for
+# ... all state officers, members of the State Legislature" (12-20-46).
+#
+# Governor and Lieutenant Governor: a joint ticket in the general election
+# only. "They shall be jointly elected for a term of four years at a general
+# election held in a nonpresidential election year. The candidates having the
+# highest number of votes cast jointly for them shall be elected." (Const.
+# Art. IV, Sec. 2). Since 2025 the governor nominee picks the running mate
+# after the primary: "A candidate for Governor shall nominate a candidate for
+# lieutenant governor by certifying the nomination to the secretary of state
+# no later than five p.m. central time on the second Tuesday in August in the
+# year of the election." (12-5-21.1, "Source: SL 2025, ch 62, § 2"). The 2026
+# canvass prints one contest: "Governor and Lieutenant Governor ... Larry
+# Rhoden and Tony Venhuizen - REP".
+#
+# Ballot: parties nominate, by two routes. The Governor goes through the
+# party primary ("the official primary election ballot of the candidate's
+# political party", 12-6-4), with a runoff when no candidate in a field of
+# three or more gets 35% (12-6-51.1); 2026 had one, on 2026-07-28 ("Larry
+# Rhoden received 83,590 votes and Toby Doeden received 34,435 votes", SOS
+# release of August 5, 2026,
+# https://sdsos.gov/about-the-office/assets/Press%20Releases/2026/Results%20for%20Runoff.pdf).
+# The other five are nominated at state party conventions: "In a year when
+# the Governor is to be elected, the delegates selected to participate in the
+# state convention shall nominate candidates for attorney general, secretary
+# of state, state auditor, state treasurer, commissioner of school and public
+# lands, and public utilities commissioner." (12-5-21). Write-in votes are
+# not counted (12-20-21.2). Party: the canvass writes "REP" and "DEM", the
+# results site "Republican", and the Secretary of State's "Current Elected
+# Officials" page
+# (https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx)
+# "(R)"; written below as Republican.
+#
+# Terms. "There shall be chosen by the qualified electors of the state at the
+# general election of the Governor and every four years thereafter the
+# following constitutional officers: attorney general, secretary of state,
+# auditor, treasurer, and commissioner of school and public lands, who shall
+# severally hold their offices for a term of four years." (Art. IV, Sec. 7),
+# with the Governor and Lieutenant Governor under Art. IV, Sec. 2. The next
+# regular election, 2030-11-05, is computed from SDCL 12-2-2 ("On the first
+# Tuesday after the first Monday in November of each even-numbered year an
+# election shall be held ... at the general election next preceding the
+# expiration of the term of each of such officers") and the four-year terms.
+# Term limits: "no person shall be elected to more than two consecutive terms
+# as Governor or as lieutenant governor" (Art. IV, Sec. 2), and the same for
+# the other five (Art. IV, Sec. 7).
+#
+# The day terms begin is left to the officer, so no 2027 date is written as a
+# field. "Except as otherwise expressly provided, all state, district, and
+# county officers shall qualify and enter upon the duties of their office on
+# the first Monday of January succeeding their election or within twenty days
+# thereafter. However, a state officer may qualify and enter upon the duties
+# of office on the Saturday immediately preceding the second Tuesday of
+# January that succeeds the state officer's election." (SDCL 3-1-2,
+# https://sdlegislature.gov/api/Statutes/3-1-2.html). The Secretary of
+# State's oath records
+# (https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Default.aspx)
+# show every 2022 winner sworn in on the Saturday, 1/7/2023 (Rhoden,
+# Sattgast, Haeder, Johnson, Jackley, Greenfield), and the 2018 winners on
+# 1/5/2019; the Secretary of State's bio says "sworn in during the Inaugural
+# festivities on January 7, 2023". The 2023 terms therefore began 2023-01-07,
+# as those records state. The same choice in 2027 would give 2027-01-09, but
+# that is a prediction from past practice: 3-1-2 allows any day from the first
+# Monday (2027-01-04) to twenty days later. As in data/ga.yaml, the outgoing
+# holders' current terms have no ends_on, so they stay shown until a
+# successor qualifies, and no holder-elect is listed yet.
+#
+# Holders-elect, certified 2026-11-10 (canvass pages 4-9), to be added once an
+# official page gives the 2027 qualifying or inauguration day (hand check:
+# news.sd.gov, the Governor's news portal, loads only in a browser):
+# - Governor and Lieutenant Governor: Larry Rhoden and Tony Venhuizen
+#   re-elected, "Larry Rhoden and Tony Venhuizen - REP" 193,335 against "Dan
+#   Ahlers and Steven McCleerey - DEM" 111,161 (page 4)
+# - Secretary of State: Heather Baxter, Republican, "Heather Baxter - REP"
+#   172,366 (page 5)
+# - Attorney General: Lance Russell, Republican, "Lance Russell - REP"
+#   193,279, unopposed (page 6)
+# - State Auditor: Catherine Barranco, Republican, "Catherine Barranco - REP"
+#   182,695 (page 7)
+# - State Treasurer: Melissa Hull, Republican, "Melissa Hull - REP" 182,363
+#   (page 8)
+# - Commissioner of School and Public Lands: Brock Greenfield re-elected,
+#   "Brock Greenfield - REP" 179,746 (page 9)
+#
+# Left out because they are appointed: every other department head. "Each
+# principal department shall be under the supervision of the Governor and,
+# unless otherwise provided in this Constitution or by law, shall be headed by
+# a single executive. Such single executive ... shall be nominated and, by and
+# with the advice and consent of the senate, appointed by the Governor" (Art.
+# IV, Sec. 9). Only the Governor, Lieutenant Governor and the five officers of
+# Art. IV, Sec. 7 are elected, so South Dakota has no elected superintendent,
+# comptroller, agriculture, insurance or labor commissioner. The three Public
+# Utilities Commissioners are elected statewide and are left for a later
+# pass.
+state: SD
+
+offices:
+  # "The executive power of the state is vested in the Governor." (Art. IV,
+  # Sec. 1). Joint election and four-year term: Art. IV, Sec. 2 (quoted at the
+  # top). The SOS 2026 offices page: "The following nominations will be made
+  # at the Primary Election held on June 2, 2026: ... Governor and Lieutenant
+  # Governor: 4-year term". Start day: SDCL 3-1-2 (quoted at the top).
+  #
+  # Curated, like the other six: Open States lists four of the seven
+  # executives (Governor, Lieutenant Governor, Attorney General, Secretary of
+  # State), has no Auditor, Treasurer or Commissioner of School and Public
+  # Lands, and ends the four it has on 2027-01-04 (Venhuizen 2027-01-06), days
+  # no official page states (checked 2026-12-04,
+  # `gh api repos/openstates/people/contents/data/sd/executive`). Curating
+  # keeps the holders shown until their successors qualify.
+  - slug: governor
+    title: Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-offices-to-be-filled.aspx
+      - https://sdlegislature.gov/api/Statutes/3-1-2.html
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+    actions:
+      # Loaded 2026-12-04: "South Dakota Office of the Governor 500 East
+      # Capitol Avenue ... 605.773.3212".
+      - label: Contact the Governor's office
+        url: https://governor.sd.gov/office/contact.aspx
+
+  # "The lieutenant governor shall be president of the senate but shall have
+  # no vote unless the senators are equally divided. The lieutenant governor
+  # shall perform the duties and exercise the powers that may be delegated to
+  # him by the Governor." (Art. IV, Sec. 5). Nominated by the governor
+  # nominee since 2025 (12-5-21.1, quoted at the top). A vacancy is filled by
+  # the Governor's nominee, who "shall take office upon confirmation by a
+  # majority vote of all the members of each house" (Art. IV, Sec. 6).
+  #
+  # The office has no contact page of its own; the SOS officials page lists
+  # its address as the Governor's office, so the action is that office's.
+  - slug: lieutenant-governor
+    title: Lieutenant Governor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
+      - https://sdsos.gov/elections-voting/assets/2026%20Documents/2026%20Election%20Code.pdf
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+    actions:
+      - label: Contact the Governor's office, which the Lieutenant Governor shares
+        url: https://governor.sd.gov/office/contact.aspx
+
+  # Art. IV, Sec. 7 (quoted at the top). The SOS 2026 offices page: "The
+  # following will be nominated at the 2026 state conventions of each
+  # political party: ... Secretary of State: 4-year term". The chief election
+  # official (12-4-33), chair of the State Board of Elections (12-1-5) and a
+  # member of the State Canvassing Board (12-20-46), all quoted at the top.
+  - slug: secretary-of-state
+    title: Secretary of State
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-offices-to-be-filled.aspx
+      - https://sdsos.gov/elections-voting/assets/2026%20Documents/2026%20Election%20Code.pdf
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+    actions:
+      # Answered HTTP 200 on 2026-12-04 with a page drawn by script, titled
+      # "Portal". The SOS home page labels the link "Voter Information Portal
+      # (VIP) Where Do I Vote? View Sample Ballot Track Absentee Ballot Check
+      # Voter Registration".
+      - label: Find where to vote, view a sample ballot and check your registration
+        url: https://vip.sdsos.gov/VIPLogin.aspx
+
+  # Art. IV, Sec. 7 (quoted at the top). The SOS qualifications page:
+  # "Constitutional Officers No specified qualifications except for Attorney
+  # General, Term Limit: 2 consecutive terms ... The attorney general shall be
+  # licensed to practice law in South Dakota ... The attorney general shall
+  # serve on a full-time basis and may not actively engage in the private
+  # practice of law. (1-11-1.1)". Duties: SDCL 1-11-1 (represents the state in
+  # the Supreme Court and, when required, in any court).
+  - slug: attorney-general
+    title: Attorney General
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/office-term-limits-and-qualifications.aspx
+      - https://sdlegislature.gov/api/Statutes/1-11-1.html
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+    actions:
+      # Loaded 2026-12-04: "Once we receive your complaint ... An investigator
+      # reviews your complaint ... The business is given 20 days to reply".
+      - label: File a consumer complaint with the Attorney General
+        url: https://consumer.sd.gov/complaintform.aspx
+
+  # Art. IV, Sec. 7 (quoted at the top). The SOS 2026 offices page: "...
+  # State Auditor: 4-year term". The office preaudits claims against the
+  # state, issues state warrants and runs the state payroll
+  # (https://sdauditor.sd.gov/); audits of agencies are done by the
+  # Legislature's Department of Legislative Audit, not this office.
+  - slug: auditor
+    title: State Auditor
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-offices-to-be-filled.aspx
+      - https://sdauditor.sd.gov/
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+    actions:
+      # Loaded 2026-12-04: "Office of the State Auditor 500 E Capitol Ave.,
+      # Ste 209 ... 605-773-3341".
+      - label: Contact the State Auditor's office
+        url: https://sdauditor.sd.gov/Contact.aspx
+
+  # Art. IV, Sec. 7 (quoted at the top). The SOS 2026 offices page: "...
+  # State Treasurer: 4-year term". The Treasurer is the custodian of state
+  # funds and runs unclaimed property (https://sdtreasurer.gov/). 2026
+  # Amendment K, "Establishing the Trust for Unclaimed Property Fund", passed
+  # 178,579-114,481 (canvass); it does not change how the office is filled.
+  - slug: treasurer
+    title: State Treasurer
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-offices-to-be-filled.aspx
+      - https://sdtreasurer.gov/
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+    actions:
+      # Vendor-hosted, but linked from sdtreasurer.gov ("Check if you have
+      # Unclaimed Property!") and titled "South Dakota Unclaimed Property -
+      # Official State Site"; loaded 2026-12-04.
+      - label: Search for unclaimed property held by the state
+        url: https://southdakota.findyourunclaimedproperty.com/
+
+  # Art. IV, Sec. 7 (quoted at the top). The SOS 2026 offices page: "...
+  # Commissioner of School and Public Lands: 4-year term". The office manages
+  # the state's school and endowment trust lands and leases
+  # (https://sdpubliclands.sd.gov/Facts/default.aspx). Slug as in TX, AR and
+  # NM.
+  - slug: land-commissioner
+    title: Commissioner of School and Public Lands
+    category: statewide
+    seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-offices-to-be-filled.aspx
+      - https://sdpubliclands.sd.gov/Facts/default.aspx
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+    actions:
+      # Loaded 2026-12-04: "Surface Auctions ... The 2026 Spring Auction
+      # Schedule has been updated below".
+      - label: See upcoming state land lease auctions
+        url: https://sdpubliclands.sd.gov/Surface/auctions.aspx
+
+  # "The legislative power of the state shall be vested in a Legislature
+  # which shall consist of a senate and House of Representatives." (Art. III,
+  # Sec. 1). "The state shall be divided into thirty-five senatorial
+  # districts, as specified in § 2-2-43.1, and the Senate shall consist of
+  # thirty-five members." (SDCL 2-2-42), one senator each (2-2-45). "The
+  # terms of office of the members of the Legislature shall be two years"
+  # (Art. III, Sec. 6), all seats every even year, no staggering. The members
+  # elected 2026-11-03 are seated when the Legislature convenes: "The
+  # Legislature shall meet at the seat of government on the second Tuesday of
+  # January at 12 o'clock p.m." (Art. III, Sec. 7), and the Legislature's
+  # sessions API lists the 2027 session with "StartDate":"2027-01-12"
+  # (https://sdlegislature.gov/api/Sessions). No rule states when legislators'
+  # terms begin, apart from 3-1-2's general rule for "state, district, and
+  # county officers".
+  #
+  # Holders from Open States, which lists the 2025-2027 members (105 current
+  # roles, none with an end date; checked 2026-12-04) and names the Senate
+  # districts "1" to "35". The Census 2024 Gazetteer draws them as 001 to 035,
+  # one to one once padded, so no district_names are needed.
+  - slug: state-senate
+    title: State Senator
+    category: legislature
+    seats: 1
+    districts: upper
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://sdlegislature.gov/api/Statutes/2-2-42.html
+      - https://sdlegislature.gov/api/Statutes/2-2-45.html
+      - https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
+      - https://sdlegislature.gov/api/Sessions
+
+  # "The state shall be divided into thirty-five representative districts,
+  # which shall be the same as the senatorial districts provided in §
+  # 2-2-43.1, and the House of Representatives shall consist of seventy
+  # members." (SDCL 2-2-44). "Each representative district as provided for in
+  # § 2-2-44 is entitled to two representatives. However, in order to protect
+  # minority voting rights, District No. 26 and District No. 28 shall each
+  # consist of two single-member house districts as provided in §§ 2-2-47.1
+  # and 2-2-48.1." (2-2-46). The 2026 ballot used contests "State
+  # Representative - District 01 ... State Representative - District 26A ...
+  # State Representative - District 26B ... State Representative - District
+  # 28A ... State Representative - District 28B" (results site). So seats: 2,
+  # with one seat each in 26A, 26B, 28A and 28B. Terms and seating as for the
+  # Senate (Art. III, Secs. 6-7).
+  #
+  # Holders from Open States, which writes the House districts "1" to "35"
+  # with "26A", "26B", "28A" and "28B" in place of "26" and "28" (two members
+  # in each numbered district, one in each lettered one; checked 2026-12-04).
+  # The Census 2024 Gazetteer
+  # (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_sldl_national.zip)
+  # draws South Dakota's House districts as 001 to 035 without 026 and 028,
+  # plus 26A ("State House District 26A"), 26B, 28A and 28B: one to one with
+  # Open States' names once padded to three characters, so no district_names
+  # are needed (as for North Dakota's "4A").
+  - slug: state-house
+    title: State Representative
+    category: legislature
+    seats: 2
+    districts: lower
+    seats_by_district:
+      "26A": 1
+      "26B": 1
+      "28A": 1
+      "28B": 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 2
+    holders_from: openstates
+    sources:
+      - https://sdlegislature.gov/api/Statutes/2-2-44.html
+      - https://sdlegislature.gov/api/Statutes/2-2-46.html
+      - https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+      - https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
+
+holders:
+  # One row each for the current holders. Their current terms have no
+  # ends_on: each runs until the successor qualifies on a January 2027 day
+  # SDCL 3-1-2 leaves open (see the top). Terms that began on 2023-01-07 are
+  # dated by the SOS oath records ("1/7/2023"), the Saturday option of 3-1-2.
+  # Oath dates are from the SOS Oaths of Office search
+  # (https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Default.aspx),
+  # whose table date matched the "sworn to before me" day on the two oath
+  # images read (Rhoden's and Venhuizen's). Party: SOS "Current Elected
+  # Officials" page ("(R)") and the 2026 canvass ("- REP"). The next
+  # election, 2030-11-05, is computed from SDCL 12-2-2 for those re-elected
+  # in 2026. Ids are Open States' where it lists the person, in any folder
+  # (an id is the person); otherwise new.
+
+  # "He serves as the 34th Governor of South Dakota. Larry was elected as
+  # lieutenant governor alongside Governor Kristi Noem in 2018 and re-elected
+  # in 2022. He rose to the office of governor in January 2025." Oath: "I,
+  # Larry Rhoden, do solemnly swear ... faithfully discharge the duties of the
+  # Governor for the State of South Dakota ... Subscribed and sworn to before
+  # me this 27th day of January, A.D. 2025. ... Steven R. Jensen, Chief
+  # Justice" (read in a rendered page). That gives took_office_on and his own
+  # first day in the 2023-2027 term. Open States starts his governor role
+  # 2025-01-25; under Art. IV, Sec. 6 the succession may date from Noem's
+  # resignation, which no official page read gives (hand check), so the oath
+  # is used. Re-elected 2026 (canvass page 4, quoted at the top; certified
+  # 2026-11-10): his elected term begins on the 2027 qualifying day, not yet
+  # known, so it is not listed and the current term has no end. Open States
+  # id from its executive folder.
+  - id: b41fff76-c4dd-4e5c-b7f5-c6480a6b1710
+    office: governor
+    name: Larry Rhoden
+    party: Republican
+    took_office_on: 2025-01-27
+    terms:
+      - began_on: 2025-01-27
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://governor.sd.gov/governor/about.aspx
+      - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Document.aspx?CabId=523E2A2A&DocGuid=20250127-1727-1565-6915-352fced7933d
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+
+  # "He serves as the 40th Lieutenant Governor of South Dakota, having been
+  # appointed by Governor Larry Rhoden in 2025 and elected to a full term
+  # alongside Governor Rhoden in 2026." Appointed under Art. IV, Sec. 6
+  # (quoted with the office). Oath: "I, Tonnis H. Venhuizen, do solemnly
+  # swear ... faithfully discharge the duties of the Lieutenant Governor for
+  # the State of South Dakota ... Subscribed and sworn to before me this 30th
+  # day of January, A.D. 2025." (read in a rendered page). That gives
+  # took_office_on and his own first day in the 2023-2027 term; Open States
+  # agrees. Re-elected 2026 on the joint ticket (canvass page 4; certified
+  # 2026-11-10); the elected term waits on the 2027 qualifying day, as for
+  # Rhoden. Open States id from its executive folder.
+  - id: c8d6a31f-a4e9-454a-a75a-28b668c1b729
+    office: lieutenant-governor
+    name: Tony Venhuizen
+    party: Republican
+    took_office_on: 2025-01-30
+    terms:
+      - began_on: 2025-01-30
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://governor.sd.gov/governor/lt-governor.aspx
+      - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Document.aspx?CabId=523E2A2A&DocGuid=20250130-2205-2390-9657-4d7ff58d52a6
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+
+  # "Monae L. Johnson is South Dakota's 30th Secretary of State. Governor
+  # Noem appointed Johnson to fill the vacancy on December 5, 2022, after
+  # winning the General Election on November 8, 2022. Secretary Johnson was
+  # sworn in during the Inaugural festivities on January 7, 2023, to serve
+  # her 4 years as Secretary of State." That states took_office_on
+  # (2022-12-05) and the term's first day (2023-01-07). Officials page:
+  # "Secretary of State Monae L. Johnson (R) ... Term Expires: 2027". Not on
+  # the 2026 ballot. Successor: Heather Baxter, Republican (canvass page 5,
+  # "Heather Baxter - REP" 172,366; certified 2026-11-10), a sitting
+  # representative whose Open States id is 229c5337-951c-41d2-9e76-dc74878bcf89
+  # (legislature folder), for when she is added. Open States id from its
+  # executive folder (it has no start date for her).
+  - id: e4192363-de65-4632-8224-6d59098f1e61
+    office: secretary-of-state
+    name: Monae L. Johnson
+    party: Republican
+    took_office_on: 2022-12-05
+    terms:
+      - began_on: 2023-01-07
+    sources:
+      - https://sdsos.gov/about-the-office/about-secretary-johnson.aspx
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+
+  # "From 2009 - 2019, Marty served as South Dakota's Attorney General. ... In
+  # 2022 Marty was elected for a fourth term as the South Dakota Attorney
+  # General." Oaths table: "1/7/2023 Marty Jackley Attorney General" (earlier
+  # rows 9/4/2009, 1/8/2011, 1/10/2015), so his unbroken stretch and current
+  # term began 2023-01-07. Open States starts it 2023-01-02, the first
+  # Monday, against the oath. Officials page: "Attorney General Marty Jackley
+  # (R) ... Term Expires: 2027". He ran for U.S. Representative instead and
+  # won ("Marty Jackley - REP" 195,589, canvass page 3); that term begins
+  # 2027-01-03, before the AG-elect can qualify (2027-01-04 at the earliest),
+  # so a short vacancy or interim appointment (Art. IV, Sec. 3) may follow;
+  # none is known. Successor: Lance Russell, Republican, unopposed (canvass
+  # page 6, "Lance Russell - REP" 193,279; certified 2026-11-10). Open States
+  # has two retired files for a Lance Russell, District 30 legislator
+  # (Lance-S-Russell-e1665a74-e2bc-4417-85c3-083d60acb007.yml and
+  # Russell-Lance-fb12e7b6-41ec-4fdd-972e-1f6bca7cdefb.yml, one person listed
+  # twice); no official page read ties him to the AG-elect. Open States id
+  # from its executive folder.
+  - id: b305d3f4-6e90-44ab-a228-3ed2933e2989
+    office: attorney-general
+    name: Marty Jackley
+    party: Republican
+    took_office_on: 2023-01-07
+    terms:
+      - began_on: 2023-01-07
+    sources:
+      - https://atg.sd.gov/OurOffice/bio.aspx
+      - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Default.aspx
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+
+  # "First elected to statewide office as State Auditor in 2002 and in 2006,
+  # and then elected to State Treasurer in 2010 and 2014, Rich is now proud to
+  # once again serve the people of South Dakota as their State Auditor."
+  # Oaths table: "1/5/2019 Richard Sattgast State Auditor ... 1/7/2023
+  # Richard Sattgast State Auditor", so his current stretch as Auditor began
+  # 2019-01-05 and his current term 2023-01-07. Officials page: "State
+  # Auditor Rich Sattgast (R) ... Term Expires: 2027". Term-limited (Art. IV,
+  # Sec. 7). Successor: Catherine Barranco, Republican (canvass page 7,
+  # "Catherine Barranco - REP" 182,695; certified 2026-11-10). Open States
+  # has no record of him in data/sd (executive, legislature, retired), so the
+  # id is new.
+  - id: c5dd27c4-890e-4ffe-a33f-1299936df78b
+    office: auditor
+    name: Rich Sattgast
+    party: Republican
+    took_office_on: 2019-01-05
+    terms:
+      - began_on: 2023-01-07
+    sources:
+      - https://sdauditor.sd.gov/AboutRich.aspx
+      - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Default.aspx
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+
+  # "As State Treasurer, Josh Haeder is one of South Dakota's seven
+  # state-elected officials." Oaths table: "1/5/2019 Josh Haeder State
+  # Treasurer ... 1/7/2023 Josh Haeder State Treasurer", so took_office_on
+  # 2019-01-05 and his current term 2023-01-07. Officials page: "State
+  # Treasurer Josh Haeder (R) ... Term Expires: 2027". Term-limited (Art. IV,
+  # Sec. 7). Successor: Melissa Hull, Republican (canvass page 8, "Melissa
+  # Hull - REP" 182,363; certified 2026-11-10). Open States has no record of
+  # him in data/sd (executive, legislature, retired), so the id is new.
+  - id: 60f46dd1-6c06-402b-8b5d-e57898136021
+    office: treasurer
+    name: Josh Haeder
+    party: Republican
+    took_office_on: 2019-01-05
+    terms:
+      - began_on: 2023-01-07
+    sources:
+      - https://sdtreasurer.gov/
+      - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Default.aspx
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+
+  # "Brock L. Greenfield serves as the Commissioner of School and Public
+  # Lands for the state of South Dakota, a position he assumed in January
+  # 2023." Oaths table: "1/7/2023 Brock Greenfield Commissioner of School and
+  # Public Lands", so took_office_on and his current term 2023-01-07.
+  # Re-elected 2026 (canvass page 9, "Brock Greenfield - REP" 179,746 against
+  # "Raeann Mettler - DEM" 111,022; certified 2026-11-10); the new term waits
+  # on the 2027 qualifying day, so the current term has no end. Open States
+  # id from its retired folder: Brock L. Greenfield, a Republican senator
+  # (District 2) whose role ends 2023-01-10. No next election: his 2026 win
+  # is his second consecutive, and "no person may be elected to more than two
+  # consecutive terms as ... commissioner of school and public lands" (Art.
+  # IV, Sec. 7; https://sdsos.gov/elections-voting/upcoming-elections/general-information/office-term-limits-and-qualifications.aspx).
+  - id: b17d5194-14c5-4441-a641-3d87dfd5de87
+    office: land-commissioner
+    name: Brock L. Greenfield
+    party: Republican
+    took_office_on: 2023-01-07
+    terms:
+      - began_on: 2023-01-07
+    sources:
+      - https://sdpubliclands.sd.gov/aboutcommissioner/default.aspx
+      - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Default.aspx
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
