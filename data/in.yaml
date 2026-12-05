@@ -131,6 +131,9 @@ offices:
     sources:
       - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
       - https://iga.in.gov/laws/2026/ic/titles/3
+      # Readable copies added 2026-12-05 because iga.in.gov serves its code and constitution pages through JavaScript, so a plain fetch gets no text.
+      - https://www.in.gov/sos/civics/students/explore-your-state-government/
+      - https://www.in.gov/gov/files/BillintoLaw.pdf
     actions:
       # Loaded 2026-12-04: "Please click the button below if you are seeking
       # assistance with a state agency."
@@ -214,6 +217,8 @@ offices:
       - https://iga.in.gov/laws/2026/ic/titles/4
       - https://iga.in.gov/laws/2026/ic/titles/3
       - https://enr.indianavoters.in.gov/site/data/statewideElectionsC_B.json
+      # Readable copies added 2026-12-05 because iga.in.gov serves its code and constitution pages through JavaScript, so a plain fetch gets no text.
+      - https://www.in.gov/comptroller/about-the-comptroller/
     actions:
       # Loaded 2026-12-04: "an online resource for government financial
       # transparency administered by the State Comptroller's Office".
@@ -298,6 +303,9 @@ offices:
       - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
       - https://iga.in.gov/laws/2026/ic/titles/2
       - https://enr.indianavoters.in.gov/site/data/statewideElectionsC_B.json
+      # Readable copies added 2026-12-05 because iga.in.gov serves its code and constitution pages through JavaScript, so a plain fetch gets no text.
+      - https://www.in.gov/core/legislative-courts.html
+      - https://www.in.gov/gov/files/BillintoLaw.pdf
 
   # "Indiana is divided into one hundred (100) house districts ... From each
   # of these districts there shall be elected one (1) representative of the
@@ -318,6 +326,9 @@ offices:
       - https://iga.in.gov/laws/2026/ic/titles/2
       - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
       - https://enr.indianavoters.in.gov/site/data/statewideElectionsC_B.json
+      # Readable copies added 2026-12-05 because iga.in.gov serves its code and constitution pages through JavaScript, so a plain fetch gets no text.
+      - https://www.in.gov/core/legislative-courts.html
+      - https://www.in.gov/gov/files/BillintoLaw.pdf
 
 holders:
   # Each current term ends 2027-01-01, computed from "shall take office on

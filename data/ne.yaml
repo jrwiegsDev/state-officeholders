@@ -136,6 +136,8 @@ offices:
       - https://nebraskalegislature.gov/laws/statutes.php?statute=32-506
       - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
       - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+      # Readable copies added 2026-12-05 because the 2024 Blue Book PDF is over 25 MB; the constitution's section pages are small.
+      - https://nebraskalegislature.gov/laws/articles.php?article=IV-6
     actions:
       # Loaded 2026-12-04: "Contact the Governor", phone 402-471-2244.
       - label: Contact the Governor's office
@@ -162,6 +164,9 @@ offices:
       - https://nebraskalegislature.gov/laws/statutes.php?statute=32-619.01
       - https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
       - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+      # Readable copies added 2026-12-05 because the 2024 Blue Book PDF is over 25 MB; the constitution's section pages are small.
+      - https://nebraskalegislature.gov/laws/articles.php?article=III-10
+      - https://nebraskalegislature.gov/laws/articles.php?article=IV-16
     actions:
       # Loaded 2026-12-04 with the title "Write the Lieutenant Governor".
       - label: Write the Lieutenant Governor

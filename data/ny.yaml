@@ -148,6 +148,8 @@ offices:
       - https://www.nysenate.gov/legislation/laws/ELN/6-104
       - https://www.nysenate.gov/legislation/laws/ELN/7-104
       - https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00000500000Citywide%20Governor%20Lieutenant%20Governor%20Citywide%20Recap.csv
+      # Readable copies added 2026-12-05 because nysenate.gov answers HTTP 403 to plain fetches; the Department of State's constitution PDF has a text layer.
+      - https://dos.ny.gov/system/files/documents/2025/12/constitution-january-1-2026.pdf
     actions:
       # Answered HTTP 200 on 2026-12-04, titled "Send a Message to the
       # Governor".
@@ -285,6 +287,8 @@ offices:
       - https://www.nysenate.gov/about
       - https://www.nysenate.gov/legislation/laws/CNS/A3S2
       - https://www.nysenate.gov/legislation/laws/CNS/A13S4
+      # Readable copies added 2026-12-05 because nysenate.gov answers HTTP 403 to plain fetches; the Department of State's constitution PDF has a text layer.
+      - https://dos.ny.gov/system/files/documents/2025/12/constitution-january-1-2026.pdf
 
   # "The assembly shall consist of one hundred and fifty members. The
   # assembly members elected in the year one thousand nine hundred and

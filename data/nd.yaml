@@ -223,6 +223,8 @@ offices:
       - https://ndlegis.gov/cencode/t44c01.pdf
       - https://www.sos.nd.gov/sites/www/files/documents/elections/candidate-filing-2026.pdf
       - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26089
+      # Readable copies added 2026-12-05 because the Blue Book pages on digitalhorizonsonline.org need JavaScript; the Century Code PDFs have text layers.
+      - https://ndlegis.gov/cencode/t54c09.pdf
     actions:
       # The "My Voting Information" button on the SOS Voter page
       # (https://www.sos.nd.gov/elections/voter). Loaded 2026-12-04: "My
@@ -250,6 +252,9 @@ offices:
       - https://ndlegis.gov/constit/a05.pdf
       - https://www.sos.nd.gov/elections/candidate/become-candidate/state-legislative-judicial
       - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26091
+      # Readable copies added 2026-12-05 because the Blue Book pages on digitalhorizonsonline.org need JavaScript; the Century Code PDFs have text layers.
+      - https://ndlegis.gov/cencode/t54c12.pdf
+      - https://attorneygeneral.nd.gov/attorney-generals-office/
     actions:
       # Loaded 2026-12-04: "you can file a complaint with the Consumer
       # Protection Division ... If the complaint falls within our authority,
@@ -301,6 +306,8 @@ offices:
       - https://www.treasurer.nd.gov/about-office-state-treasurer
       - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26092
       - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+      # Readable copies added 2026-12-05 because the Blue Book pages on digitalhorizonsonline.org need JavaScript; the Century Code PDFs have text layers.
+      - https://ndlegis.gov/cencode/t54c11.pdf
     actions:
       # Loaded 2026-12-04: "The Office of State Treasurer is responsible for
       # the following distributions to political subdivisions." No
@@ -327,6 +334,8 @@ offices:
       - https://ndlegis.gov/constit/a05.pdf
       - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26093
       - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+      # Readable copies added 2026-12-05 because the Blue Book pages on digitalhorizonsonline.org need JavaScript; the Century Code PDFs have text layers.
+      - https://ndlegis.gov/cencode/t26-1c01.pdf
     actions:
       # Loaded 2026-12-04: "please do not use the online complaint database,
       # as it is for complaints only".
@@ -353,6 +362,9 @@ offices:
       - https://ndlegis.gov/constit/a05.pdf
       - https://www.sos.nd.gov/elections/candidate/become-candidate/state-legislative-judicial
       - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26094
+      # Readable copies added 2026-12-05 because the Blue Book pages on digitalhorizonsonline.org need JavaScript; the Century Code PDFs have text layers.
+      - https://ndlegis.gov/cencode/t04-1c01.pdf
+      - https://www.ndda.nd.gov/divisions/office-agriculture-commissioner
     actions:
       # Loaded 2026-12-04: "Report a Suspect Ash Tree ... Emerald ash borer
       # has been detected in LaMoure, Cass and Burleigh counties".
@@ -379,6 +391,8 @@ offices:
       - https://ndlegis.gov/constit/a05.pdf
       - https://www.tax.nd.gov/news/tax-legislative-changes/chronology-tax-commissioners
       - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26098
+      # Readable copies added 2026-12-05 because the Blue Book pages on digitalhorizonsonline.org need JavaScript; the Century Code PDFs have text layers.
+      - https://ndlegis.gov/cencode/t57c01.pdf
     actions:
       # Loaded 2026-12-04: "Use Where's My Refund to check the status of your
       # North Dakota Individual Income Tax refund".
