@@ -1,4 +1,5 @@
 # Alabama: its elected state offices.
+# Pass 2 (elected commissions and courts) added on 2026-12-05 from research/incoming/p2-batch01-al.md.
 #
 # The executive offices and their terms come from the Constitution of Alabama
 # of 2022, read in the Legislative Services Agency's PDF (headed "PROPOSED":
@@ -214,6 +215,159 @@ offices:
       - https://alaleg.gov/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
 
+  # Pass 2: Alabama elects two such bodies, the Supreme Court and the Public
+  # Service Commission, both statewide on a partisan ballot. No commission or
+  # court of last resort was left out as appointed. The four Public Service
+  # Commission seats filled by the Governor on 2027-01-18 are seats of the
+  # elected commission, so they are listed under it (see below and
+  # research/incoming/p2-batch01-al.md, "Appointed offices").
+  # Open States tracks neither body: its executive folder lists only Sorrell,
+  # Ivey, Marshall, Allen, Ainsworth and Boozer (gh api
+  # repos/openstates/people/contents/data/al/executive, 2026-12-05), so both
+  # are curated.
+
+  # The court's page: "The Supreme Court of Alabama is composed of a chief
+  # justice and eight associate justices."
+  # (https://judicial.alabama.gov/appellate/supremecourt, read 2026-12-05).
+  # Code 12-2-1, read in a rendered page 2026-12-05: the justices "shall be
+  # elected by the qualified electors of the state at the general elections
+  # as provided by law for the election of members of the House of
+  # Representatives in Congress and who shall hold their offices for the term
+  # of six years from the first Monday after the second Tuesday in January
+  # next succeeding their election", and "members of the Supreme Court shall
+  # be elected in the general election next preceding the expiration of the
+  # respective term for which the incumbent holds office"
+  # (https://alaleg.gov/code-of-alabama?section=12-2-1). Const. Sec. 152:
+  # "All judges shall be elected by vote of the electors within the
+  # territorial jurisdiction of their respective courts." (LSA 2022
+  # constitution PDF, p. 85). So every seat is elected statewide, with no
+  # districts and no residency rule.
+  # Ballot: nominees are chosen in party primaries. "The Alabama Republican
+  # Party hereby certifies that the names below have won their primary and
+  # shall appear on the 2026 Alabama general election ballot ... Associate
+  # Justice of the Alabama Supreme Court, Place 7 | Brad Mendheim ... Place 8
+  # | Greg Shaw" (https://www.sos.alabama.gov/sites/default/files/election-2026/CertificationofResults-RepublicanParty-PrimaryRunoff.pdf,
+  # scanned, hand check), and the certified canvass prints a party beside
+  # every name. Selection: contested, sitting justices included; Alabama has
+  # no retention votes. A sitting justice ran against a challenger in 2026:
+  # "Associate Justice Of The Supreme Court, Place 8 | Ashleigh Meyer Dunham
+  # (D) 754,567 | Greg Shaw (R) 909,902 | Write-In 1,234" (2026 canvass, Page
+  # 5 of 206; certified 2026-11-23).
+  # Appointees, Const. Sec. 153: "a judge, other than a probate judge,
+  # appointed to fill a vacancy, shall serve an initial term lasting until
+  # the first Monday after the second Tuesday in January following the next
+  # general election held after he has completed two years in office. At the
+  # election the judicial office shall be filled for a full term of office
+  # beginning at the end of the appointed term."
+  # (https://alaleg.gov/constitution?section=153, rendered page 2026-12-05).
+  # Seat labels: the Chief Justice is a seat voters fill on its own ("Chief
+  # Justice Of The Supreme Court" is its own contest on the 2024 canvass). The
+  # associate seats carry "Place N" labels on the ballot only, and the numbers
+  # changed: the 2020 canvass called Shaw's and Mendheim's seats "Place 1" and
+  # "Place 2" ("Associate Justice Of The Supreme Court, Place 1 Associate
+  # Justice Of The Supreme Court, Place 2 / Greg Shaw (R) Write-In Brad
+  # Mendheim (R) Write-In",
+  # https://www.sos.alabama.gov/sites/default/files/election-2020/Final%20Canvass%20of%20Results-Merged.pdf),
+  # and the 2026 canvass calls the same seats "Place 8" and "Place 7"
+  # (https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf,
+  # Page 5 of 206). No statute numbers the seats; 12-2-1 fixes no place
+  # numbers. Each holder's seat is that seat's latest ballot label.
+  # (Joe approved this call on 2026-12-05: keep the Place labels.)
+  # Action: the Appellate Courts Public Portal, linked from the court's page
+  # as "Supreme Court Decisions and Opinions Released After May 19, 2023" and
+  # "Appellate Courts Public Portal". It is drawn by script; loaded in a
+  # rendered page on 2026-12-05, it redirects to /portal/home, titled "Home -
+  # Alabama Appellate Courts Public Portal", "Alabama Appellate Court System
+  # (AACS) Case Index" (hand check).
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 9
+    ballot: party-nominated
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://judicial.alabama.gov/appellate/supremecourt
+      - https://alaleg.gov/code-of-alabama?section=12-2-1
+      - https://alaleg.gov/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf
+      - https://alaleg.gov/constitution?section=153
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/CertificationofResults-RepublicanParty-PrimaryRunoff.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2020/Final%20Canvass%20of%20Results-Merged.pdf
+    actions:
+      - label: Look up a case or read Supreme Court opinions
+        url: https://publicportal.alappeals.gov/
+
+  # The PSC: "The Commission has always been composed of three elected
+  # members: a president and two associate commissioners."
+  # (https://psc.alabama.gov/about-us/, read 2026-12-05). Code 37-1-3, read in
+  # a rendered page 2026-12-05 (https://alaleg.gov/code-of-alabama?section=37-1-3):
+  # "At the general election held in November 1940, and every four years
+  # thereafter until the general election held in November 2028, a president
+  # of the commission shall be elected by the qualified electors of this
+  # state; and at the general election held in November 1942, and every four
+  # years thereafter until the general election held in November 2026, two
+  # associates ... shall be elected by the qualified electors of the state."
+  # So every seat sitting today is elected statewide, with no districts.
+  # Ballot: the 2026 Republican primary decided both associate nominations
+  # (GOP Results.xlsx, below), and the certified canvass prints the party:
+  # "Public Service Commission, Place 1 ... James O. Gordon (D) 745,561 | Matt
+  # Gentry (R) 915,188" (Page 15 of 206).
+  #
+  # Act 2026-345 (37-1-3 cites "Act 2026-345, §§2, 6"; the Governor calls the
+  # bill House Bill 475: "the Alabama Legislature passed House Bill 475",
+  # https://governor.alabama.gov/newsroom/2026/06/governor-ivey-announces-public-service-commission-appointments/,
+  # read 2026-12-05) rewrites 37-1-3:
+  # - "(a)(1) The terms of office of the commissioners shall be for four years
+  #   for all commissioners serving on or before June 1, 2026." That is the
+  #   term of the three seats sitting today, so term_years is 4.
+  # - "(c)(1) All commissioners who are elected after June 1, 2026, shall
+  #   serve terms of six years that begin on the first Monday after the second
+  #   Tuesday in January following the general election." So the 2026 winners
+  #   serve six years.
+  # - "No later than July 15, 2026, the Governor shall appoint four
+  #   commissioners to serve initial terms beginning January 18, 2027, two of
+  #   whom shall serve a two-year term and two of whom shall serve a four-year
+  #   term." With them the commission has seven members from 2027-01-18.
+  # - "Beginning after June 1, 2026, ... the membership of the commission
+  #   shall be expanded so that each commissioner shall represent and serve,
+  #   and be elected by the qualified voters of, a geographical district that
+  #   shall be identical to a corresponding congressional district, as fixed
+  #   and established for the 2024 congressional elections." District seats
+  #   are elected in 2028 (three), 2030 (two) and 2032 (the rest), so that
+  #   "each of the seven congressional districts are represented by the terms
+  #   beginning in January 2033".
+  # - From the 2028 term, "the commissioners shall elect a president and
+  #   vice-president from among the membership": the President stops being a
+  #   seat voters fill.
+  # (Joe approved this call on 2026-12-05: seats 7, with the appointees listed from 2027-01-18.)
+  # seats is 7 so the four appointees can be listed from 2027-01-18; until
+  # then only three seats are filled (President, Places 1 and 2). No districts
+  # are set: no seat sitting today or in 2027 is elected by district. The
+  # district map for 2028 onward is the 2024 congressional map, whose
+  # official source was not read in this pass; add districts when the first
+  # district seats are elected.
+  - slug: public-service-commission
+    title: Public Service Commissioner
+    category: commission
+    seats: 7
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://psc.alabama.gov/about-us/
+      - https://alaleg.gov/code-of-alabama?section=37-1-3
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+      - https://www.sos.alabama.gov/sites/default/files/05-29-2026/GOP%20Results.xlsx
+      - https://governor.alabama.gov/newsroom/2026/06/governor-ivey-announces-public-service-commission-appointments/
+    actions:
+      # Loaded 2026-12-05 (HTTP 200): "3 WAYS TO SUBMIT YOUR INQUIRY ... Over
+      # the Phone ... Over the Internet by Submitting a Form ... In writing".
+      - label: File a complaint about a utility company
+        url: https://psc.alabama.gov/file-a-complaint/
+
 holders:
   # Every term date below is computed from Sec. 116 (see the top). The
   # current holders' parties and the dates they first took office are not on
@@ -372,3 +526,442 @@ holders:
         ends_on: 2031-01-20
     sources:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+
+  # ---------------- Supreme Court (pass 2) ----------------
+  # Term dates below are computed from Code 12-2-1 ("for the term of six years
+  # from the first Monday after the second Tuesday in January next succeeding
+  # their election"): 2021-01-18, 2023-01-16, 2025-01-20, 2027-01-18,
+  # 2029-01-15, 2031-01-20, 2033-01-17. Next elections are computed from
+  # 12-2-1 ("elected in the general election next preceding the expiration of
+  # the respective term", held "as provided by law for the election of
+  # members of the House of Representatives in Congress", the Tuesday after
+  # the first Monday in November): 2028-11-07, 2030-11-05, 2032-11-02. An
+  # appointee's dates come from Const. Sec. 153 instead (quoted at the
+  # office). Party is the label printed beside the justice's name on the
+  # certified canvass of the year last elected. Ids are minted: no justice is
+  # in Open States' executive, legislature or retired folders (checked
+  # 2026-12-05).
+
+  # "Chief Justice Sarah Hicks Stewart was elected in November 2024 as Chief
+  # Justice of the Alabama Supreme Court. Prior to her election, Chief
+  # Justice Stewart served as Associate Justice on the Alabama Supreme Court
+  # for six years." 2024 canvass: "Chief Justice Of The Supreme Court ... A.
+  # Greg Griffin (D) Sarah Stewart (R) Write-In ... Total 756,675 1,458,501
+  # 2,350" (certified by the State Canvassing Board November 26, 2024).
+  # took_office_on is her first day on the court, 2019-01-14, computed from
+  # 12-2-1 (bio: "Supreme Court Associate Justice 2019 - 2025"): she has sat
+  # on it without a break since, so "in office since" counts from then, as
+  # for California's Guerrero and Arkansas's Hiland. Her term as Chief
+  # Justice, the seat voters fill on its own, began 2025-01-20 (computed from
+  # 12-2-1; bio: "Chief Justice 2025 - Present").
+  # (Joe approved this call on 2026-12-05: "in office since" counts from a justice's first day on the court.)
+  - id: 7049e672-1652-4362-804f-37c1f2650787
+    office: supreme-court
+    seat: Chief Justice
+    name: Sarah H. Stewart
+    party: Republican
+    took_office_on: 2019-01-14
+    terms:
+      - began_on: 2025-01-20
+        ends_on: 2031-01-20
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://judicial.alabama.gov/CourtMemberBio/ViewBio?id=42
+      - https://www.sos.alabama.gov/sites/default/files/election-2024/State%20Certification%20of%202024%20General%20Election.pdf
+
+  # "Associate Justice McCool ... Associate Justice 2025 - Present". 2024
+  # canvass: "Associate Justice Of The Supreme Court, Place 1 Chris McCool (R)
+  # Write-In 1,564,832 38,088". took_office_on computed from 12-2-1.
+  - id: edd898f8-232d-4601-9b48-90957337f624
+    office: supreme-court
+    seat: Place 1
+    name: Chris McCool
+    party: Republican
+    took_office_on: 2025-01-20
+    terms:
+      - began_on: 2025-01-20
+        ends_on: 2031-01-20
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://judicial.alabama.gov/CourtMemberBio/ViewBio?id=55
+      - https://www.sos.alabama.gov/sites/default/files/election-2024/State%20Certification%20of%202024%20General%20Election.pdf
+
+  # "Also in 2012, Justice Bryan was elected to the Alabama Supreme Court and
+  # was sworn into office as an Associate Justice in January 2013. He was
+  # reelected to the Alabama Supreme Court in 2018 and 2024 without
+  # opposition." The bio gives only the month; took_office_on, 2013-01-14, is
+  # computed from 12-2-1. 2024 canvass: "Associate Justice Of The Supreme
+  # Court, Place 2 ... Tommy Bryan (R) ... 1,560,072".
+  - id: 8623fd17-d2ce-4928-abc5-fbf933c3d05a
+    office: supreme-court
+    seat: Place 2
+    name: Tommy Bryan
+    party: Republican
+    took_office_on: 2013-01-14
+    terms:
+      - began_on: 2025-01-20
+        ends_on: 2031-01-20
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://judicial.alabama.gov/CourtMemberBio/ViewBio?id=8
+      - https://www.sos.alabama.gov/sites/default/files/election-2024/State%20Certification%20of%202024%20General%20Election.pdf
+
+  # "Justice William B. Sellers was appointed by Governor Kay Ivey in May
+  # 2017. He was elected to a full term in 2018 and re-elected in 2024. His
+  # current term expires in 2031." The day in May 2017 is on no official page
+  # read, so took_office_on is left out. Name as on the court roster; the
+  # ballot prints "Will Sellers". 2024 canvass: "Will Sellers (R) Associate
+  # Justice Of The Supreme Court, Place 3 ... 1,557,606".
+  - id: 2fc4b8c4-dddd-48bf-8a57-36a89c3f4c09
+    office: supreme-court
+    seat: Place 3
+    name: William B. Sellers
+    party: Republican
+    terms:
+      - began_on: 2025-01-20
+        ends_on: 2031-01-20
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://judicial.alabama.gov/CourtMemberBio/ViewBio?id=59
+      - https://www.sos.alabama.gov/sites/default/files/election-2024/State%20Certification%20of%202024%20General%20Election.pdf
+
+  # "Justice William G. Parker, Jr. ("Will") was appointed to the Alabama
+  # Supreme Court on November 10, 2025, by Governor Kay Ivey." Governor,
+  # 2025-11-10: "He fills the vacancy left by Bill Lewis." Lewis had been
+  # appointed (2025-05-20) after "Justice Jay Mitchell ... was resigning his
+  # position", and Mitchell last won the seat as "Associate Justice Of The
+  # Supreme Court, Place 4 | Jay Mitchell (R) 1,555,235" (2024 canvass, PDF
+  # page 11, read from a page image: hand check), so the seat is labeled
+  # Place 4. His initial term and next election are computed from Sec. 153
+  # (quoted at the office): appointed 2025-11-10, two years in office on
+  # 2027-11-10, the next general election after that is 2028-11-07, and the
+  # initial term lasts until the first Monday after the second Tuesday in
+  # January 2029, 2029-01-15. That election fills "a full term of office
+  # beginning at the end of the appointed term". Party left out: he has never
+  # been on a ballot, and no official page read states one.
+  - id: dead56e2-e8d2-4789-83b2-81172568d512
+    office: supreme-court
+    seat: Place 4
+    name: Will Parker
+    took_office_on: 2025-11-10
+    terms:
+      - began_on: 2025-11-10
+        ends_on: 2029-01-15
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://judicial.alabama.gov/CourtMemberBio/ViewBio?id=91
+      - https://governor.alabama.gov/newsroom/2025/11/governor-ivey-taps-will-parker-for-alabama-supreme-court/
+      - https://governor.alabama.gov/newsroom/2025/05/governor-ivey-appoints-judge-bill-lewis-to-serve-on-supreme-court-of-alabama/
+      - https://alaleg.gov/constitution?section=153
+      - https://www.sos.alabama.gov/sites/default/files/election-2024/State%20Certification%20of%202024%20General%20Election.pdf
+
+  # Governor, 2026-11-24: "Cole now fills the vacancy left by Greg Cook who
+  # was officially sworn in as judge on the U.S. District Court for the
+  # Northern District of Alabama yesterday." / "Governor Ivey's appointment
+  # of Cole to the Alabama Supreme Court is effective immediately." Bio:
+  # "Associate Justice 2026 - Present ... Court of Criminal Appeals 2019 -
+  # 2026". Name as on the court roster (the Governor writes William "Bill"
+  # Cole). Cook last won the seat as "Associate Justice Of The Supreme Court,
+  # Place 5 ... Greg Cook (R)" (2022 canvass), so the seat is labeled Place
+  # 5. Initial term and next election computed from Sec. 153 (quoted at the
+  # office): appointed 2026-11-24, two years in office on 2028-11-24, after
+  # the 2028-11-07 election, so the next general election after that is
+  # 2030-11-05 and the initial term lasts until 2031-01-20. Party: the label
+  # is from a different office's ballot, the 2024 canvass for the Court of
+  # Criminal Appeals ("Court Of Criminal Appeals Judge, Place 3 ... Bill Cole
+  # (R)"); he has never been on a Supreme Court ballot.
+  # (Joe approved this call on 2026-12-05: keep Republican.)
+  - id: ce74b2f4-0b7b-4343-8bcd-e77215de47ac
+    office: supreme-court
+    seat: Place 5
+    name: J. William Cole
+    party: Republican
+    took_office_on: 2026-11-24
+    terms:
+      - began_on: 2026-11-24
+        ends_on: 2031-01-20
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://governor.alabama.gov/newsroom/2026/11/governor-ivey-selects-bill-cole-to-serve-on-alabama-supreme-court/
+      - https://judicial.alabama.gov/CourtMemberBio/ViewBio?id=92
+      - https://alaleg.gov/constitution?section=153
+      - https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2024/State%20Certification%20of%202024%20General%20Election.pdf
+
+  # "Justice Wise was elected to the Supreme Court of Alabama in 2010 and was
+  # re-elected in 2016 and 2022." Bio: "Associate Justice 2011 - Present";
+  # took_office_on computed from 12-2-1. 2022 canvass: "Associate Justice Of
+  # The Supreme Court, Place 6 ... Kelli Wise (R) Write-In ... 998,043
+  # 25,490".
+  - id: ce3ae357-a2db-432b-871e-eed9c75e0b64
+    office: supreme-court
+    seat: Place 6
+    name: Kelli Wise
+    party: Republican
+    took_office_on: 2011-01-17
+    terms:
+      - began_on: 2023-01-16
+        ends_on: 2029-01-15
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://judicial.alabama.gov/CourtMemberBio/ViewBio?id=74
+      - https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf
+
+  # "Brady E. (Brad) Mendheim, Jr., was appointed to the Alabama Supreme Court
+  # on January 22, 2018, by Governor Kay Ivey to fill a vacancy created by the
+  # retirement of Associate Justice Glenn Murdock." Re-elected, so the row
+  # lists both terms. 2020 canvass (seat then labeled Place 2): "Brad Mendheim
+  # (R) Write-In ... 1,547,036 37,399". 2026: "Associate Justice Of The
+  # Supreme Court, Place 7 | Brad Mendheim (R) 999,029 | Write-In 42,239"
+  # (Page 5 of 206; footer "Certified by the State Canvassing Board November
+  # 23, 2026", read from page images: hand check). Name as on the court
+  # roster; the ballot prints "Brad Mendheim".
+  - id: 78c7de2b-22a0-42d9-b924-e48b04bd46d8
+    office: supreme-court
+    seat: Place 7
+    name: Brady E. Mendheim, Jr.
+    party: Republican
+    took_office_on: 2018-01-22
+    terms:
+      - began_on: 2021-01-18
+        ends_on: 2027-01-18
+      - began_on: 2027-01-18
+        ends_on: 2033-01-17
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://judicial.alabama.gov/CourtMemberBio/ViewBio?id=25
+      - https://www.sos.alabama.gov/sites/default/files/election-2020/Final%20Canvass%20of%20Results-Merged.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+
+  # "Justice Shaw served on both the Alabama Court of Criminal Appeals and
+  # the Alabama Court of the Judiciary until January 20, 2009, when, after
+  # being elected in 2008, he assumed the office of Associate Justice of the
+  # Supreme Court of Alabama. He was reelected to the Supreme Court in 2014
+  # and 2020." took_office_on is that stated day (the 12-2-1 rule gives
+  # Monday 2009-01-19, a holiday). Re-elected, so the row lists both terms.
+  # 2026: "Associate Justice Of The Supreme Court, Place 8 | Ashleigh Meyer
+  # Dunham (D) 754,567 | Greg Shaw (R) 909,902 | Write-In 1,234" (Page 5 of
+  # 206; certified 2026-11-23, hand check). The 2020 canvass labeled this
+  # seat Place 1.
+  - id: 5cab5e8e-8613-4e78-aea1-d475bb66bfbb
+    office: supreme-court
+    seat: Place 8
+    name: Greg Shaw
+    party: Republican
+    took_office_on: 2009-01-20
+    terms:
+      - began_on: 2021-01-18
+        ends_on: 2027-01-18
+      - began_on: 2027-01-18
+        ends_on: 2033-01-17
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://judicial.alabama.gov/CourtMemberBio/ViewBio?id=6
+      - https://www.sos.alabama.gov/sites/default/files/election-2020/Final%20Canvass%20of%20Results-Merged.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+
+  # ---------------- Public Service Commission (pass 2) ----------------
+  # Code 37-1-3 is quoted at the office. Computed start dates use 37-1-3(c)(1):
+  # terms "begin on the first Monday after the second Tuesday in January
+  # following the general election", 2027-01-18 for the 2026 winners, and
+  # six years from it the next term begins 2033-01-17. Almond, Oden and Ross
+  # keep the ids of their Open States files in data/al/retired, from their
+  # legislative service (Cynthia-Almond-ad8462f8-...,
+  # Jeremy-H-Oden-e678782a-..., Quinton-T-Ross-Jr-cc8de180-..., confirmed by
+  # gh api 2026-12-05); the rest are minted.
+
+  # Governor, 2025-06-06: "Governor Kay Ivey on Friday announced she is
+  # tapping Cynthia Lee Almond to serve as president of the Public Service
+  # Commission. This fills the seat previously held by Twinkle Cavanaugh, who
+  # has taken a role with the Trump Administration." / "The Public Service
+  # Commission appointment is effective Monday, June 16, which is when the
+  # governor will swear her in as president." PSC: "Commissioner Cynthia Lee
+  # Almond, President". She serves "for the remainder of the unexpired term"
+  # (37-1-3(d)) that Cavanaugh won in 2024 ("President, Public Service
+  # Commission ... Twinkle Andress Cavanaugh (R)", 2024 canvass). Term end
+  # computed: the seat's successor is elected "at the general election held
+  # in November 2028" (37-1-3(b)(3)b) and, elected after 2026-06-01, starts
+  # on the first Monday after the second Tuesday in January 2029
+  # (37-1-3(c)(1)), 2029-01-15. That 2028 election fills a congressional
+  # district seat that replaces the President's seat; from that term the
+  # commissioners choose their own president. Party from the Governor's
+  # release: "after serving as a Republican member of the Alabama House of
+  # Representatives for District 63"; she has never been on a PSC ballot.
+  - id: ad8462f8-3f3d-483e-8171-6211cd6b6bad
+    office: public-service-commission
+    seat: President
+    name: Cynthia Lee Almond
+    party: Republican
+    took_office_on: 2025-06-16
+    terms:
+      - began_on: 2025-06-16
+        ends_on: 2029-01-15
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://governor.alabama.gov/newsroom/2025/06/governor-ivey-taps-cynthia-lee-almond-to-serve-as-public-service-commission-president/
+      - https://psc.alabama.gov/commissioner-cynthia-lee-almond-president/
+      - https://alaleg.gov/code-of-alabama?section=37-1-3
+      - https://www.sos.alabama.gov/sites/default/files/election-2024/State%20Certification%20of%202024%20General%20Election.pdf
+
+  # PSC: "Commissioner Jeremy H. Oden, Place One". 2022 canvass: "Public
+  # Service Commission, Place 1 ... Jeremy H. Oden (R) Ron Bishop (L)
+  # Write-In ... 937,114 173,287 8,976". The day his current term began, and
+  # his first day in office, are on no official page read, so both are left
+  # out. Term end computed: his successor's term begins 2027-01-18
+  # (37-1-3(c)(1), quoted above). No next election: he lost the 2026
+  # Republican primary, "Public Service Commission, Place No. 1 ... Matt
+  # Gentry 319032 ... Jeremy H. Oden 107482" (GOP Results.xlsx, Summary
+  # sheet), and the party's certification of primary winners lists Gentry.
+  - id: e678782a-a45e-423c-b0e9-a36a575e3f84
+    office: public-service-commission
+    seat: Place 1
+    name: Jeremy H. Oden
+    party: Republican
+    terms:
+      - ends_on: 2027-01-18
+    sources:
+      - https://psc.alabama.gov/jeremy-h-oden-commissioner-place-1/
+      - https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf
+      - https://www.sos.alabama.gov/sites/default/files/05-29-2026/GOP%20Results.xlsx
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/CertificationofResults-RepublicanParty-PrimaryRunoff.pdf
+
+  # PSC: "Commissioner Chris V. Beeker, III Place Two"; the ballot printed
+  # "Chip Beeker" (2022) and "Chris Beeker" (2026 primary). 2022 canvass:
+  # "Public Service Commission, Place 2 Chip Beeker (R) Laura Lane (L)
+  # Write-In 931,354 179,883 8,624". Term start and first day left out, as
+  # for Oden; term end computed the same way. No next election: in the 2026
+  # Republican primary he trailed, "Chris Beeker 106380 ... Jim Zig Zeigler
+  # 194062" (GOP Results.xlsx), and the party's certification of "the May
+  # 19, 2026 Republican Primary Election and the June 16, 2026 Primary Runoff
+  # Election" lists "Public Service Commission Place 2 | Jim Zig Zeigler"
+  # (scanned, hand check).
+  - id: e8673fcc-e02b-4553-ad54-ec94b3d88e0d
+    office: public-service-commission
+    seat: Place 2
+    name: Chris V. Beeker III
+    party: Republican
+    terms:
+      - ends_on: 2027-01-18
+    sources:
+      - https://psc.alabama.gov/chris-chip-beeker-commissioner-place-2/
+      - https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf
+      - https://www.sos.alabama.gov/sites/default/files/05-29-2026/GOP%20Results.xlsx
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/CertificationofResults-RepublicanParty-PrimaryRunoff.pdf
+
+  # Certified 2026 canvass, Page 15 of 206 (footer "Certified by the State
+  # Canvassing Board November 23, 2026", read from page images: hand check):
+  # "Public Service Commission, Place 1 | James O. Gordon (D) 745,561 | Matt
+  # Gentry (R) 915,188 | Write-In 1,194". Elected after 2026-06-01, so a
+  # six-year term, "terms of six years that begin on the first Monday after
+  # the second Tuesday in January following the general election"
+  # (37-1-3(c)(1)): 2027-01-18 to 2033-01-17, both computed. Next election
+  # computed: in November 2032 "the commissioners shall be elected by the
+  # remaining unrepresented congressional districts" (37-1-3(b)(3)d), the
+  # Tuesday after the first Monday, 2032-11-02; the statewide Place 1 ends
+  # with this term.
+  - id: 0fcb1664-8072-415b-a717-ca9b00d21b9f
+    office: public-service-commission
+    seat: Place 1
+    name: Matt Gentry
+    party: Republican
+    took_office_on: 2027-01-18
+    terms:
+      - began_on: 2027-01-18
+        ends_on: 2033-01-17
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+      - https://alaleg.gov/code-of-alabama?section=37-1-3
+
+  # Certified 2026 canvass, Page 15 of 206: "Public Service Commission, Place
+  # 2 | Sheila D. McNeil (D) 751,934 | Jim Zig Zeigler (R) 910,235 | Write-In
+  # 1,289". Name as the canvass spells it. Term and next election computed
+  # as for Gentry.
+  - id: de994951-eb0d-4b69-9cef-d65f96be8936
+    office: public-service-commission
+    seat: Place 2
+    name: Jim Zig Zeigler
+    party: Republican
+    took_office_on: 2027-01-18
+    terms:
+      - began_on: 2027-01-18
+        ends_on: 2033-01-17
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+      - https://alaleg.gov/code-of-alabama?section=37-1-3
+
+  # The four appointees under 37-1-3 ("the Governor shall appoint four
+  # commissioners to serve initial terms beginning January 18, 2027, two of
+  # whom shall serve a two-year term and two of whom shall serve a four-year
+  # term"). Governor, 2026-06-17: "Governor Kay Ivey on Wednesday announced
+  # she is appointing Ron Burgess, Fred Johnson, Demarcus Joiner and Quinton
+  # Ross to the Public Service Commission." / "Their appointments are
+  # effective January 18, 2027." They are appointed, not elected, but hold
+  # seats of the elected commission until district elections replace them.
+  # The release does not say which two serve two years and which four, or
+  # which congressional district each represents, so each row has no term
+  # end, no next election and no district; the seat reads "Appointed". No
+  # party: none is stated on an official page.
+  - id: 95ce2328-b1ca-4861-910d-6f40a9ae6630
+    office: public-service-commission
+    seat: Appointed
+    name: Ron Burgess
+    took_office_on: 2027-01-18
+    terms:
+      - began_on: 2027-01-18
+    sources:
+      - https://governor.alabama.gov/newsroom/2026/06/governor-ivey-announces-public-service-commission-appointments/
+      - https://alaleg.gov/code-of-alabama?section=37-1-3
+
+  # Release: "Fred Johnson is an expert in rural telecommunications and
+  # electric distribution."
+  - id: 8f8848c5-7fb1-40a1-bec3-6279b3137359
+    office: public-service-commission
+    seat: Appointed
+    name: Fred Johnson
+    took_office_on: 2027-01-18
+    terms:
+      - began_on: 2027-01-18
+    sources:
+      - https://governor.alabama.gov/newsroom/2026/06/governor-ivey-announces-public-service-commission-appointments/
+      - https://alaleg.gov/code-of-alabama?section=37-1-3
+
+  # Release: "Demarcus Joiner is an Associate at Maynard Nexsen."
+  - id: 8fcaff80-f3ed-4043-9ed9-3effbb637961
+    office: public-service-commission
+    seat: Appointed
+    name: Demarcus Joiner
+    took_office_on: 2027-01-18
+    terms:
+      - began_on: 2027-01-18
+    sources:
+      - https://governor.alabama.gov/newsroom/2026/06/governor-ivey-announces-public-service-commission-appointments/
+      - https://alaleg.gov/code-of-alabama?section=37-1-3
+
+  # Release: "Dr. Quinton T. Ross, Jr. currently serves as the 15th President
+  # of Alabama State University. Prior to leading ASU, Ross served in the
+  # Alabama State Senate". Same person as Open States'
+  # Quinton-T-Ross-Jr-cc8de180-... (retired, upper, district 26, 2011-2018).
+  - id: cc8de180-efff-4829-b858-7244243de818
+    office: public-service-commission
+    seat: Appointed
+    name: Quinton T. Ross, Jr.
+    took_office_on: 2027-01-18
+    terms:
+      - began_on: 2027-01-18
+    sources:
+      - https://governor.alabama.gov/newsroom/2026/06/governor-ivey-announces-public-service-commission-appointments/
+      - https://alaleg.gov/code-of-alabama?section=37-1-3

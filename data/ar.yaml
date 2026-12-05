@@ -25,6 +25,8 @@
 # State Lands; see research/manual-checks.md.
 #
 # None of the familiar statewide titles is appointed.
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch01-ar.md.
 state: AR
 
 offices:
@@ -187,6 +189,84 @@ offices:
       - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
       - https://arkansashouse.org/learn/resources
 
+  # Pass 2. Arkansas elects no commission, so none is an office here:
+  # - Public Service Commission: all three commissioners are appointed by the
+  #   Governor. The commission's page (https://apsc.arkansas.gov/commission-info/,
+  #   read 2026-12-05): "Justin Tate of Little Rock was appointed to the Public
+  #   Service Commission by Governor Asa Hutchinson in January of 2019.";
+  #   "Doyle Webb of Benton was appointed Chairman of the Arkansas Public
+  #   Service Commission by Governor Sarah Huckabee Sanders in January 2023.";
+  #   "Katie Anderson of Scott was appointed Chairman of the Arkansas Public
+  #   Service Commission by Governor Asa Hutchinson in October 2022." The
+  #   statute (A.C.A. 23-2-101) was not read (the Code is on LexisNexis).
+  # - Oil and Gas Commission: no elected resource regulator was found, but
+  #   that its members are appointed is NOT confirmed on an official page: its
+  #   site (https://www.aogc.state.ar.us/) answered HTTP 403 on 2026-12-05.
+  #   Hand check.
+  #
+  # Supreme Court. The court's page (https://arcourts.gov/courts/supreme-court,
+  # read 2026-12-05): "The justices of the Supreme Court shall be elected by
+  # the qualified electors of the State and shall serve eight-year terms. The
+  # seven Arkansas Supreme Court justices are elected in statewide
+  # non-partisan races, and serve staggered terms". The SBEC handbook (2026
+  # edition, read 2026-12-05) lists it under "Nonpartisan Judicial Offices
+  # [Arkansas Constitution, Amendment 9, §1; Amendment 80]": "The Justices of
+  # the Supreme Court are selected from the State at large to an eight-year
+  # term of office." So the ballot is nonpartisan (official results label the
+  # candidates "(NON)", GE2024_report.pdf), every seat is statewide (no
+  # districts and no residency rule), and seats are contested: no page read
+  # mentions a retention vote.
+  #
+  # Seats: seven numbered Positions. Position 1 is the Chief Justice, a seat
+  # voters fill on its own: the 2024 official results print "State Supreme
+  # Court Chief Justice Position 1" (https://www.sos.arkansas.gov/uploads/elections/GE2024_report.pdf).
+  # Seat labels are "Chief Justice" for Position 1 and "Position 2" through
+  # "Position 7", from the link text on the court's Justices page
+  # (https://arcourts.gov/courts/supreme-court/justices). Go by the link text,
+  # not the page address: Bronni's bio sits at a Baker URL, Hiland's at a
+  # Position 2 URL.
+  #
+  # When the elections fall: judicial races ride on the primary date, with
+  # any runoff at the November general. Handbook: "March 3, 2026 Preferential
+  # Primary (Partisan), Municipal (Partisan) Election; Nonpartisan and Annual
+  # School General Election ... November 3, 2026 General and Municipal
+  # Election; Annual School and Nonpartisan General Runoff Election". The
+  # majority rule itself (Amendment 80) was not read (hand check).
+  #
+  # Vacancies: the Governor appoints, and the appointee cannot run to succeed
+  # himself. Court page: "In the event a member of the court fails to serve
+  # the entire term of office, the vacancy shall be filled by appointment by
+  # the governor of Arkansas. Ark. Const. of 1874 , amend. 29, §1. ... No
+  # person appointed under Section 1 shall be eligible for appointment or
+  # election to succeed himself. Id. at §2."
+  #
+  # When terms begin: no page read states the rule. Two official pages state
+  # January 1 starts in 2025 (the Governor's release, "will all take office
+  # January 1, 2025", and Bronni's bio, "began his service on January 1,
+  # 2025"), so only those start days are used; every other start day is
+  # inferred and left out. Amendment 80 is on a host that did not answer
+  # (hand check). No holder has a next_election: no official page gives the
+  # date of any seat's next election.
+  #
+  # Action link loaded 2026-12-05 (HTTP 200), headed "Opinions, Court Rules
+  # and Administrative Orders > Supreme Court > Date: 2026".
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: contested
+    term_years: 8
+    holders_from: curated
+    sources:
+      - https://arcourts.gov/courts/supreme-court
+      - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+      - https://arcourts.gov/sites/default/files/Arkansas-Court-Structure.pdf
+      - https://www.sos.arkansas.gov/uploads/elections/GE2024_report.pdf
+    actions:
+      - label: Read Arkansas Supreme Court opinions
+        url: https://opinions.arcourts.gov/ark/supremecourt/en/nav_date.do
+
 holders:
   # cosl.org names "Commissioner Tommy Land" (home page link text). His party
   # and term dates are not on an official page read yet (hand check).
@@ -195,3 +275,203 @@ holders:
     name: Tommy Land
     sources:
       - https://www.cosl.org/
+
+  # Supreme Court (pass 2). The seven justices, from the link text on the
+  # court's Justices page (https://arcourts.gov/courts/supreme-court/justices,
+  # read 2026-12-05): "Chief Justice Karen R. Baker, Position 1", "Associate
+  # Justice Courtney Rae Hudson, Position 2", "Associate Justice Cody Hiland,
+  # Position 3", "Associate Justice Barbara Webb, Position 4", "Associate
+  # Justice Shawn A. Womack, Position 5", "Associate Justice Nicholas Bronni,
+  # Position 6", "Associate Justice Rhonda K. Wood, Position 7". The court's
+  # directory (https://arcourts.gov/directories/supreme-court) lists the same
+  # seven. No seat is vacant.
+  # No party: the ballot is nonpartisan (see the office).
+  # took_office_on is given only where an official page states the day; the
+  # court's bios give years only, so Baker, Hudson, Webb, Womack and Wood
+  # have none. Term dates likewise (see the office on January 1 starts).
+  # No next_election: no official page gives any seat's next election date.
+  # Ids: Open States lists none of the seven in data/ar (executive,
+  # legislature or retired; checked 2026-12-05 with gh api; the near misses
+  # Gilbert Baker, Tommy Lee Baker, Ashley Hudson, Kathy Webb, Richard Womack
+  # and Jon Woods are other people), so each id is new.
+  #
+  # 2026: Positions 3 and 6 were up (handbook: "Two (2) positions are up for
+  # election in 2026. Supreme CourtJustice Position 3 Supreme Court Justice
+  # Position 6"). No winner is listed for either: no certified result has
+  # been read, and uncertified winners stay in comments (the 2026-12-04
+  # rule). Follow-up: add both winners from 2027-01-01 once an official page
+  # states them.
+  # - Position 3: contested 2026-03-03 between John Adams and Nick Bronni.
+  #   The only official count read is Pulaski County's: "State Supreme Court
+  #   Associate Justice Position 3 ... 62.59% John Adams 37,006 ... 37.41%
+  #   Arkansas Supreme Court Justice Nick Bronni 22,119" (OFFICIAL SUMMARY
+  #   RESULTS, report dated 03/13/2026,
+  #   https://votepulaskiar.gov/wp-content/uploads/Official-Primary-Summary-Results-1.pdf).
+  #   The statewide count and its certification are on
+  #   https://arkansas.tally-enr.com/, closed to tools (robots.txt HTTP 403).
+  #   UNCERTIFIED here (hand check).
+  # - Position 6: on the 2026 ballot per the handbook, but on neither of
+  #   Pulaski County's ballots (March 3, November 3), so it was probably won
+  #   unopposed. Winner UNKNOWN: the candidate list (candidates.arkansas.gov)
+  #   loads its data from a path robots.txt disallows (hand check).
+  # - No Supreme Court runoff: none was on Pulaski's November 3, 2026 ballot,
+  #   and a statewide runoff would be on every county's.
+
+  # Chief Justice (Position 1). "Chief Justice Karen R. Baker, Position 1
+  # Year Elected or Appointed to Current Position 2024 ... Associate Justice
+  # Arkansas Supreme Court 2011 - 2024, Chief Justice Arkansas Supreme Court
+  # 2025 - present" (her bio). Won the 2024 Chief Justice race: "State
+  # Supreme Court Chief Justice Position 1 ... Rhonda Wood (NON) ... Karen
+  # Baker (NON)", statewide Wood 491,148, Baker 546,713 (Official Results,
+  # 2024 General Election and Nonpartisan Judicial Runoff). No terms: her
+  # Chief Justice term would run 2025-01-01 to 2033-01-01 by the eight-year
+  # term, but no official page states its start day (the January 1 is
+  # inferred), so neither date is given. took_office_on is left out: the
+  # bio gives only the year she joined the court (2011).
+  - id: 4c801177-f972-4e2f-addf-eace4ee9e8f9
+    office: supreme-court
+    seat: Chief Justice
+    name: Karen R. Baker
+    sources:
+      - https://arcourts.gov/courts/supreme-court/justices/chief-justice-karen-r-baker-position-1
+      - https://www.sos.arkansas.gov/uploads/elections/GE2024_report.pdf
+
+  # Position 2. "Associate Justice Courtney Rae Hudson, Position 2 Year
+  # Elected or Appointed to Current Position 2024 Justice Courtney Rae
+  # Hudson was elected to the Arkansas Supreme Court in May of 2010. ...
+  # After serving her first eight-year term on the Court, Justice Hudson was
+  # reelected statewide in 2018 to a second term" (her bio). She moved from
+  # Position 3 to Position 2 after the 2024 race; the Governor's release
+  # names her "Courtney Hudson Goodson" ("Justice Hiland is replacing Justice
+  # Courtney Hudson Goodson", https://governor.arkansas.gov/news_post/governor-sanders-appoints-jester-as-secretary-of-state-hiland-and-bronni-to-the-supreme-court/).
+  # No terms: her Position 2 term probably runs only to the end of the late
+  # Justice Robin Wynne's term (2030-12-31), but no official page says so,
+  # and its start day is not stated. took_office_on is left out (the bio
+  # gives only "May of 2010" for her election, not her first day).
+  - id: f1bab43e-c60b-4e04-a138-4d858ad3fcf1
+    office: supreme-court
+    seat: Position 2
+    name: Courtney Rae Hudson
+    sources:
+      - https://arcourts.gov/courts/supreme-court/justices/associate-justice-courtney-rae-hudson-position-2
+      - https://governor.arkansas.gov/news_post/governor-sanders-appoints-jester-as-secretary-of-state-hiland-and-bronni-to-the-supreme-court/
+
+  # Position 3 (appointed). took_office_on, 2023-07-07, is his first day on
+  # the court, in Position 2 (Wynne's seat): "Justice Hiland is filling an
+  # open seat on the Arkansas Supreme Court following the passing of Justice
+  # Robin F. Wynne in late June. Justice Rhonda Wood swore in Justice Hiland
+  # in a private ceremony following the Governor's announcement" (Governor's
+  # release, Jul 7, 2023). He was reappointed to Position 3 without a break:
+  # "Justice Hiland is replacing Justice Courtney Hudson Goodson ... Jester,
+  # Hiland, and Bronni will all take office January 1, 2025" (Governor's
+  # release, Dec 20, 2024), so the term in Position 3 begins 2025-01-01.
+  # Bio: "Associate Justice Cody Hiland, Position 3 Year Elected or
+  # Appointed to Current Position 2024" (at a Position 2 URL).
+  # Term end: Position 3 was on the 2026 ballot (handbook), and Hudson won it
+  # in 2018 for an eight-year term, so the appointment runs to 2026-12-31,
+  # written as ends_on 2027-01-01, the first day after (computed from the
+  # eight-year term on the court's page; the January 1 start of the next term
+  # is inferred from the 2025 starts, not a quoted rule). He cannot run to
+  # succeed himself (Amendment 29, Sec. 2) and was not on the 2026 Position 3
+  # ballot, so no next election.
+  # (Joe approved this call on 2026-12-05: "in office since" counts from a justice's first day on the court.)
+  - id: 9f89ca5e-a24f-45af-bdf6-13c354609b74
+    office: supreme-court
+    seat: Position 3
+    name: Cody Hiland
+    took_office_on: 2023-07-07
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://arcourts.gov/courts/supreme-court/justices/associate-justice-cody-hiland-position-2
+      - https://governor.arkansas.gov/news_post/governor-sanders-announces-cody-hiland-as-newest-arkansas-supreme-court-justice/
+      - https://governor.arkansas.gov/news_post/governor-sanders-appoints-jester-as-secretary-of-state-hiland-and-bronni-to-the-supreme-court/
+      - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+
+  # Position 4. "Associate Justice Barbara Webb, Position 4 Year Elected or
+  # Appointed to Current Position 2020" (her bio); the 2024 ballot printed
+  # "Barbara Womack Webb". No terms: by the eight-year term her term would
+  # run 2021-01-01 to 2029-01-01, but no official page states its start day
+  # (the January 1 is inferred), so neither date is given. took_office_on is
+  # left out for the same reason.
+  # She still holds Position 4 (the Justices page and directory list her);
+  # the seat is not vacant. A Special Justice, Cory Cox, sits in her place
+  # for now and is not a holder: "Cory Cox will serve as a Special Justice
+  # of the Supreme Court of Arkansas, replacing Justice Barbara W. Webb, who
+  # Chief Justice Karen Baker has certified is temporarily unable to serve
+  # in her role as a Justice on the Supreme Court of Arkansas. Cox's
+  # appointment will conclude on December 31, 2026, or upon the return of
+  # Justice Webb, whichever comes first." (Governor's release, Aug 19, 2026,
+  # https://governor.arkansas.gov/news_post/sanders-appoints-cory-cox-as-special-justice-of-the-supreme-court-of-arkansas/).
+  - id: 47420646-ff08-4951-9257-344bdc90310c
+    office: supreme-court
+    seat: Position 4
+    name: Barbara Webb
+    sources:
+      - https://arcourts.gov/courts/supreme-court/justices/associate-justice-barbara-webb-position-4
+      - https://arcourts.gov/directories/supreme-court
+      - https://governor.arkansas.gov/news_post/sanders-appoints-cory-cox-as-special-justice-of-the-supreme-court-of-arkansas/
+
+  # Position 5. "Associate Justice Shawn A. Womack, Position 5 Year Elected
+  # or Appointed to Current Position 2016 ... Circuit Judge, Fourteenth
+  # Judicial Circuit, 2009-2016" (his bio). Elected 2016: "State Supreme
+  # Court Associate Justice ... JUDGE SHAWN A. WOMACK ... 45,729 57.52"
+  # (Pulaski County only, Official Results, March 1, 2016). No terms: an
+  # eight-year term from 2017 would have ended 2024-12-31, and he is still
+  # serving, so he was presumably re-elected in 2024 (perhaps unopposed, as
+  # Position 5 was on no Pulaski ballot that year), but no official page read
+  # says so and his bio still says "2016". His current term is unconfirmed
+  # (hand check). took_office_on is left out (the day is not stated).
+  - id: acba1010-abcc-4e0b-913e-7baa223aaed5
+    office: supreme-court
+    seat: Position 5
+    name: Shawn A. Womack
+    sources:
+      - https://arcourts.gov/courts/supreme-court/justices/associate-justice-shawn-a-womack-position-5
+      - https://votepulaskiar.gov/Elections/2016_Elections/03012016%20OFFICIAL%20Election%20Summary.html
+
+  # Position 6 (appointed). "Associate Justice Nicholas Bronni, Position 6
+  # Year Elected or Appointed to Current Position 2024 Nicholas Bronni was
+  # appointed to the Arkansas Supreme Court by Governor Sarah Huckabee
+  # Sanders on December 20, 2024, and he began his service on January 1,
+  # 2025." (his bio, which sits at a Baker URL; the link text names him).
+  # "Solicitor General Bronni is replacing Justice Karen Baker. Jester,
+  # Hiland, and Bronni will all take office January 1, 2025." (Governor's
+  # release). He fills the rest of Baker's term, which left Position 6 when
+  # she became Chief Justice.
+  # Term end: Position 6 was on the 2026 ballot (handbook), so the
+  # appointment runs to 2026-12-31, written as ends_on 2027-01-01, the first
+  # day after (the January 1 start of the next term is inferred from the 2025
+  # starts, not a quoted rule). Barred from succeeding himself (Amendment 29,
+  # Sec. 2), he ran for Position 3 instead on 2026-03-03 (see above); that
+  # election is past, so no next_election.
+  - id: 4f8df203-017a-4584-a54c-7791632f32ea
+    office: supreme-court
+    seat: Position 6
+    name: Nicholas Bronni
+    took_office_on: 2025-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://arcourts.gov/courts/supreme-court/justices/associate-justice-karen-r-baker-position-6
+      - https://governor.arkansas.gov/news_post/governor-sanders-appoints-jester-as-secretary-of-state-hiland-and-bronni-to-the-supreme-court/
+      - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+      - https://votepulaskiar.gov/wp-content/uploads/Official-Primary-Summary-Results-1.pdf
+
+  # Position 7. "Associate Justice Rhonda K. Wood, Position 7 Year Elected or
+  # Appointed to Current Position 2022 ... Arkansas Court of Appeals Judge,
+  # 2013-2014" (her bio). She ran for Chief Justice in 2024 and lost (see
+  # Baker), keeping Position 7. No terms: by the eight-year term her term
+  # would run 2023-01-01 to 2031-01-01, but no official page states its start
+  # day (the January 1 is inferred), so neither date is given.
+  # took_office_on is left out (on the court since 2015; the day is not
+  # stated).
+  - id: 526003a5-0d83-4a6b-bc88-f9fcda84d737
+    office: supreme-court
+    seat: Position 7
+    name: Rhonda K. Wood
+    sources:
+      - https://arcourts.gov/courts/supreme-court/justices/justice-rhonda-wood-position-7
+      - https://arcourts.gov/directories/supreme-court
