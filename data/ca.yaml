@@ -27,6 +27,8 @@
 #
 # None of the familiar titles is appointed. The State Board of Equalization,
 # elected by district, is added with the other elected boards.
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch01-ca.md.
 state: CA
 
 offices:
@@ -208,6 +210,88 @@ offices:
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
 
+  # Pass 2. California elects no commission. The Public Utilities Commission
+  # is appointed, so it is not an office here: "The Governor appoints the
+  # five Commissioners, who must be confirmed by the Senate, for six year
+  # staggered terms. The Governor appoints one of the five to serve as
+  # Commission President." (https://www.cpuc.ca.gov/about-cpuc/commissioners,
+  # read 2026-12-05.)
+  #
+  # Supreme Court. "The Supreme Court of California consists of the Chief
+  # Justice of California and six Associate Justices, each appointed or
+  # nominated by the Governor."
+  # (https://supreme.courts.ca.gov/about-court/justices-court, read
+  # 2026-12-05.) The court's booklet: "Members of the Supreme Court are
+  # appointed by the Governor after first being reviewed by the State Bar's
+  # Commission on Judicial Nominees Evaluation, and then being confirmed by
+  # the Commission on Judicial Appointments." "A Supreme Court justice serves
+  # a 12-year term. A new justice filling a predecessor's unexpired term must
+  # stand for confirmation at the next gubernatorial election after his or
+  # her appointment." "At the next general election, voters decide whether
+  # the appointees should be confirmed to fill their predecessors' unexpired
+  # terms and whether justices whose terms will expire should be elected to
+  # new full terms."
+  # (https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2022-10/The_Supreme_Court_of_California_Booklet.pdf,
+  # read 2026-12-05.) The Commission on Judicial Appointments: "the
+  # nomination or appointment is effective if and when confirmed by the
+  # commission"
+  # (https://courts.ca.gov/about/state-branch-resources/commission-judicial-appointments).
+  # So no justice ever faces an opponent: selection is retention.
+  #
+  # Ballot nonpartisan: no party label appears beside the justices in
+  # official county results (retention questions are printed per justice,
+  # "Associate Justice of the Supreme Court (Groban)"), and the Secretary of
+  # State lists the voter-nominated (top-two) offices as "state
+  # constitutional offices, state legislative offices, and U.S.
+  # congressional offices"
+  # (https://www.sos.ca.gov/elections/primary-elections-california). The
+  # constitution's own text (Art. II, Sec. 6) is a hand check: leginfo's
+  # robots.txt answers HTTP 403.
+  #
+  # Statewide, no districts. The Chief Justice is nominated, confirmed and
+  # retained as Chief Justice on her own: Guerrero "was nominated to office by
+  # Governor Gavin Newsom in August 2022, unanimously confirmed by the
+  # Commission on Judicial Appointments the same month, and overwhelmingly
+  # approved by voters in the November 2022 general election"
+  # (https://supreme.courts.ca.gov/about-court/justices-court/chief-justice-patricia-guerrero).
+  # So her seat label is "Chief Justice"; associate seats are not numbered
+  # or named, so they carry no label.
+  #
+  # Term start rule: the constitution (Art. VI, Sec. 16) could not be read
+  # (leginfo 403). The Governor's office shows the pattern once:
+  # Cantil-Sakauye "concludes her current term of office on January 2, 2023"
+  # (the Monday after January 1)
+  # (https://www.gov.ca.gov/2022/08/10/governor-newsom-announces-historic-supreme-court-nominations/).
+  # Only dates a page states are used below; no term end is computed from
+  # the unread rule.
+  #
+  # 2026: "County elections officials must complete final official results
+  # by December 3, 2026. The Secretary of State will certify results on
+  # December 11, 2026."
+  # (https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026,
+  # read 2026-12-05.) See the Groban and Evans rows.
+  #
+  # Action link loaded 2026-12-05 (HTTP 200): "This section contains final
+  # opinions of the Supreme Court as well as notices of upcoming decisions."
+  # The case search (https://appellatecases.courtinfo.ca.gov/search.cfm?dist=0)
+  # answered HTTP 403, so it is not used.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: retention
+    term_years: 12
+    holders_from: curated
+    sources:
+      - https://supreme.courts.ca.gov/about-court/justices-court
+      - https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2022-10/The_Supreme_Court_of_California_Booklet.pdf
+      - https://courts.ca.gov/about/state-branch-resources/commission-judicial-appointments
+      - https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026
+    actions:
+      - label: Read California Supreme Court opinions
+        url: https://supreme.courts.ca.gov/opinions
+
 holders:
   # Every current term ends 2027-01-04, when the next begins (guide). The
   # dates these holders took office and began their terms, and their party
@@ -253,3 +337,157 @@ holders:
     sources:
       - https://www.cde.ca.gov/
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+  # Supreme Court (pass 2): six sitting justices and one vacant seat. The
+  # court's "Justices of the Court" page lists the six beside a "Vacant Seat"
+  # card (https://supreme.courts.ca.gov/about-court/justices-court, read
+  # 2026-12-05); the vacant seat has no row. Start months come from the
+  # court's list of every justice
+  # (https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices).
+  # took_office_on is given only where a page states the exact first day.
+  # No term end is given: each is in the Secretary of State's 2026 election
+  # guide, "Section 5: Supreme and Appellate Courts", whose host
+  # (elections.cdn.sos.ca.gov) answers robots.txt with HTTP 403 (hand check).
+  # For the same reason no next_election is given: no page read states a
+  # date for any justice. No party: the ballot is nonpartisan (see the
+  # office).
+  # Ids: Open States lists no justice in data/ca (executive or retired;
+  # checked 2026-12-05; "Carol-Liu-..." and "Noreen-Evans-..." in retired/
+  # are former legislators), so each id is new.
+
+  # Chief Justice since 2023-01-02: "Chief Justice Patricia Guerrero is the
+  # 29th Chief Justice of California. She was sworn into office on January 2,
+  # 2023" and "She first joined the California Supreme Court as an associate
+  # justice in March 2022" (her court page). "Governor Gavin Newsom today
+  # swore in Justice Patricia Guerrero to the California Supreme Court"
+  # (Governor's release dated 2022-03-28 in its URL): that is
+  # took_office_on, her first day of unbroken service on the court. Her
+  # Chief Justice term began 2023-01-02, the day Cantil-Sakauye's term ended
+  # ("concludes her current term of office on January 2, 2023", Governor's
+  # release of 2022-08-10); she was retained "in the November 2022 general
+  # election". The term ends in January 2035, but the day is left out:
+  # 2035-01-01 is itself a Monday, so the "Monday after January 1" pattern
+  # could give 2035-01-01 or 2035-01-08 (constitution unread; hand check).
+  # (Joe approved this call on 2026-12-05: "in office since" counts from a justice's first day on the court.)
+  - id: 8a8d721c-a7c8-458f-bf82-1490d84acad2
+    office: supreme-court
+    seat: Chief Justice
+    name: Patricia Guerrero
+    took_office_on: 2022-03-28
+    terms:
+      - began_on: 2023-01-02
+    sources:
+      - https://supreme.courts.ca.gov/about-court/justices-court/chief-justice-patricia-guerrero
+      - https://www.gov.ca.gov/2022/03/28/governor-newsom-swears-in-justice-patricia-guerrero-to-california-supreme-court-the-first-latina-to-serve-on-states-highest-court/
+      - https://www.gov.ca.gov/2022/08/10/governor-newsom-announces-historic-supreme-court-nominations/
+
+  # "Associate Justice of the California Supreme Court (Appointed December
+  # 2005; confirmed January 4, 2006.)" (her court page); "Carol A. Corrigan
+  # January 2006–Present" (court's list). took_office_on is left out:
+  # 2006-01-04 is her confirmation date, and no page gives a separate first
+  # day. Not on the 2026 ballot; whether her term ends in 2031 or 2035 is in
+  # SOS Section 5 (hand check).
+  - id: 2bd61b9e-e370-48c3-a6ca-8144cd77c873
+    office: supreme-court
+    name: Carol A. Corrigan
+    sources:
+      - https://supreme.courts.ca.gov/about-court/justices-court/associate-justice-carol-corrigan
+      - https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices
+
+  # "Nominated by Governor Jerry Brown, Justice Liu was sworn into office in
+  # 2011 and retained by the electorate in 2014 and 2022" (his court page).
+  # took_office_on is left out: the court's list says "Goodwin H. Liu August
+  # 2011–Present" and its 2022 booklet "114. Goodwin Liu September
+  # 2011–Present". His 2022 retention was likely for a full term from
+  # 2023-01-02 to January 2035 (the booklet: a second vote comes when a term
+  # "will expire"), but no page states it, and the 2035 day has the same
+  # question as Guerrero's, so the term is left out (hand check: SOS
+  # Section 5).
+  - id: d5a48a1c-7abc-4aac-8b8b-49b3eae4180e
+    office: supreme-court
+    name: Goodwin H. Liu
+    sources:
+      - https://supreme.courts.ca.gov/about-court/justices-court/associate-justice-goodwin-h-liu
+      - https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices
+      - https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2022-10/The_Supreme_Court_of_California_Booklet.pdf
+
+  # "Leondra R. Kruger January 2015–Present" (court's list): month only, so
+  # no took_office_on. Not on the 2026 ballot; whether her term ends in 2031
+  # or 2035 is in SOS Section 5 (hand check).
+  - id: 13c844c3-e65e-4193-b8ef-1544ac22217d
+    office: supreme-court
+    name: Leondra R. Kruger
+    sources:
+      - https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices
+      - https://supreme.courts.ca.gov/about-court/justices-court
+
+  # "Justice Groban began serving on the California Supreme Court in January
+  # 2019." (his court page): month only, so no took_office_on.
+  # 2026: on the 2026-11-03 retention ballot. The statewide result is
+  # pending: "The Secretary of State will certify results on December 11,
+  # 2026." (SOS general election page), and the statewide count
+  # (electionresults.sos.ca.gov) is behind a bot challenge. The only
+  # official count read is partial, Sacramento County's final results, not
+  # statewide: "Associate Justice of the Supreme Court (Groban) ... YES
+  # 72.24% 313,767 NO 27.76% 120,580" (page headed "OFFICIAL RESULTS",
+  # "FINAL", "Last Updated Wednesday, December 2, 2026 at 1:19:38 PM").
+  # The current term has no ends_on, so he stays listed past 2027-01-04
+  # while certification is pending. Follow-up: once the Secretary of State
+  # certifies, end the current term 2027-01-04 and add the 2027-01-04 term
+  # with its end (2039-01-03 if a full 12-year term; computed from the
+  # "Monday after January 1" pattern) and next_election, from SOS Section 5
+  # or the Statement of Vote.
+  # (Joe approved this call on 2026-12-05: no ends_on while certification is pending.)
+  - id: a2511433-31cb-46b7-9d2e-06e84daff62d
+    office: supreme-court
+    name: Joshua P. Groban
+    sources:
+      - https://supreme.courts.ca.gov/about-court/justices-court/associate-justice-joshua-p-groban
+      - https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices
+      - https://results.saccounty.gov/results/public/sacramento-county-ca/elections/69
+      - https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026
+
+  # "Kelli M. Evans January 2023-Present" (court's list): month only, so no
+  # took_office_on. Appointed to the seat Guerrero left: "The Governor also
+  # announced his intention to appoint Alameda County Superior Court Judge
+  # Kelli Evans to serve as an Associate Justice of the California Supreme
+  # Court to fill the vacancy created by Justice Guerrero's elevation to
+  # Chief Justice." (Governor's release of 2022-08-10.)
+  # 2026: on the 2026-11-03 retention ballot. The statewide result is
+  # pending (Secretary of State certifies 2026-12-11; statewide count behind
+  # a bot challenge). Partial official count, Sacramento County's final
+  # results, not statewide: "Associate Justice of the Supreme Court (Evans)
+  # ... YES 72.91% 316,945 NO 27.09% 117,790" ("OFFICIAL RESULTS",
+  # "FINAL"). The current term has no ends_on, so she stays listed past
+  # 2027-01-04 while certification is pending. Follow-up: once the Secretary
+  # of State certifies, end the current term 2027-01-04 and add the
+  # 2027-01-04 term with its end (full 12-year or the rest of a
+  # predecessor's term: not on any page read) and next_election, from SOS
+  # Section 5 or the Statement of Vote.
+  # (Joe approved this call on 2026-12-05: no ends_on while certification is pending.)
+  - id: 8b8e5532-2cff-405b-853e-e314e124e50a
+    office: supreme-court
+    name: Kelli M. Evans
+    sources:
+      - https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices
+      - https://www.gov.ca.gov/2022/08/10/governor-newsom-announces-historic-supreme-court-nominations/
+      - https://results.saccounty.gov/results/public/sacramento-county-ca/elections/69
+      - https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026
+
+  # Vacant seat, no row: "With the high court having a temporarily vacant
+  # seat following the October 2025 retirement of Justice Martin Jenkins, 42
+  # Court of Appeal justices served as pro tempore justices"
+  # (https://supreme.courts.ca.gov/news-and-events/year-review-california-supreme-court-2025-2026);
+  # "Martin J. Jenkins December 2020–October 2025" (court's list).
+  # Nominee, not yet confirmed: "Governor Gavin Newsom today announced his
+  # nomination of Darrell Steinberg for Associate Justice of the California
+  # Supreme Court." ... "The Governor's nomination is subject to review by
+  # the State Bar's Commission on Judicial Nominees Evaluation and
+  # confirmation by the Commission on Judicial Appointments."
+  # (https://www.gov.ca.gov/2026/12/03/governor-newsom-nominates-former-senate-leader-and-mayor-darrell-steinberg-to-california-supreme-court/,
+  # 2026-12-03.) The nomination "is effective if and when confirmed by the
+  # commission", which listed no hearing on 2026-12-05. Once he is confirmed
+  # and sworn in, add his row with an Open States id: he is in data/ca/retired
+  # twice, as the former legislator,
+  # Darrell-Steinberg-9a11af5e-84e1-445b-b1db-5f9a431e9dc2.yml and
+  # Darrell-Steinberg-b16c60c3-a356-48c5-88b9-29adaa61cabf.yml (pick one).

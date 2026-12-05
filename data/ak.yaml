@@ -21,6 +21,8 @@
 # official results print each candidate's registration (REP, DEM, NON, UND).
 # Ballot Measure 2 (2026), which would have repealed this system, failed:
 # YES 127,090, NO 148,104 (official summary report, read 2026-12-04).
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch01-ak.md.
 state: AK
 
 offices:
@@ -104,6 +106,78 @@ offices:
       - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
       - https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf
 
+  # Pass 2. Alaska elects no commission; both regulators are appointed, so
+  # neither is an office here:
+  # - Regulatory Commission of Alaska, AS 42.04.020(a): "The commission
+  #   consists of five commissioners appointed by the governor and confirmed
+  #   by the legislature in joint session."
+  #   (https://www.akleg.gov/basis/statutes.asp?media=print&secStart=42.04.010&secEnd=42.04.030,
+  #   read 2026-12-05; the commission's own site, rca.alaska.gov, refused.)
+  # - Alaska Oil and Gas Conservation Commission, AS 31.05.005(a): "the Alaska
+  #   Oil and Gas Conservation Commission, composed of three commissioners
+  #   appointed by the governor and confirmed by the legislature in joint
+  #   session."
+  #   (https://www.akleg.gov/basis/statutes.asp?media=print&secStart=31.05.005&secEnd=31.05.009,
+  #   read 2026-12-05.)
+  #
+  # Supreme Court. AS 22.05.020(a): "The supreme court is a court of record
+  # and consists of five justices including the chief justice." (The
+  # constitution still says "three justices", Art. IV, Sec. 2(a), which "may
+  # be increased by law".) Art. IV, Sec. 5: "The governor shall fill any
+  # vacancy in an office of supreme court justice or superior court judge by
+  # appointing one of two or more persons nominated by the judicial council."
+  # Art. IV, Sec. 6: "Each supreme court justice ... shall ... be subject to
+  # approval or rejection on a nonpartisan ballot at the first general
+  # election held more than three years after his appointment. Thereafter,
+  # each supreme court justice shall be subject to approval or rejection in a
+  # like manner every tenth year" (constitution read 2026-12-05). So no
+  # justice ever faces an opponent: selection is retention, and the ballot is
+  # nonpartisan (the 2026 official summary prints "Supreme Court - Pate" with
+  # YES and NO only and no party).
+  #
+  # term_years 10 is the term after the first retention vote: AS 15.35.030,
+  # "Each supreme court justice shall be subject to approval or rejection at
+  # the first general election held more than three years after the
+  # justice's appointment. If approved, the justice shall thereafter be
+  # subject to approval or rejection in a like manner every tenth year." The
+  # first term runs from appointment to that first general election more
+  # than three years later (three to five years). No statute or court page
+  # read gives the day a retained justice's new term begins, so no holder
+  # has term dates.
+  #
+  # Statewide, no districts and no seat labels: AS 15.35.050 puts a justice
+  # "on the ballot in each judicial district of the state", and the Judicial
+  # Council lists Pate's 2026 race as "Alaska Supreme Court / Statewide"
+  # (https://ajc.alaska.gov/retention/current2026.html). The "Location"
+  # column on the court's page is where chambers are, not a residency rule.
+  #
+  # Chief justice: a note, not a seat. "The justices, by majority vote,
+  # select one of their members to be the chief justice. The chief justice
+  # holds that office for three years and may not serve consecutive terms"
+  # (https://courts.alaska.gov/main/ctinfo.htm). "The members of the Alaska
+  # Supreme Court have selected Justice Susan M. Carney to serve as Chief
+  # Justice commencing January 10, 2025"
+  # (https://courts.alaska.gov/media/docs/2024/pr-new-cj.pdf).
+  #
+  # Action link loaded 2026-12-05 (HTTP 200): "Supreme Court Opinions -
+  # Recent Decisions -", latest posting "Friday, November 20, 2026".
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 5
+    ballot: nonpartisan
+    selection: retention
+    term_years: 10
+    holders_from: curated
+    sources:
+      - https://www.akleg.gov/basis/statutes.asp?media=print&secStart=22.05.010&secEnd=22.05.060
+      - https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+      - https://www.akleg.gov/basis/statutes.asp?media=print&secStart=15.35.010&secEnd=15.35.140
+      - https://courts.alaska.gov/main/ctinfo.htm
+    actions:
+      - label: Read recent Alaska Supreme Court opinions
+        url: https://appellate-records.courts.alaska.gov/CMSPublic/Home/Opinions?isCOA=False
+
 holders:
   # Terms run from noon on the first Monday in December (Art. III, Sec. 4):
   # 2022-12-05 to 2026-12-07, then 2026-12-07 to 2030-12-02, each computed
@@ -169,3 +243,109 @@ holders:
     sources:
       - https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf
       - https://www.elections.alaska.gov/?p=19791
+
+  # Supreme Court (pass 2). The five justices, from the court's list of every
+  # justice (https://courts.alaska.gov/main/ctinfo.htm, read 2026-12-05):
+  # "Susan M. Carney July 2016 - ... Dario Borghesan July 2020 - ... Jennifer
+  # S. Henderson July 2021 - ... Jude Pate March 2023 - ... Aimee A. Oravec
+  # January 2025 -". The Judicial Council's "Current Judges as of September
+  # 2026" page (https://ajc.alaska.gov/judges/judgemain.html) gives each
+  # appointment date and next retention year. No seat is vacant.
+  # No party: the retention ballot is nonpartisan (Const. Art. IV, Sec. 6).
+  # took_office_on and terms are left out: the court gives only the month
+  # each justice began, the appointment date can come earlier ("An
+  # appointment to fill an impending vacancy becomes effective upon the
+  # actual occurrence of the vacancy", AS 22.05.080(a)), and no page read
+  # gives the day a retention term begins.
+  # Every next_election day is computed from AS 15.15.020, the general
+  # election falls on the "Tuesday after the first Monday in November in
+  # every even numbered year", with the year from AS 15.35.030 ("the first
+  # general election held more than three years after the justice's
+  # appointment", then "every tenth year"), matching the Judicial Council's
+  # "Next Retention" year except where a 2026 retention moved it.
+  # Ids: Open States lists none of the five in data/ak (executive,
+  # legislature or retired; checked 2026-12-05), so each id is new.
+
+  # Chief Justice since 2025-01-10 (chosen by the justices; see the office).
+  # "Susan M. Carney - Supreme Court Appointed: May 12, 2016 by Governor Bill
+  # Walker Replaced: Dana Fabe Next Retention: 2030" (AJC). Retained in 2020
+  # (her first retention year; the 2020 result itself is behind the
+  # Division's historical search form and was not read), so next 2030.
+  - id: 1e28baca-1c9e-483c-9375-8bfe6dafc95b
+    office: supreme-court
+    name: Susan M. Carney
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://ajc.alaska.gov/judges/judgemain.html
+      - https://courts.alaska.gov/main/ctinfo.htm
+      - https://courts.alaska.gov/media/docs/2024/pr-new-cj.pdf
+
+  # "Dario Borghesan - Supreme Court Appointed: July 1, 2020 by Governor
+  # Michael J. Dunleavy Replaced: Craig F. Stowers Next Retention: 2034"
+  # (AJC). Retained 2024-11-05: "Supreme Court - Borghesan ... YES 159,319
+  # NO 103,541" (2024 summary report headed "OFFICIAL RESULTS"); next vote
+  # "every tenth year", 2034.
+  - id: ccf27e73-ba9d-4c80-9f76-cbadcb09e9cc
+    office: supreme-court
+    name: Dario Borghesan
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://ajc.alaska.gov/judges/judgemain.html
+      - https://www.elections.alaska.gov/results/24GENR/ElectionSummaryReport.pdf
+
+  # "Jennifer S. Henderson - Supreme Court Appointed: July 7, 2021, Supreme
+  # Court by Governor Michael J. Dunleavy Replaced: Joel H. Bolger ... Next
+  # Retention: 2034" (AJC). Retained 2024-11-05: "Supreme Court - Henderson
+  # ... YES 156,819 NO 103,919" (2024 summary report headed "OFFICIAL
+  # RESULTS"); next vote "every tenth year", 2034.
+  - id: d112eacc-2aa2-41ee-b0e7-76105e263242
+    office: supreme-court
+    name: Jennifer S. Henderson
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://ajc.alaska.gov/judges/judgemain.html
+      - https://www.elections.alaska.gov/results/24GENR/ElectionSummaryReport.pdf
+
+  # "Jude Pate - Supreme Court Appointed: January 20, 2023, Supreme Court by
+  # Governor Michael J. Dunleavy Replaced: Daniel E. Winfree ... Next
+  # Retention: 2026" (AJC, a pre-election page); the court lists him from
+  # "March 2023". Retained 2026-11-03: "Supreme Court - Pate Precincts
+  # Reported: 400 of 400 (100.00%) ... YES 143,636 NO 94,900" (60.22% /
+  # 39.78%; summary report headed "2026 GENERAL ELECTION ... OFFICIAL
+  # RESULTS"). Taken as certified on the results page's "Results Status:
+  # Official Page last updated December 2, 2026 at 2:59 pm"
+  # (https://www.elections.alaska.gov/election-results/e/?id=26genr); no
+  # certificate is linked. Taking a results site on the state's own domain
+  # flagged official as certification follows the Rhode Island precedent
+  # Joe approved on 2026-12-04 (see data/ri.yaml). Same person, same seat:
+  # one row, no holder-elect. Next vote "every tenth year" after 2026, so
+  # 2036 (computed).
+  - id: f9a5c24a-16b3-461c-b50f-c3fab42077c7
+    office: supreme-court
+    name: Jude Pate
+    next_election: 2036-11-04
+    next_election_kind: retention
+    sources:
+      - https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf
+      - https://www.elections.alaska.gov/election-results/e/?id=26genr
+      - https://ajc.alaska.gov/judges/judgemain.html
+      - https://ajc.alaska.gov/retention/docs/upcoming-retention-elections.pdf
+
+  # "Aimee A. Oravec - Supreme Court Appointed: November 27, 2024, Supreme
+  # Court by Governor Michael J. Dunleavy Replaced: Peter J. Maassen Next
+  # Retention: 2028" (AJC); the court lists her from "January 2025", after
+  # Maassen, "who will be retiring on January 13, 2025" (court release).
+  # First retention vote computed: the first general election more than
+  # three years after 2024-11-27 is November 2028 (2027 has none).
+  - id: e511ecf5-3a68-4ef5-a851-5be4c190254e
+    office: supreme-court
+    name: Aimee A. Oravec
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://ajc.alaska.gov/judges/judgemain.html
+      - https://ajc.alaska.gov/retention/docs/upcoming-retention-elections.pdf
+      - https://courts.alaska.gov/media/docs/2024/pr-new-cj.pdf

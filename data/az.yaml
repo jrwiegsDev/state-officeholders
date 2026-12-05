@@ -49,6 +49,8 @@
 # list of offices voters choose names none of them), but no page read says
 # those posts are appointed. The Corporation Commission, which is elected,
 # is left for a later pass: its sitting members and term dates are not read.
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch01-az.md.
 state: AZ
 
 offices:
@@ -232,6 +234,134 @@ offices:
       - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
       - https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch01-az.md
+  # (pages read 2026-12-05). No pass 2 body is left out as appointed: the
+  # Corporation Commission is elected ("five persons who shall be elected at
+  # the general election", Art. XV, Sec. 1(B),
+  # https://www.azleg.gov/const/15/1.htm), and the Supreme Court's appointed
+  # justices face statewide retention votes (Art. VI, Secs. 37 and 38,
+  # https://www.azleg.gov/const/6/37.htm and
+  # https://www.azleg.gov/const/6/38.htm). The Court of Appeals retention
+  # votes on the same ballot are for an intermediate court, out of scope.
+
+  # Corporation Commission. "The five Commissioners elected to the
+  # Corporation Commission oversee executive, legislative, and judicial
+  # proceedings on behalf of Arizonans when it comes to their water,
+  # electricity, telephone, and natural gas resources as well as the
+  # regulation of securities, pipeline, and railroad safety."
+  # (https://azcc.gov/). Besides setting investor-owned utilities' rates and
+  # service, it registers corporations and LLCs (the Arizona Business
+  # Center), regulates the securities market, and oversees pipeline and
+  # railroad safety.
+  #
+  # Art. XV, Sec. 1 (https://www.azleg.gov/const/15/1.htm): "A corporation
+  # commission is hereby created to be composed of five persons who shall be
+  # elected at the general election, and whose term of office shall be four
+  # years". Term limit: "No member of the corporation commission shall hold
+  # that office for more than two consecutive terms. No corporation
+  # commissioner may serve again in that office until out of office for one
+  # full term. Any person who serves one half or more of a term shall be
+  # considered to have served one term for purposes of this section."
+  # Vacancies: "the governor shall appoint a commissioner to fill the
+  # vacancy. The appointed commissioner shall fill the vacancy until a
+  # commissioner shall be elected at a general election as provided by law".
+  # Clean Elections: "The commission has 5 elected members that serve
+  # four-year terms but not more than two consecutive terms."
+  #
+  # All five seats are elected statewide, with no districts and no seat
+  # labels. They are staggered: two were on the 2026 ballot ("Corporation
+  # Commissioner Vote for 2", 2026 results) and three were elected in 2024.
+  # Guide, PDF p. 18: "CORPORATION COMMISSIONER (VOTE FOR NOT MORE THAN 2): 4
+  # YEAR TERM". Ballot: party primaries nominate (Clean Elections, quoted at
+  # the top), and the 2026 results print each candidate's party. The
+  # Commission chooses its own chair each year (A.R.S. 40-102: "The
+  # corporation commission shall elect from its membership a chairman.").
+  #
+  # Action link: the Commission's utility complaint form on its e-filing
+  # portal. It loads only in a rendered page, and was read that way on
+  # 2026-12-05. Consumer Services takes up disputes over "Rates or changes",
+  # "Installations or disconnections", "Responsibility for a bill"
+  # (https://azcc.gov/utilities/consumer-services).
+  - slug: corporation-commission
+    title: Corporation Commissioner
+    category: commission
+    seats: 5
+    ballot: party-nominated
+    selection: contested
+    term_years: 4
+    holders_from: curated
+    sources:
+      - https://www.azleg.gov/const/15/1.htm
+      - https://azcc.gov/
+      - https://www.azcleanelections.gov/how-government-works/arizona-corporation-commissioner
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+      - https://www.azcleanelections.gov/how-to-vote/primary-election
+    actions:
+      - label: File a complaint against a utility with the Corporation Commission
+        url: https://efiling.azcc.gov/online-services/utilities-complaint-external
+
+  # Supreme Court, the court of last resort: "The Supreme Court's primary
+  # judicial duties under Article VI, §5 of the Arizona Constitution, are to
+  # review appeals and to provide rules of procedure for all the courts in
+  # Arizona." (https://www.azcourts.gov/AZ-Supreme-Court). A.R.S. 12-101:
+  # "The supreme court shall consist of seven justices. The term of office of
+  # each justice shall be six years and shall take effect on the first Monday
+  # in January of the year in which it begins."
+  # (https://www.azleg.gov/ars/12/00101.htm). Art. VI, Sec. 4: "Justices of
+  # the supreme court shall hold office for a regular term of six years
+  # except as provided by this article."
+  #
+  # Merit selection, then retention. The Governor fills a vacancy "without
+  # regard to political affiliation from one of the nominees whose names
+  # shall be submitted to him" by the Commission on Appellate Court
+  # Appointments (Art. VI, Sec. 37). An appointee "shall initially hold
+  # office for a term ending sixty days following the next regular general
+  # election after the expiration of a term of two years in office" (Sec.
+  # 37(C)); after that each six-year term is renewed by a statewide yes/no
+  # vote. Sec. 38: the justice's name "shall be placed on the appropriate
+  # official ballot at the next regular general election under a nonpartisan
+  # designation and in substantially the following form: Shall __________,
+  # (Name of justice or judge) of the _________ court be retained in office?
+  # Yes __ No __". No justice faces an opponent, so selection is retention
+  # and the ballot is nonpartisan (2026 results: "Shall Justice John Lopez
+  # IV, Justice of the Supreme Court be retained in office?" with "Be
+  # retained YES" and "Be retained NO", no party). Statewide, with no
+  # districts and no seat labels.
+  #
+  # Chief justice: a note, not a seat. Art. VI, Sec. 3: the justices elect
+  # the chief justice "from one of their number for a term of five years, and
+  # may be reelected for like terms" (https://www.azleg.gov/const/6/3.htm).
+  # Ann A. Scott Timmer "became Chief Justice on July 1, 2024"; John R. Lopez
+  # IV is "Vice Chief Justice from 07/01/2024-Present" (Judicial History).
+  #
+  # Retirement: "On attaining the age of seventy years a justice or judge of
+  # a court of record shall retire and his judicial office shall be vacant,
+  # except as otherwise provided in section 35 of this article." (Art. VI,
+  # Sec. 39, https://www.azleg.gov/const/6/39.htm). No date is computed from
+  # it.
+  #
+  # Action link: the court's Opinions page, read 2026-12-05.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: retention
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://www.azcourts.gov/meetthejustices
+      - https://www.azcourts.gov/AZ-Supreme-Court
+      - https://www.azleg.gov/ars/12/00101.htm
+      - https://www.azleg.gov/const/6/4.htm
+      - https://www.azleg.gov/const/6/37.htm
+      - https://www.azleg.gov/const/6/38.htm
+      - https://www.azleg.gov/const/6/3.htm
+      - https://www.azleg.gov/const/6/39.htm
+    actions:
+      - label: Read Arizona Supreme Court opinions
+        url: https://www.azcourts.gov/opinions
+
 holders:
   # Every term date below is computed from Art. V, Sec. 1(A) (see the top):
   # current terms 2023-01-02 to 2027-01-04, next terms 2027-01-04 to
@@ -406,3 +536,341 @@ holders:
     sources:
       - https://azgovernor.gov/office-arizona-governor/news/2025/09/governor-katie-hobbs-appoints-les-presmyk-serve-state-mine
       - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+
+  # Corporation Commission (pass 2). The five sitting commissioners, from the
+  # home page (https://azcc.gov/, read 2026-12-05): "Commissioners Chair Nick
+  # Myers Vice Chair Rachel Walden Lea Márquez Peterson Kevin Thompson René
+  # Lopez". No seat is vacant, and none was filled by appointment in 2026.
+  #
+  # Party: the ballot names it, but an official page giving it was read only
+  # for Kevin Thompson. The commissioners' own pages give none, and the 2022
+  # and 2024 results are on Secretary of State hosts that refuse tools (the
+  # vendor results host has no 2022 or 2024 page), so party is left out for
+  # the other four (hand check).
+  #
+  # Term days. Art. XV, Sec. 1(B) (https://www.azleg.gov/const/15/1.htm)
+  # gives a day only for the two seats added in 2002: "The two additional
+  # commission members shall be elected at the 2002 general election for
+  # initial two-year terms beginning on the first Monday in January, 2003.
+  # Thereafter, all terms shall be four-year terms." Carried forward, those
+  # two seats run 2025-01-06 to 2029-01-01, but three seats were elected in
+  # 2024 (Walden, Márquez Peterson and Lopez) and no page read says which two
+  # of them are the 2002 seats. Giving that term to any of the three would
+  # rest on the research notes' inference that the third seat shares the day
+  # (open question 6 in p2-batch01-az.md), so none of them has term dates or
+  # a computed took_office_on. For the seats elected in 2022 and 2026 no rule
+  # read gives the day at all (Art. XV, Sec. 1; A.R.S. 40-101 and 40-102 are
+  # silent); the holders' pages give only the month.
+  #
+  # 2026 result, read in a rendered page on 2026-12-05
+  # (https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection):
+  # "Corporation Commissioner Vote for 2 ... Clara Pratte Democratic 27.23%
+  # 1,276,108 ... Jonathon Hill Democratic 26.14% 1,224,900 ... Kevin
+  # Thompson Republican 23.29% 1,091,206 ... Ralph Heap Republican 21.79%
+  # 1,020,919 ... Mike Cease Green 1.51% 70,804", "Localities reporting
+  # 15/15". Taken as certified on the page's "2026 General Election November
+  # 3, 2026 OFFICIAL RESULTS Last Updated Monday, November 23, 2026" header,
+  # the state canvass day (see the top); the signed canvass is a hand check.
+  # The winners are Clara Pratte, Democrat (guide, PDF p. 31: "Clara Pratte
+  # Party: Democratic"), and Jonathon Hill, Democrat (guide, PDF p. 30:
+  # "Jonathon Hill Party: Democratic";
+  # https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf).
+  # They take the two seats elected in 2022: Kevin Thompson lost re-election,
+  # and Nick Myers was not on the 2026 ballot (no page read says why). Their
+  # terms begin in January 2027, but no official page gives the day, so they
+  # are not listed yet; they are added as rows once an official page gives
+  # the start day. This follows the Georgia precedent Joe approved on
+  # 2026-12-04 (see data/ga.yaml). Until then Myers and Thompson keep rows
+  # with no end date.
+  #
+  # Ids: Open States lists none of the five in data/az (executive,
+  # legislature or retired; checked 2026-12-05; the retired "Linda-Lopez-..."
+  # and the legislature's "Chris-Lopez-..." and "Aaron-Marquez-..." are other
+  # people), so each id is new.
+
+  # "Nick Myers serves as the Chairman of the Arizona Corporation Commission
+  # (ACC). He was elected to the Commission in 2022" (his page). His term
+  # began in January 2023, with Thompson's (same election), and ends in
+  # January 2027; no page or rule read gives either day, so took_office_on
+  # and terms are left out. Not on the 2026 ballot, so no next election.
+  - id: e37553f7-0460-429a-94a4-81983e717128
+    office: corporation-commission
+    name: Nick Myers
+    sources:
+      - https://azcc.gov/nick-myers/biography
+      - https://azcc.gov/
+
+  # "In January 2023, Kevin was sworn in to a four-year term as a
+  # Commissioner with the Arizona Corporation Commission." (his page). The
+  # day is not stated, so took_office_on and terms are left out. Party from
+  # the 2026 results ("Kevin Thompson Republican 23.29% 1,091,206") and the
+  # guide (PDF p. 31: "Kevin Thompson Party: Republican"). Lost re-election
+  # on 2026-11-03 (see above), so no next election. His guide statement's
+  # "I've served as a Commissioner since 2024" is candidate-written and not
+  # used.
+  - id: 3a9060f4-6349-4fa3-a9ef-165694f789f3
+    office: corporation-commission
+    name: Kevin Thompson
+    party: Republican
+    sources:
+      - https://azcc.gov/kevin-thompson/biography
+      - https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+
+  # "Rachel Walden was elected to the Arizona Corporation Commission in 2024
+  # and currently serves as Vice Chair." (her page). No took_office_on or
+  # term dates (see above: the 2024 seats' day rests on an inference). Next
+  # election computed: elected 2024 to a four-year term ("whose term of
+  # office shall be four years", Art. XV, Sec. 1), which expires in January
+  # 2029, so it is filled at the general election A.R.S. 16-211 holds "On the
+  # first Tuesday after the first Monday in November of every even-numbered
+  # year ... for the election of ... state, county and precinct officers
+  # whose terms expire at the end of the year in which the election is being
+  # held or in the following year": 2028-11-07. First term, so eligible.
+  - id: 1864a263-244f-4c9d-9592-f80aa40db235
+    office: corporation-commission
+    name: Rachel Walden
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://azcc.gov/Rachel-Walden/biography
+      - https://www.azleg.gov/const/15/1.htm
+      - https://www.azleg.gov/ars/16/00211.htm
+
+  # "She was appointed by the Governor in 2019 and later won election to a
+  # four year term in 2020 and in 2024." (her page). The day she was
+  # appointed was not found, so no took_office_on; no term dates (see above).
+  # No next election: this is her second consecutive elected term, and Art.
+  # XV, Sec. 1(A) says "No member of the corporation commission shall hold
+  # that office for more than two consecutive terms."
+  - id: fa03eea9-4d22-4cfd-a39f-b24d7dd9705c
+    office: corporation-commission
+    name: Lea Márquez Peterson
+    sources:
+      - https://azcc.gov/lmarquezpeterson/biography
+      - https://www.azleg.gov/const/15/1.htm
+
+  # "Commissioner René Lopez began his first term on the Arizona Corporation
+  # Commission in January 2025." (his page). Month only, so no
+  # took_office_on; no term dates (see above). Next election computed as for
+  # Walden: his four-year term expires in January 2029, so A.R.S. 16-211
+  # puts the election on 2028-11-07. First term, so eligible.
+  - id: 1b676dbc-8671-4d43-b0cd-a30a75114728
+    office: corporation-commission
+    name: René Lopez
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://azcc.gov/Rene-Lopez/biography
+      - https://www.azleg.gov/const/15/1.htm
+      - https://www.azleg.gov/ars/16/00211.htm
+
+  # Supreme Court (pass 2). The seven justices, from Meet the Justices
+  # (https://www.azcourts.gov/meetthejustices, read 2026-12-05): "Chief
+  # Justice Ann A. Scott Timmer", "Vice Chief Justice John R. Lopez IV",
+  # "Justice Clint Bolick", "Justice James P. Beene", "Justice William G.
+  # Montgomery", "Justice Kathryn H. King", "Justice Maria Elena Cruz". No
+  # seat is vacant, and the 2026 press releases announce no vacancy or
+  # appointment. No seat labels (the chief justice is chosen by the court;
+  # see the office), and no party (the retention ballot is nonpartisan).
+  #
+  # took_office_on is each justice's first day in the court's Judicial
+  # History table, "Service on Supreme Court"
+  # (https://www.azcourts.gov/meetthejustices/Judicial-History), except
+  # where the table and the justice's own page disagree (Montgomery, Cruz).
+  #
+  # Retention years are from the Commission on Judicial Performance Review's
+  # report page for each election year, which lists only that year's
+  # retention justices: 2014 (Bales, Brutinel), 2016 (Timmer), 2018 (Bolick,
+  # Pelander), 2020 (Brutinel, Gould, Lopez), 2022 (Beene, Montgomery,
+  # Timmer), 2024 (Bolick, King), 2026 (Lopez)
+  # (https://jpr.azcourts.gov/Judicial-Performance-Reports/<year>-Judicial-Performance-Reports/<year>-Supreme-Court-Reports).
+  #
+  # Term dates are computed from A.R.S. 12-101
+  # (https://www.azleg.gov/ars/12/00101.htm): each term "shall be six years
+  # and shall take effect on the first Monday in January of the year in
+  # which it begins". Retained 2020: 2021-01-04 to 2027-01-04; retained
+  # 2022: 2023-01-02 to 2029-01-01; retained 2024: 2025-01-06 to 2031-01-06;
+  # retained 2026: 2027-01-04 to 2033-01-03. No page read states any
+  # justice's term days. Each next_election is "the regular general election
+  # next preceding the expiration of his term of office" (Art. VI, Sec.
+  # 38(A)), on the day A.R.S. 16-211 gives, "the first Tuesday after the
+  # first Monday in November of every even-numbered year"
+  # (https://www.azleg.gov/ars/16/00211.htm): 2028-11-07, 2030-11-05 and
+  # 2032-11-02, all computed.
+  #
+  # Ids: Open States lists none of the seven in data/az (executive,
+  # legislature or retired; checked 2026-12-05; the retired
+  # "Meg-Burton-Cahill-..." and "Charles-Lucking-..." and the legislature's
+  # "Shawnna-Bolick-..." and "Chris-Lopez-..." are other people), so each id
+  # is new.
+
+  # Chief Justice since 2024-07-01 (chosen by the justices). Judicial
+  # History: "Ann A. Scott Timmer 1960 10/12/2012-Present Vice Chief Justice
+  # from 07/01/2019-07/01/2024, Chief Justice from 07/01/2024-Present
+  # Replaced Andrew D. Hurwitz". JPR lists her on the 2016 and 2022
+  # retention ballots, and she was not on the 2026 ballot, so her term is the
+  # one that began after the 2022 vote: 2023-01-02 to 2029-01-01, computed
+  # from A.R.S. 12-101, with the next vote on 2028-11-07. A plain reading of
+  # Sec. 37(C) with her 2012-10-12 start would differ: two years in office
+  # end 2014-10-12, putting her first vote in 2014 and later ones in 2020 and
+  # 2026. The record of actual votes is followed; the 2016 and 2022 results
+  # themselves were not read (the Secretary of State's archives refuse
+  # tools).
+  - id: db4eac8f-5a2f-4e9a-9d6a-9ba40f1eb84f
+    office: supreme-court
+    name: Ann A. Scott Timmer
+    took_office_on: 2012-10-12
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.azcourts.gov/meetthejustices/Judicial-History
+      - https://www.azcourts.gov/meetthejustices/Chief-Justice-Ann-A-Scott-Timmer
+      - https://jpr.azcourts.gov/Judicial-Performance-Reports/2022-Judicial-Performance-Reports/2022-Supreme-Court-Reports
+      - https://jpr.azcourts.gov/Judicial-Performance-Reports/2016-Judicial-Performance-Reports/2016-Supreme-Court-Reports
+
+  # Vice Chief Justice. Judicial History: "John R. Lopez IV 1968
+  # 01/06/2017-Present Vice Chief Justice from 07/01/2024-Present Appointed
+  # as a result of the new bill to expand the Court". His page: "appointed
+  # to the Arizona Supreme Court in November 2016 and took the bench in
+  # January 2017." Retained 2020 (JPR 2020), so his current term is
+  # 2021-01-04 to 2027-01-04, computed from A.R.S. 12-101.
+  #
+  # Retained 2026-11-03, the only justice on the 2026 ballot (JPR "2026
+  # Retention Judges": "ARIZONA SUPREME COURT ... Hon. John R. Lopez IV").
+  # Results, "Judicial" filter, read in a rendered page on 2026-12-05:
+  # "Shall Justice John Lopez IV, Justice of the Supreme Court be retained in
+  # office? ... Be retained YES 59.26% 1,180,798 ... Be retained NO 40.74%
+  # 811,829 ... Localities reporting 15/15". Taken as certified on the
+  # page's "OFFICIAL RESULTS Last Updated Monday, November 23, 2026" header,
+  # the state canvass day. That page is the Secretary of State's statewide
+  # results site, hosted by its vendor and linked by Clean Elections as
+  # "Statewide Results"; taking a state results site flagged official as
+  # certification follows the Rhode Island precedent Joe approved on
+  # 2026-12-04 (see data/ri.yaml). The signed canvass and his certificate of
+  # retention (Sec. 38(D)) are hand checks. Same person, same seat: one row
+  # with two terms. The new term, 2027-01-04 to 2033-01-03, is computed from
+  # A.R.S. 12-101 (first Monday in January); next vote 2032-11-02, computed.
+  # (Joe approved this call on 2026-12-05: the vendor-hosted results site, linked by Clean Elections as the
+  # official results, counts as certification.)
+  - id: c1203c61-5b94-47db-867a-bfc8303eda95
+    office: supreme-court
+    name: John R. Lopez IV
+    took_office_on: 2017-01-06
+    terms:
+      - began_on: 2021-01-04
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2033-01-03
+    next_election: 2032-11-02
+    next_election_kind: retention
+    sources:
+      - https://www.azcourts.gov/meetthejustices/Judicial-History
+      - https://www.azcourts.gov/meetthejustices/Vice-Chief-Justice-John-R-Lopez-IV
+      - https://jpr.azcourts.gov/Judicial-Performance-Reports/2020-Judicial-Performance-Reports/2020-Supreme-Court-Reports
+      - https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection?cg=Judicial
+      - https://jpr.azcourts.gov/Portals/2/148/documents/2026RetentionJudges.pdf
+
+  # "Justice Clint Bolick was appointed by Gov. Doug Ducey in January 2016 to
+  # serve on the Arizona Supreme Court and was retained by the voters in 2018
+  # and 2024." (his page). Judicial History: "Clint Bolick 1957
+  # 01/06/2016-Present Replaced Rebecca White Berch". Term 2025-01-06 to
+  # 2031-01-06 and next vote 2030-11-05, computed (see above).
+  - id: 3b95ece4-89cb-4a35-8ed8-c5df787a2ad3
+    office: supreme-court
+    name: Clint Bolick
+    took_office_on: 2016-01-06
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://www.azcourts.gov/meetthejustices/Justice-Clint-Bolick
+      - https://www.azcourts.gov/meetthejustices/Judicial-History
+
+  # Judicial History: "James P. Beene 1965 06/17/2019-Present Replaced John
+  # Pelander"; his page: "Justice, Arizona Supreme Court, June 2019 –
+  # Present". Retained 2022 (JPR 2022: "Beene, James P. ... Meets JPR
+  # Standards ... Supreme Court 2019"). Term 2023-01-02 to 2029-01-01 and
+  # next vote 2028-11-07, computed (see above).
+  - id: e7532536-a0fc-4f3c-82f2-93c038777bd2
+    office: supreme-court
+    name: James P. Beene
+    took_office_on: 2019-06-17
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.azcourts.gov/meetthejustices/Judicial-History
+      - https://www.azcourts.gov/meetthejustices/Justice-James-Beene
+      - https://jpr.azcourts.gov/Judicial-Performance-Reports/2022-Judicial-Performance-Reports/2022-Supreme-Court-Reports
+
+  # took_office_on is left out: the sources disagree. Judicial History says
+  # "William G. Montgomery 1967 08/04/2019-Present Replaced Scott Bales", but
+  # 2019-08-04 was a Sunday, and his page says "Justice, Arizona Supreme
+  # Court, September 2019 – Present Maricopa County Attorney, Maricopa County
+  # Attorney’s Office, November 2010 – September 2019". The Governor's 2019
+  # appointment release was not read. Retained 2022 (JPR 2022:
+  # "Montgomery, William G. ... Meets JPR Standards ... Supreme Court 2019").
+  # Term 2023-01-02 to 2029-01-01 and next vote 2028-11-07, computed (see
+  # above).
+  - id: 2368e15e-8417-44f2-bfc8-33c95d58b115
+    office: supreme-court
+    name: William G. Montgomery
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.azcourts.gov/meetthejustices/Judicial-History
+      - https://www.azcourts.gov/meetthejustices/Justice-William-G-Montgomery
+      - https://jpr.azcourts.gov/Judicial-Performance-Reports/2022-Judicial-Performance-Reports/2022-Supreme-Court-Reports
+
+  # "She was appointed to serve on the Arizona Supreme Court in 2021 and in
+  # 2024 was retained by voters for a six-year term." (her page). Judicial
+  # History: "Kathryn H. King 1980 07/08/2021-Present Replaced Andrew Gould".
+  # Term 2025-01-06 to 2031-01-06 and next vote 2030-11-05, computed (see
+  # above).
+  - id: aac4b153-c98b-4777-a328-0bb6a01d8a9c
+    office: supreme-court
+    name: Kathryn H. King
+    took_office_on: 2021-07-08
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://www.azcourts.gov/meetthejustices/Justice-Kathryn-H-King
+      - https://www.azcourts.gov/meetthejustices/Judicial-History
+
+  # took_office_on is left out: Judicial History says "Maria Elena Cruz 1972
+  # 01/29/2025-Present Replaced Robert Brutinel", but her page says
+  # "Justice, Arizona Supreme Court, February 2025 – Present Judge, Arizona
+  # Court of Appeals, Division One, May 2017 – February 2025". The
+  # Governor's appointment release was not read. Her initial term is set by
+  # Art. VI, Sec. 37(C), "a term ending sixty days following the next regular
+  # general election after the expiration of a term of two years in office":
+  # two years from either start end in early 2027, the next general election
+  # after that is 2028-11-07, and sixty days later is 2029-01-06 (computed;
+  # five days after the 2029-01-01 a regular term would start under A.R.S.
+  # 12-101, but the constitution sets the initial term). Her first retention
+  # vote is 2028-11-07 (Sec. 38(A), computed).
+  - id: dd4cbfeb-f2e1-4c85-b758-accadf382499
+    office: supreme-court
+    name: Maria Elena Cruz
+    terms:
+      - ends_on: 2029-01-06
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.azcourts.gov/meetthejustices/Judicial-History
+      - https://www.azcourts.gov/meetthejustices/Justice-Maria-Elena-Cruz
+      - https://www.azleg.gov/const/6/37.htm

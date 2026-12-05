@@ -63,7 +63,7 @@ uv run ty check
 
 ## Status
 
-Started in December 2026. All 50 states have their statewide executive offices and both chambers of each legislature (pass 1); elected commissions, courts and boards follow in passes 2 and 3, and the offices still waiting on a hand check are listed in [research/manual-checks.md](research/manual-checks.md).
+Started in December 2026. All 50 states have their statewide executive offices and both chambers of each legislature (pass 1). Pass 2, elected commissions and courts of last resort, is under way: Alabama, Alaska, Arizona, Arkansas and California are done. Elected boards follow in pass 3, and the offices still waiting on a hand check are listed in [research/manual-checks.md](research/manual-checks.md).
 
 ## License
 
