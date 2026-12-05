@@ -103,6 +103,8 @@
 # the electors of the state." (Art. V, Sec. 1); Minn. Stat. 9.011, subd. 1
 # names the same five as the Executive Council. Minnesota has no other
 # elected statewide executive.
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch05-mn.md.
 state: MN
 
 offices:
@@ -352,6 +354,133 @@ offices:
       - https://www.revisor.mn.gov/constitution/
       - https://www.revisor.mn.gov/statutes/cite/3.011
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch05-mn.md
+  # (read 2026-12-05). Minnesota elects one such body, the Supreme Court.
+  #
+  # Left out as appointed: the Public Utilities Commission. "The Public
+  # Utilities Commission shall consist of five members. The terms of members
+  # shall be six years and until their successors have been appointed and
+  # qualified. Each commissioner shall be appointed by the governor by and
+  # with the advice and consent of the senate." (Minn. Stat. 216A.03, subd. 1,
+  # https://www.revisor.mn.gov/statutes/cite/216A.03). No other elected
+  # utility, energy or resource regulator appears on any page read: the
+  # constitution names only the five elected executives (Art. V, Sec. 1,
+  # above). The Court of Appeals (elected statewide, nonpartisan) is an
+  # intermediate court, out of scope here.
+  #
+  # Supreme Court. "Sec. 2. Supreme court. The supreme court consists of one
+  # chief judge and not less than six nor more than eight associate judges as
+  # the legislature may establish." (Const. Art. VI,
+  # https://www.revisor.mn.gov/constitution/); "The supreme court shall
+  # consist of one chief justice and six associate justices" (Minn. Stat.
+  # 480.01, https://www.revisor.mn.gov/statutes/cite/480.01). So seats: 7.
+  # The Legislative Manual describes it: "The Minnesota Constitution provides
+  # that the Supreme Court shall have original jurisdiction in such remedial
+  # cases as are prescribed by law, and appellate jurisdiction in all cases"
+  # and "The chief justice of the Supreme Court is the administrative head of
+  # the judicial branch, supervises the work of all courts, and chairs the
+  # Minnesota Judicial Council" (Minnesota Legislative Manual 2025-2026,
+  # pp. 340 and 343, https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf).
+  #
+  # Seats: every justice holds a separate office with its own ballot title.
+  # "Each justice of the supreme court and each court of appeals and district
+  # court judge is deemed to hold a separate nonpartisan office." (204B.06,
+  # subd. 6, https://www.revisor.mn.gov/statutes/cite/204B.06); "Each seat
+  # for an associate justice, associate judge, or judge of the district court
+  # must be numbered. ... (1) In the case of the supreme court: 'Chief
+  # justice'; 'Associate justice (number)'" (204B.36, subd. 4,
+  # https://www.revisor.mn.gov/statutes/cite/204B.36). The Chief Justice is
+  # therefore a seat voters fill on its own (the 2024 results print "Vote for
+  # Chief Justice – Supreme Court",
+  # https://www.lrl.mn.gov/archive/sessions/electionresults/2024-11-05-g-man.pdf),
+  # labeled "Chief Justice"; the others are "Associate Justice 1" to
+  # "Associate Justice 6". Seat numbers come from the Legislative Manual
+  # ("Judges are listed in order of seniority; seat numbers are shown in
+  # parentheses": Hennesy (1), Gaïtas (2), Moore (3), Thissen (4), McKeig
+  # (5), Procaccini (6)), and seats 1 and 4 are confirmed by the 2026 ballot
+  # (Freeborn County sample ballots,
+  # https://www.freeborncountymn.gov/DocumentCenter/View/10675/2026-General-Election-Sample-Ballots).
+  #
+  # Districts: none. Every seat is elected statewide ("They shall be elected
+  # by the voters from the area which they are to serve", Art. VI, Sec. 7,
+  # and the area of the Supreme Court is the state), with no residency
+  # district, so `districts` is left out.
+  #
+  # Ballot: nonpartisan. "Justices are elected without party designation.
+  # Candidates file for a specific judicial office, which is designated on
+  # the ballot by seat number." (Legislative Manual, p. 340). The party line
+  # of 204B.36, subd. 2 is for "each candidate for partisan office" only, and
+  # the 2026 Freeborn ballot prints no party beside the justices. Parties do
+  # not nominate: if more than two file for a seat, the August nonpartisan
+  # primary picks two ("The candidates for each office on the state and
+  # county nonpartisan primary ballot receiving the highest and the next
+  # highest number of votes shall be the nominees for that office.", 204D.10,
+  # subd. 3, https://www.revisor.mn.gov/statutes/cite/204D.10); with two or
+  # fewer, "their names and the name of the office shall be omitted from the
+  # state and county nonpartisan primary ballot" (204D.07, subd. 3,
+  # https://www.revisor.mn.gov/statutes/cite/204D.07).
+  #
+  # Selection: contested, for every seat. Minnesota has no retention vote; a
+  # sitting justice runs against any challenger: "If a chief justice,
+  # associate justice, or judge is a candidate to succeed again, the word
+  # 'incumbent' shall be printed after that judge's name as a candidate."
+  # (204B.36, subd. 5). Vacancies: "Whenever there is a vacancy in the office
+  # of judge the governor shall appoint in the manner provided by law a
+  # qualified person to fill the vacancy until a successor is elected and
+  # qualified. The successor shall be elected for a six year term at the
+  # next general election occurring more than one year after the
+  # appointment." (Art. VI, Sec. 8). So every holder's next_election_kind is
+  # contested too.
+  #
+  # Term: "The term of office of all judges shall be six years and until
+  # their successors are qualified." (Art. VI, Sec. 7). Terms end and begin
+  # on the first Monday in January: "The official year for the state of
+  # Minnesota commences on the first Monday in January in each year and all
+  # terms of office terminate at that time." (Art. VII, Sec. 7). That rule is
+  # cited for judges rather than 204D.02, subd. 2, because subd. 1 lists
+  # "justices of the supreme court" apart from "elective state and county
+  # officers" (https://www.revisor.mn.gov/statutes/cite/204D.02). Elections:
+  # justices "shall be elected at the state general election held in the year
+  # before their terms of office expire" (204D.02, subd. 1), and "The state
+  # general election shall be held on the first Tuesday after the first
+  # Monday in November in each even-numbered year." (204D.03, subd. 2,
+  # https://www.revisor.mn.gov/statutes/cite/204D.03).
+  #
+  # Mandatory retirement: "Mandatory retirement age for justices is 70 years
+  # old (Minnesota Statutes 490.121, Subd. 21d)." (Legislative Manual,
+  # p. 340); "'Mandatory retirement date' means the last day of the month
+  # in which a judge has attained 70 years of age." (490.121, subd. 21d,
+  # https://www.revisor.mn.gov/statutes/cite/490.121). No departure dates are
+  # computed.
+  #
+  # Curated: Open States does not track Minnesota's justices (data/mn/
+  # executive lists only Ellison, Flanagan, Simon and Walz; checked
+  # 2026-12-05).
+  #
+  # No action link: no case search or opinions page could be opened. The
+  # court's site (mncourts.gov) answers its robots.txt with HTTP 403, the Law
+  # Library's opinion search on mn.gov serves a Radware CAPTCHA, and the
+  # appellate case system (macsnc.courts.state.mn.us) serves a JavaScript bot
+  # challenge; hand check.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://www.revisor.mn.gov/constitution/
+      - https://www.revisor.mn.gov/statutes/cite/480.01
+      - https://www.revisor.mn.gov/statutes/cite/204B.06
+      - https://www.revisor.mn.gov/statutes/cite/204B.36
+      - https://www.revisor.mn.gov/statutes/cite/204D.02
+      - https://www.revisor.mn.gov/statutes/cite/204D.03
+      - https://www.revisor.mn.gov/statutes/cite/204D.07
+      - https://www.revisor.mn.gov/statutes/cite/204D.10
+      - https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf
+
 holders:
   # Term dates are computed from Minn. Stat. 204D.02, subd. 2 ("shall begin on
   # the first Monday in January of the odd-numbered year following their
@@ -431,3 +560,222 @@ holders:
       - https://www.osa.state.mn.us/about/about-osa/
       - https://www.lrl.mn.gov/archive/sessions/electionresults/2022-11-08-g-man.pdf
       - https://mn.gov/admin/assets/SR51_22_tcm36-776013.pdf
+
+  # ---------------- Supreme Court (pass 2) ----------------
+  # Seven seats. Main sources, all read 2026-12-05:
+  #   Legislative Manual 2025-2026, pp. 340-342 (Secretary of State; LRL copy),
+  #     https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf
+  #   The State Law Library's justice biography guides,
+  #     https://mncourts.libguides.com/<surname>
+  #   Freeborn County's 2026 general election sample ballots (all 71 styles),
+  #     https://www.freeborncountymn.gov/DocumentCenter/View/10675/2026-General-Election-Sample-Ballots
+  # No party on any row: the office is nonpartisan.
+  #
+  # took_office_on is the appointment date each source gives ("Appointed ...
+  # on"); no page read gives a separate oath day. Term ends and next
+  # elections are computed from the rules quoted above the office: terms end
+  # on the first Monday in January (Art. VII, Sec. 7), six years after they
+  # begin (Art. VI, Sec. 7); the election is in the year before (204D.02,
+  # subd. 1), on the first Tuesday after the first Monday in November
+  # (204D.03, subd. 2), or for an appointee "at the next general election
+  # occurring more than one year after the appointment" (Art. VI, Sec. 8).
+  # The Law Library's "Current term expires" month agrees with each.
+  #
+  # 2026: two seats were on the 2026-11-03 ballot, Associate Justice 1 and
+  # Associate Justice 4, each with one name printed, marked "Incumbent"
+  # (Freeborn ballots; Hennepin County: "General election November 3, 2026
+  # ... Judicial Offices Supreme Court Associate Justice, Seat 1 (Sarah
+  # Hennesy) Associate Justice, Seat 4 (Paul Thissen)",
+  # https://www.hennepincounty.gov/services/elections/offices-on-the-ballot).
+  # Certification is taken from the House's nonpartisan Session Daily, the
+  # page that counts as certification for this file (see the top): "The State
+  # Canvassing Board unanimously certified the 2026 General Election results
+  # Thursday, including state offices, judicial offices, one U.S. Senate seat
+  # and eight U.S. House of Representatives' races." (November 19, 2026,
+  # https://www.house.mn.gov/sessiondaily/Story/19215). The board's own
+  # report and the vote totals are on www.sos.mn.gov and
+  # electionresults.sos.mn.gov, which serve a CAPTCHA (hand check). Both
+  # winners were the sitting justices, so each keeps one row with the new
+  # term added.
+  #
+  # Chief Justice seat: no row. "Chief Justice Natalie Hudson retired on
+  # September 30, 2026." (https://mncourts.libguides.com/hudson, last updated
+  # Oct 7, 2026). Who holds the seat now is on no official page tools can
+  # read. News reports and the titles of the court's own news items (on
+  # mncourts.gov, whose robots.txt answers HTTP 403) say Theodora Gaïtas,
+  # from 2026-10-01; that is a lead only, so no Chief Justice is named
+  # (hand check). Whoever holds it by appointment faces the voters on
+  # 2028-11-07 (Art. VI, Sec. 8), and that term ends 2029-01-01.
+  #
+  # Ids: Open States lists one of these justices, Paul Thissen, as a former
+  # House member (data/mn/retired/Paul-Thissen-12ba09fb-f7f0-4a95-bc16-0d334e8ead03.yml,
+  # district 61B, end_date 2019-01-07; the Manual confirms "Minnesota State
+  # Representative, 2003-2018"), so his row uses that id. data/mn/executive
+  # and data/mn/retired list no other justice (checked 2026-12-05), and none
+  # was a pass 1 holder here, so the other ids were minted 2026-12-05.
+
+  # Associate Justice 1. "Appointed to the Minnesota Supreme Court on May 13,
+  # 2024, by Governor Tim Walz. Current term expires Jan. 2027." (guide, last
+  # updated Aug 24, 2026); "Sarah E. Hennesy (1) ... Appointed May 13, 2024."
+  # (Manual, p. 342). Her first term is the appointment, to 2027-01-04
+  # (computed, Art. VII, Sec. 7). Re-elected 2026-11-03 as the only
+  # candidate: "Associate Justice 1 - Supreme Court Vote for One ... Sarah
+  # Hennesy Incumbent ... write-in, if any" (Freeborn ballots), certified
+  # 2026-11-19 (Session Daily, above). New term 2027-01-04 to 2033-01-03,
+  # computed (Art. VI, Sec. 7; Art. VII, Sec. 7); next election 2032-11-02,
+  # computed (204D.02, subd. 1; 204D.03, subd. 2). The name is written as
+  # the guide writes it; the ballot prints "Sarah Hennesy".
+  - id: b24cb92e-7cac-4fb5-8a56-4e66c50d1898
+    office: supreme-court
+    seat: Associate Justice 1
+    name: Sarah E. Hennesy
+    took_office_on: 2024-05-13
+    terms:
+      - began_on: 2024-05-13
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2033-01-03
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://mncourts.libguides.com/hennesy
+      - https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf
+      - https://www.freeborncountymn.gov/DocumentCenter/View/10675/2026-General-Election-Sample-Ballots
+      - https://www.hennepincounty.gov/services/elections/offices-on-the-ballot
+      - https://www.house.mn.gov/sessiondaily/Story/19215
+
+  # Seat not labeled. "Biography - Reynaldo A. Aligada, Jr., Associate
+  # Justice, 2026-" / "Appointed to the Supreme Court by Governor Tim Walz on
+  # Oct. 1, 2026." (https://mncourts.libguides.com/aligada, last updated Nov
+  # 30, 2026). No official page read states his seat number; the lead is
+  # Associate Justice 2, the seat Gaïtas held (Manual: "Theodora Karin
+  # Gaïtas (2)"), but that rests on news and the court's closed site, so the
+  # seat is left out (hand check). His term runs from the appointment until a
+  # successor elected 2028-11-07 takes office 2029-01-01, both computed:
+  # 2028-11-07 is the first general election more than a year after
+  # 2026-10-01 (Art. VI, Sec. 8; 204D.03, subd. 2), and 2029-01-01 the first
+  # Monday in January after it (Art. VII, Sec. 7).
+  - id: f1a99850-f160-4285-a66e-0a4616b33a29
+    office: supreme-court
+    name: Reynaldo A. Aligada, Jr.
+    took_office_on: 2026-10-01
+    terms:
+      - began_on: 2026-10-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://mncourts.libguides.com/aligada
+
+  # Associate Justice 3. "Appointed to the Supreme Court by Governor Tim Walz
+  # on Aug. 3, 2020. Elected in 2022. Current term expires Jan. 2029."
+  # (guide, last updated Sep 16, 2026); "Gordon Moore (3) ... Appointed
+  # August 3, 2020. Elected 2022." (Manual, p. 341). Term 2023-01-02 to
+  # 2029-01-01 and next election 2028-11-07, computed from the rules above.
+  # Name as the guide's title writes it.
+  - id: 6a855b30-2d28-4737-ae14-50ee39e6bf7f
+    office: supreme-court
+    seat: Associate Justice 3
+    name: Gordon L. Moore III
+    took_office_on: 2020-08-03
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://mncourts.libguides.com/moore
+      - https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf
+
+  # Associate Justice 4. "Appointed to the Supreme Court by Governor Mark
+  # Dayton on May 14, 2018. Elected in 2020. Current term expires Jan. 2027."
+  # (guide, last updated Sep 1, 2026); 2020 results: "MICHELLE MACDONALD PAUL
+  # THISSEN WRITE-IN Vote for Supreme Court Justice 4 ... TOTALS 1,016,245
+  # 1,477,672 8,559". Current term 2021-01-04 to 2027-01-04, computed (Art.
+  # VII, Sec. 7). Re-elected 2026-11-03 as the only candidate: "Associate
+  # Justice 4 - Supreme Court Vote for One ... Paul Thissen Incumbent ...
+  # write-in, if any" (Freeborn ballots), certified 2026-11-19 (Session
+  # Daily, above). New term 2027-01-04 to 2033-01-03 and next election
+  # 2032-11-02, computed as for Hennesy. The id is his Open States id (see
+  # Ids above). The name is written as the guide writes it; the ballot
+  # prints "Paul Thissen".
+  - id: 12ba09fb-f7f0-4a95-bc16-0d334e8ead03
+    office: supreme-court
+    seat: Associate Justice 4
+    name: Paul C. Thissen
+    took_office_on: 2018-05-14
+    terms:
+      - began_on: 2021-01-04
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2033-01-03
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://mncourts.libguides.com/thissen
+      - https://www.lrl.mn.gov/archive/sessions/electionresults/2020-11-03-g-man.pdf
+      - https://www.freeborncountymn.gov/DocumentCenter/View/10675/2026-General-Election-Sample-Ballots
+      - https://www.hennepincounty.gov/services/elections/offices-on-the-ballot
+      - https://www.house.mn.gov/sessiondaily/Story/19215
+
+  # Associate Justice 5. "Appointed to the Supreme Court by Governor Mark
+  # Dayton on September 1, 2016. Elected in 2018 and 2024. Current term
+  # expires January 2031." (guide, last updated Oct 12, 2026); "Anne K.
+  # McKeig (5) ... Appointed September 1, 2016. Elected 2018, 2024." (Manual,
+  # p. 341). Term 2025-01-06 to 2031-01-06 and next election 2030-11-05,
+  # computed from the rules above.
+  - id: a2385af9-6fdc-42e5-aecf-a1492d0c512d
+    office: supreme-court
+    seat: Associate Justice 5
+    name: Anne K. McKeig
+    took_office_on: 2016-09-01
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://mncourts.libguides.com/mckeig
+      - https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf
+
+  # Associate Justice 6. "Appointed to the Supreme Court by Governor Tim Walz
+  # on October 2, 2023. Elected 2024. Current term expires Jan. 2031."
+  # (guide, last updated Aug 24, 2026); 2024 results: "KARL PROCACCINI
+  # MATTHEW R. HANSON ... TOTALS 1,322,180 1,003,978 8,908 Vote for Associate
+  # Justice – Supreme Court 6". Term 2025-01-06 to 2031-01-06 and next
+  # election 2030-11-05, computed from the rules above.
+  - id: 5349a77d-1604-461b-a9b9-250d23fdd961
+    office: supreme-court
+    seat: Associate Justice 6
+    name: Karl C. Procaccini
+    took_office_on: 2023-10-02
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://mncourts.libguides.com/procaccini
+      - https://www.lrl.mn.gov/archive/sessions/electionresults/2024-11-05-g-man.pdf
+
+  # Seat not labeled. "Appointed to the Minnesota Supreme Court on August 1,
+  # 2024 by Governor Tim Walz. Current term expires Jan. 2027."
+  # (https://mncourts.libguides.com/gaitas, last updated Nov 30, 2026, which
+  # still titles her "Associate Justice 2024-"); "Theodora Karin Gaïtas (2)
+  # ... Appointed August 1, 2024." (Manual, p. 342). She sits on the court,
+  # but which seat she holds is a hand check: leads (news; the court's news
+  # on mncourts.gov, closed to tools) say she became Chief Justice on
+  # 2026-10-01, which would have taken Associate Justice 2 off the 2026
+  # ballot (it is absent from all 71 Freeborn ballot styles and from
+  # Hennepin's list). Her guide's Media tab lists "New Chief Justice on
+  # Almanac, Minnesota PBS, October 2, 2026", while its text says "Associate
+  # Justice". So the row gives no seat, no term and no next election: as
+  # Associate Justice 2 her term would end 2027-01-04 with no successor on
+  # the ballot, and as Chief Justice it would run to 2029-01-01.
+  - id: 6a51aafa-192b-4d3c-a830-59620d212c20
+    office: supreme-court
+    name: Theodora Gaïtas
+    took_office_on: 2024-08-01
+    sources:
+      - https://mncourts.libguides.com/gaitas
+      - https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf

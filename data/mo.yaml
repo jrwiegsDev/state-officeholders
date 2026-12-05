@@ -89,6 +89,8 @@
 # governor and lieutenant governor there shall be a state auditor, secretary
 # of state, attorney general, a state treasurer"), and Art. IV, Sec. 18 lists
 # the same six, so Missouri has no elected comptroller or land commissioner.
+#
+# Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch05-mo.md.
 state: MO
 
 offices:
@@ -347,6 +349,125 @@ offices:
       - https://revisor.mo.gov/main/OneSection.aspx?section=III++++3&bid=48869&constit=y
       - https://revisor.mo.gov/main/OneSection.aspx?section=III++++11&bid=31749&constit=y
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch05-mo.md
+  # (read 2026-12-05).
+  #
+  # Missouri elects no commission, so none is an office here. Left out
+  # because it is appointed:
+  # - Public Service Commission (utility regulator): "The commission shall
+  #   consist of five members who shall be appointed by the governor, with
+  #   the advice and consent of the senate, and one of whom shall be
+  #   designated by the governor to be chair of the commission. ... the term
+  #   of office of each commissioner thereafter appointed shall be six years
+  #   from the time of the commissioner's appointment and qualification"
+  #   (RSMo 386.050, https://revisor.mo.gov/main/OneSection.aspx?section=386.050).
+  #   No commission contest is on either 2026 official county abstract.
+  # No other elected utility, energy or resource regulator: Art. IV, Sec. 12
+  # fixes the six elected executive offices (above), and every executive
+  # department head is appointed (Art. IV, Sec. 17). The Appellate Judicial
+  # Commission, which nominates Supreme Court judges, is not voter-elected
+  # either (Art. V, Sec. 25(d): a Supreme Court judge, lawyers elected by the
+  # bar and non-lawyers appointed by the Governor).
+  #
+  # Supreme Court. "The supreme court shall be the highest court in the
+  # state. ... It shall be composed of seven judges, who shall hold their
+  # sessions in Jefferson City at times fixed by the court." (Art. V, Sec. 2,
+  # https://revisor.mo.gov/main/OneSection.aspx?section=V++++2&bid=31897&constit=y).
+  # "Judges of the supreme court and of the court of appeals shall be
+  # selected for terms of twelve years" (Art. V, Sec. 19,
+  # https://revisor.mo.gov/main/OneSection.aspx?section=V++++19&bid=31914&constit=y).
+  # Title: "The only judge in Missouri who is referred to as a 'justice' is
+  # the chief justice of the Supreme Court. Other judges are referred to as
+  # 'judge.'" (https://www.courts.mo.gov/page.jsp?id=133), so the office is
+  # "Judge of the Supreme Court".
+  #
+  # Selection retention (the Missouri Nonpartisan Court Plan): a vacancy is
+  # filled by the Governor "appointing one of three persons possessing the
+  # qualifications for such office, who shall be nominated and whose names
+  # shall be submitted to the governor by a nonpartisan judicial commission"
+  # (Art. V, Sec. 25(a),
+  # https://revisor.mo.gov/main/OneSection.aspx?section=V++++25(a)&bid=31920&constit=y).
+  # The appointee "shall hold office for a term ending December thirty-first
+  # following the next general election after the expiration of twelve
+  # months in the office", and then "his name shall be submitted at said
+  # next general election to the voters eligible to vote within the state if
+  # his office is that of judge of the supreme court ... on a separate
+  # judicial ballot, without party designation, reading: 'Shall Judge ___
+  # of the ___ be retained in office?' ..."; if retained, the judge
+  # serves "for the number of years after December thirty-first following
+  # such election as is provided for the full term of such office" (Art. V,
+  # Sec. 25(c)(1),
+  # https://revisor.mo.gov/main/OneSection.aspx?section=V++++25(c)(1)&bid=31922&constit=y).
+  # A judge who files no declaration is replaced by appointment, so no seat
+  # is ever contested.
+  #
+  # Ballot nonpartisan: "without party designation" (Sec. 25(c)(1), above),
+  # and "The judge's name is placed on a separate judicial ballot, without
+  # political party designation" (https://www.courts.mo.gov/page.jsp?id=297).
+  # Both 2026 official county abstracts print "MO SUPREME COURT JUDGE -
+  # WILSON" with Yes/No and no party label, while other contests carry "REP"
+  # and "DEM".
+  #
+  # Statewide: no districts, no residency rule found, and no seat labels. The
+  # court lists its judges by name only ("The current Supreme Court of
+  # Missouri judges are: ...", id=133), and vacancies are named after the
+  # departing judge ("Draper vacancy"), so holders carry no seat.
+  #
+  # Chief justice: a note, not a seat. "The judges of the supreme court
+  # shall elect from their number a chief justice to preside over the court
+  # en banc ... The terms of the chief justice and chief judges shall be
+  # fixed by the courts over which they preside." (Art. V, Sec. 8,
+  # https://revisor.mo.gov/main/OneSection.aspx?section=V++++8&bid=31903&constit=y);
+  # "By tradition, the chief justice typically is elected on a rotating
+  # basis by a vote of all seven Supreme Court judges to a two-year term."
+  # (id=133). See Powell's row.
+  #
+  # Mandatory retirement: "All judges other than municipal judges shall
+  # retire at the age of seventy years, except as provided in the schedule
+  # to this article" (Art. V, Sec. 26,
+  # https://revisor.mo.gov/main/OneSection.aspx?section=V++++26&bid=31928&constit=y);
+  # "All judges must retire at the age of 70" (id=133). That can open a seat
+  # before a term ends; no departure date is computed here.
+  #
+  # Retention canvass: retention votes are "counted, canvassed, returned,
+  # certified and proclaimed ... in such manner as is now provided by the
+  # statutory law governing voting upon measures proposed by the initiative"
+  # (Sec. 25(c)(2),
+  # https://revisor.mo.gov/main/OneSection.aspx?section=V++++25(c)(2)&bid=31923&constit=y),
+  # and the Board of State Canvassers "shall, not later than the second
+  # Tuesday in December following the general election, issue a statement
+  # announcing the results of the general election for ... appellate and
+  # circuit judges subject to the provisions of Article V, Section 25 of the
+  # State Constitution" (RSMo 115.511.2,
+  # https://revisor.mo.gov/main/OneSection.aspx?section=115.511): 2026-12-08
+  # for 2026, computed. See Wilson's row.
+  #
+  # Curated: Open States does not track courts, and lists none of the seven
+  # judges in data/mo (checked 2026-12-05).
+  #
+  # Action link: linked as "written opinions" from the Supreme Court page
+  # (https://www.courts.mo.gov/page.jsp?id=27); loaded 2026-12-05 (HTTP 200,
+  # "Opinions for Supreme Court", hand-down dates through 11/24/2026).
+  - slug: supreme-court
+    title: Judge of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: retention
+    term_years: 12
+    holders_from: curated
+    sources:
+      - https://revisor.mo.gov/main/OneSection.aspx?section=V++++2&bid=31897&constit=y
+      - https://revisor.mo.gov/main/OneSection.aspx?section=V++++19&bid=31914&constit=y
+      - https://revisor.mo.gov/main/OneSection.aspx?section=V++++25(a)&bid=31920&constit=y
+      - https://revisor.mo.gov/main/OneSection.aspx?section=V++++25(c)(1)&bid=31922&constit=y
+      - https://www.courts.mo.gov/page.jsp?id=27
+      - https://www.courts.mo.gov/page.jsp?id=133
+      - https://www.courts.mo.gov/page.jsp?id=297
+    actions:
+      - label: Read Supreme Court of Missouri opinions
+        url: https://www.courts.mo.gov/page.jsp?id=12086&dist=Opinions%20Supreme
+
 holders:
   # Term dates are computed from the second-Monday rule (RSMo 28.005, 29.015,
   # 30.005; see the top), except where a quote below states them. The next
@@ -435,3 +556,212 @@ holders:
       - https://auditor.mo.gov/AboutUs/Historical
       - https://kceb.org/wp/wp-content/uploads/2026/11/2026-General-Election-Summary-OFFICIAL.pdf
       - https://jcebmo.org/wp-content/uploads/ALL-Election-Summary-Official.pdf
+
+  # Supreme Court (pass 2). The seven judges, from the court's roster: "The
+  # current Supreme Court of Missouri judges are: Chief Justice W. Brent
+  # Powell, Judge Zel M. Fischer, Judge Robin Ransom, Judge Paul C. Wilson,
+  # Judge Kelly C. Broniec, Judge Ginger K. Gooch, Judge Mary R. Russell"
+  # (https://www.courts.mo.gov/page.jsp?id=133, read 2026-12-05). No
+  # vacancy: "There are currently no vacancies on the Supreme Court of
+  # Missouri." (https://www.courts.mo.gov/page.jsp?id=603), and no judge was
+  # appointed in 2026. Names as the roster and biography headings write them.
+  # No party: the ballot is nonpartisan (see the office).
+  #
+  # Terms run January 1 to December 31: a retained judge serves "the number
+  # of years after December thirty-first following such election as is
+  # provided for the full term" (Art. V, Sec. 25(c)(1)), twelve years (Sec.
+  # 19). So every began_on below is computed as the January 1 after the
+  # judge's retention election (no page states one), and ends_on is written
+  # as the day after the term's last day (2031-01-01 for a term ending
+  # 2030-12-31), the convention of data/ga.yaml and data/la.yaml.
+  #
+  # Next elections are computed: a judge's retention falls at "the general
+  # election next preceding the expiration of his term of office" (Sec.
+  # 25(c)(1)), and "The general election day shall be the first Tuesday
+  # after the first Monday in November of even-numbered years." (RSMo
+  # 115.121.1, https://revisor.mo.gov/main/OneSection.aspx?section=115.121).
+  # Terms ending 2030-12-31 give 2030-11-05; 2034-12-31 gives 2034-11-07;
+  # 2036-12-31 gives 2036-11-04.
+  #
+  # took_office_on is given only for Powell, the one judge whose first day a
+  # page states. For the others the court gives only the month of
+  # appointment (Gooch: the day of appointment), and investitures are later
+  # ceremonies, not first days. The exact days are in the Official Manual on
+  # the Secretary of State's site (www.sos.mo.gov), whose robots.txt answers
+  # HTTP 403 (Cloudflare challenge): hand check.
+  #
+  # Ids: Open States lists none of the seven in data/mo (executive, which
+  # has only Hanaway, Wasinger, Ashcroft and Kehoe; legislature; or retired;
+  # checked 2026-12-05 with gh api). Its only Wilsons,
+  # retired/Kenneth-Wilson-009cf462-... and legislature/Travis-Wilson-350514c2-...,
+  # are different people. So each id is new.
+
+  # "Appointed to the Supreme Court in April 2017. Retained in office at the
+  # November 2018 general election for a 12-year term expiring December 31,
+  # 2030. ... Serving as chief justice from July 2025 through June 2027"
+  # (his biography). took_office_on: "The Court is pleased to welcome this
+  # morning the newest member of our Court, Judge Brent Powell, who was sworn
+  # in just a short time ago," (court release of Tuesday, May 2, 2017).
+  # began_on 2019-01-01 is computed from Sec. 25(c)(1) for the 2018
+  # retention; ends_on 2031-01-01 is the day after the stated December 31,
+  # 2030. Next retention 2030-11-05, computed (above).
+  # Chief justice 2025-07-01 to 2027-06-30, elected by the judges (Art. V,
+  # Sec. 8), not a seat: "By order of the Court, Supreme Court of Missouri
+  # Judge W. Brent Powell will assume the role of chief justice beginning
+  # July 1. His two-year term as chief justice will run through June 30,
+  # 2027." (court release, 2025-06-30).
+  - id: 6302f389-1fc2-4158-aeac-cf4cb139b975
+    office: supreme-court
+    name: W. Brent Powell
+    took_office_on: 2017-05-02
+    terms:
+      - began_on: 2019-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://www.courts.mo.gov/page.jsp?id=113629
+      - https://www.courts.mo.gov/page.jsp?id=112415
+      - https://www.courts.mo.gov/page.jsp?id=221774
+
+  # "Appointed to the Supreme Court in October 2008; retained at the 2010
+  # general election for a 12-year term expiring December 31, 2022; retained
+  # at the 2022 general election for a 12-year term expiring December 31,
+  # 2034" (his biography). took_office_on is left out: appointed October
+  # 2008, and his formal oath was at a later investiture ("took his oath of
+  # office during a 3 p.m. ceremony Friday, December 12, 2008", court
+  # release); his first day is not stated. began_on 2023-01-01 is computed
+  # from Sec. 25(c)(1) for the 2022 retention; ends_on 2035-01-01 is the day
+  # after the stated December 31, 2034. Next retention 2034-11-07, computed.
+  - id: e0d330ca-cf7e-44a4-beff-5aecf1c3e68d
+    office: supreme-court
+    name: Zel M. Fischer
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2035-01-01
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.courts.mo.gov/page.jsp?id=27084
+      - https://www.courts.mo.gov/page.jsp?id=89923
+
+  # "Appointed in May 2021 to the Supreme Court. Retained by voters at the
+  # November 2022 general election for a 12-year term ending December 31,
+  # 2034" (her biography). took_office_on is left out: "Governor Michael L.
+  # Parson announced this afternoon he is appointing Judge Robin Ransom"
+  # (court release, 2021-05-24) dates the appointment, not her first day.
+  # began_on 2023-01-01 is computed from Sec. 25(c)(1) for the 2022
+  # retention; ends_on 2035-01-01 is the day after the stated December 31,
+  # 2034. Next retention 2034-11-07, computed.
+  - id: 3876387b-8b9f-4355-be03-004a680e98aa
+    office: supreme-court
+    name: Robin Ransom
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2035-01-01
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.courts.mo.gov/page.jsp?id=57484
+      - https://www.courts.mo.gov/page.jsp?id=177614
+
+  # "Appointed to the Supreme Court in December 2012. Retained by voters at
+  # the November 2014 general election for a 12-year term ending December
+  # 31, 2026. Served a two-year term as chief justice July 2021 through June
+  # 2023" (his biography). took_office_on is left out: appointed December
+  # 2012, first day not stated. began_on 2015-01-01 is computed from Sec.
+  # 25(c)(1) for the 2014 retention.
+  #
+  # 2026: on the 2026-11-03 retention ballot, the only Supreme Court judge
+  # whose term ends in 2026. The statewide result is pending: the Secretary
+  # of State's results (enr.sos.mo.gov) and the Board of State Canvassers'
+  # statement, due by 2026-12-08 (RSMo 115.511.2, see the office), are on
+  # hosts whose robots.txt answers HTTP 403 (Cloudflare challenge), so they
+  # could not be read. The only official counts read are county results,
+  # not statewide: "MO SUPREME COURT JUDGE - WILSON ... Yes 63,622 ... No
+  # 25,429 ... Total Votes Cast 89,051" (Kansas City only, Kansas City Board
+  # of Election Commissioners, OFFICIAL RESULTS, page 9) and "MISSOURI
+  # SUPREME COURT JUDGE - PAUL C. WILSON ... YES 78,295 62.46% NO 47,055
+  # 37.54%" (Jackson County outside Kansas City, Jackson County Election
+  # Board, OFFICIAL, page 4).
+  # So, following the California precedent (data/ca.yaml, Groban), the
+  # current term has no ends_on and he stays listed while certification is
+  # pending; there is no second term and no next_election. Follow-up (hand
+  # check): once the Board's statement is read, end this term 2027-01-01
+  # (the day after December 31, 2026, its stated end) and, if he is
+  # retained, add the term 2027-01-01 to 2039-01-01 (2027-01-01 to
+  # 2038-12-31, computed from Sec. 25(c)(1) and Sec. 19) with next retention
+  # 2038-11-02 (computed from Sec. 25(c)(1) and RSMo 115.121.1).
+  - id: 51ff232a-1987-4736-b143-df16b7983798
+    office: supreme-court
+    name: Paul C. Wilson
+    terms:
+      - began_on: 2015-01-01
+    sources:
+      - https://www.courts.mo.gov/page.jsp?id=59001
+      - https://kceb.org/wp/wp-content/uploads/2026/11/2026-General-Election-Summary-OFFICIAL.pdf
+      - https://jcebmo.org/wp-content/uploads/ALL-Election-Summary-Official.pdf
+
+  # "Appointed to Supreme Court of Missouri in September 2023 Retained at
+  # November 2024 general election for a 12-year term" (her biography).
+  # took_office_on is left out: appointed September 2023, first day not
+  # stated ("Appointed in September 2023, Broniec has been serving on the
+  # Court for approximately seven months", court release, 2024-04-16).
+  # began_on 2025-01-01 is computed from Sec. 25(c)(1) for the 2024
+  # retention; the biography states no end, so ends_on 2037-01-01 (the day
+  # after 2036-12-31, twelve years on) is computed from Sec. 25(c)(1) and
+  # Sec. 19. Next retention 2036-11-04, computed.
+  - id: 5d137376-f6ab-4ec9-8362-c3d9d5895c84
+    office: supreme-court
+    name: Kelly C. Broniec
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2037-01-01
+    next_election: 2036-11-04
+    next_election_kind: retention
+    sources:
+      - https://www.courts.mo.gov/page.jsp?id=57485
+      - https://www.courts.mo.gov/page.jsp?id=207333
+
+  # "Appointed to the Supreme Court of Missouri October 30, 2023 Retained at
+  # the November 2024 general election for a 12-year term" (her biography).
+  # took_office_on is left out: 2023-10-30 is the day of appointment, and
+  # her first day in office is not stated (her formal investiture was
+  # 2024-08-28, when she had been "serving on the Court for nearly 10
+  # months", court release). began_on 2025-01-01 is computed from Sec.
+  # 25(c)(1) for the 2024 retention; the biography states no end, so ends_on
+  # 2037-01-01 (the day after 2036-12-31, twelve years on) is computed from
+  # Sec. 25(c)(1) and Sec. 19. Next retention 2036-11-04, computed.
+  - id: 7c767bdb-b8a2-446e-95e0-00d7ae00f8f4
+    office: supreme-court
+    name: Ginger K. Gooch
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2037-01-01
+    next_election: 2036-11-04
+    next_election_kind: retention
+    sources:
+      - https://www.courts.mo.gov/page.jsp?id=190353
+      - https://www.courts.mo.gov/page.jsp?id=211021
+
+  # "Appointed to the Supreme Court in September 2004. Retained in office at
+  # the November 2006 general election and again at the November 2018
+  # general election for a 12-year term expiring December 31, 2030" (her
+  # biography). took_office_on is left out: appointed September 2004, and
+  # the court "administered the oath of office as a Supreme Court judge to
+  # Mary Rhodes Russell during a 2 p.m. ceremony Monday, March 7, 2005"
+  # (court release), a later ceremony; her first day is not stated.
+  # began_on 2019-01-01 is computed from Sec. 25(c)(1) for the 2018
+  # retention; ends_on 2031-01-01 is the day after the stated December 31,
+  # 2030. Next retention 2030-11-05, computed.
+  - id: fcd95931-5124-4a50-98a5-00f8312f2f86
+    office: supreme-court
+    name: Mary R. Russell
+    terms:
+      - began_on: 2019-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://www.courts.mo.gov/page.jsp?id=203
+      - https://www.courts.mo.gov/page.jsp?id=90130
