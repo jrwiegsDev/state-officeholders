@@ -101,10 +101,15 @@ offices:
         url: https://oag.ca.gov/contact/consumer-complaint-against-business-or-company
 
   # California's title is Controller; the slug is the one Illinois and Texas
-  # use for the same kind of office. The Controller's site: "California
-  # returns over 1 million dollar plusdaily to those who file Unclaimed
-  # Property claims." Open States has no holder, so the holder is listed
-  # below, as for the next three offices.
+  # use for the same kind of office. The Franchise Tax Board's bio of the
+  # Controller: "As chief fiscal officer of the world's fifth-largest
+  # economy, Controller Cohen's primary responsibility is to account for and
+  # protect the state's financial resources. Controller Cohen also
+  # independently audits government agencies that spend state funds,
+  # safeguards many types of property until claimed by the rightful owners"
+  # (https://www.ftb.ca.gov/about-ftb/bios/Controller.html, read 2026-12-05).
+  # Open States has no holder, so the holder is listed below, as for the
+  # next three offices.
   - slug: comptroller
     title: Controller
     category: statewide
@@ -115,7 +120,7 @@ offices:
     holders_from: curated
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
-      - https://www.sco.ca.gov/
+      - https://www.ftb.ca.gov/about-ftb/bios/Controller.html
     actions:
       # ucpi.sco.ca.gov redirects here. It loads with the title "California
       # Unclaimed Property", but its body is drawn by script; confirming the
@@ -274,7 +279,8 @@ offices:
   # Action link loaded 2026-12-05 (HTTP 200): "This section contains final
   # opinions of the Supreme Court as well as notices of upcoming decisions."
   # The case search (https://appellatecases.courtinfo.ca.gov/search.cfm?dist=0)
-  # answered HTTP 403, so it is not used.
+  # answered HTTP 403, and the 2026-12-05 robots.txt rule has since closed
+  # its host (`User-agent: Claude-Web` / `Disallow: /`), so it is not used.
   - slug: supreme-court
     title: Justice of the Supreme Court
     category: court
@@ -297,14 +303,16 @@ holders:
   # dates these holders took office and began their terms, and their party
   # preferences, are not on an official page read yet (hand checks).
 
-  # sco.ca.gov: "Controller Malia M. Cohen".
+  # "Malia M. Cohen State Controller and Chair, Franchise Tax Board. State
+  # Controller Malia M. Cohen was elected in November 2022"
+  # (https://www.ftb.ca.gov/about-ftb/bios/Controller.html, read 2026-12-05).
   - id: 97456a67-65b7-47b2-911b-aeb7cf78751e
     office: comptroller
     name: Malia M. Cohen
     terms:
       - ends_on: 2027-01-04
     sources:
-      - https://www.sco.ca.gov/
+      - https://www.ftb.ca.gov/about-ftb/bios/Controller.html
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
 
   # treasurer.ca.gov writes her name "Treasurer Fiona Ma, CPA".

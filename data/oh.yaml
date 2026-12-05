@@ -80,14 +80,19 @@
 # start day (Art. III, Sec. 2) could not be read, so every executive term date
 # is computed: the Cuyahoga list gives "Term Ending" 2027-01-10 (Excel serial
 # 46397) for all six executives, so the next term begins 2027-01-11, the day
-# after, which is also the second Monday of January 2027; the Treasurer
-# "became Ohio's 49th Treasurer of State on January 14, 2019"
-# (https://tos.ohio.gov/bio/), also a second Monday. On that pattern the
-# current terms run 2023-01-09 to 2027-01-11 and the terms won in 2026 run
-# 2027-01-11 to 2031-01-13. The next election, 2030-11-05, is computed from
-# the Guidebook's sentence and the first-Tuesday-after-the-first-Monday rule,
-# whose constitutional text (Art. XVII, Sec. 1) was not read. Executive term
-# limits (Art. III, Sec. 2) were not read.
+# after, which is also the second Monday of January 2027. The Treasurer's
+# 2019 Annual Report, filed with the Legislative Service Commission, says
+# "Robert Sprague is sworn in as the 49th Ohio Treasurer of State. JANUARY
+# 2019" (p. 6, https://lsc.ohio.gov/assets/organizations/legislative-service-commission/monthly-agency-reports/agency-reports/files/mar-130-treasurerofstatseannualreport2019.pdf,
+# read 2026-12-05), the month only. https://tos.ohio.gov/bio/ was read on
+# 2026-12-04 before the 2026-12-05 robots.txt rule closed its host; the day
+# it gave, 2019-01-14 (also a second Monday), is now a hand check. On the
+# second-Monday pattern the current terms run 2023-01-09 to 2027-01-11 and
+# the terms won in 2026 run 2027-01-11 to 2031-01-13. The next election,
+# 2030-11-05, is computed from the Guidebook's sentence and the
+# first-Tuesday-after-the-first-Monday rule, whose constitutional text (Art.
+# XVII, Sec. 1) was not read. Executive term limits (Art. III, Sec. 2) were
+# not read.
 #
 # Left out because they are appointed:
 # - Superintendent of Public Instruction: "The Superintendent of Public
@@ -281,10 +286,12 @@ offices:
       - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
       - https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-aud-greenbook-as-enacted-136th-general-assembly.pdf
 
-  # The Treasurer "serves as the chief investment officer for the state's
-  # investment and debt portfolios, oversees the daily cash flows of state
-  # monies, and serves as custodian of certain funds and investment assets
-  # outside the state treasury." (https://tos.ohio.gov/bio/). Four-year term
+  # "The Treasurer of State (TOS) is a constitutional officer elected to a
+  # four-year term. The Treasurer serves as the state's cash manager and
+  # chief investment officer; the Treasurer's Office oversees about $276
+  # billion in public assets." (LSC Greenbook, HB 96, as enacted, 136th
+  # General Assembly, p. 1, https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-tos-greenbook-as-enacted-136th-general-assembly.pdf,
+  # read 2026-12-05). Four-year term
   # (Guidebook, Ch. 10, p. 112). Ohio's unclaimed funds are not the
   # Treasurer's.
   #
@@ -304,13 +311,12 @@ offices:
     holders_from: curated
     sources:
       - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
-      - https://tos.ohio.gov/bio/
-    actions:
-      # Loaded 2026-12-04 (HTTP 200): "specialized, tax-advantaged savings
-      # accounts to assist Ohioans on their homebuying journey" with
-      # "above-market interest rates".
-      - label: Learn how to open an Ohio Homebuyer Plus savings account
-        url: https://tos.ohio.gov/homebuyerplus/
+      - https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-tos-greenbook-as-enacted-136th-general-assembly.pdf
+    # No action link. https://tos.ohio.gov/homebuyerplus/ was read on
+    # 2026-12-04 before the 2026-12-05 robots.txt rule closed its host (the
+    # Treasurer's other names, www.ohiotreasurer.gov and ohiotreasurer.gov,
+    # redirect there); the Ohio Homebuyer Plus action link is now a hand
+    # check.
 
   # "The Senate has 33 members called Senators; the House has 99 members
   # called Representatives. One Senator is elected from each Senate district,
@@ -427,12 +433,19 @@ holders:
       - https://vote.franklincountyohio.gov/candidates/elected-officials
       - https://liveresults.ohiosos.gov/Api/v1/Contest/GetContestDetailsObject?contestName=Attorney%20General&contestObjectId=_55A742EA548509A3E0633390EE0AE290
 
-  # "Robert Sprague became Ohio's 49th Treasurer of State on January 14,
-  # 2019." (https://tos.ohio.gov/bio/). That states took_office_on. History
-  # page: "Robert Sprague 2019-Present". His current term, 2023-01-09 to
-  # 2027-01-11, is computed (see the top). Franklin roster: "TREASURER OF
-  # STATE Office next on ballot 2026 (R) Robert Sprague". He ran for
-  # Secretary of State in 2026, not for Treasurer, so no next election.
+  # "Robert Sprague currently serves as Ohio's 49th Treasurer of State. ...
+  # These principles have been at the forefront of his work since taking
+  # office in January 2019." (Treasurer of State 2019 Annual Report, p. 3,
+  # https://lsc.ohio.gov/assets/organizations/legislative-service-commission/monthly-agency-reports/agency-reports/files/mar-130-treasurerofstatseannualreport2019.pdf,
+  # read 2026-12-05). That gives the month, not the day, so took_office_on
+  # is left out: https://tos.ohio.gov/bio/ and https://tos.ohio.gov/history/
+  # were read on 2026-12-04 before the 2026-12-05 robots.txt rule closed
+  # their host; his first day, 2019-01-14, is now a hand check. That he
+  # still holds the office is on the Franklin roster. His current term,
+  # 2023-01-09 to 2027-01-11, is computed (see the top). Franklin roster:
+  # "TREASURER OF STATE Office next on ballot 2026 (R) Robert Sprague". He
+  # ran for Secretary of State in 2026, not for Treasurer, so no next
+  # election.
   # Party: Franklin roster "(R)" and his 2026 ballot label "R". Open States
   # lists him twice in its retired folder, both as a Republican
   # representative for District 83: "Robert Sprague" (c4629acf-..., District
@@ -444,11 +457,9 @@ holders:
     office: treasurer
     name: Robert Sprague
     party: Republican
-    took_office_on: 2019-01-14
     terms:
       - began_on: 2023-01-09
         ends_on: 2027-01-11
     sources:
-      - https://tos.ohio.gov/bio/
-      - https://tos.ohio.gov/history/
+      - https://lsc.ohio.gov/assets/organizations/legislative-service-commission/monthly-agency-reports/agency-reports/files/mar-130-treasurerofstatseannualreport2019.pdf
       - https://vote.franklincountyohio.gov/candidates/elected-officials
