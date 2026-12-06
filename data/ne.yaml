@@ -553,12 +553,10 @@ offices:
   # nominating commission for the Chief Justice of the Supreme Court and one
   # for each judicial district of the Supreme Court", Art. V, Sec. 21(4)) and
   # retained by "the electorate of the entire state" (Sec. 21(3)). This
-  # file's rules cannot hold that seat in this office: an office with
-  # `districts` needs a district on every holder ("give a district exactly
-  # when supreme-court is elected by district", models.py), and the Chief
-  # Justice has none. So the Chief Justice's row (Jeffrey J. Funke) is left
-  # out until the rules allow a statewide seat beside district seats; see
-  # the note in the holders.
+  # office holds it as `statewide_seats: 1` beside the six district seats
+  # (models.py field added 2026-12-06; Joe chose this, option (b), on
+  # 2026-12-06 over a separate chief-justice office), so the Chief Justice's
+  # row gives no district.
   #
   # Terms: an appointee "enters upon full term of office upon appointment and
   # qualification" (annotation to Art. V, Sec. 21, Garrotto v. McManus, 185
@@ -578,6 +576,7 @@ offices:
     category: court
     seats: 1
     districts: supreme-court
+    statewide_seats: 1
     ballot: nonpartisan
     selection: retention
     term_years: 6
@@ -1022,17 +1021,38 @@ holders:
   # and none is a pass 1 holder here, so each listed judge's id was minted
   # 2026-12-05.
   #
-  # Chief Justice: no row. Jeffrey J. Funke holds the statewide Chief
-  # Justice seat ("Took office as Nebraska Supreme Court Chief Justice: Nov.
+  # Chief Justice. Jeffrey J. Funke holds the statewide Chief Justice seat ("Took office as Nebraska Supreme Court Chief Justice: Nov.
   # 1, 2024", Blue Book PDF page 749; Governor's release of 2024-10-25,
   # https://governor.nebraska.gov/gov-pillen-appoints-jeffrey-j-funke-chief-justice-nebraska-supreme-court:
   # "He will move to the role of chief justice on Nov. 1"; on the court since
   # 2016-08-02 in the District 5 seat; next retention 2028-11-07, statewide,
-  # computed from the 2024-10-25 appointment). A row for him would need
-  # `district`, because this office is elected by district, and the Chief
-  # Justice seat has no district (see the office), so the validator would
-  # reject it. He is left out until the rules allow a statewide seat beside
-  # district seats.
+  # computed from the 2024-10-25 appointment). took_office_on is his first
+  # day on the court (an unbroken stretch in this office): "Took office as
+  # Nebraska Supreme Court Judge: Aug. 2, 2016" (Blue Book, PDF page 749).
+  # His Chief Justice term began on qualification, 2024-11-01 (Garrotto,
+  # quoted at the office; court profile: "2024 - Present Chief Justice of the
+  # Supreme Court", https://nebraskajudicial.gov/courts/hon-jeffrey-j-funke-chief-justice).
+  # The FY2026 Annual Report's "Judicial Oath: November 1, 2025" conflicts
+  # with the release, the Blue Book and the profile (all 2024) and is taken
+  # as a misprint. The term ends 2029-01-04,
+  # computed for the term after a 2028 retention as for Bergevin (Art. XVII,
+  # Sec. 5; same 2028-11-07 vote). No district: the seat is statewide (see
+  # the office). Id minted 2026-12-06 (no Open States file).
+  - id: e224d55e-036f-4890-b7f2-9776f6edbe54
+    office: supreme-court
+    seat: Chief Justice
+    name: Jeffrey J. Funke
+    took_office_on: 2016-08-02
+    terms:
+      - began_on: 2024-11-01
+        ends_on: 2029-01-04
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://nebraskajudicial.gov/courts/supreme-court/supreme-court-justices
+      - https://governor.nebraska.gov/gov-pillen-appoints-jeffrey-j-funke-chief-justice-nebraska-supreme-court
+      - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
+      - https://nebraskajudicial.gov/courts/hon-jeffrey-j-funke-chief-justice
 
   # District 1. "Took office as Nebraska Supreme Court Judge: Sept. 28, 2015,
   # to replace retiring Judge Kenneth C. Stephan; retained in office 2018 and

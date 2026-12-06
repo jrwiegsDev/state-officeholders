@@ -383,6 +383,12 @@
           "title": "Seats By District",
           "type": "object"
         },
+        "statewide_seats": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Statewide Seats",
+          "type": "integer"
+        },
         "ballot": {
           "$ref": "#/$defs/Ballot"
         },

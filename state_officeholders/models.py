@@ -90,6 +90,10 @@ class Office(Strict):
     districts: Slug | None = None
     # Districts that elect a different number of seats, by district code.
     seats_by_district: dict[Text, Annotated[int, Field(ge=1)]] = {}
+    # Seats elected statewide beside the district seats, such as Nebraska's
+    # Chief Justice on a court otherwise retained by district. Their holders
+    # give no district.
+    statewide_seats: int = Field(default=0, ge=0)
     ballot: Ballot
     selection: Selection
     term_years: int = Field(ge=1, le=15)
@@ -279,6 +283,8 @@ class StateFile(Strict):
         for office in self.offices:
             if office.seats_by_district and office.districts is None:
                 raise ValueError(f"{office.slug}: seats_by_district needs districts")
+            if office.statewide_seats and office.districts is None:
+                raise ValueError(f"{office.slug}: statewide_seats needs districts")
 
         offices = {office.slug: office for office in self.offices}
         for holder in self.holders:
@@ -289,7 +295,18 @@ class StateFile(Strict):
                 raise ValueError(f"{holder.name}: {office.slug} comes from Open States")
             if holder.party is not None and office.ballot is Ballot.NONPARTISAN:
                 raise ValueError(f"{holder.name}: {office.slug} is nonpartisan")
-            if (holder.district is None) != (office.districts is None):
+            # A by-district office's statewide seats are the one place a
+            # holder of it gives no district.
+            if (
+                holder.district is None
+                and office.districts
+                and not office.statewide_seats
+            ):
+                raise ValueError(
+                    f"{holder.name}: give a district exactly when {office.slug}"
+                    " is elected by district (or give the office statewide_seats)"
+                )
+            if holder.district is not None and office.districts is None:
                 raise ValueError(
                     f"{holder.name}: give a district exactly when {office.slug}"
                     " is elected by district"
@@ -304,10 +321,15 @@ class StateFile(Strict):
             by_seat[(holder.office, holder.district)].append(holder)
         for (slug, district), holders in by_seat.items():
             office = offices[slug]
-            seats = office.seats_by_district.get(district or "", office.seats)
+            if office.districts is None:
+                seats, where = office.seats, ""
+            elif district is None:
+                seats, where = office.statewide_seats, " statewide"
+            else:
+                seats = office.seats_by_district.get(district, office.seats)
+                where = f" district {district}"
             count, day = most_serving_at_once(holders)
             if count > seats:
-                where = f" district {district}" if district else ""
                 when = "" if day == date.min else f" on {day}"
                 raise ValueError(
                     f"{slug}{where}: {count} holders serving{when} for {seats} seats"
