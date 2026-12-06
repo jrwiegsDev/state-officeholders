@@ -109,6 +109,8 @@
 #   with the advice and consent of a majority of the Senators appoint all
 #   officers whose appointments are not otherwise provided for" (Art. III,
 #   Sec. 5(8)).
+#
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch07-nc.md.
 state: NC
 
 offices:
@@ -451,6 +453,133 @@ offices:
       - https://www.ncsbe.gov/candidates/terms-office
       - https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections
 
+  # Pass 2 (2026-12-06): commissions and courts. North Carolina has no
+  # elected commission. The Utilities Commission is appointed, so it is left
+  # out: "The North Carolina Utilities Commission shall consist of five
+  # commissioners who shall be appointed as follows: two by the Governor, one
+  # by the State Treasurer, one by the General Assembly, upon the
+  # recommendation of the Speaker of the House of Representatives ... and one
+  # by the General Assembly, upon the recommendation of the President Pro
+  # Tempore of the Senate" (G.S. 62-10(a),
+  # https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_62/GS_62-10.html,
+  # read 2026-12-06). Current practice matches: "Today Governor Stein
+  # appointed John W. Gajda, P.E., to serve on the North Carolina Utilities
+  # Commission." (https://governor.nc.gov/news/press-releases/2026/02/13/governor-stein-announces-utilities-commission-appointment).
+  # No elected railroad, corporation or energy commission appears in the
+  # constitution's executive article or in the State Board's Terms of Office
+  # tables (https://www.ncsbe.gov/candidates/terms-office).
+
+  # Supreme Court. "The Supreme Court shall consist of a Chief Justice and
+  # six Associate Justices, but the General Assembly may increase the number
+  # of Associate Justices to not more than eight." (Const. Art. IV, Sec.
+  # 6(1)). "Justices of the Supreme Court ... shall be elected by the
+  # qualified voters and shall hold office for terms of eight years and until
+  # their successors are elected and qualified. Justices of the Supreme Court
+  # and Judges of the Court of Appeals shall be elected by the qualified
+  # voters of the State." (Art. IV, Sec. 16). "The Supreme Court shall
+  # consist of a Chief Justice and six associate justices, elected by the
+  # qualified voters of the State for terms of eight years." (G.S. 7A-10).
+  # "Supreme Court Justices 8 years N.C. Const. Art. IV, § 16" (State Board,
+  # Terms of Office). G.S. 163-1(a): "Justices and Judges of the Appellate
+  # Division | State | Except as provided in Article 1A of Chapter 7A of the
+  # General Statutes, at the regular election for members of the General
+  # Assembly immediately preceding the termination of each regular term |
+  # Eight years, from first day of January next after election" (table row,
+  # columns joined with "|").
+  #
+  # Statewide, no districts: every seat is elected by "the qualified voters
+  # of the State" (Art. IV, Sec. 16), G.S. 163-1(a) gives the jurisdiction as
+  # "State", and no residency rule by region was found. So seats is the
+  # total, 7, and the seat numbers are ballot labels on each holder.
+  #
+  # Seats: the Chief Justice is a seat voters fill on its own (Art. IV, Sec.
+  # 6(1) and G.S. 7A-10(a) elect "a Chief Justice and six associate
+  # justices"; the 2020 contest was "NC SUPREME COURT CHIEF JUSTICE SEAT 01"
+  # beside "ASSOCIATE JUSTICE SEAT 02" and "SEAT 04",
+  # https://er.ncsbe.gov/enr/20201103/data/results_0.txt), labeled "Chief
+  # Justice". Associate seats are "SEAT 01" to "SEAT 06" in the State
+  # Board's results and "Seat 1", "Seat 6" in its prose (2026 Judicial Voter
+  # Guide, "NC Supreme Court Associate Justice Seat 1 Anita Earls (Democrat)
+  # Sarah Stevens (Republican)",
+  # https://www.ncsbe.gov/voting/upcoming-election/judicial-voter-guide-2026-general-election;
+  # release of 2024-11-26, "NC Supreme Court Associate Justice Seat 6
+  # (Statewide)",
+  # https://www.ncsbe.gov/news/press-releases/2024/11/26/state-board-unanimously-certifies-2024-general-election),
+  # so holders carry "Seat 1" to "Seat 6", the Board's prose form (Joe,
+  # 2026-12-06).
+  #
+  # Ballot party-nominated. Primaries nominate "candidates for each political
+  # party in the State" (G.S. 163-1(b),
+  # https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-1.html),
+  # and "Candidates seeking party primary nominations for the following
+  # offices shall file their notice of candidacy with the State Board ...
+  # Justices of the Supreme Court" (G.S. 163-106.2(a),
+  # https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-106.2.html).
+  # The old nonpartisan judicial article, "§§ 163-321 through 163-335:
+  # Repealed by Session Laws 2017-3, s. 13, effective with respect to
+  # primaries held on or after January 1, 2018." The results print "DEM" and
+  # "REP" beside each justice from 2018 on, and the voter guide gives each
+  # nominee as "(Democrat)" or "(Republican)"; parties below are written
+  # that way.
+  #
+  # Selection contested, and every holder's next_election_kind contested. An
+  # open question, not settled on any page that could be read: G.S. 7A-4.1(a)
+  # still reads "A Justice of the Supreme Court who was elected to that office
+  # by vote of the voters who desires to continue in office shall be subject
+  # to approval by the qualified voters of the whole State in a retention
+  # election" (Chapter 7A, Article 1A,
+  # https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_7A/Article_1A.html),
+  # yet in 2026 Justice Earls, an elected justice seeking a new term, ran in
+  # a contested race ("NC SUPREME COURT ASSOCIATE JUSTICE SEAT 01 (VOTE FOR
+  # 1) | Anita Earls | DEM | 2469449" over "Sarah Stevens | REP | 1723272",
+  # https://er.ncsbe.gov/enr/20261103/data/results_0.txt). Either the statute
+  # is not in force (a lead names a 2016 ruling) or she filed no retention
+  # notice; the opinions are under appellate.nccourts.org/opinions/, which
+  # robots.txt disallows, and nccourts.gov is closed to tools (robots.txt
+  # HTTP 403). Hand check.
+  #
+  # Vacancies: the Governor appoints "from a list of three qualified persons
+  # recommended by the political party executive committee of the political
+  # party with which the vacating judge was affiliated when elected", and
+  # the appointee serves "until January 1 next following the election for
+  # members of the General Assembly that is held more than 60 days after the
+  # vacancy occurs, at which time an election shall be held for an
+  # eight-year term" (G.S. 163-9(a),
+  # https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-9.html;
+  # Art. IV, Sec. 19 is the same rule).
+  #
+  # Mandatory retirement at 76: "No justice or judge of the appellate
+  # division ... may continue in office beyond the last day of the month in
+  # which the justice or judge attains 76 years of age" (G.S. 7A-5(b), as
+  # amended by S.L. 2023-134, s. 16.14(b),
+  # https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-5.html);
+  # the old age-72 section, 7A-4.20, is "Repealed by Session Laws 2023-134,
+  # s. 16.14(a), effective October 3, 2023". No departure date is computed
+  # from any birthday.
+  #
+  # Holders curated: Open States does not track courts.
+  #
+  # Action: the Judicial Branch's slip-opinion list (loaded 2026-12-06, HTTP
+  # 200, "Supreme Court Slip Opinions for 2026"). The opinion PDFs it links
+  # sit under /opinions/, which robots.txt disallows for tools only.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: party-nominated
+    selection: contested
+    term_years: 8
+    holders_from: curated
+    sources:
+      - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-10.html
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-1.html
+      - https://www.ncsbe.gov/candidates/terms-office
+      - https://www.ncsbe.gov/voting/upcoming-election/judicial-voter-guide-2026-general-election
+    actions:
+      - label: Read the North Carolina Supreme Court's opinions
+        url: https://appellate.nccourts.org/opinion-filings/?c=sc
+
 holders:
   # Every term below runs 2025-01-01 to 2029-01-01, computed from Art. III,
   # Sec. 7(1) ("shall commence on the first day of January next after their
@@ -618,3 +747,253 @@ holders:
     sources:
       - https://www.labor.nc.gov/about-ncdol/meet-labor-commissioner-luke-farley
       - https://er.ncsbe.gov/enr/20241105/data/results_0.txt
+
+  # ---- Supreme Court (pass 2, 2026-12-06) ----
+  # Roster: the Judicial Branch's 2026 slip-opinion list names seven authors,
+  # and only these: "Author: Justice Paul Newby", "Justice Anita Earls",
+  # "Justice Phil Berger Jr.", "Justice Richard Dietz", "Justice Tamara
+  # Barringer", "Justice Trey Allen", "Justice Allison Riggs"
+  # (https://appellate.nccourts.org/opinion-filings/?c=sc, read 2026-12-06;
+  # Newby, Berger, Dietz, Earls and Riggs filed 14 August 2026, Allen and
+  # Barringer 23 October 2026). Names are written as the court writes them.
+  # The court's own roster and bios are on nccourts.gov, closed to tools
+  # (robots.txt HTTP 403); hand check. No vacancy or appointment in 2026: the
+  # Governor's press releases through 2026-12-02 list no Supreme Court
+  # appointment since Riggs's on 2023-09-11.
+  #
+  # Seat-to-holder map, from the State Board's results archive
+  # (https://er.ncsbe.gov/enr/<yyyymmdd>/data/results_0.txt): Chief Justice,
+  # Newby (2020); Seat 1, Earls (2018, 2026); Seat 2, Berger (2020); Seat 3,
+  # Dietz (2022); Seat 4, Barringer (2020); Seat 5, Allen (2022); Seat 6,
+  # Riggs (2024).
+  #
+  # Dates: no page that could be read gives any justice's oath day. Every
+  # term date is computed from G.S. 163-1(a), "Eight years, from first day of
+  # January next after election", and Art. IV, Sec. 16 ("terms of eight
+  # years and until their successors are elected and qualified"); a term ends
+  # on the day the next begins. took_office_on is the first day on the court
+  # (Joe, 2026-12-05). Next elections are computed from G.S. 163-1(a) ("at the
+  # regular election for members of the General Assembly immediately
+  # preceding the termination of each regular term"; General Assembly
+  # elections on the "Tuesday next after the first Monday in November ...
+  # every two years"): terms ending 2029-01-01 give 2028-11-07, 2031-01-01
+  # give 2030-11-05, 2033-01-01 give 2032-11-02, 2035-01-01 give 2034-11-07.
+  # All contested (see the office on G.S. 7A-4.1). Party as the voter guide
+  # and results print it ("(Republican)", "(Democrat)"; "REP", "DEM").
+  #
+  # Ids: Open States lists none of the seven in data/nc/executive (checked
+  # 2026-12-06). Barringer reuses a retired file's id (her row); Phil Berger
+  # in data/nc/legislature is the sitting senator, a different person, so
+  # Justice Berger's id is new. The other five are new.
+
+  # Chief Justice. 2020 results: "NC SUPREME COURT CHIEF JUSTICE SEAT 01
+  # (VOTE FOR 1) | Paul Newby | REP | 2695951" (Cheri Beasley DEM 2695550),
+  # certified 2020-12-18: "The State Board of Elections on Friday voted
+  # unanimously to certify results in the NC Supreme Court Chief Justice
+  # contest, with Republican Paul Newby as the winner of the close contest."
+  # Earlier: "SUPREME COURT ASSOCIATE JUSTICE (ORR) (VOTE FOR 1) | Paul Martin
+  # Newby | 582684" (2004, first of eight; no party codes then) and "NC
+  # SUPREME COURT ASSOCIATE JUSTICENewby Seat (VOTE FOR 1) | Paul Martin
+  # Newby | 1821562" (2012). Unbroken on the court since: the move from his
+  # associate seat to the Chief Justice seat on 2021-01-01 left no gap.
+  # took_office_on, 2005-01-01, is computed from G.S. 163-1(a) for the 2004
+  # election; the 2004 race may have filled Justice Orr's vacancy, and if
+  # the law then seated such a winner on qualifying his first day could be
+  # earlier (hand check on the court's bio). "North Carolina Supreme Court
+  # Chief Justice Paul Newby administered the oath of office" (Governor's
+  # release of 2025-01-01). Term 2021-01-01 to 2029-01-01 and next election
+  # 2028-11-07, computed (see above).
+  - id: 807de445-05d6-4473-8546-85b7189f147b
+    office: supreme-court
+    seat: Chief Justice
+    name: Paul Newby
+    party: Republican
+    took_office_on: 2005-01-01
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://er.ncsbe.gov/enr/20201103/data/results_0.txt
+      - https://www.ncsbe.gov/news/press-releases/2020/12/18/state-board-certifies-supreme-court-contest-removes-county-board-member-during-final-meeting-2020
+      - https://er.ncsbe.gov/enr/20041102/data/results_0.txt
+      - https://er.ncsbe.gov/enr/20121106/data/results_0.txt
+      - https://governor.nc.gov/news/press-releases/2025/01/01/josh-stein-sworn-north-carolinas-76th-governor
+      - https://appellate.nccourts.org/opinion-filings/?c=sc
+
+  # Seat 1. Re-elected in 2026, so her row lists both terms. 2018 results:
+  # "NC SUPREME COURT ASSOCIATE JUSTICE SEAT 1 (VOTE FOR 1) | Anita Earls |
+  # DEM | 1812751" (Barbara Jackson REP 1246263; Christopher (Chris) Anglin
+  # REP 598753). 2026 results: "NC SUPREME COURT ASSOCIATE JUSTICE SEAT 01
+  # (VOTE FOR 1) | Anita Earls | DEM | 2469449" (Sarah Stevens REP 1723272).
+  # Certified 2026-11-24: the State Board voted "to canvass the votes cast in
+  # all ballot items ... and authenticate the count in every ballot item,
+  # except for contests still under recount", naming only District Attorney
+  # District 21 and House District 62, so Seat 1 was certified. "Certificates
+  # of Election are issued 6 days after canvass, unless there is a recount or
+  # protest pending" (2026 Canvass Report, page 4); no page read says her
+  # certificate issued. The 2026 voter guide gives her as "Anita Earls
+  # Democrat ... Occupation Senior Associate Justice". took_office_on and the
+  # current term, 2019-01-01 to 2027-01-01, are computed from G.S. 163-1(a)
+  # for the 2018 election; the new term, 2027-01-01 to 2035-01-01, from the
+  # same rule; next election 2034-11-07, computed (see above).
+  - id: 16bd32dc-2977-4164-a098-70d35c2d048e
+    office: supreme-court
+    seat: Seat 1
+    name: Anita Earls
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2019-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2035-01-01
+    next_election: 2034-11-07
+    next_election_kind: contested
+    sources:
+      - https://er.ncsbe.gov/enr/20181106/data/results_0.txt
+      - https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+      - https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections
+      - https://dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/2026%20General%20Election%20Canvass%20Report.pdf
+      - https://www.ncsbe.gov/voting/upcoming-election/judicial-voter-guide-2026-general-election
+      - https://appellate.nccourts.org/opinion-filings/?c=sc
+
+  # Seat 2. 2020 results: "NC SUPREME COURT ASSOCIATE JUSTICE SEAT 02 (VOTE
+  # FOR 1) | Phil Berger, Jr. | REP | 2723704" (Lucy Inman DEM 2652187),
+  # certified 2020-11-24: "The bipartisan State Board of Elections on
+  # Tuesday voted to certify nearly all contests in the 2020 general
+  # election" (the Chief Justice contest was the one certified later). Name
+  # as the court writes it ("Justice Phil Berger Jr."). took_office_on and
+  # term 2021-01-01 to 2029-01-01 computed from G.S. 163-1(a); next election
+  # 2028-11-07 computed (see above). Id new: Open States' Phil Berger
+  # (data/nc/legislature/Phil-Berger-f276e61a-....yml) is the sitting
+  # senator, Senate District 26, born 1952-08-08, not the justice.
+  - id: def9f2b1-98b0-4a17-b84b-be0745e45d1d
+    office: supreme-court
+    seat: Seat 2
+    name: Phil Berger Jr.
+    party: Republican
+    took_office_on: 2021-01-01
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://er.ncsbe.gov/enr/20201103/data/results_0.txt
+      - https://www.ncsbe.gov/news/press-releases/2020/11/24/state-board-certifies-election-results-historic-2020-general-election
+      - https://appellate.nccourts.org/opinion-filings/?c=sc
+
+  # Seat 3. 2022 results: "NC SUPREME COURT ASSOCIATE JUSTICE SEAT 03 (VOTE
+  # FOR 1) | Richard Dietz | REP | 1965840" (Lucy Inman DEM 1786650),
+  # certified 2022-11-29: "The Board voted 5-0 to canvass the votes cast in
+  # all ballot items within the jurisdiction of the State Board and
+  # authenticate the count in every ballot item for the November 8 general
+  # election." took_office_on and term 2023-01-01 to 2031-01-01 computed
+  # from G.S. 163-1(a); next election 2030-11-05 computed (see above).
+  - id: d1148cb0-619e-4b95-ae6c-729b6575a06a
+    office: supreme-court
+    seat: Seat 3
+    name: Richard Dietz
+    party: Republican
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://er.ncsbe.gov/enr/20221108/data/results_0.txt
+      - https://www.ncsbe.gov/news/press-releases/2022/11/29/state-board-unanimously-certifies-2022-general-election-nc
+      - https://appellate.nccourts.org/opinion-filings/?c=sc
+
+  # Seat 4. 2020 results: "NC SUPREME COURT ASSOCIATE JUSTICE SEAT 04 (VOTE
+  # FOR 1) | Tamara Barringer | REP | 2746362" (Mark Davis DEM 2616265),
+  # certified 2020-11-24 (release quoted for Seat 2). took_office_on and term
+  # 2021-01-01 to 2029-01-01 computed from G.S. 163-1(a); next election
+  # 2028-11-07 computed (see above). Id from Open States' retired file
+  # data/nc/retired/Tamara-Barringer-9a259df6-4bba-4652-989b-0fe26c1a578c.yml
+  # (Republican, Senate District 17, Wake, ended 2018-12-31). The match is by
+  # name only, approved by Joe 2026-12-06 on the Georgia Bethel precedent; no
+  # official page read ties the senator to the justice (the legislature's
+  # member page, https://www.ncleg.gov/Members/Biography/S/368, answered HTTP
+  # 500), so a hand check is to confirm it.
+  - id: 9a259df6-4bba-4652-989b-0fe26c1a578c
+    office: supreme-court
+    seat: Seat 4
+    name: Tamara Barringer
+    party: Republican
+    took_office_on: 2021-01-01
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://er.ncsbe.gov/enr/20201103/data/results_0.txt
+      - https://www.ncsbe.gov/news/press-releases/2020/11/24/state-board-certifies-election-results-historic-2020-general-election
+      - https://appellate.nccourts.org/opinion-filings/?c=sc
+
+  # Seat 5. 2022 results: "NC SUPREME COURT ASSOCIATE JUSTICE SEAT 05 (VOTE
+  # FOR 1) | Trey Allen | REP | 1957440" (Sam J. Ervin IV DEM 1792873),
+  # certified 2022-11-29 (release quoted for Seat 3). took_office_on and term
+  # 2023-01-01 to 2031-01-01 computed from G.S. 163-1(a); next election
+  # 2030-11-05 computed (see above).
+  - id: 1770dd74-5399-47db-a588-f4f187b12a31
+    office: supreme-court
+    seat: Seat 5
+    name: Trey Allen
+    party: Republican
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://er.ncsbe.gov/enr/20221108/data/results_0.txt
+      - https://www.ncsbe.gov/news/press-releases/2022/11/29/state-board-unanimously-certifies-2022-general-election-nc
+      - https://appellate.nccourts.org/opinion-filings/?c=sc
+
+  # Seat 6. Appointed: "Today, Governor Roy Cooper appointed Judge Allison
+  # Riggs to serve on the North Carolina Supreme Court ... Judge Riggs,
+  # currently on the Court of Appeals, will fill the vacancy created by
+  # Justice Michael Morgan's resignation from the Supreme Court" (Governor's
+  # release of 2023-09-11). took_office_on is left out: an appointment
+  # announcement is not a first day, and no page read gives her oath (the
+  # court's bio is on nccourts.gov, closed; hand check). Morgan won the seat
+  # in 2016 ("NC SUPREME COURT ASSOCIATE JUSTICE | Michael R. (Mike) Morgan
+  # | 2157927", https://er.ncsbe.gov/enr/20161108/data/results_0.txt), so
+  # under G.S. 163-9(a) her appointment ran to 2025-01-01 and the 2024 race
+  # was for a full eight-year term. 2024 results: "NC SUPREME COURT
+  # ASSOCIATE JUSTICE SEAT 06 (VOTE FOR 1) | Allison Riggs | DEM | 2770412"
+  # (Jefferson G. Griffin REP 2769678). Seat 6 was excepted from the
+  # 2024-11-26 certification ("except for contests under recount. Those
+  # contests include: NC Supreme Court Associate Justice Seat 6
+  # (Statewide)"); "the State Board of Elections will issue a certificate of
+  # election to Allison Riggs on Tuesday, May 13, 2025. The State Board
+  # already certified the canvassed vote totals ... in this contest at a
+  # public meeting on Dec. 11, 2024" (release of 2025-05-09). The term
+  # began_on, 2025-01-01, is computed from G.S. 163-1(a): the term is fixed by
+  # statute, and she held the seat without a break as the appointee until
+  # her certificate ("until their successors are elected and qualified",
+  # Art. IV, Sec. 16). Term ends 2033-01-01 and next election 2032-11-02,
+  # computed (see above).
+  - id: 7701de8a-301f-4dee-9590-fb3610e34f2f
+    office: supreme-court
+    seat: Seat 6
+    name: Allison Riggs
+    party: Democrat
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://governor.nc.gov/news/press-releases/2023/09/11/governor-cooper-announces-two-judicial-appointments
+      - https://er.ncsbe.gov/enr/20241105/data/results_0.txt
+      - https://www.ncsbe.gov/news/press-releases/2024/11/26/state-board-unanimously-certifies-2024-general-election
+      - https://www.ncsbe.gov/news/press-releases/2025/05/09/information-voters-challenged-election-protest
+      - https://er.ncsbe.gov/enr/20161108/data/results_0.txt
+      - https://appellate.nccourts.org/opinion-filings/?c=sc

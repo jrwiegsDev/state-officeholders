@@ -104,6 +104,25 @@
 #   senate" (Labor Law 10).
 # Art. V, Sec. 1 names the Comptroller and Attorney General as the only
 # elected department heads; every other head is appointed (Art. V, Sec. 4).
+#
+# Pass 2 (commissions and courts) checked on 2026-12-06 from
+# research/incoming/p2-batch07-ny.md: New York elects neither, so no office
+# is added.
+# - Court of Appeals (the court of last resort): Art. VI, Sec. 2(e), "The
+#   governor shall appoint, with the advice and consent of the senate, from
+#   among those recommended by the judicial nominating commission, a person
+#   to fill the office of chief judge or associate judge, as the case may
+#   be, whenever a vacancy occurs in the court of appeals", for fourteen-year
+#   terms (Sec. 2(a)), with no retention vote
+#   (https://www.nysenate.gov/legislation/laws/CNS/A6S2). The New York
+#   Supreme Court is a trial court despite its name: "The supreme court
+#   shall have general original jurisdiction in law and equity" (Art. VI,
+#   Sec. 7(a), https://www.nysenate.gov/legislation/laws/CNS/A6S7).
+# - Public Service Commission: Public Service Law 4(1), "The commission
+#   shall consist of five members, to be appointed by the governor, by and
+#   with the advice and consent of the senate"
+#   (https://www.nysenate.gov/legislation/laws/PBS/4; also
+#   https://dps.ny.gov/about-us).
 state: NY
 
 offices:

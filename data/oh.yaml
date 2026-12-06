@@ -107,6 +107,7 @@
 # and Lieutenant Governor jointly, Attorney General, Auditor of State,
 # Secretary of State, Treasurer of State), so Ohio has no elected comptroller,
 # insurance, labor, agriculture or land commissioner.
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch07-oh.md.
 state: OH
 
 offices:
@@ -375,6 +376,118 @@ offices:
       - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
       - https://liveresults.ohiosos.gov/Api/v1/Contest/getContestList
 
+  # Pass 2 (2026-12-06): elected commissions and the court of last resort.
+  #
+  # No elected commission. The Public Utilities Commission of Ohio, the
+  # state's utility regulator, is appointed, so it has no office here. LSC's
+  # Boards and Commissions entry
+  # (https://www.lsc.ohio.gov/publications/boards-and-commissions/public-utilities-commission-of-ohio,
+  # read 2026-12-06): "Authority R.C. 4901.02 Total Membership 5 ... Term
+  # Length 5 years ... Chairperson Designated by Governor ... Senate
+  # Confirmation Required Yes ... Appointment Authority Governor" (the entry
+  # says "Last Update: 12/4/2003"). Its duties: "The Public Utilities
+  # Commission of Ohio (PUCO) regulates providers of utility services,
+  # including electric and natural gas companies, local and long distance
+  # telephone companies, water and wastewater companies, and rail and
+  # trucking companies" (LSC Greenbook, PUCO, H.B. 96 as enacted, p. 1,
+  # https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-puc-greenbook-as-enacted-136th-general-assembly.pdf).
+  # R.C. 4901.02 itself is on codes.ohio.gov, which disallows tools, and
+  # puco.ohio.gov answers robots.txt and its home page with a CloudFront 404
+  # (hand checks). No other utility, energy or resource regulator is elected:
+  # Ohio's only elected executives are the six above (Guidebook, Ch. 10, p.
+  # 112). No separate criminal high court: "The Supreme Court is the court of
+  # last resort in Ohio." (the court's Jurisdiction & Authority page, below).
+
+  # "Article IV, Section 2, of the Ohio Constitution sets the size of the
+  # Court at seven – a chief justice and six justices, who are elected to
+  # six-year terms. Two justices are chosen at the general election in
+  # even-numbered years. In the year when the chief justice runs for
+  # election, voters pick three members of the Court." (the court's Justices
+  # page,
+  # https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/,
+  # read 2026-12-06). "The Chief Justice and six Justices are elected to
+  # six-year terms. Justices are chosen at the general election in
+  # even-numbered years. The Governor makes appointments to fill vacancies
+  # that occur between elections." (Guidebook, Ch. 11, p. 121). The
+  # constitution's text (Art. IV, Secs. 2, 6 and 13) is on codes.ohio.gov,
+  # which disallows tools (hand check). Its duties: "The Supreme Court is the
+  # court of last resort in Ohio. Most of its cases are appeals from the 12
+  # district courts of appeals." (Jurisdiction & Authority page,
+  # https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/jurisdiction-authority/).
+  #
+  # Statewide, seven seats, no districts or residency districts. The Chief
+  # Justice is its own contest: "Sharon L. Kennedy Republican CHIEF JUSTICE OF
+  # THE SUPREME COURT OHIO Full Term" (Franklin County Board of Elections,
+  # 2022 general certified candidates,
+  # https://vote.franklincountyohio.gov/getmedia/3c3ac56b-d81d-4f49-b33a-26136a537574/2022-General-Certified-Candidates),
+  # so Kennedy's seat is "Chief Justice". The six associate seats are not
+  # numbered; the ballot tells two seats in one year apart only by the day
+  # their full term begins ("Full Term Commencing 1-1-2027" and "1-2-2027"),
+  # and those days repeat every cycle, so they name no seat and the six
+  # associates carry no seat label (Joe's call, 2026-12-06).
+  #
+  # Ballot party-nominated. Parties nominate at the May primary (2026: four
+  # Republicans filed for the 1-2-2027 seat, Franklin's certified primary
+  # list), and since S.B. 80 the nominee appears in November with the party
+  # label: "S.B. 80 ... Effective date: September 30, 2021 ... Requires a
+  # candidate for chief justice or justice of the Ohio Supreme Court, or a
+  # candidate for judge of a court of appeals, who was nominated at a primary
+  # election, to appear on the ballot at the general election with a
+  # political party designation." (LSC, 2021 Digest of Enactments,
+  # Elections,
+  # https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/digest-of-2021-enactments-elections.pdf).
+  # Franklin County's 2026 official canvass shows it: "OFFICIAL RESULTS
+  # Franklin County Only ... For Justice of the Supreme Court (1-1-27) ... Rep
+  # Daniel R. Hawkins ... Dem Marilyn Zayas", while common pleas candidates
+  # carry no party
+  # (https://vote.franklincountyohio.gov/getmedia/ffc90b30-02a8-47b3-99de-e020a0ff1220/Franklin-Only-Official-Group-Detail).
+  # The court's own pages still describe the old ballot: its Jurisdiction &
+  # Authority page says justices "are elected to six-year terms on a
+  # nonpartisan ballot", and its Justices by Term page says "on a
+  # non-partisan ballot during the general election". Both predate S.B. 80;
+  # the Digest and the 2026 canvass govern. R.C. 3505.04, as amended, is on
+  # codes.ohio.gov (hand check).
+  #
+  # Selection contested: Ohio has no retention votes, and every sitting
+  # justice runs against opponents. Vacancies: "Appointments are made by the
+  # governor for vacancies that occur between elections" (Justices page);
+  # the seat then goes to the next general election for the unexpired term
+  # ("Justice (U.T.E. 12-31-2026) – Joseph T. Deters", Franklin 2024
+  # schedule).
+  #
+  # Age: "a candidate cannot run for judicial office if they reach the age of
+  # 70 by the time the term of office begins" (Court News Ohio, 2026-03-17,
+  # https://www.courtnewsohio.gov/bench/2026/JudicialAgeLimits_031726.asp).
+  # It bars candidacy, not service, so no departure date is computed for any
+  # justice.
+  #
+  # Curated: Open States does not track the court (see Holders).
+  #
+  # Action: the opinion search loaded on 2026-12-06 (HTTP 200, plain HTML):
+  # "Opinion Search ... Reporter of Decisions - Opinions & Announcements",
+  # linked as "Opinion Search" from the court's home page. The Docket Search
+  # (https://www.supremecourt.ohio.gov/Clerk/ecms/#/search) is a script app
+  # with no text in a plain fetch, so it is not linked.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: party-nominated
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/
+      - https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/jurisdiction-authority/
+      - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
+      - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/digest-of-2021-enactments-elections.pdf
+      - https://vote.franklincountyohio.gov/getmedia/1f02bc0e-e7d0-4c2b-a160-121c77de01c5/2026-Primary-Certified-Candidates-10
+      - https://vote.franklincountyohio.gov/getmedia/ffc90b30-02a8-47b3-99de-e020a0ff1220/Franklin-Only-Official-Group-Detail
+      - https://vote.franklincountyohio.gov/getmedia/3c3ac56b-d81d-4f49-b33a-26136a537574/2022-General-Certified-Candidates
+    actions:
+      - label: Search Ohio Supreme Court opinions
+        url: https://www.supremecourt.ohio.gov/ROD/docs/
+
 holders:
   # Term dates are computed (see the top): current terms run 2023-01-09 to
   # 2027-01-11, from the Cuyahoga list's "Term Ending" 2027-01-10 and the
@@ -462,4 +575,247 @@ holders:
         ends_on: 2027-01-11
     sources:
       - https://lsc.ohio.gov/assets/organizations/legislative-service-commission/monthly-agency-reports/agency-reports/files/mar-130-treasurerofstatseannualreport2019.pdf
+      - https://vote.franklincountyohio.gov/candidates/elected-officials
+
+  # Supreme Court (pass 2). All seven from the court's Justices page,
+  # https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/
+  # (read 2026-12-06): "Chief Justice Sharon L. Kennedy", "Justice Patrick
+  # F. Fischer", "Justice R. Patrick DeWine", "Justice Jennifer Brunner",
+  # "Justice Joseph T. Deters", "Justice Daniel R. Hawkins", "Justice Megan
+  # E. Shanahan". Every bio's service line reads "- Present"; no vacancy and
+  # no appointment since January 2026 was found. Names as the court writes
+  # them (the 2022 ballot printed "Pat Fischer" and "Pat DeWine").
+  #
+  # took_office_on: the first day on the court, from each bio's service line
+  # (Joe's rule of 2026-12-05). Term starts: each seat's "F.T.C." (full term
+  # commencing) or "Term Commencing" day on Franklin County's 2022, 2024 and
+  # 2026 schedules and candidate lists. ends_on is exclusive (the next
+  # term's first day): computed from the six-year term, so a term beginning
+  # January 1 ends on January 1 six years later, and one beginning January 2
+  # ends on January 2. The rule that starts some seats on January 1 and
+  # others on January 2 was not found as text (codes.ohio.gov disallows
+  # tools); the days come from the ballot labels.
+  #
+  # Party: the Franklin County "ROSTER OF ELECTED OFFICIALS", revised
+  # 8/17/2026 (https://vote.franklincountyohio.gov/candidates/elected-officials),
+  # "(R)" or "(D)", which matches each justice's ballot label on Franklin's
+  # certified candidate lists.
+  #
+  # next_election: the roster's "Office next on ballot" year, on the first
+  # Tuesday after the first Monday in November (computed; Const. Art. XVII,
+  # Sec. 1 not read). All are contested: Ohio has no retention votes.
+  #
+  # 2026 races (Joe's call, 2026-12-06, option (a), following the Georgia and
+  # California precedents): no holder-elect rows and no new terms. The
+  # Secretary of State canvasses and declares statewide results "Within 10
+  # days after receiving the abstracts from the boards", due by 2026-12-04
+  # (LSC Members Brief "Post-Election Day Activities", p. 2, citing R.C.
+  # 3505.35,
+  # https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/post-election-day-activities.pdf),
+  # but the declaration is on www.ohiosos.gov (robots.txt HTTP 403), and
+  # liveresults.ohiosos.gov now redirects there (HTTP 302 on 2026-12-06), so
+  # no certified statewide result was read. The only certified count read is
+  # Franklin County's, one county of 88 (certified 2026-11-20). So Hawkins
+  # keeps his current row and Brunner her current term, both with no ends_on
+  # and no next_election (the 2026-11-03 race is past and its result is not
+  # certified on a readable page). A hand check due before 2027-01-01 reads
+  # the certified result, and a small PR then adds the values below.
+  #
+  # Ids: Open States lists none of the seven. data/oh/executive has only
+  # Dave Yost, Frank LaRose, Jim Tressel and Mike DeWine (the Governor, a
+  # different person from Justice R. Patrick DeWine), and a search of the
+  # whole openstates/people tree found no justice (checked 2026-12-06 with
+  # gh api; Tex-Fischer in data/oh/legislature and Bernadine-Kennedy-Kent in
+  # data/oh/retired are different people). So every id is new.
+
+  # "Chief Justice Sharon L. Kennedy December 7, 2012 - Present ... Sharon
+  # L. Kennedy was elected Chief Justice of the Supreme Court of Ohio in
+  # November 2022. ... first joined the court as a justice in 2012, having
+  # been elected to fill an unexpired term." (bio). Chief Justice term:
+  # "Chief Justice (F.T.C. 1-1-2023) – Maureen O'Connor" (Franklin 2022
+  # schedule), won by Kennedy in 2022, so 2023-01-01 to 2029-01-01
+  # (computed). Roster: "OHIO SUPREME COURT Chief Justice Office next on
+  # ballot 2028 (R) Sharon L. Kennedy"; next election 2028-11-07 (computed).
+  - id: 29203b46-3175-4608-80fd-9b0196c3cee4
+    office: supreme-court
+    seat: Chief Justice
+    name: Sharon L. Kennedy
+    party: Republican
+    took_office_on: 2012-12-07
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/sharon-kennedy/
+      - https://vote.franklincountyohio.gov/getmedia/6fb7e1ae-7ab9-41a6-b9ea-6c5e9991db0a/2022-Election-Schedule
+      - https://vote.franklincountyohio.gov/getmedia/3c3ac56b-d81d-4f49-b33a-26136a537574/2022-General-Certified-Candidates
+      - https://vote.franklincountyohio.gov/candidates/elected-officials
+
+  # "Justice Patrick F. Fischer January 1, 2017 - Present ... Patrick
+  # Fischer was first elected in November 2016 and again in November 2022."
+  # (bio). "Pat Fischer Republican JUSTICE OF THE SUPREME COURT OHIO Full
+  # Term Commencing 01/01/2023" (Franklin 2022 candidates), so 2023-01-01 to
+  # 2029-01-01 (computed). Roster: "Justice Office next on ballot 2028 (R)
+  # Patrick F. Fischer"; next election 2028-11-07 (computed). The age rule
+  # (see the office) may bear on a 2028 candidacy; no date is computed.
+  - id: 14e14035-129a-423c-ae6c-41c4cbd11153
+    office: supreme-court
+    name: Patrick F. Fischer
+    party: Republican
+    took_office_on: 2017-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/patrick-fischer/
+      - https://vote.franklincountyohio.gov/getmedia/3c3ac56b-d81d-4f49-b33a-26136a537574/2022-General-Certified-Candidates
+      - https://vote.franklincountyohio.gov/candidates/elected-officials
+
+  # "Justice R. Patrick DeWine January 2, 2017 - Present ... Justice Pat
+  # DeWine was reelected to a second term on the Supreme Court of Ohio in
+  # November 2022." (bio). "Pat DeWine Republican JUSTICE OF THE SUPREME
+  # COURT OHIO Full Term Commencing 01/02/2023" (Franklin 2022 candidates),
+  # so 2023-01-02 to 2029-01-02 (computed). Roster: "Justice Office next on
+  # ballot 2028 (R) R. Patrick DeWine"; next election 2028-11-07 (computed).
+  - id: 0878788f-b5b5-46be-bee7-a6974c3d09ae
+    office: supreme-court
+    name: R. Patrick DeWine
+    party: Republican
+    took_office_on: 2017-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2029-01-02
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/patrick-dewine/
+      - https://vote.franklincountyohio.gov/getmedia/3c3ac56b-d81d-4f49-b33a-26136a537574/2022-General-Certified-Candidates
+      - https://vote.franklincountyohio.gov/candidates/elected-officials
+
+  # "Justice Jennifer Brunner January 2, 2021 - Present ... She was elected
+  # in 2020, and began her term Jan. 2, 2021." (bio). Roster: "Justice
+  # Office next on ballot 2026 (D) Jennifer Brunner". Her seat was on the
+  # 2026-11-03 ballot: "Justice (F.T.C. 1-2-2027) – Jennifer Brunner"
+  # (Franklin "2026 ELECTION SCHEDULE", 5/28/2026), against "Colleen
+  # O'Donnell Republican ... 1-2-2027" (Franklin 2026 general candidate
+  # list,
+  # https://vote.franklincountyohio.gov/getmedia/e0a4ca45-6893-45c1-8190-87696f8804b4/2026-General-Candidate-List-5).
+  # Statewide count, pass 1's reading of the Secretary of State's unofficial
+  # feed (Status="UnofficialComplete", read 2026-12-04, not re-readable now):
+  # Brunner (D) 2,324,212 (51.37%), O'Donnell (R) 2,200,021 (48.63%).
+  # Franklin County's certified count: "(1-2-27) Dem Jennifer Brunner
+  # 364,103 71.37% ... Rep Colleen O'Donnell 146,063 28.63%"
+  # (https://vote.franklincountyohio.gov/getmedia/ffc90b30-02a8-47b3-99de-e020a0ff1220/Franklin-Only-Official-Group-Detail).
+  # Not certified statewide on a readable page (see above), so her current
+  # term has no ends_on and she has no next_election while the result is
+  # pending. Ready for the follow-up PR once the Secretary of State's
+  # declaration is read: end the current term 2027-01-02 (the next term is
+  # "Full Term Commencing 1-2-2027"), add the term 2027-01-02 to 2033-01-02
+  # (computed, six years), next_election 2032-11-02 (computed),
+  # next_election_kind contested; took_office_on stays 2021-01-02.
+  - id: 54666f6f-7d26-4283-982e-6226136b6265
+    office: supreme-court
+    name: Jennifer Brunner
+    party: Democrat
+    took_office_on: 2021-01-02
+    terms:
+      - began_on: 2021-01-02
+    sources:
+      - https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/jennifer-brunner/
+      - https://vote.franklincountyohio.gov/getmedia/5a24ba93-6eaa-4cfe-ad8c-77c5aed0e496/2026-Election-Schedule-with-Candidate-Requirements-6
+      - https://vote.franklincountyohio.gov/candidates/elected-officials
+
+  # "Justice Joseph T. Deters January 7, 2023 - Present ... Following an
+  # initial appointment by Governor Mike DeWine in January 2023 Justice
+  # Deters secured a full six-year term in the November 2024 election."
+  # (bio). He was appointed to the associate seat Kennedy left to become
+  # Chief Justice ("Justice (U.T.E. 12-31-2026) – Joseph T. Deters",
+  # Franklin 2024 schedule), but in 2024 ran for Justice Stewart's seat
+  # instead: "Joseph T. Deters Republican JUSTICE OF THE OHIO SUPREME COURT
+  # 01/02/2025 ... Melody J. Stewart Democratic JUSTICE OF THE OHIO SUPREME
+  # COURT 01/02/2025" (Franklin 2024 candidates). So his term is 2025-01-02
+  # to 2031-01-02 (computed). took_office_on is the bio's 2023-01-07 (Joe's
+  # call, 2026-12-06). A break is possible: Hawkins took Deters's appointed
+  # seat on 2024-12-10, three weeks before Deters's new term began on
+  # 2025-01-02, and the court's Justices by Term chart lists "Daniel R.
+  # Hawkins Joseph T. Deters" in one 2024 column. No page read confirms a
+  # break; if a December 2024 court story or the Governor's release
+  # (governor.ohio.gov answers every path with a CloudFront 404; hand check)
+  # shows one, took_office_on becomes 2025-01-02. Roster: "Justice Office
+  # next on ballot 2030 (R) Joseph T. Deters"; next election 2030-11-05
+  # (computed).
+  - id: f7c5431e-63b0-4a28-b7d1-5c43858ebdb2
+    office: supreme-court
+    name: Joseph T. Deters
+    party: Republican
+    took_office_on: 2023-01-07
+    terms:
+      - began_on: 2025-01-02
+        ends_on: 2031-01-02
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/joseph-deters/
+      - https://vote.franklincountyohio.gov/getmedia/56ef63fe-ed53-4a3a-9e62-771e85c21f9e/2024-General-Election-Candidates
+      - https://vote.franklincountyohio.gov/candidates/elected-officials
+
+  # "Justice Daniel R. Hawkins December 10, 2024 - Present ... Justice
+  # Daniel R. Hawkins was elected to the Supreme Court of Ohio in November
+  # 2024. He is the 164th justice" (bio). He won the unexpired term: "Daniel
+  # R. Hawkins Republican JUSTICE OF THE OHIO SUPREME COURT UTE 12/31/2026"
+  # (Franklin 2024 candidates). took_office_on and his term's began_on are
+  # his first day, 2024-12-10 (bio); the rule seating an unexpired-term
+  # winner then was not read. His seat was on the 2026-11-03 ballot:
+  # "Justice (F.T.C. 1-1-2027) – Daniel R. Hawkins" (Franklin 2026
+  # schedule), against "Marilyn Zayas Democratic JUSTICE OF THE SUPREME
+  # COURT Full Term Commencing 1-1-2027" (Franklin 2026 general candidate
+  # list). Statewide count, pass 1's reading of the Secretary of State's
+  # unofficial feed (read 2026-12-04, not re-readable now): Zayas (D)
+  # 2,307,346 (51.01%), Hawkins (R) 2,215,728 (48.99%). Franklin County's
+  # certified count: "(1-1-27) Rep Daniel R. Hawkins 149,097 29.27% ... Dem
+  # Marilyn Zayas 360,359 70.73%". Not certified statewide on a readable
+  # page (see above), so his term has no ends_on and no next_election while
+  # the result is pending. Ready for the follow-up PR if the declaration
+  # confirms Zayas: end Hawkins's term 2027-01-01 (the day after the stated
+  # "UTE 12/31/2026"), and add a new row with a minted id: office
+  # supreme-court, name Marilyn Zayas, party Democrat, took_office_on
+  # 2027-01-01, term 2027-01-01 to 2033-01-01 (computed, six years),
+  # next_election 2032-11-02 (computed), next_election_kind contested,
+  # sources the Franklin 2026 general candidate list and the Secretary of
+  # State's certified result. Open States has no Zayas (checked 2026-12-06).
+  - id: 01303a9d-eecd-4dbf-90fe-8cf9a73e951b
+    office: supreme-court
+    name: Daniel R. Hawkins
+    party: Republican
+    took_office_on: 2024-12-10
+    terms:
+      - began_on: 2024-12-10
+    sources:
+      - https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/daniel-hawkins/
+      - https://vote.franklincountyohio.gov/getmedia/56ef63fe-ed53-4a3a-9e62-771e85c21f9e/2024-General-Election-Candidates
+      - https://vote.franklincountyohio.gov/getmedia/5a24ba93-6eaa-4cfe-ad8c-77c5aed0e496/2026-Election-Schedule-with-Candidate-Requirements-6
+
+  # "Justice Megan E. Shanahan January 1, 2025 - Present ... Ohioans elected
+  # Justice Shanahan to the Supreme Court of Ohio in 2024." (bio). "Megan E.
+  # Shanahan Republican JUSTICE OF THE OHIO SUPREME COURT 01/01/2025"
+  # (Franklin 2024 candidates), the seat Justice Donnelly held, so her term
+  # is 2025-01-01 to 2031-01-01 (computed). Roster: "Justice Office next on
+  # ballot 2030 (R) Megan E. Shanahan"; next election 2030-11-05 (computed).
+  - id: 9618831f-fa7f-4071-9333-60ba2c50f1b3
+    office: supreme-court
+    name: Megan E. Shanahan
+    party: Republican
+    took_office_on: 2025-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/megan-shanahan/
+      - https://vote.franklincountyohio.gov/getmedia/56ef63fe-ed53-4a3a-9e62-771e85c21f9e/2024-General-Election-Candidates
       - https://vote.franklincountyohio.gov/candidates/elected-officials
