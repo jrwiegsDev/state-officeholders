@@ -517,6 +517,53 @@
       "title": "Office",
       "type": "object"
     },
+    "PersonPhoto": {
+      "additionalProperties": false,
+      "description": "An official portrait of a person whose office's holders come from Open States.\n\nCurated holders carry their portrait in Holder.photo; this list does the\nsame for Open States people, keyed by office and ocd-person id as contacts\nare. The same rule applies: an official portrait the office itself offers.",
+      "properties": {
+        "office": {
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "title": "Office",
+          "type": "string"
+        },
+        "person": {
+          "pattern": "^ocd-person/[0-9a-f-]{36}$",
+          "title": "Person",
+          "type": "string"
+        },
+        "url": {
+          "pattern": "^https://\\S+$",
+          "title": "Url",
+          "type": "string"
+        },
+        "page": {
+          "pattern": "^https://\\S+$",
+          "title": "Page",
+          "type": "string"
+        },
+        "credit": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Credit"
+        }
+      },
+      "required": [
+        "office",
+        "person",
+        "url",
+        "page"
+      ],
+      "title": "PersonPhoto",
+      "type": "object"
+    },
     "Photo": {
       "additionalProperties": false,
       "description": "A holder's official portrait, on a site whose photo_terms cover the office.\n\nOnly a portrait the office itself offers as its official portrait counts,\nwith no credit to anyone else: a bio page photo or a \"download high-res\nphoto\" link, not an event photo.",
@@ -789,6 +836,14 @@
         "$ref": "#/$defs/PhotoTerms"
       },
       "title": "Photo Terms",
+      "type": "array"
+    },
+    "photos": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/PersonPhoto"
+      },
+      "title": "Photos",
       "type": "array"
     }
   },
