@@ -842,3 +842,52 @@ holders:
     next_election_kind: contested
     sources:
       - https://web.sos.ky.gov/execjournalimages/2020-OATH-270720.pdf
+
+# District parts (added 2026-12-06; Joe approved district_parts, option (a)):
+# the KRS 21A.010 county lists quoted in the comments above the
+# supreme-court office, converted to Census codes from
+# state_officeholders/counties.txt (TIGER2026).
+district_parts:
+  supreme-court:
+    - district: "1"
+      counties: ["21007", "21033", "21035", "21039", "21047", "21055", "21059",
+                 "21075", "21083", "21101", "21105", "21107", "21139", "21141",
+                 "21143", "21145", "21149", "21157", "21177", "21219", "21221",
+                 "21225", "21233"]
+      sources:
+        - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51896
+    - district: "2"
+      counties: ["21003", "21009", "21027", "21029", "21031", "21061", "21085",
+                 "21091", "21093", "21099", "21123", "21163", "21171", "21183",
+                 "21213", "21215", "21227"]
+      sources:
+        - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51896
+    - district: "3"
+      counties: ["21001", "21005", "21013", "21021", "21045", "21053", "21057",
+                 "21079", "21087", "21095", "21121", "21125", "21137", "21147",
+                 "21155", "21167", "21169", "21179", "21199", "21203", "21207",
+                 "21217", "21229", "21231", "21235"]
+      sources:
+        - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51896
+    - district: "4"
+      counties: ["21111"]
+      sources:
+        - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51896
+    - district: "5"
+      counties: ["21017", "21049", "21067", "21073", "21113", "21151", "21209",
+                 "21239"]
+      sources:
+        - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51896
+    - district: "6"
+      counties: ["21015", "21023", "21037", "21041", "21077", "21081", "21103",
+                 "21117", "21185", "21187", "21191", "21211", "21223"]
+      sources:
+        - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51896
+    - district: "7"
+      counties: ["21011", "21019", "21025", "21043", "21051", "21063", "21065",
+                 "21069", "21071", "21089", "21097", "21109", "21115", "21119",
+                 "21127", "21129", "21131", "21133", "21135", "21153", "21159",
+                 "21161", "21165", "21173", "21175", "21181", "21189", "21193",
+                 "21195", "21197", "21201", "21205", "21237"]
+      sources:
+        - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51896

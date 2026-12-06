@@ -642,3 +642,42 @@ contacts:
     contact_form: https://www.illinois.gov/about/contact-us.html
     sources:
       - https://www.illinois.gov/about/contact-us.html
+
+# District parts (added 2026-12-06; Joe approved district_parts, option (a)):
+# the county lists quoted in the comments above the supreme-court office,
+# converted to Census codes from state_officeholders/counties.txt
+# (TIGER2026). "DeWitt" there is the Census's "De Witt County" (17039).
+# No names: the quoted sources name only the First Judicial District.
+district_parts:
+  supreme-court:
+    - district: "1"
+      counties: ["17031"]
+      sources:
+        - https://www.illinoiscourts.gov/courts/appellate-court/districts-first-district/
+    - district: "2"
+      counties: ["17037", "17089", "17093", "17097", "17111"]
+      sources:
+        - https://www.illinoiscourts.gov/courts/appellate-court/districts-second-district/
+    - district: "3"
+      counties: ["17011", "17043", "17063", "17075", "17091", "17099", "17197"]
+      sources:
+        - https://www.illinoiscourts.gov/courts/appellate-court/districts-third-district/
+    - district: "4"
+      counties: ["17001", "17007", "17009", "17013", "17015", "17017", "17053",
+                 "17057", "17061", "17067", "17071", "17073", "17083", "17085",
+                 "17095", "17103", "17105", "17107", "17109", "17113", "17117",
+                 "17123", "17125", "17129", "17131", "17137", "17141", "17143",
+                 "17149", "17155", "17161", "17167", "17169", "17171", "17175",
+                 "17177", "17179", "17187", "17195", "17201", "17203"]
+      sources:
+        - https://www.illinoiscourts.gov/courts/appellate-court/districts-fourth-district/
+    - district: "5"
+      counties: ["17003", "17005", "17019", "17021", "17023", "17025", "17027",
+                 "17029", "17033", "17035", "17039", "17041", "17045", "17047",
+                 "17049", "17051", "17055", "17059", "17065", "17069", "17077",
+                 "17079", "17081", "17087", "17101", "17115", "17119", "17121",
+                 "17127", "17133", "17135", "17139", "17145", "17147", "17151",
+                 "17153", "17157", "17159", "17163", "17165", "17173", "17181",
+                 "17183", "17185", "17189", "17191", "17193", "17199"]
+      sources:
+        - https://www.illinoiscourts.gov/courts/appellate-court/districts-fifth-district/
