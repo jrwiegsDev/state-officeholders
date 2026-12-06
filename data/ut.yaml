@@ -813,10 +813,11 @@ holders:
       - https://le.utah.gov/Session/ExtraordinarySessions/13thEXSESS26journal.pdf
 
 # Photos: official portraits of people whose office's holders come from
-# Open States, keyed by office and Open States person id. These are the
-# 103 sitting legislators in the Legislature's feed
+# Open States, keyed by office and Open States person id. These are 102 of
+# the 103 sitting legislators in the Legislature's feed
 # https://le.utah.gov/data/legislators.json (29 senators, 74
-# representatives; House District 16 has no entry). Each url is the feed's
+# representatives; House District 16 has no entry; Rob Bishop's file is
+# missing, see below). Each url is the feed's
 # `image` file, https://le.utah.gov/images/legislator/<ID>.jpg, which is
 # also Open States' image; the member pages draw a copy of the same name
 # under /senate/ or /house/ on the same host (the Senate pages link it as
@@ -997,11 +998,11 @@ photos:
     person: ocd-person/5d8ada2a-75c6-4aa6-b359-29720794fb7e
     url: https://le.utah.gov/images/legislator/SNIDEC.jpg
     page: https://house.utleg.gov/rep/SNIDEC/
-  # Rob Bishop (House District 6, BISHORW)
-  - office: state-house
-    person: ocd-person/b68ab473-0a2e-41f5-9732-fbffd6738865
-    url: https://le.utah.gov/images/legislator/BISHORW.jpg
-    page: https://house.utleg.gov/rep/BISHORW/
+  # Rob Bishop (House District 6, BISHORW) has no entry: the Legislature's
+  # feed (https://le.utah.gov/data/legislators.json, read 2026-12-06) names
+  # https://le.utah.gov/images/legislator/BISHORW.jpg, and both it and the
+  # copy his member page draws (/images/legislator/house/BISHORW.jpg)
+  # answered HTTP 404 on 2026-12-06.
   # Ryan D. Wilcox (House District 7, WILCORD)
   - office: state-house
     person: ocd-person/9657724b-ade7-467e-b77d-b77fb98891c5
@@ -1377,7 +1378,7 @@ photo_terms:
   # warranty that information on a legislative web site is free from
   # copyright claims or other restrictions or limitations on free use or
   # display."
-  # The 103 sitting legislators' headshots (photos-ut.md section 1b, files
+  # The sitting legislators' headshots, 102 of 103 (photos-ut.md section 1b, files
   # https://le.utah.gov/images/legislator/<ID>.jpg) are listed in `photos`
   # above; both chambers' holders come
   # from Open States, so they have no holder rows to carry a photo.

@@ -296,12 +296,15 @@ holders:
     # The Press Kit card "Governor Mikie Sherrill Official Portrait", its
     # "Download High-Resolution Photo" link, no caption or credit
     # (https://www.nj.gov/governor/news/presskits/, read 2026-12-06;
-    # research/incoming/photos-nj.md). The card's thumbnail
-    # (gov_MSherrill_72.jpg) and the bio page's photo
-    # (gov_bio_official_new.jpg) are smaller copies, so the high-resolution
-    # file is used.
+    # research/incoming/photos-nj.md). The terms forbid alteration and
+    # DoPolitics stores such files byte for byte under a 1 MB cap, so the
+    # card's own image, gov_MSherrill_72.jpg (the same photo scaled down,
+    # 1000 x 1250, about 0.4 MB; the page writes it with a double slash,
+    # which serves the same file), is listed instead of the 4.4 MB
+    # GovSherrill_hr.jpg (Joe, 2026-12-06; research/incoming/photos-smaller.md).
+    # The bio page's gov_bio_official_new.jpg is the same file.
     photo:
-      url: https://www.nj.gov/governor/library/official/GovSherrill_hr.jpg
+      url: https://www.nj.gov/governor/library/official/gov_MSherrill_72.jpg
       page: https://www.nj.gov/governor/news/presskits/
     sources:
       - https://www.nj.gov/treasury/
@@ -333,11 +336,14 @@ holders:
     # The Press Kit card "Lt. Governor Shirley U. Emehelu Official portrait",
     # its "Download High-Resolution Photo" link, no caption or credit
     # (https://www.nj.gov/governor/news/presskits/, read 2026-12-06;
-    # research/incoming/photos-nj.md). The file's "_300" name suggests about
-    # 300 px, not high resolution, but it is the largest official file found;
-    # the thumbnail and bio-page photo (ltGov_SEmehelu_72.jpg) is smaller.
+    # research/incoming/photos-nj.md). The terms forbid alteration and
+    # DoPolitics stores such files byte for byte under a 1 MB cap, so the
+    # card's own image and bio-page photo, ltGov_SEmehelu_72.jpg (the same
+    # photo scaled down, 1000 x 1250, about 0.2 MB), is listed instead of
+    # the high-resolution ltGov_SEmehelu_300.jpg (2400 x 3000, about 1.4 MB)
+    # (Joe, 2026-12-06; research/incoming/photos-smaller.md).
     photo:
-      url: https://www.nj.gov/governor/library/official/ltGov_SEmehelu_300.jpg
+      url: https://www.nj.gov/governor/library/official/ltGov_SEmehelu_72.jpg
       page: https://www.nj.gov/governor/news/presskits/
     sources:
       - https://www.nj.gov/governor/news/2026/approved/20261109a.shtml
