@@ -126,6 +126,8 @@
 # state, superintendent of public instruction, tax commissioner, and
 # treasurer"), so North Dakota has no elected land commissioner or
 # comptroller.
+#
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch07-nd.md.
 state: ND
 
 offices:
@@ -524,6 +526,183 @@ offices:
       - https://ndlegis.gov/assembly/70-2027/regular/members/members-by-district
       - https://ndlegis.gov/districts/2025-2032
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch07-nd.md
+  # (read 2026-12-06).
+  #
+  # Two bodies are in scope, and both are elected by voters, so none is left
+  # out as appointed: the Public Service Commission by partisan statewide
+  # election (Art. V, Secs. 2 and 5, https://ndlegis.gov/constit/a05.pdf),
+  # and the Supreme Court by nonpartisan statewide election (Art. VI, Sec.
+  # 7, https://ndlegis.gov/constit/a06.pdf). Appointments only fill
+  # vacancies until the next election (44-02-03 and 44-02-08,
+  # https://ndlegis.gov/cencode/t44c02.pdf; Art. VI, Sec. 13). The temporary
+  # Court of Appeals (chapter 27-02.1) is an intermediate court, out of
+  # scope.
+  #
+  # Hosts cited: www.sos.nd.gov, results.sos.nd.gov, api.resultsnd.sos.nd.gov,
+  # ndlegis.gov, www.psc.nd.gov, www.governor.nd.gov, digitalhorizonsonline.org
+  # and www.ndcourts.gov, every one open by robots.txt (read 2026-12-06; none
+  # names an AI user agent). www.ndcourts.gov answered a Cloudflare challenge
+  # (HTTP 403) at /supreme-court/opinions after about 25 normal pages, so only
+  # its pages read before that are cited. Its robots.txt answers HTTP 302 to
+  # /customerrorpage?aspxerrorpath=/robots.txt on the same host, an HTML page
+  # (HTTP 200) with no rules, so the host is open: RFC 9309 has a reader
+  # follow robots.txt redirects (https://www.rfc-editor.org/rfc/rfc9309.html,
+  # Sec. 2.3.1.2), and a file with no rules disallows nothing (Joe approved
+  # treating it as open on 2026-12-06).
+  #
+  # Holders are curated for both: Open States' data/nd/executive lists only
+  # Wrigley, Armstrong, Howe and Strinden, with no commissioner or justice
+  # (gh api, checked 2026-12-06).
+
+  # Public Service Commission. "The qualified electors of the state ... shall
+  # choose a governor, ... three public service commissioners, ..." (Art. V,
+  # Sec. 2). "The terms of the public service commissioners are six years,
+  # so arranged that one of them is elected every two years." (Art. V, Sec.
+  # 5). "The Commission is comprised of three Commissioners who are elected
+  # on a statewide basis to staggered six-year terms."
+  # (https://www.psc.nd.gov/commission). Statute: chapter 49-01 ("The three
+  # persons elected public service commissioners, pursuant to the provisions
+  # of article V, section 2 ... constitute ... the public service
+  # commission", 49-01-02). Board of Railroad Commissioners until 1940 (PSC
+  # /commission page).
+  #
+  # Ballot: party-nominated. "PARTISAN OFFICES ... PUBLIC SERVICE
+  # COMMISSIONER" (SOS statewide guide, page 1). The 2026 primary ran
+  # separate party contests ("Public Service Commissioner Republican",
+  # "Public Service Commissioner Unexpired 2-Year Term Republican", and
+  # Democratic-NPL contests; API election 346, "isOfficial":true), and the
+  # general-election results print "REP" and "DEM" (2026) or "Randy
+  # Christmann Republican" (2024).
+  #
+  # Districts: none. All three are chosen statewide (Art. V, Sec. 2; "elected
+  # on a statewide basis", above), with no residency districts, and the state
+  # numbers or names no seat: the ballot says only "Public Service
+  # Commissioner" or "... Unexpired 2-Year Term". So no seat labels (as for
+  # Minnesota's unlabeled statewide seats). The seats are told apart only by
+  # their term cycles: Christmann's 2024/2030, Kringstad's (Fedorchak's)
+  # 2022/2028, Haugen-Hoffart's (Kroshus's) 2026/2032.
+  #
+  # Terms: six years from December 1 after the election since 2023
+  # ("public service commissioners ... shall qualify on the first day of
+  # December next succeeding their election", 44-01-03.1; "The 6-year term
+  # of office for Public Service Commissioners begins on December 1
+  # following the election.", SOS statewide guide); before 2023, January 1
+  # (44-01-03). Chair: "They shall elect one of their number chairman of the
+  # commission" (49-01-02); Christmann is "Current Chair" (PSC /commission
+  # page), a role, not a seat. Vacancies: the governor appoints (44-02-03)
+  # "until the first general election that occurs at least ninety-five days
+  # after the vacancy, when the vacancy will be filled by election"
+  # (44-02-08), for the rest of the six-year term. No term limit found.
+  - slug: public-service-commission
+    title: Public Service Commissioner
+    category: commission
+    seats: 3
+    ballot: party-nominated
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://ndlegis.gov/constit/a05.pdf
+      - https://ndlegis.gov/cencode/t44c01.pdf
+      - https://ndlegis.gov/cencode/t49c01.pdf
+      - https://www.sos.nd.gov/sites/www/files/documents/elections/candidate-guides/running-statewide-office.pdf
+      - https://www.psc.nd.gov/commission
+    actions:
+      # Linked as "Filing An Informal Complaint" from
+      # https://www.psc.nd.gov/jurisdictions/electric-gas; loaded 2026-12-06
+      # (HTTP 200, application/pdf): "If the problem is not resolved, you can
+      # file an informal complaint with the PSC by calling 701-328-2400 or by
+      # sending us a letter or e-mail with the complaint details."
+      - label: File an informal complaint about a utility with the PSC
+        url: https://www.psc.nd.gov/sites/www/files/documents/jurisdiction/electric_gas/con_info/PUD-3-Informal-Complaint.pdf
+
+  # Supreme Court. "The supreme court shall be the highest court of the
+  # state. ... The supreme court shall consist of five justices, one of whom
+  # shall be designated chief justice in the manner provided by law." (Art.
+  # VI, Sec. 2). "The justices of the supreme court shall be chosen by the
+  # electors of the state for ten-year terms, so arranged that one justice is
+  # elected every two years." (Art. VI, Sec. 7). "The North Dakota Supreme
+  # Court has five justices. Each justice is elected for a ten-year term in a
+  # nonpartisan election." (https://www.ndcourts.gov/supreme-court).
+  #
+  # Ballot: nonpartisan. "No reference may be made to a party ballot or to
+  # the party affiliation of a candidate in a petition and affidavit filed by
+  # or on behalf of a candidate for nomination in the primary election to
+  # ... the office of judge of the supreme court" (16.1-11-08); "The names of
+  # all candidates for any of the offices mentioned in section 16.1-11-08
+  # must be placed on the ballot without party designation." (16.1-11-24);
+  # "Partisan nominations may not be made for any of the offices mentioned
+  # in section 16.1-11-08." (16.1-11-37), where the top two advance from the
+  # primary. The 2026 results code both justice contests' candidates "NON"
+  # ("Nonpartisan").
+  #
+  # Selection: contested, for every seat and every holder. North Dakota has
+  # no retention vote: none exists in Art. VI or chapter 16.1-11, and a
+  # sitting justice runs in an ordinary contest, often unopposed (Bahr
+  # 98.95% against write-ins in 2026; Jensen 2020). So every holder's
+  # next_election_kind is contested.
+  #
+  # Districts: none. All five are "chosen by the electors of the state"
+  # (Art. VI, Sec. 7), with no residency districts, and the seats are not
+  # numbered or named: the ballot says only "Justice of the Supreme Court" or
+  # "... Unexpired 8-Year Term". So no seat labels. Seat cycles: Tufte
+  # 2016/2026/2036; McEvers 2018/2028; Jensen 2020/2030; Friese (Crothers's
+  # seat) 2022/2032, with a contest for the rest of the term in 2028; Bahr
+  # (VandeWalle's seat) 2014/2024/2034, its 2024 contest moved to 2026 by
+  # Art. VI, Sec. 13's two-year minimum.
+  #
+  # Chief Justice: not a seat voters fill. "The judges of the supreme court
+  # and district courts shall appoint from the members of the supreme court
+  # a chief justice who shall serve for a term of five years or until that
+  # justice's term expires, whichever shall first occur." (27-02-01,
+  # https://ndlegis.gov/cencode/t27c02.pdf; Art. VI, Sec. 2 "designated
+  # chief justice in the manner provided by law"). Lisa K. Fair McEvers has
+  # been Chief Justice since 2026-01-01: "Justice Lisa Fair McEvers was
+  # chosen to replace Chief Justice Jon J. Jensen commencing Jan. 1, 2026."
+  # (court news of 2025-12-10,
+  # https://www.ndcourts.gov/news/north-dakota/north-dakota-supreme-court/general-news/justice-mcevers-elected-chief).
+  # She is listed below as a justice with no seat label.
+  #
+  # Terms: ten years from January 1 after the election. Justices are not in
+  # 44-01-03.1's December 1 list, so 44-01-03 applies: "all state and
+  # district officers shall qualify on the first day of January next
+  # succeeding their election" (https://ndlegis.gov/cencode/t44c01.pdf). The
+  # SOS candidate page agrees: "Supreme Court Justice ... Term 10-year term
+  # of office beginning at January 1st following the election"
+  # (https://www.sos.nd.gov/elections/candidate/become-candidate/state-legislative-judicial),
+  # and so does the Governor's 2026 release on Friese ("the 10-year term
+  # that began Jan. 1, 2023"). The SOS PDF guide's "December 1st" for
+  # justices (page 4 of
+  # https://www.sos.nd.gov/sites/www/files/documents/elections/candidate-guides/running-statewide-office.pdf)
+  # is taken as wrong, since three official sources say January 1.
+  #
+  # Vacancies (Art. VI, Sec. 13): the governor appoints from a judicial
+  # nominating committee's list (chapter 27-25), unless a special election is
+  # called; "An appointment must continue for at least two years. If the
+  # term of the appointed judgeship expires before the judge has served at
+  # least two years, the judge shall continue in the position until the next
+  # general election immediately following the service of at least two
+  # years", and the next elected term is shortened to what remains (Sec.
+  # 13(3)). No mandatory retirement age (27-17-01 sets none). No action link:
+  # the opinions page (https://www.ndcourts.gov/supreme-court/opinions) was
+  # not confirmed to load (Cloudflare challenge, HTTP 403; hand check).
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 5
+    ballot: nonpartisan
+    selection: contested
+    term_years: 10
+    holders_from: curated
+    sources:
+      - https://ndlegis.gov/constit/a06.pdf
+      - https://ndlegis.gov/cencode/t16-1c11.pdf
+      - https://ndlegis.gov/cencode/t27c02.pdf
+      - https://ndlegis.gov/cencode/t44c01.pdf
+      - https://www.sos.nd.gov/elections/candidate/become-candidate/state-legislative-judicial
+      - https://www.ndcourts.gov/supreme-court
+
 holders:
   # Term dates are computed from N.D.C.C. 44-01-03.1 ("shall qualify on the
   # first day of December next succeeding their election"; see the top), and
@@ -757,3 +936,295 @@ holders:
       - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY&eid=vxUYQ0lrpP4.
       - https://api.resultsnd.sos.nd.gov/Contest/GetContestSearchList?cid=north-dakota&electionID=348
       - https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results
+
+  # ---- Public Service Commission (pass 2, 2026-12-06) ----
+  # Who sits: "Meet the Commissioners Randy Christmann (Current Chair) Sheri
+  # Haugen-Hoffart Jill Kringstad" (https://www.psc.nd.gov/commission, read
+  # 2026-12-06); the PSC's complaint PDF lists the same three. No seat is
+  # vacant.
+  # Party: the official results label ("Randy Christmann Republican", 2024;
+  # "REP" = "Republican", 2026), matching the Blue Book's "Party Affiliation
+  # Republican".
+  # 2026 results: official and certified. API election 348, contests 22024
+  # and 22025
+  # (https://api.resultsnd.sos.nd.gov/Contest/GetContestResults?cId=north-dakota&electionID=348&contestType=SW,
+  # "isOfficial":true, no recount), certified 2026-11-18 by the State
+  # Canvassing Board (SOS release quoted at the top). Both 2026 winners were
+  # the incumbents, and their new terms began on 2026-12-01 (44-01-03.1),
+  # before this file was written, so the new terms are current and there are
+  # no holders-elect for the PSC.
+  # Terms run to the day the successor qualifies (Art. V, Sec. 5, "shall
+  # serve until their successors are duly qualified"): December 1 under
+  # 44-01-03.1 (in force from 2023-08-01), January 1 under 44-01-03 before
+  # that. Every December 1 and January 1 below is computed from those rules;
+  # no page read gives an oath day. Next elections are computed from
+  # 16.1-13-01 and 16.1-13-02 (quoted at the top).
+  # Ids: Christmann reuses an Open States retired id (see his row). Open
+  # States has no file for Haugen-Hoffart or Kringstad in data/nd
+  # (executive, legislature, retired; gh api, 2026-12-06), so their ids were
+  # minted 2026-12-06.
+
+  # "Randy Christmann was elected to the North Dakota Public Service
+  # Commission in November 2012 and re-elected in 2018 and 2024." (PSC
+  # /commission page); Blue Book chronology "Randy Christmann (R) (1960- )
+  # ... 2013-present Elected 2012, 2018" (page 326; the line omits 2024, which
+  # the PSC page and the official 2024 results show). took_office_on,
+  # 2013-01-01, is computed from 44-01-03, the January 1 rule then in force.
+  # 2024 results: "Public Service Commissioner ... Randy Christmann
+  # Republican 242,962 69.86% Tracey L Wilkie Democratic-NPL 104,133 29.94%".
+  # Current term 2024-12-01 to 2030-12-01, computed from 44-01-03.1 and Art.
+  # V, Sec. 5. Next election 2030-11-05 (computed).
+  # Id: Open States' retired
+  # Randel-Christmann-e384df31-3eef-4907-a7e0-734e047366f8.yml ("Randel
+  # Christmann", Republican, upper house, District 33, 2011-01-01 to
+  # 2012-12-31). The file spells "Randel"; the match is by name and Senate
+  # service (his PSC bio: "18 years in the North Dakota Senate", Assistant
+  # Majority Leader "through 2012"). No official page read ties "Randel" to
+  # "Randy", so this is a hand check. (Joe approved reusing the id on
+  # 2026-12-06, on the Georgia Bethel precedent.)
+  - id: e384df31-3eef-4907-a7e0-734e047366f8
+    office: public-service-commission
+    name: Randy Christmann
+    party: Republican
+    took_office_on: 2013-01-01
+    terms:
+      - began_on: 2024-12-01
+        ends_on: 2030-12-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.psc.nd.gov/commission
+      - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26122
+
+  # "Gov. Doug Burgum today appointed ... Sheri Haugen-Hoffart of Bismarck to
+  # an open seat on the three-member North Dakota Public Service Commission
+  # (PSC), effective immediately. (Friday, February 11, 2022)" (Governor's
+  # release); Blue Book chronology "Appointed February 11, 2022". That states
+  # took_office_on. "Sheri was appointed to the North Dakota Public Service
+  # Commission in February 2022 by Governor Doug Burgum and confirmed by
+  # voters in November of that year and again in 2026." (PSC page). First
+  # term listed: the rest of Kroshus's term won in 2022, 2023-01-01
+  # (computed from 44-01-03, then in force) to 2026-12-01 (computed from
+  # 44-01-03.1, when the 2026 winner qualified; the 2022 release's "expires
+  # Dec. 31, 2026" predates that law). 2026 results: "Public Service
+  # Commissioner": "Sheri Haugen-Hoffart" REP 141,093 (61.19%, isWinner
+  # true); "John M Pederson" DEM 89,107 (38.64%); write-in 396 (contest
+  # 22024). Certified 2026-11-18. The new term, 2026-12-01 to 2032-12-01, is
+  # computed from 44-01-03.1 and Art. V, Sec. 5, and had begun before this
+  # file was written. Next election 2032-11-02 (computed).
+  - id: 30cea571-2761-46c5-b5a6-a24eb4a1f85c
+    office: public-service-commission
+    name: Sheri Haugen-Hoffart
+    party: Republican
+    took_office_on: 2022-02-11
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2026-12-01
+      - began_on: 2026-12-01
+        ends_on: 2032-12-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.psc.nd.gov/commission
+      - https://www.governor.nd.gov/news/burgum-appoints-utility-board-chair-sheri-haugen-hoffart-open-seat-nd-public-service
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26122
+      - https://api.resultsnd.sos.nd.gov/Contest/GetContestResults?cId=north-dakota&electionID=348&contestType=SW
+      - https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results
+
+  # "Gov. Kelly Armstrong today appointed Jill Kringstad ... to fill the PSC
+  # seat vacated by former commissioner Julie Fedorchak, effective
+  # immediately. ... Kringstad will serve on the PSC until the November 2026
+  # general election, which will determine who serves the remaining two
+  # years of the six-year term through 2028. (Monday, January 6, 2025)"
+  # (Governor's release); Blue Book chronology "Appointed January 6, 2025"
+  # (it misspells her "Krinstad"). That states took_office_on and the
+  # appointed stretch's start; the stretch ended 2026-12-01, when the 2026
+  # winner (herself) qualified (44-02-08 and 44-01-03.1). 2026 results:
+  # "Public Service Commissioner Unexpired 2-Year Term": "Jill Kringstad"
+  # REP 142,278 (61.71%, isWinner true); "Scot Kelsh" DEM 87,901 (38.12%);
+  # write-in 389 (contest 22025). Certified 2026-11-18. The elected term,
+  # 2026-12-01 to 2028-12-01, is computed from 44-01-03.1 (the release's
+  # "through 2028") and had begun before this file was written. Next
+  # election 2028-11-07 (computed).
+  - id: 4f95ef64-3a67-4eb5-83e7-b1208753d8d1
+    office: public-service-commission
+    name: Jill Kringstad
+    party: Republican
+    took_office_on: 2025-01-06
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2026-12-01
+      - began_on: 2026-12-01
+        ends_on: 2028-12-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.psc.nd.gov/commission
+      - https://www.governor.nd.gov/news/armstrong-appoints-jill-kringstad-succeed-fedorchak-north-dakota-public-service-commission
+      - https://api.resultsnd.sos.nd.gov/Contest/GetContestResults?cId=north-dakota&electionID=348&contestType=SW
+      - https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results
+
+  # ---- Supreme Court (pass 2, 2026-12-06) ----
+  # Who sits: "Chief Justice Lisa K. Fair McEvers ... Justice Jerod E. Tufte
+  # ... Justice Jon J. Jensen ... Justice Douglas A. Bahr ... Justice Mark A.
+  # Friese" (https://www.ndcourts.gov/supreme-court/justices, read
+  # 2026-12-06). No seat is vacant. No party (nonpartisan ballot).
+  # Terms start January 1 after the election (44-01-03; see the office), so
+  # every January 1 below is computed from that rule and Art. VI, Sec. 7's
+  # ten years, unless a quote states it. Next elections are computed from
+  # 16.1-13-01 and 16.1-13-02 (quoted at the top); all are contested (no
+  # retention votes in North Dakota).
+  # 2026: Tufte and Bahr won, official and certified. API election 348,
+  # contests 22035 and 22036
+  # (https://api.resultsnd.sos.nd.gov/Contest/GetContestResults?cId=north-dakota&electionID=348&contestType=SW,
+  # "isOfficial":true, no recount), certified 2026-11-18 by the State
+  # Canvassing Board (SOS release quoted at the top). Their new terms start
+  # 2027-01-01, so each has one row with the current term and the new one;
+  # the court's membership does not change. No other holders-elect.
+  # Ids: none of the five has an Open States file in data/nd (executive,
+  # legislature, retired; gh api, 2026-12-06), and none is a pass 1 holder
+  # here, so all five ids were minted 2026-12-06.
+
+  # Chief Justice since 2026-01-01, chosen by the justices and district
+  # judges (27-02-01; see the office), not a seat; her chief-justice term
+  # ends no later than her court term. "appointed to the North Dakota
+  # Supreme Court in 2014, elected to an unexpired two-year term in 2016,
+  # and re-elected to a ten-year term in 2018. Elected Chief Justice in
+  # December 2025 by vote of the district court judges and Supreme Court
+  # justices." (court bio); Blue Book chronology "Lisa K. Fair McEvers
+  # (1962- ) ... 2014-present Appointed November 18, 2013, to replace
+  # Maring" (page 288). took_office_on is left out: no page read gives her
+  # first day (Maring "resigned effective December 31, 2013"; 2014-01-01 is
+  # likely but not stated; hand check). Current term 2019-01-01 to
+  # 2029-01-01 (computed). Next election 2028-11-07 (computed).
+  - id: 46efb5d5-6bd0-425d-94fb-4b1021012c96
+    office: supreme-court
+    name: Lisa K. Fair McEvers
+    terms:
+      - began_on: 2019-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.ndcourts.gov/supreme-court/justices
+      - https://www.ndcourts.gov/supreme-court/justices/lisakfairmcevers
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26084
+      - https://www.ndcourts.gov/news/north-dakota/north-dakota-supreme-court/general-news/justice-mcevers-elected-chief
+
+  # "Appointed District Court Judge, Southeast Judicial District, 2014–2016;
+  # elected to the Supreme Court in 2016." (court bio); Blue Book chronology
+  # "Jerod E. Tufte (1975- ) ... 2017-present Elected to 10-year term in
+  # 2016" (page 288). took_office_on and the first term's start, 2017-01-01,
+  # are computed from 44-01-03. Re-elected 2026: "Justice of the Supreme
+  # Court": "Jerod Tufte" NON 125,340 (64.82%, isWinner true); "Ariston E
+  # Johnson" NON 66,802 (34.54%); write-in 1,237 (contest 22035). Certified
+  # 2026-11-18. New term 2027-01-01 to 2037-01-01 (computed; the SOS
+  # candidate page: "beginning at January 1st following the election"). Next
+  # election 2036-11-04 (computed).
+  - id: a9138c7e-4408-4c31-a5a5-cb2009ae90b6
+    office: supreme-court
+    name: Jerod E. Tufte
+    took_office_on: 2017-01-01
+    terms:
+      - began_on: 2017-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2037-01-01
+    next_election: 2036-11-04
+    next_election_kind: contested
+    sources:
+      - https://www.ndcourts.gov/supreme-court/justices
+      - https://www.ndcourts.gov/supreme-court/justices/jerodetufte
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26084
+      - https://api.resultsnd.sos.nd.gov/Contest/GetContestResults?cId=north-dakota&electionID=348&contestType=SW
+      - https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results
+
+  # "appointed to the North Dakota Supreme Court by Governor Doug Burgum in
+  # August 2017; and elected to a full ten-year term in 2020; ... Stepped
+  # down as Chief Justice December 2025." (court bio); Blue Book chronology
+  # "Jon J. Jensen (1965- ) ... 2017-present Appointed July 12, 2017, to
+  # replace Kapsner" (page 288). took_office_on is left out: no page read
+  # gives his first day (Kapsner "retired effective July 31, 2017";
+  # 2017-08-01 is likely but not stated; hand check). 2020 results: "Justice
+  # of the Supreme Court ... Jon Jay Jensen Nonpartisan 290,346 99.08%".
+  # Current term 2021-01-01 to 2031-01-01 (computed). Next election
+  # 2030-11-05 (computed).
+  - id: 0c548a73-32db-4b08-a24c-82eea3dd747e
+    office: supreme-court
+    name: Jon J. Jensen
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.ndcourts.gov/supreme-court/justices
+      - https://www.ndcourts.gov/supreme-court/justices/jonjjensen
+      - https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY&eid=StuhWbgeuSk.
+      - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26084
+
+  # "Gov. Doug Burgum today announced the appointment of Judge Douglas Bahr
+  # to the North Dakota Supreme Court, effective Feb. 1. ... VandeWalle's
+  # current 10-year term expires in 2024. Because an appointment to the
+  # Supreme Court must continue for at least two years under Article VI of
+  # the North Dakota Constitution, Bahr will serve until the 2026 general
+  # election and may run for the remaining eight years of the 10-year term
+  # that begins Jan. 1, 2025. (Monday, January 9, 2023)" (Governor's
+  # release). That states took_office_on and the appointed stretch's start,
+  # 2023-02-01 (the Blue Book's "Appointed January 9, 2023" is the
+  # announcement day). The stretch ends 2027-01-01, when the 2026 winner
+  # qualifies (44-01-03). Won 2026: "Justice of the Supreme Court Unexpired
+  # 8-Year Term": "Douglas A Bahr" NON 183,187 (98.95%, isWinner true);
+  # write-in 1,951 (contest 22036). Certified 2026-11-18. New term
+  # 2027-01-01 to 2035-01-01: computed from 44-01-03 and the release's
+  # "10-year term that begins Jan. 1, 2025", shortened to the years left by
+  # Art. VI, Sec. 13(3). Next election 2034-11-07 (computed).
+  - id: f2f314d6-4975-44b7-8850-b3326a4c3fa6
+    office: supreme-court
+    name: Douglas A. Bahr
+    took_office_on: 2023-02-01
+    terms:
+      - began_on: 2023-02-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2035-01-01
+    next_election: 2034-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.ndcourts.gov/supreme-court/justices
+      - https://www.governor.nd.gov/news/burgum-appoints-judge-douglas-bahr-succeed-vandewalle-north-dakota-supreme-court-feb-1
+      - https://www.ndcourts.gov/supreme-court/justices/DouglasABahr
+      - https://api.resultsnd.sos.nd.gov/Contest/GetContestResults?cId=north-dakota&electionID=348&contestType=SW
+      - https://ndlegis.gov/constit/a06.pdf
+      - https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results
+
+  # The one appointment that took effect in 2026. "Justice Daniel J.
+  # Crothers has sent the letter below to the Governor notifying Governor
+  # Armstrong of his retirement from the Supreme Court effective February
+  # 28, 2026." (court news of 2025-11-26). "Gov. Kelly Armstrong today
+  # announced the appointment of longtime Fargo attorney Mark Friese to the
+  # North Dakota Supreme Court, effective March 9. ... Crothers' current
+  # 10-year term on the Supreme Court expires in 2032. ... Friese will serve
+  # until the 2028 general election and may run for the remaining four years
+  # of the 10-year term that began Jan. 1, 2023. (Wednesday, February 18,
+  # 2026)" (Governor's release, reprinted by the court). That states
+  # took_office_on and the appointed stretch's start, 2026-03-09. The
+  # stretch ends 2029-01-01, when the 2028 winner of the remaining four
+  # years qualifies (Art. VI, Sec. 13(2); 44-01-03; computed). Next election
+  # 2028-11-07, for the unexpired term (the release's "until the 2028
+  # general election"; the day computed).
+  - id: 47fd6ba3-054c-4470-a32a-a0ddb8fa85e3
+    office: supreme-court
+    name: Mark A. Friese
+    took_office_on: 2026-03-09
+    terms:
+      - began_on: 2026-03-09
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.ndcourts.gov/supreme-court/justices
+      - https://www.ndcourts.gov/news/north-dakota/north-dakota-supreme-court/general-news/armstrong-appoints-fargo-attorney-mark-friese-to-succeed-crothers-on-north-dakota-supreme-court
+      - https://www.ndcourts.gov/supreme-court/justices/mark-a-friese
+      - https://www.ndcourts.gov/news/north-dakota/north-dakota-supreme-court/general-news/justice-crothers-announces-retirement
