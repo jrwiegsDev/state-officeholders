@@ -15,4 +15,33 @@
 #   until: 2027-01-04
 #   reason: New office; its first holder takes office 2027-01-04.
 #   source: https://example.gov/page-that-says-so
-[]
+
+# Arizona's Lieutenant Governor is a new office (Proposition 131). Clean
+# Elections: "The first time voters will be choosing an Arizona Lieutenant
+# Governor will be in 2026."
+# (https://www.azcleanelections.gov/how-government-works/lieutenant-governor)
+# The first term begins 2027-01-04, computed from Art. V, Sec. 1(A) as
+# data/az.yaml records; the Lieutenant Governor-elect, John Giles, is listed
+# there from that day, so the finding clears on its own once he takes office.
+# Mute accepted by Joe, 2026-12-06.
+- state: AZ
+  office: lieutenant-governor
+  kind: empty
+  until: 2027-01-04
+  reason: New office with no holder before its first term begins on 2027-01-04.
+  source: https://www.azcleanelections.gov/how-government-works/lieutenant-governor
+
+# Washington Supreme Court Position 3: Montoya-Lewis "will serve through the
+# end of her term which ends on December 31, 2026" (court release, source
+# below), and Jaime Michelle Hawk's term begins 2027-01-11 (second Monday in
+# January, Art. IV, Sec. 3; RCW 2.04.071; certified canvass 2026-12-03,
+# https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf).
+# Term end decided by Joe, 2026-12-06; hand check in early January 2027 for
+# an earlier swearing-in.
+# Mute accepted by Joe, 2026-12-06.
+- state: WA
+  office: supreme-court
+  kind: gap
+  until: 2027-01-11
+  reason: Position 3 is empty from 2027-01-01 until Hawk's term begins on 2027-01-11.
+  source: https://www.courts.wa.gov/newsinfo/?fa=newsinfo.pressdetail&newsid=53929
