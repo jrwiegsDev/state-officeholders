@@ -111,6 +111,8 @@
 #   is appointed under the same section ("(11) the director of revenue").
 # Washington has no comptroller or controller (none in Art. III, Sec. 1 or
 # RCW 43.01.010); the Treasurer is the state's "chief financial officer".
+#
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch10-wa.md.
 state: WA
 
 offices:
@@ -433,6 +435,132 @@ offices:
       - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2044%20%20TITLE/RCW%20%2044%20.%2004%20%20CHAPTER/RCW%20%2044%20.%2004%20.021.pdf
       - https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf
 
+  # Pass 2: elected commissions and the court of last resort, from
+  # research/incoming/p2-batch10-wa.md (read 2026-12-06).
+  #
+  # Left out because voters do not elect it: the Washington Utilities and
+  # Transportation Commission. "The commission shall be composed of three
+  # members appointed by the governor, with the consent of the senate. Not
+  # more than two members of said commission shall belong to the same
+  # political party. Each commissioner shall be appointed and hold office for
+  # the term of six years." (RCW 80.01.010, read in the 2026 RCW Archive,
+  # combined chapter 80.01, "Certified on 8/15/2025",
+  # https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2080%20%20TITLE/RCW%20%2080%20.%2001%20%20CHAPTER/RCW%20%2080%20.%2001%20%20COMBINEDCHAPTER.pdf).
+  # The commission's own page: "These members are selected by the governor
+  # and approved by the state Senate to serve six-year terms."
+  # (https://www.utc.wa.gov/about-us/about-commission). Washington has no
+  # other elected utility, energy or resource regulator; the Commissioner of
+  # Public Lands is a statewide executive (above).
+
+  # "The judges of the supreme court shall be elected by the qualified
+  # electors of the state at large at the general state election at the
+  # times and places at which state officers are elected" (Const. Art. IV,
+  # Sec. 3, Amendment 89,
+  # https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true).
+  # "The supreme court, from and after February 26, 1909, shall consist of
+  # nine judges." (RCW 2.04.070, 2026 RCW Archive, combined chapter 2.04,
+  # "Certified on 7/12/2024"). "The nine state Supreme Court justices are
+  # elected to six-year terms. Each term is staggered to maintain continuity
+  # of the court. ... Vacancies are filled by appointment of the Governor
+  # until the next general election." (the court's Justices page). The
+  # Secretary of State: "Nine justices are elected statewide to serve
+  # six-year terms." (Descriptions of Elected Offices).
+  #
+  # Seats: all nine are elected statewide ("the state at large"), so no
+  # districts map. Each is a numbered position, 1 to 9: the ballot and
+  # canvass print "Supreme Court – Justice Position N", and each election
+  # re-fills the same position (2026 canvass, pages 7-8; the older results
+  # pages, results.vote.wa.gov/results/<yyyymmdd>/supreme-court-justice-position-NN.html).
+  # "Position N" is the holder's seat label. The notes found no statute
+  # that numbers the positions; RCW 29A.52.231 makes the office nonpartisan.
+  #
+  # Ballot: nonpartisan. "The offices of superintendent of public
+  # instruction, justice of the supreme court, judge of the court of
+  # appeals, judge of the superior court, and judge of the district court
+  # shall be nonpartisan and the candidates therefor shall be nominated and
+  # elected as such." (RCW 29A.52.231). The canvass prints "Nonpartisan"
+  # beside each judicial candidate ("Supreme Court – Justice Position 1
+  # (2-year unexpired term) Colleen Melody Nonpartisan 1,771,757", page 7).
+  #
+  # Selection: contested, every race; Washington has no retention votes. A
+  # top-two primary narrows the field to two, and the race is decided at the
+  # November general election (the Secretary of State's voter FAQ, quoted at
+  # the top). No primary is held when two or fewer file (RCW 29A.52.220(1)).
+  # RCW 29A.36.170(2), as amended by 2013 c 11, prints alone in November a
+  # judicial candidate with a majority in a contested primary ("only the
+  # name of that candidate may be printed for that position on the ballot at
+  # the general election"); the version amended by 2013 c 143 deletes that
+  # subsection, and which one controls was not settled. It changed no 2026
+  # result: all five races had two names in November.
+  #
+  # Terms: "After the first election the terms of judges elected shall be
+  # six years from and after the second Monday in January next succeeding
+  # their election." (Art. IV, Sec. 3). "at each biennial general election
+  # thereafter, there shall be elected three justices of the supreme court,
+  # to hold for the full term of six years, and until their successors are
+  # elected and qualified, commencing with the second Monday in January
+  # succeeding their election." (RCW 2.04.071). Applied to the calendar the
+  # rule gives 2021-01-11, 2023-01-09, 2025-01-13, 2027-01-11, 2029-01-08,
+  # 2031-01-13 and 2033-01-10 (computed). The 2021 and 2025 days match the
+  # court's swearing-in days (2021 program, "Monday, January 11, 2021";
+  # release of 2025-01-10, "Monday, January 13").
+  #
+  # Vacancies: "If a vacancy occur in the office of a judge of the supreme
+  # court the governor shall only appoint a person ... to hold the office
+  # until the election and qualification of a judge to fill the vacancy,
+  # which election shall take place at the next succeeding general election,
+  # and the judge so elected shall hold the office for the remainder of the
+  # unexpired term." (Art. IV, Sec. 3; same rule in RCW 2.04.100). So an
+  # appointee serves until the next general election elects someone for the
+  # rest of the term; odd-year general elections may fill these unexpired
+  # terms too (RCW 29A.04.321(1)(c) names "Article IV, sections 3"). The
+  # 2026 ballot labeled the two such races "(2-year unexpired term)".
+  #
+  # Chief Justice: a note, not a seat. "The supreme court shall select a
+  # chief justice from its own membership to serve for a four-year term at
+  # the pleasure of a majority of the court as prescribed by supreme court
+  # rule" (Art. IV, Sec. 3). Debra L. Stephens (Position 7) "began serving a
+  # second time as the Court's Chief Justice in January 2025" (her bio);
+  # Charles W. Johnson is "Associate Chief Justice" (Justices page).
+  #
+  # Retirement: "A judge of the supreme court or the superior court shall
+  # retire from judicial office at the end of the calendar year in which he
+  # attains the age of seventy-five years" (Art. IV, Sec. 3(a)). No
+  # departure date is computed for anyone.
+  #
+  # Next elections, computed: the day from "the first Tuesday after the
+  # first Monday of November" (RCW 29A.04.321(1), 2026 RCW Archive, combined
+  # chapter 29A.04), the year from each seat's own term end: 2028-11-07
+  # (Positions 1, 5, 6), 2030-11-05 (2, 8, 9) and 2032-11-02 (3, 4, 7).
+  # Kind contested, as for every race.
+  #
+  # Curated: Open States does not track Washington's courts (its data/wa
+  # executive folder holds only Ferguson, Heck, Brown and Hobbs; checked
+  # 2026-12-06).
+  #
+  # The opinions page loaded on 2026-12-06 (HTTP 200, title "Washington State
+  # Courts - Opinions - Home Page", with an opinion search).
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 9
+    ballot: nonpartisan
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?showall=true
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%20%202%20%20TITLE/RCW%20%20%202%20.%2004%20%20CHAPTER/RCW%20%20%202%20.%2004%20%20COMBINEDCHAPTER.pdf
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2029A%20TITLE/RCW%20%2029A.%2052%20%20CHAPTER/RCW%20%2029A.%2052%20%20COMBINEDCHAPTER.pdf
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2029A%20TITLE/RCW%20%2029A.%2036%20%20CHAPTER/RCW%20%2029A.%2036%20%20COMBINEDCHAPTER.pdf
+      - https://lawfilesext.leg.wa.gov/law/RCWArchive/2026/pdf/RCW%20%2029A%20TITLE/RCW%20%2029A.%2004%20%20CHAPTER/RCW%20%2029A.%2004%20%20COMBINEDCHAPTER.pdf
+      - https://www.courts.wa.gov/appellate_trial_courts/SupremeCourt/?fa=supremecourt.justices
+      - https://www.sos.wa.gov/elections/candidates/information/descriptions-elected-offices
+      - https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf
+    actions:
+      - label: Read Washington Supreme Court opinions
+        url: https://www.courts.wa.gov/opinions/
+
 holders:
   # All nine won on 2024-11-05 (2024 canvass, signed 2024-12-04, pages 3-4,
   # read in rendered pages). Current terms run 2025-01-15 to 2029-01-10, both
@@ -645,3 +773,335 @@ holders:
     sources:
       - https://www.insurance.wa.gov/about-us/about-patty-kuderer
       - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
+
+  # Supreme Court (pass 2). The nine sitting justices, as the court's
+  # Justices page names them
+  # (https://www.courts.wa.gov/appellate_trial_courts/SupremeCourt/?fa=supremecourt.justices,
+  # read 2026-12-06): "CHIEF JUSTICE DEBRA L. STEPHENS, ASSOCIATE CHIEF
+  # JUSTICE CHARLES W. JOHNSON, JUSTICE STEVEN C. GONZÁLEZ, JUSTICE SHERYL
+  # GORDON McCLOUD, JUSTICE RAQUEL MONTOYA-LEWIS, JUSTICE G. HELEN WHITENER,
+  # JUSTICE SALVADOR A. MUNGIA, JUSTICE COLLEEN M. MELODY, JUSTICE THEODORE J.
+  # ANGELIS". The court directory
+  # (https://www.courts.wa.gov/court_dir/orgs/112.html) lists the same nine.
+  # Neither gives positions; each position is from the Secretary of State's
+  # results page for the election the justice last won (cited per row). No
+  # vacancy today. No party (nonpartisan ballot, see the office).
+  #
+  # 2026: five positions were on the 2026-11-03 ballot, all certified on
+  # 2026-12-03. Certification is the Secretary of State's signed "Official
+  # Canvass of the Returns" (G2026), page 8: "IN TESTIMONY WHEREOF ... this
+  # third day of December 2026 ... Steve R. Hobbs Secretary of State"
+  # (https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf,
+  # a scan read in rendered pages), with the figures cross-checked in the
+  # official results data linked from the Secretary of State's 2026 General
+  # Election page ("isOfficialResults": true,
+  # https://results.votewa.gov/results/public/api/elections/washington/20261103/data).
+  # Positions 3, 4 and 7 were for full terms, 2027-01-11 to 2033-01-10
+  # (computed from the second-Monday rule, see the office); Positions 1 and 5
+  # for the rest of the terms ending 2029-01-08.
+  #
+  # Term days and next elections are computed from the rules quoted at the
+  # office unless a row says otherwise. Ids: Open States lists none of these
+  # people (its data/wa executive folder holds only Ferguson, Heck, Brown and
+  # Hobbs, and a search of its retired folder for every surname matched only
+  # other people, all legislators; checked 2026-12-06), so all eleven ids are
+  # new.
+
+  # Position 1. Appointed by Governor Ferguson to replace Mary Yu: "Colleen
+  # Melody Washington State Supreme Court 11/24/2025 01/01/2026 Justice Mary
+  # Yu" (Governor's Judicial Appointments table, columns Appointed Judge,
+  # Court, Appointed, Effective, Replacing). Her bio: "Colleen Melody began
+  # serving as the 100th Justice of the Washington Supreme Court on January
+  # 1, 2026, following her appointment by Governor Bob Ferguson." Yu retired
+  # "effective December 31, 2025" (court release). The ceremony of
+  # 2026-01-21 was not her first day ("While she has been working actively
+  # as a justice since January 1st, this ceremony officially recognizes her
+  # new role on the Court").
+  #
+  # 2026 (decision by Joe, 2026-12-06): she won "the remainder of the
+  # unexpired term" (Art. IV, Sec. 3): "Supreme Court – Justice Position 1
+  # (2-year unexpired term) Colleen Melody Nonpartisan 1,771,757 Scott
+  # Edwards Nonpartisan 1,174,919" (canvass, page 7; certified 2026-12-03).
+  # Under Art. IV, Sec. 3 her elected term begins when she qualifies after
+  # certification (certified, then the oath, RCW 29A.04.133), and no page
+  # gives that oath day, so she has one row with one term, from her
+  # appointment day to 2029-01-08: the end of Yu's 2023-2029 term (Yu won
+  # Position 1 in 2022), computed from the second-Monday rule. Hand check:
+  # her oath day for the elected term.
+  - id: e899d259-4283-4517-8186-16808b1086fc
+    office: supreme-court
+    seat: Position 1
+    name: Colleen M. Melody
+    took_office_on: 2026-01-01
+    terms:
+      - began_on: 2026-01-01
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://governor.wa.gov/official-actions/judicial-appointments/judicial-appointments-date?page=1
+      - https://governor.wa.gov/news/2025/governor-ferguson-appoints-spokane-native-colleen-melody-washington-supreme-court
+      - https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=melody
+      - https://www.courts.wa.gov/newsinfo/?fa=newsinfo.pressdetail&newsid=53926
+      - https://www.courts.wa.gov/newsinfo/?fa=newsinfo.pressdetail&newsid=53805
+      - https://results.vote.wa.gov/results/20221108/supreme-court-justice-position-01.html
+      - https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf
+      - https://results.votewa.gov/results/public/api/elections/washington/20261103/data
+
+  # Position 2. "SUPREME COURT - Justice Position #02 ... Sal Mungia
+  # 1,644,253 50.05% Dave Larson 1,624,309 49.44%" (2024 results). "Justice
+  # Salvador \"Sal\" A. Mungia was elected to the Washington Supreme Court in
+  # November 2024 and was sworn into office January 2, 2025, to fill out the
+  # remaining 12 days of retiring Justice Susan Owens' term." (court release
+  # of 2025-01-10, which also says he "will be sworn in to office on Monday,
+  # January 13"). took_office_on is that stated 2025-01-02; the full term,
+  # 2025-01-13 to 2031-01-13, is computed and matches the release.
+  - id: a0af0040-889a-4a14-8b08-65e6700e2007
+    office: supreme-court
+    seat: Position 2
+    name: Salvador A. Mungia
+    took_office_on: 2025-01-02
+    terms:
+      - began_on: 2025-01-13
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.courts.wa.gov/newsinfo/?fa=newsinfo.pressdetail&newsid=51618
+      - https://results.vote.wa.gov/results/20241105/supreme-court-justice-position-02.html
+      - https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=mungia
+
+  # Position 3, not sought again in 2026. "Justice Raquel Montoya-Lewis has
+  # been a member of the Washington State Supreme Court since January 6,
+  # 2020 after being appointed the position by Governor Jay Inslee." (bio;
+  # the 2021 program also gives "January 6, 2020"). "SUPREME COURT - Justice
+  # Position #03 ... Raquel Montoya-Lewis 2,057,623 58.22%" (2020 results).
+  # Her term began 2021-01-11 (computed; she was sworn in that day, 2021
+  # program).
+  #
+  # Term end (decision by Joe, 2026-12-06): 2027-01-01, from the court's
+  # release of 2026-01-26: "Justice Raquel Montoya-Lewis, 57, has announced
+  # that she will not seek reelection for a second term, and will serve
+  # through the end of her term which ends on December 31, 2026. ... Justice
+  # Montoya-Lewis holds position 3 on the Washington Supreme Court". (A term
+  # serves up to, not including, ends_on, so her last day is 2026-12-31.)
+  # The constitution's term end is 2027-01-11 (six years "from and after the
+  # second Monday in January", Art. IV, Sec. 3; RCW 2.04.071), and a
+  # successor may be sworn in early to fill the last days, as Mungia was on
+  # 2025-01-02 (Position 2, above). Hand check in early January 2027: her
+  # last day and Hawk's first day.
+  - id: 32449bba-4c06-4fe9-bec8-6a875896fcf1
+    office: supreme-court
+    seat: Position 3
+    name: Raquel Montoya-Lewis
+    took_office_on: 2020-01-06
+    terms:
+      - began_on: 2021-01-11
+        ends_on: 2027-01-01
+    sources:
+      - https://www.courts.wa.gov/newsinfo/?fa=newsinfo.pressdetail&newsid=53929
+      - https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=MontoyaLewis
+      - https://www.courts.wa.gov/content/publicUpload/Supreme%20Court%20News/2021%20Swearing%20In%20Program.PDF
+      - https://results.vote.wa.gov/results/20201103/supreme-court-justice-position-03.html
+
+  # Position 3, holder-elect. "Supreme Court – Justice Position 3 (6-year
+  # term) David Stevens Nonpartisan 1,232,992 Jaime Michelle Hawk
+  # Nonpartisan 1,699,444 WRITE-IN 8,407" (canvass, page 7; certified
+  # 2026-12-03); the results data's "Justice Position #03" gives the same
+  # figures. Name as printed in the canvass. took_office_on and the term,
+  # 2027-01-11 to 2033-01-10, are computed from the second-Monday rule (Art.
+  # IV, Sec. 3; RCW 2.04.071); see Montoya-Lewis's row on a possible earlier
+  # start.
+  - id: 42167a99-0b4e-4337-b19e-b2756438a55f
+    office: supreme-court
+    seat: Position 3
+    name: Jaime Michelle Hawk
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2033-01-10
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf
+      - https://results.votewa.gov/results/public/api/elections/washington/20261103/data
+
+  # Position 4, not on the 2026 ballot himself. "Associate Chief Justice
+  # Charles W. Johnson January 14, 1991" (2021 program, page 9: "dates they
+  # began their service"); his bio: "began service on the Washington State
+  # Supreme Court in January 1991, and is the longest serving justice on the
+  # court." "SUPREME COURT - Justice Position #04 ... Charles W. Johnson
+  # 2,850,924 97.72%" (2020 results). Term computed: 2021-01-11 (sworn in
+  # that day, 2021 program) to 2027-01-11, when his successor's term begins.
+  - id: 425c25e6-8d6b-49a9-a64a-c28e72e13b81
+    office: supreme-court
+    seat: Position 4
+    name: Charles W. Johnson
+    took_office_on: 1991-01-14
+    terms:
+      - began_on: 2021-01-11
+        ends_on: 2027-01-11
+    sources:
+      - https://www.courts.wa.gov/content/publicUpload/Supreme%20Court%20News/2021%20Swearing%20In%20Program.PDF
+      - https://results.vote.wa.gov/results/20201103/supreme-court-justice-position-04.html
+      - https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=johnson
+
+  # Position 4, holder-elect. The official results data: "Supreme Court -
+  # Justice Position #04 ... Ian Birk 1431306 ... Sean O'Donnell 1468120".
+  # The signed canvass misprints this contest as a second "Supreme Court –
+  # Justice Position 3 (6-year term) Ian Birk Nonpartisan 1,431,306 Sean
+  # O’Donnell Nonpartisan 1,468,120 WRITE-IN 9,803" (page 8); its figures
+  # match the results data's Position #04, and Position 3's own line is on
+  # page 7 with other candidates, so the contest is Position 4. Certified
+  # 2026-12-03 in that canvass. Name as printed in the canvass.
+  # took_office_on and the term, 2027-01-11 to 2033-01-10, are computed from
+  # the second-Monday rule.
+  - id: 8cc1b7bb-0ea0-40c2-b8b5-bf295f2d4a40
+    office: supreme-court
+    seat: Position 4
+    name: Sean O'Donnell
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2033-01-10
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://results.votewa.gov/results/public/api/elections/washington/20261103/data
+      - https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf
+
+  # Position 5. Appointed by Governor Ferguson to replace Barbara Madsen:
+  # "Theo Angelis Washington State Supreme Court 03/09/2026 04/04/2026
+  # Justice Barbara Madsen" (Governor's table); "Angelis will succeed
+  # Justice Barbara Madsen following her retirement on April 3. His
+  # appointment will be effective the following day." (Governor's release
+  # of 2026-03-09). His bio: "began serving on the Washington Supreme Court
+  # on April 4, 2026". "Madsen’s current term expires in January 2029."
+  # (court release of 2026-02-02); Madsen won Position 5 in 2022.
+  #
+  # 2026 (decision by Joe, 2026-12-06): he won "the remainder of the
+  # unexpired term" (Art. IV, Sec. 3): "Supreme Court – Justice Position 5
+  # (2-year unexpired term) Theo Angelis Nonpartisan 1,630,194 Dave Larson
+  # Nonpartisan 1,286,639" (canvass, page 8; certified 2026-12-03). His oath
+  # day for the elected term is not published, so he has one row with one
+  # term, from his appointment day to 2029-01-08 (second Monday in January
+  # 2029, computed). Hand check: his oath day for the elected term.
+  - id: 26486432-2fce-455d-97fe-acba2e840a93
+    office: supreme-court
+    seat: Position 5
+    name: Theodore J. Angelis
+    took_office_on: 2026-04-04
+    terms:
+      - began_on: 2026-04-04
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://governor.wa.gov/official-actions/judicial-appointments/judicial-appointments-date
+      - https://governor.wa.gov/news/2026/governor-ferguson-appoints-theo-angelis-washington-state-supreme-court
+      - https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=angelis
+      - https://www.courts.wa.gov/newsinfo/?fa=newsinfo.pressdetail&newsid=53931
+      - https://results.vote.wa.gov/results/20221108/supreme-court-justice-position-05.html
+      - https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf
+      - https://results.votewa.gov/results/public/api/elections/washington/20261103/data
+
+  # Position 6. "Justice G. Helen Pierre-Whitener April 24, 2020" (2021
+  # program, page 9). "Justice G. Helen Whitener (she/her) was initially
+  # appointed in April 2020 and subsequently elected twice by the voters to
+  # the Washington State Supreme Court." (bio). She won the unexpired term
+  # in 2020 ("Richard S. Serns 1,140,338 33.31% G. Helen Whitener 2,263,513
+  # 66.12%") and the full term in 2022 ("SUPREME COURT - Justice Position
+  # #06 ... G. Helen Whitener 1,918,080 97.82%"). Term computed: 2023-01-09
+  # to 2029-01-08.
+  - id: 208ab2ad-4166-4db2-b521-0dc135e951d0
+    office: supreme-court
+    seat: Position 6
+    name: G. Helen Whitener
+    took_office_on: 2020-04-24
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.courts.wa.gov/content/publicUpload/Supreme%20Court%20News/2021%20Swearing%20In%20Program.PDF
+      - https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=Whitener
+      - https://results.vote.wa.gov/results/20221108/supreme-court-justice-position-06.html
+      - https://results.vote.wa.gov/results/20201103/supreme-court-justice-position-06.html
+
+  # Position 7, re-elected 2026; Chief Justice by the court's choice (a
+  # note, not a seat: see the office). "Justice Debra L. Stephens January 1,
+  # 2008" (2021 program, page 9); "has been a member of the Washington State
+  # Supreme Court since January 2008 and began serving a second time as the
+  # Court's Chief Justice in January 2025" (bio). "SUPREME COURT - Justice
+  # Position #07 ... Debra L. Stephens 2,852,879 97.91%" (2020 results).
+  # 2026: "Supreme Court – Justice Position 7 (6-year term) Debra L.
+  # Stephens Nonpartisan 1,854,147 Todd A. Bloom Nonpartisan 1,060,801"
+  # (canvass, page 8; certified 2026-12-03). One row, two terms, both
+  # computed: 2021-01-11 (sworn in that day, 2021 program) to 2027-01-11,
+  # and 2027-01-11 to 2033-01-10.
+  - id: 2241c285-9698-4661-8bf2-135d94ffd607
+    office: supreme-court
+    seat: Position 7
+    name: Debra L. Stephens
+    took_office_on: 2008-01-01
+    terms:
+      - began_on: 2021-01-11
+        ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2033-01-10
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.courts.wa.gov/content/publicUpload/Supreme%20Court%20News/2021%20Swearing%20In%20Program.PDF
+      - https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=stephens
+      - https://results.vote.wa.gov/results/20201103/supreme-court-justice-position-07.html
+      - https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf
+      - https://results.votewa.gov/results/public/api/elections/washington/20261103/data
+
+  # Position 8. "Justice Steven C. González began his service on the
+  # Supreme Court on January 1, 2012." (bio). "Justice Steven C. González
+  # joined the Supreme Court in January, 2012, and won contested races for
+  # six-year terms that began in 2013, 2019 and an uncontested election for
+  # 2025." (court release of 2025-01-10). "SUPREME COURT - Justice Position
+  # #08 ... Steve Gonzalez 2,564,372 97.64%" (2024 results). Term computed:
+  # 2025-01-13 (sworn in that day, release) to 2031-01-13.
+  - id: c88074fa-51d7-4854-8483-f1542c041079
+    office: supreme-court
+    seat: Position 8
+    name: Steven C. González
+    took_office_on: 2012-01-01
+    terms:
+      - began_on: 2025-01-13
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=gonzalez
+      - https://www.courts.wa.gov/newsinfo/?fa=newsinfo.pressdetail&newsid=51618
+      - https://results.vote.wa.gov/results/20241105/supreme-court-justice-position-08.html
+
+  # Position 9. "Justice Sheryl Gordon McCloud. January 1, 2013" (2021
+  # program, page 9: "dates they began their service"). took_office_on is
+  # that stated day; the second-Monday rule would give 2013-01-14 for the
+  # full term she won in 2012 ("first elected to the Washington Supreme
+  # Court in 2012 ... The people of Washington have reelected her twice since
+  # then", bio), and no page read explains the difference. "SUPREME COURT -
+  # Justice Position #09 ... Sheryl Gordon McCloud 2,534,783 97.48%" (2024
+  # results). Term computed: 2025-01-13 (sworn in that day, court release of
+  # 2025-01-10) to 2031-01-13.
+  - id: f4d741b0-5e57-477b-b3dc-c7056fd99053
+    office: supreme-court
+    seat: Position 9
+    name: Sheryl Gordon McCloud
+    took_office_on: 2013-01-01
+    terms:
+      - began_on: 2025-01-13
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.courts.wa.gov/content/publicUpload/Supreme%20Court%20News/2021%20Swearing%20In%20Program.PDF
+      - https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=gordon_mccloud
+      - https://results.vote.wa.gov/results/20241105/supreme-court-justice-position-09.html
+      - https://www.courts.wa.gov/newsinfo/?fa=newsinfo.pressdetail&newsid=51618

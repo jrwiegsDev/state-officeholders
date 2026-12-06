@@ -117,6 +117,7 @@
 # of appeals judge, circuit court judge, state senator, state representative
 # to the assembly and district attorney." So Wisconsin has no elected
 # comptroller, auditor, agriculture, insurance, labor or land commissioner.
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch10-wi.md.
 state: WI
 
 offices:
@@ -400,6 +401,91 @@ offices:
       - https://docs.legis.wisconsin.gov/statutes/statutes/4.pdf
       - https://docs.legis.wisconsin.gov/document/statutes/13.02
 
+  # Pass 2: commissions and courts (read 2026-12-06). Wisconsin elects one
+  # such body, the Supreme Court. It elects no commission:
+  # - Public Service Commission: appointed. "Each commissioner of the public
+  #   service commission shall be nominated by the governor, and with the
+  #   advice and consent of the senate appointed, for a 6-year term expiring
+  #   on March 1 of the odd-numbered years." (Wis. Stat. 15.06(1)(c)1.,
+  #   https://docs.legis.wisconsin.gov/statutes/statutes/15.pdf). The PSC
+  #   agrees: "Commissioners are appointed by the Governor and confirmed by
+  #   the State Senate for staggered, six-year terms."
+  #   (https://psc.wi.gov/Pages/AboutPSC/Commissioners.aspx). So no office.
+  # - Commissioner of Railroads: appointed. "The commissioner of railroads
+  #   shall be nominated by the governor, and with the advice and consent of
+  #   the senate appointed, for a 6-year term expiring on March 1 of an
+  #   odd-numbered year." (Wis. Stat. 15.06(1)(ar), same PDF). So no office.
+  # Wisconsin has no separate criminal high court: the Supreme Court "has
+  # appellate jurisdiction over all courts" (Art. VII, Sec. 3(2),
+  # https://docs.legis.wisconsin.gov/document/wisconsinconstitution/VII,3).
+
+  # "The supreme court shall have 7 members who shall be known as justices of
+  # the supreme court. Justices shall be elected for 10-year terms of office
+  # commencing with the August 1 next succeeding the election. Only one
+  # justice may be elected in any year." (Art. VII, Sec. 4(1)). "The term of
+  # office of an elected justice of the supreme court commences on the August
+  # 1 next succeeding the justice's election." (Wis. Stat. 751.01,
+  # https://docs.legis.wisconsin.gov/statutes/statutes/751.pdf). So the seats
+  # are staggered, one per year.
+  #
+  # Spring (April) election, never November: "There shall be no election for
+  # a justice or judge at the partisan general election for state or county
+  # officers, nor within 30 days either before or after such election." (Art.
+  # VII, Sec. 9). "'Spring election' means the election held on the first
+  # Tuesday in April to elect judicial, educational and municipal officers"
+  # (Wis. Stat. 5.02(21)). The next election is 2027-04-06 (Ziegler's seat;
+  # computed from 5.02(21)), and that term begins 2027-08-01 (751.01).
+  #
+  # Ballot: nonpartisan. "No party designation may appear on the official
+  # ballot." (Wis. Stat. 5.60(1)(ar),
+  # https://docs.legis.wisconsin.gov/statutes/statutes/5.pdf). Selection:
+  # contested for every race, incumbents included; Wisconsin has no retention
+  # vote. The court: "The Supreme Court is composed of seven justices, elected
+  # to 10-year terms in statewide, non-partisan April elections. Vacancies are
+  # filled by gubernatorial appointment and the appointee is required to stand
+  # for election to a full 10-year term during the next spring election that
+  # another justice isn't already on the ballot."
+  # (https://www.wicourts.gov/courts/supreme/justices/index.htm). The Blue
+  # Book: "They are chosen in statewide elections on the nonpartisan April
+  # ballot and take office on the following August 1."
+  # (https://legis.wisconsin.gov/lrb/media/mhfnakbt/2025060-judiciary.pdf).
+  #
+  # Statewide, with no districts and no numbered or named seats, so holders
+  # carry no district and no seat.
+  #
+  # Chief Justice: chosen by the justices, not by voters, so a note, not a
+  # seat. "The chief justice of the supreme court shall be elected for a term
+  # of 2 years by a majority of the justices then serving on the court" (Art.
+  # VII, Sec. 4(2)). Jill J. Karofsky since 2025-07-01, for the chief's term
+  # "which runs through April 30, 2027" (court release,
+  # https://www.wicourts.gov/news/view.jsp?id=1717).
+  #
+  # Holders curated: Open States lists no Wisconsin justice in
+  # data/wi/executive (only Josh Kaul, Meagan Wolfe, Sara J. Rodriguez and
+  # Tony Evers; checked 2026-12-06).
+  #
+  # The action page loaded 2026-12-06 (HTTP 200): "Search for opinions ...
+  # Opinions released since September 1995 are available on this site."
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: contested
+    term_years: 10
+    holders_from: curated
+    sources:
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/VII,4
+      - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/VII,9
+      - https://www.wicourts.gov/courts/supreme/justices/index.htm
+      - https://docs.legis.wisconsin.gov/statutes/statutes/5.pdf
+      - https://docs.legis.wisconsin.gov/statutes/statutes/751.pdf
+      - https://legis.wisconsin.gov/lrb/media/mhfnakbt/2025060-judiciary.pdf
+      - https://www.wicourts.gov/courts/supreme/about.htm
+    actions:
+      - label: Search Wisconsin Supreme Court opinions
+        url: https://www.wicourts.gov/opinions/sopinion.htm
+
 holders:
   # Current partisan terms end 2027-01-04, computed from Wis. Stat.
   # 8.25(4)(b)2 ("on the first Monday of January, next succeeding the
@@ -493,3 +579,205 @@ holders:
       - https://dpi.wi.gov/statesupt/about
       - https://elections.countyofdane.com/Election-Result/179
       - https://elections.countyofdane.com/Election-Result/130
+
+  # ---- Supreme Court (pass 2, 2026-12-06) ----
+  # The seven justices, from the body of the court's Justices page
+  # (https://www.wicourts.gov/courts/supreme/justices/index.htm, read
+  # 2026-12-06): "Chief Justice Karofsky Justice Ziegler Justice Dallet
+  # Justice Hagedorn Justice Protasiewicz Justice Crawford Justice Taylor".
+  # (The site's header menu is years out of date; the page body is current.)
+  # No vacancy and no appointment in 2026.
+  # No party on any row: the ballot is nonpartisan (Wis. Stat. 5.60(1)(ar);
+  # Dane County's official canvasses print "(Non)"). No seat labels:
+  # Wisconsin does not number or name the seats.
+  # Terms: each runs "through July 31" of its tenth year, and a term's
+  # ends_on is the day after its last day, so every term here ends on August
+  # 1, the day the next term begins. Term ends are computed from Art. VII,
+  # Sec. 4(1) ("10-year terms of office commencing with the August 1 next
+  # succeeding the election") except Ziegler's and Taylor's, which the court
+  # states.
+  # Next elections are computed: each seat is next filled at the spring
+  # election ("the first Tuesday in April", Wis. Stat. 5.02(21)) of its term's
+  # last year, since a term begins "the August 1 next succeeding the
+  # justice's election" (751.01). All are contested races (no retention vote
+  # in Wisconsin). No two fall in one year, which fits "Only one justice may
+  # be elected in any year". A vacancy would move a seat's date (8.50(4)(f)).
+  # Certification: the statewide canvasses for 2025 and 2026 are on
+  # elections.wi.gov, which answered pass 1 with a Cloudflare challenge, so
+  # they were not read (hand check). Both winners listed (Crawford, Taylor)
+  # are already seated, as the court's own pages state, so neither waits on
+  # the canvass.
+  # 2026: the seat was on the 2026-04-07 spring ballot. Justice Rebecca
+  # Grassl Bradley did not run; her term ended 2026-07-31, so she is not
+  # listed. Chris Taylor won it over Maria S. Lazar and took office
+  # 2026-08-01, so there is no holder-elect. No spring primary was held: only
+  # two candidates filed (Wis. Stat. 8.11(3)), and Dane County's 2026 spring
+  # primary canvass has no Supreme Court race
+  # (https://elections.countyofdane.com/Election-Result/187).
+  # Ids: Open States lists only Chris Taylor, in data/wi/retired (from her
+  # Assembly service), so she keeps that id. None of the other six is in
+  # data/wi/executive, legislature or retired, and none was a pass 1 holder
+  # here, so their ids were minted 2026-12-06.
+
+  # Chief Justice by vote of the court since 2025-07-01 (see the office); a
+  # note, not a seat. "Chief Justice Jill J. Karofsky was elected to the
+  # Wisconsin Supreme Court on April 7, 2020 and took office August 1, 2020."
+  # (biography). Term 2020-08-01 to 2030-07-31 (ends_on 2030-08-01),
+  # computed from Art. VII, Sec. 4(1). Next election 2030-04-02, computed
+  # (first Tuesday in April 2030, 5.02(21)), contested.
+  - id: 6df83e9f-6423-47ca-b889-23c7c6bda349
+    office: supreme-court
+    name: Jill J. Karofsky
+    took_office_on: 2020-08-01
+    terms:
+      - began_on: 2020-08-01
+        ends_on: 2030-08-01
+    next_election: 2030-04-02
+    next_election_kind: contested
+    sources:
+      - https://www.wicourts.gov/courts/supreme/justices/karofsky.htm
+      - https://www.wicourts.gov/news/view.jsp?id=1717
+
+  # "Justice Annette Kingsland Ziegler was elected to the Wisconsin Supreme
+  # Court in 2007 and reelected in 2017. ... Her current term expires July
+  # 31, 2027." (biography). "Ziegler won election to a 10-year term in April,
+  # and took the oath of office in a small ceremony in Washington County on
+  # August 1." (court release, 2007-11-28), so took_office_on 2007-08-01. The
+  # current term's start, 2017-08-01, is computed from Art. VII, Sec. 4(1);
+  # its end is stated (July 31, 2027, so ends_on 2027-08-01). Chief Justice
+  # 2021-05-01 to 2025-04-30 (biography). No next election on her row: "I
+  # will, therefore, not be seeking reelection to the Wisconsin Supreme Court
+  # in 2027" (court release, 2026-03-09,
+  # https://www.wicourts.gov/news/view.jsp?id=1750). Her seat is open at the
+  # 2027-04-06 spring election (computed from 5.02(21)), with a spring
+  # primary on 2027-02-16 if more than two candidates file (computed from
+  # 5.02(22), "the 3rd Tuesday in February"); the new term begins 2027-08-01
+  # (751.01).
+  - id: 1142d30b-42c1-49c8-b252-d082da085e8d
+    office: supreme-court
+    name: Annette Kingsland Ziegler
+    took_office_on: 2007-08-01
+    terms:
+      - began_on: 2017-08-01
+        ends_on: 2027-08-01
+    sources:
+      - https://www.wicourts.gov/courts/supreme/justices/ziegler.htm
+      - https://www.wicourts.gov/news/view.jsp?id=57
+      - https://www.wicourts.gov/news/view.jsp?id=1750
+
+  # "Justice Rebecca Frank Dallet was elected to the Wisconsin Supreme Court
+  # on April 3, 2018." (biography). "She remained on the circuit court bench
+  # until she officially took office on the Supreme Court, effective Aug. 1.
+  # Dallet replaces former Justice Michael J. Gableman, who did not seek
+  # re-election." (court release, 2018-08-07). Term 2018-08-01 to 2028-07-31
+  # (ends_on 2028-08-01), computed from Art. VII, Sec. 4(1). Next election
+  # 2028-04-04, computed (5.02(21)), contested.
+  - id: 6d2bd35a-5409-47d5-8240-aa3750a937a5
+    office: supreme-court
+    name: Rebecca Frank Dallet
+    took_office_on: 2018-08-01
+    terms:
+      - began_on: 2018-08-01
+        ends_on: 2028-08-01
+    next_election: 2028-04-04
+    next_election_kind: contested
+    sources:
+      - https://www.wicourts.gov/courts/supreme/justices/dallet.htm
+      - https://www.wicourts.gov/news/view.jsp?id=1018
+
+  # "Justice Brian Hagedorn was elected to the Wisconsin Supreme Court in
+  # April 2019." (biography). "Hagedorn was officially sworn into office on
+  # Aug. 1, the first day of his 10-year term on the Supreme Court." (court
+  # release, 2019-08-15). Term 2019-08-01 to 2029-07-31 (ends_on
+  # 2029-08-01), computed from Art. VII, Sec. 4(1). Next election 2029-04-03,
+  # computed (5.02(21)), contested.
+  - id: 61abdc8b-6c32-465f-8cab-4b7de7e76904
+    office: supreme-court
+    name: Brian Hagedorn
+    took_office_on: 2019-08-01
+    terms:
+      - began_on: 2019-08-01
+        ends_on: 2029-08-01
+    next_election: 2029-04-03
+    next_election_kind: contested
+    sources:
+      - https://www.wicourts.gov/courts/supreme/justices/hagedorn.htm
+      - https://www.wicourts.gov/news/view.jsp?id=1117
+
+  # "Justice Janet C. Protasiewicz was elected to the Wisconsin Supreme Court
+  # on April 4, 2023 and took office on August 1, 2023." (biography).
+  # "Protasiewicz was elected April 4 to a 10-year term on Supreme Court to
+  # fill the vacancy created by the July 31 retirement of Justice Patience
+  # Drake Roggensack." (court release, 2023-08-01). Term 2023-08-01 to
+  # 2033-07-31 (ends_on 2033-08-01), computed from Art. VII, Sec. 4(1). Next
+  # election 2033-04-05, computed (5.02(21)), contested.
+  - id: 331ec322-df1c-4793-8667-e945812265dc
+    office: supreme-court
+    name: Janet C. Protasiewicz
+    took_office_on: 2023-08-01
+    terms:
+      - began_on: 2023-08-01
+        ends_on: 2033-08-01
+    next_election: 2033-04-05
+    next_election_kind: contested
+    sources:
+      - https://www.wicourts.gov/courts/supreme/justices/protasiewicz.htm
+      - https://www.wicourts.gov/news/view.jsp?id=1575
+
+  # Winner of the 2025-04-01 spring election, listed because the court's own
+  # release states she was elected and has taken office: "Justice Susan
+  # Crawford was sworn in during a public ceremony at the state Capitol
+  # Rotunda on Friday, August 1, 2025 ... Crawford was elected April 1 to a
+  # 10-year term on the Supreme Court to the seat formerly held by Chief
+  # Justice Ann Walsh Bradley, who retired upon the end of her term on July
+  # 31." (court release). County totals only, from Dane County's official
+  # canvass: "Justice of the Supreme Court - Official Canvass ... Brad Schimel
+  # (Non) 18.3% 52,372 Susan Crawford (Non) 81.7% 234,129". The statewide
+  # canvass is a hand check (see above). Term 2025-08-01 to 2035-07-31
+  # (ends_on 2035-08-01), computed from Art. VII, Sec. 4(1). Next election
+  # 2035-04-03, computed (5.02(21)), contested.
+  - id: fa214519-d904-4985-9d58-fab326d3db89
+    office: supreme-court
+    name: Susan M. Crawford
+    took_office_on: 2025-08-01
+    terms:
+      - began_on: 2025-08-01
+        ends_on: 2035-08-01
+    next_election: 2035-04-03
+    next_election_kind: contested
+    sources:
+      - https://www.wicourts.gov/news/view.jsp?id=1725
+      - https://www.wicourts.gov/courts/supreme/justices/crawford.htm
+      - https://elections.countyofdane.com/Election-Result/179
+
+  # Winner of the 2026-04-07 spring election, listed because the court's own
+  # pages state she was elected and has taken office: "Justice Chris Taylor
+  # was elected to the Wisconsin Supreme Court on April 7, 2026, and took
+  # office on August 1, 2026." (biography). "Justice Taylor was elected April
+  # 7 to a 10-year term on the Supreme Court. Her term began August 1,
+  # succeeding Justice Rebecca Grassl Bradley, who did not seek re-election.
+  # ... Her Supreme Court term runs through July 31, 2036." (court release,
+  # 2026-08-14). So the term is stated: 2026-08-01 to 2036-07-31 (ends_on
+  # 2036-08-01). County totals only, from Dane County's official canvass:
+  # "Justice of the Supreme Court - Official Canvass ... Chris Taylor (Non)
+  # 83.8% 166,399 Maria S. Lazar (Non) 16.1% 32,008". The statewide canvass
+  # (due by 2026-05-15, Wis. Stat. 7.70(3)(a)) is a hand check (see above).
+  # Next election 2036-04-01, computed (5.02(21)), contested.
+  # Id: Open States' retired file
+  # Chris-Taylor-eff30a57-ab8b-4074-841f-0666f69b6e50.yml (Assembly district
+  # 76, ended 2020-12-31) is the same person: her court biography says she
+  # "served in the Wisconsin State Assembly from 2011 to 2020". So she keeps
+  # that id.
+  - id: eff30a57-ab8b-4074-841f-0666f69b6e50
+    office: supreme-court
+    name: Chris Taylor
+    took_office_on: 2026-08-01
+    terms:
+      - began_on: 2026-08-01
+        ends_on: 2036-08-01
+    next_election: 2036-04-01
+    next_election_kind: contested
+    sources:
+      - https://www.wicourts.gov/courts/supreme/justices/taylor.htm
+      - https://www.wicourts.gov/news/view.jsp?id=1779
+      - https://elections.countyofdane.com/Election-Result/190

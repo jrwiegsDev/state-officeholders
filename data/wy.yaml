@@ -107,6 +107,8 @@
 # 22-2-105(a)(ii), so Wyoming has no elected lieutenant governor, attorney
 # general, comptroller (the Auditor serves as comptroller), or insurance,
 # agriculture, labor or land commissioner.
+#
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch10-wy.md.
 state: WY
 
 offices:
@@ -308,6 +310,106 @@ offices:
       - https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf
       - https://wyoleg.gov/statutes/compress/Title22.pdf
       - https://wyoleg.gov/statutes/compress/Title28.pdf
+
+  # Pass 2: commissions and courts, from research/incoming/p2-batch10-wy.md
+  # (read 2026-12-06).
+  #
+  # Wyoming elects no commission, so none is an office here. Left out because
+  # it is appointed:
+  # - Public Service Commission (utilities): "There is created a commission
+  #   separate from the state board of equalization to which it has been
+  #   joined which is known as the 'public service commission of Wyoming'.
+  #   The commission shall consist of three (3) members appointed by the
+  #   governor, by and with the advice and consent of the senate. Not more
+  #   than seventy-five percent (75%) of the members of the commission shall
+  #   at any time be members of the same political party." (W.S. 37-2-101(a),
+  #   https://wyoleg.gov/statutes/compress/Title37.pdf). The commission's own
+  #   page agrees: "Governor Gordon appointed Mike Robinson to the Public
+  #   Service Commission effective March 1, 2019 ... Term Expires March 1,
+  #   2029" (https://psc.wyo.gov/about-us/commissioners).
+  # - Oil and Gas Conservation Commission: "The governor, director of the
+  #   office of state lands and investments, the state geologist and two (2)
+  #   additional members from the public at large who shall be appointed by
+  #   the governor, by and with the consent of the state senate ... shall
+  #   comprise the commission." (W.S. 30-5-103(a),
+  #   https://wyoleg.gov/statutes/compress/Title30.pdf). Voters elect the
+  #   Governor, not the body.
+  # The 2026 Offices Up for Election sheet lists no commission
+  # (https://sos.wyo.gov/Elections/Docs/2026/2026_Offices_Up_for_Election.pdf).
+
+  # "The supreme court of the state shall consist of not less than three nor
+  # more than five justices as may be determined by the legislature. The
+  # justices of the court shall elect one of their number to serve as chief
+  # justice for such term and with such authority as shall be prescribed by
+  # law." (Const. Art. 5, Sec. 4(a),
+  # https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf). "The supreme
+  # court of Wyoming shall consist of five (5) justices. The justices shall
+  # choose one (1) of their number to serve as chief justice, who shall serve
+  # at the pleasure of a majority of the court." (W.S. 5-2-102,
+  # https://wyoleg.gov/statutes/compress/Title05.pdf). So five seats, and the
+  # Chief Justice is not a seat voters fill: Lynne Boomgaarden holds the post
+  # (see her row), as a note only.
+  #
+  # Selection: retention. Appointment: "A vacancy in the office of justice of
+  # the supreme court or judge of any district court ... shall be filled by a
+  # qualified person appointed by the governor from a list of three nominees
+  # that shall be submitted by the judicial nominating commission." (Art. 5,
+  # Sec. 4(b)). First retention: "Each justice or judge selected under these
+  # provisions shall serve for one year after his appointment and until the
+  # first Monday in January following the next general election after the
+  # expiration of such year. He shall, at such general election, stand for
+  # retention in office ... The electorate of the whole state shall vote on
+  # the question of retention or rejection of justices of the supreme court"
+  # (Sec. 4(g)). Later terms: "The terms of supreme court justices shall be
+  # eight years" (Sec. 4(f)), with a retention vote "at the general election
+  # next held before the expiration of each term" (Sec. 4(g)). Ballot: "the
+  # appropriate electorate shall vote upon a nonpartisan judicial ballot on
+  # the question of retention in or rejection from office of such justice or
+  # judge, and if a majority of those voting on the question vote
+  # affirmatively, the justice or judge shall be elected to serve the
+  # succeeding term prescribed by law." (Sec. 4(h)). Nonpartisan ballots
+  # "shall contain no political party designations" (W.S. 22-6-123), and the
+  # ballot form is "Shall Justice John Roe be retained in office? Yes__ No__"
+  # (22-6-126(a)); "At every general election to the retention of a justice
+  # or justices of the Wyoming supreme court for unexpired balances of or new
+  # eight (8) year terms shall be submitted to the electorate of the entire
+  # state as necessary." (22-2-105(a)(iv),
+  # https://wyoleg.gov/statutes/compress/Title22.pdf). No justice ever faces
+  # an opponent, and no party appears; the SOS candidate files leave "Party
+  # Affiliation" blank for every justice.
+  #
+  # Statewide, with no seat labels. The SOS candidate files code the
+  # justices "SC-01" and "SC-02", but those are that year's ballot slots, not
+  # seats: Kate Fox was SC-01 in 2024 and her successor Hill SC-02 in 2026.
+  # The 2026 sheet prints only names: "Supreme Court – (8 year term) Robert
+  # C. Jarosh Bridget Hill"
+  # (https://sos.wyo.gov/Elections/Docs/2026/2026_Offices_Up_for_Election.pdf).
+  #
+  # Terms run between first Mondays in January: Sec. 4(g) above, and "All
+  # state and county officers elected at a general election shall assume
+  # their offices on the first Monday in January next following their
+  # election." (W.S. 22-2-107). Mandatory retirement: "The office of every
+  # such justice and judge shall become vacant when the incumbent reaches the
+  # age of seventy (70) years" (Art. 5, Sec. 5; also W.S. 5-1-106(a)). No
+  # departure date is computed from it.
+  #
+  # The court's own sites (www.wyocourts.gov, wyocourts.gov,
+  # courts.state.wy.us) answer robots.txt with HTTP 403, so nothing there was
+  # read and no action link could be confirmed (hand check); no actions.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 5
+    ballot: nonpartisan
+    selection: retention
+    term_years: 8
+    holders_from: curated
+    sources:
+      - https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf
+      - https://wyoleg.gov/statutes/compress/Title05.pdf
+      - https://wyoleg.gov/statutes/compress/Title22.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/2026_Offices_Up_for_Election.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Judicial_Summary.pdf
 
 holders:
   # Term dates are computed from W.S. 22-2-107 ("on the first Monday in
@@ -513,3 +615,191 @@ holders:
     sources:
       - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf
       - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf
+
+  # Supreme Court (pass 2). The five justices, rebuilt from the
+  # Legislature's House Journals (wyoleg.gov), the Governor's releases
+  # (governor.wyo.gov, read in a rendered page) and the Secretary of State's
+  # judicial retention summaries and candidate files (sos.wyo.gov). The
+  # court's own sites refuse at robots.txt (see the office), and the State
+  # Government Directory's court page (directory.wyo.gov) still lists Fox,
+  # Davis and Kautz, years out of date, so it is not used. No party
+  # (nonpartisan ballot). No seat labels (see the office).
+  #
+  # Still serving? The Legislature's 2026-02-09 joint session lists exactly
+  # these five: "The Honorable Bridget Hill, Justice", "The Honorable Robert
+  # Jarosh, Justice", "The Honorable John G. Fenn, Justice", "The Honorable
+  # Kari Gray, Justice" and "The Honorable Lynne Boomgaarden, Chief Justice
+  # of the Supreme Court of Wyoming" (https://wyoleg.gov/2026/HouseJournal.pdf,
+  # PDF p. 9). Since then Hill and Jarosh filed for retention (06/01/2026 and
+  # 07/13/2026, SOS 2026 candidate file) and were retained, and the
+  # Governor's 2026 releases (read through 2026-12-03) show no Supreme Court
+  # vacancy or appointment. So all five are carried as current; the court's
+  # roster is a hand check.
+  #
+  # Changes since 2024 (no rows for those who left): Justice Keith Kautz
+  # retired in March 2024 at 70 and Jarosh took his seat; Chief Justice Kate
+  # Fox retired in spring 2025 at 70, Hill took her seat on 2025-05-28, and
+  # Boomgaarden succeeded her as Chief Justice.
+  #
+  # Terms, computed: every term starts and ends on a first Monday in January
+  # (Art. 5, Sec. 4(g) and (h); W.S. 22-2-107, quoted at the office), and a
+  # retained term runs eight years (Sec. 4(f)). No official page read states
+  # any justice's term dates. Next elections, computed: the first retention
+  # is the general election after the first year in office ends, later ones
+  # "at the general election next held before the expiration of each term"
+  # (Sec. 4(g)), on "the Tuesday next following the first Monday in November
+  # of each even-numbered year" (W.S. 22-2-104(a)).
+  #
+  # 2026 retentions (Hill, Jarosh): "Statewide Judicial Retentions Official
+  # Summary Wyoming General Election - November 3, 2026"
+  # (https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Judicial_Summary.pdf).
+  # Taken as certified on the State Canvassing Board's minutes: "He continued
+  # by requesting the board review the summaries of the 21 judicial retention
+  # elections, noting all judges up for retention votes were retained."
+  # (page 3), and its signed certificate, "We hereby affix our signatures
+  # this 10th day of November" (page 6)
+  # (https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf;
+  # scanned, read by eye in a rendered page; hand check). Same person, same
+  # seat: one row with two terms, no separate holder-elect row.
+  #
+  # Ids: Open States lists none of the five in data/wy (executive has only
+  # Chuck Gray, Keith Kautz and Mark Gordon; legislature and retired have no
+  # match; the retired "Chuck Gray" is the former legislator, not Justice
+  # Kari Gray; checked 2026-12-06), so each id is new.
+
+  # Chief Justice (chosen by the justices, W.S. 5-2-102; a note, not a
+  # seat): "The Honorable Lynne Boomgaarden, Chief Justice of the Supreme
+  # Court of Wyoming" (House Journal 2026, 2026-02-09, PDF p. 9). Fox had
+  # announced: "Justice Boomgaarden will be taking over as Chief Justice"
+  # (https://wyoleg.gov/2025/HouseJournal.pdf, PDF p. 32); the day she took
+  # over was not found. Retained 2020-11-03: "Statewide Judicial Retentions
+  # Official Summary Wyoming General Election - November 3, 2020 ... Total
+  # 192,461 45,562 ... Justice of the Supreme Court Lynne Boomgaarden" (page
+  # 1, Yes and No). took_office_on is left out: her first retention in 2020
+  # puts the appointment between about November 2017 and November 2019, and
+  # no readable official page gives the day. Term 2021-01-04 to 2029-01-01
+  # and next retention 2028-11-07 computed (see above).
+  - id: 39aaa7c8-4bc5-4b91-99bd-60740aa8c9cf
+    office: supreme-court
+    name: Lynne Boomgaarden
+    terms:
+      - began_on: 2021-01-04
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://sos.wyo.gov/Elections/Docs/2020/Results/General/2020_General_Statewide_Judicial_Summary.pdf
+      - https://sos.wyo.gov/Elections/Docs/2020/2020_General_Election_Candidates.csv
+      - https://wyoleg.gov/2026/HouseJournal.pdf
+      - https://wyoleg.gov/2025/HouseJournal.pdf
+
+  # Retained 2020-11-03: "Justice of the Supreme Court Kari Jo Gray", the
+  # second set of columns on the 2020 summary (189,835 Yes, 46,732 No, page
+  # 1). Name as the 2020 ballot prints it ("Kari Jo Gray", candidate file);
+  # the 2026 House Journal writes "The Honorable Kari Gray, Justice of the
+  # Wyoming Supreme Court" (PDF p. 9). took_office_on is left out, as for
+  # Boomgaarden (appointed between about November 2017 and November 2019;
+  # day not found). Term 2021-01-04 to 2029-01-01 and next retention
+  # 2028-11-07 computed (see above).
+  - id: 78748bd5-9c15-4aa8-94c2-b2abf45160df
+    office: supreme-court
+    name: Kari Jo Gray
+    terms:
+      - began_on: 2021-01-04
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://sos.wyo.gov/Elections/Docs/2020/Results/General/2020_General_Statewide_Judicial_Summary.pdf
+      - https://sos.wyo.gov/Elections/Docs/2020/2020_General_Election_Candidates.csv
+      - https://wyoleg.gov/2026/HouseJournal.pdf
+
+  # "Governor Mark Gordon has appointed John G. Fenn to the Wyoming Supreme
+  # Court. Fenn's appointment fills the open seat left by the retirement of
+  # Justice Michael Davis. ... Fenn's appointment is effective January 17,
+  # 2022." (Governor's release of December 02, 2021, read in a rendered
+  # page). That states took_office_on. Retained 2024-11-05: "Wyoming General
+  # Election - November 5, 2024 Supreme Court Justice, Wyoming Supreme Court
+  # John G. Fenn Yes No ... Total 175,991 50,382" (2024 summary). Term
+  # 2025-01-06 to 2033-01-03 and next retention 2032-11-02 computed (see
+  # above).
+  - id: 9b1b9a90-b607-46ff-bd44-bc75e9bd95ba
+    office: supreme-court
+    name: John G. Fenn
+    took_office_on: 2022-01-17
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2033-01-03
+    next_election: 2032-11-02
+    next_election_kind: retention
+    sources:
+      - https://governor.wyo.gov/news-releases/governor-appoints-judge-john-fenn-to-the-wyoming-supreme-court
+      - https://sos.wyo.gov/Elections/Docs/2024/Results/General/2024_General_Statewide_Judicial_Summary.pdf
+      - https://wyoleg.gov/2026/HouseJournal.pdf
+
+  # Retained in 2026, so her row lists both terms. "Governor Mark Gordon has
+  # appointed Attorney General Bridget Hill to the Wyoming Supreme Court.
+  # Hill's appointment fills the open seat left by the retirement of Chief
+  # Justice Kate Fox. ... Hill's appointment is effective May 28, 2025."
+  # (Governor's release of April 11, 2025, read in a rendered page). That
+  # states took_office_on and her initial term's start. Initial term ends
+  # 2027-01-04, computed: "one year after his appointment and until the
+  # first Monday in January following the next general election after the
+  # expiration of such year" (Art. 5, Sec. 4(g)); the year ended 2026-05-28,
+  # and the next general election was 2026-11-03. Retained 2026-11-03:
+  # "Supreme Court Justice, Wyoming Supreme Court Bridget Hill Yes No ...
+  # Total 122,319 38,535" (2026 summary, PDF page 2); certified 2026-11-10
+  # (see above). New term 2027-01-04 to 2035-01-01 and next retention
+  # 2034-11-07 computed (see above). She left the appointed Attorney General
+  # office, which is not in this file, to join the court.
+  - id: 05d8a6a1-9ae2-4cea-89b9-95aa0a92f33f
+    office: supreme-court
+    name: Bridget Hill
+    took_office_on: 2025-05-28
+    terms:
+      - began_on: 2025-05-28
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2035-01-01
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://governor.wyo.gov/news-releases/governor-gordon-appoints-bridget-hill-to-the-wyoming-supreme-court
+      - https://governor.wyo.gov/news-releases
+      - https://wyoleg.gov/2026/HouseJournal.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Judicial_Summary.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/2026_WY_General_Election_Candidates.csv
+
+  # Retained in 2026, so his row lists both terms. He took Justice Kautz's
+  # seat in March 2024: "Justice Keith Kautz will retire from the Wyoming
+  # Supreme Court. ... But, there's good news! Rob Jarosh, will be joining
+  # the Supreme Court." (Chief Justice Fox, 2024-02-12,
+  # https://wyoleg.gov/2024/HouseJournal.pdf, PDF p. 23); "As you know
+  # Justice Kautz retired in March. Justice Jarosh has quickly gotten up to
+  # speed" (2025-01-15, https://wyoleg.gov/2025/HouseJournal.pdf, PDF p. 30).
+  # The day he took office is not on a readable official page (no
+  # Governor's release for his appointment was found), so took_office_on
+  # and his initial term's start are left out. That term ends 2027-01-04,
+  # computed from Art. 5, Sec. 4(g): any appointment between 2023-11-08 and
+  # 2025-11-03 gives a 2026 first retention, and he was on the 2026 ballot.
+  # Retained 2026-11-03: "Supreme Court Justice, Wyoming Supreme Court
+  # Robert C. Jarosh Yes No ... 119,945 38,904" (2026 summary, PDF page 3);
+  # certified 2026-11-10 (see above). New term 2027-01-04 to 2035-01-01 and
+  # next retention 2034-11-07 computed (see above). Name as the ballot
+  # prints it.
+  - id: ad9ea4b6-1482-4e6c-a357-24ccf47f1d8f
+    office: supreme-court
+    name: Robert C. Jarosh
+    terms:
+      - ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2035-01-01
+    next_election: 2034-11-07
+    next_election_kind: retention
+    sources:
+      - https://wyoleg.gov/2024/HouseJournal.pdf
+      - https://wyoleg.gov/2025/HouseJournal.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Judicial_Summary.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf
+      - https://sos.wyo.gov/Elections/Docs/2026/2026_WY_General_Election_Candidates.csv
