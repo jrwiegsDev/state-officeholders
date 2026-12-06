@@ -255,6 +255,33 @@ def test_no_district_holds_more_people_than_seats():
     assert "district 2: 2 holders serving on 2023-01-09 for 1 seats" in message
 
 
+def test_a_district_office_can_hold_a_statewide_seat():
+    holders = [holder(office="supreme-court", district="2")]
+    holders.append(holder(office="supreme-court", seat="Chief Justice"))
+
+    StateFile.model_validate(state([court(statewide_seats=1)], holders))
+
+
+def test_no_statewide_seat_holds_more_people_than_seats():
+    holders = [holder(office="supreme-court") for _ in range(2)]
+
+    message = refusal(state([court(statewide_seats=1)], holders))
+
+    assert "statewide: 2 holders serving on 2023-01-09 for 1 seats" in message
+
+
+def test_statewide_seats_needs_districts():
+    statewide = office(statewide_seats=1)
+
+    assert "statewide_seats needs districts" in refusal(state([statewide]))
+
+
+def test_a_statewide_office_s_holder_gives_no_district():
+    message = refusal(state([office()], [holder(district="1")]))
+
+    assert "give a district" in message
+
+
 def test_seats_by_district_needs_districts():
     statewide = office(seats_by_district={"1": 3})
 
