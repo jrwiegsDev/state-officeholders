@@ -123,6 +123,8 @@
 #   https://le.utah.gov/xcode/Title34A/C34A_1800010118000101.xml).
 # Art. VII, Sec. 1 (quoted above) names exactly five elected officers, so
 # Utah has no elected comptroller or land commissioner.
+#
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch09-ut.md.
 state: UT
 
 offices:
@@ -373,6 +375,132 @@ offices:
       - https://le.utah.gov/xcode/UC_1800010118000101.xml
       - https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch09-ut.md
+  # (read 2026-12-06).
+  #
+  # Utah elects no commission, so none is an office here. Left out because
+  # it is appointed:
+  # - Public Service Commission (utilities): "The commission shall be
+  #   composed of three members appointed by the governor with the advice and
+  #   consent of the Senate ... The terms of the members shall be staggered so
+  #   that one commissioner is appointed for a term of six years on March 1 of
+  #   each odd-numbered year. Not more than two members of the commission
+  #   shall belong to the same political party." (Utah Code 54-1-1.5,
+  #   https://le.utah.gov/xcode/Title54/C54_1800010118000101.xml). 54-1-1
+  #   only establishes it: "The Public Service Commission of Utah is
+  #   established as an independent agency."
+  # - Board of Oil, Gas, and Mining: "The board shall consist of seven
+  #   members appointed by the governor with the advice and consent of the
+  #   Senate" (40-6-4,
+  #   https://le.utah.gov/xcode/Title40/C40_1800010118000101.xml).
+  # Art. VII, Sec. 1 names only the five elected executives (see the top),
+  # none of them a commission.
+
+  # "The Supreme Court shall be the highest court and shall consist of at
+  # least five justices. The number of justices may be changed by statute,
+  # but no change shall have the effect of removing a justice from office."
+  # (Const. Art. VIII, Sec. 2, https://le.utah.gov/xcode/UC_1800010118000101.xml).
+  # It hears appeals from the Court of Appeals, capital cases, lawyer
+  # discipline and Judicial Conduct Commission orders, final agency action
+  # "in a formal adjudicative proceeding originating from: the Public Service
+  # Commission; the State Tax Commission ...", and district-court judgments
+  # involving "an election or voting contest; or the establishment of
+  # boundaries of political districts" (78A-3-102), and it "shall adopt rules
+  # of procedure and evidence for use in the courts of the state" (78A-3-103,
+  # https://le.utah.gov/xcode/Title78A/C78A_1800010118000101.xml).
+  #
+  # Seven seats since 2026-01-31: "The Supreme Court consists of seven
+  # justices." (78A-3-101(1), "Amended by Chapter 10, 2026 General
+  # Session"). That is S.B. 134 (2nd Sub., "Court Amendments"), whose row in
+  # the 2026 passed-bills list reads "SB0134S02 Court Amendments Wilson, C.
+  # 01/30/2026 01/31/2026 GSIGN 01/31/2026 010"
+  # (https://le.utah.gov/asp/passedbills/passedbills.asp?session=2026GS):
+  # signed and effective 2026-01-31, Laws of Utah 2026 ch. 10. The court had
+  # five justices before that.
+  #
+  # Selection: retention. "When a vacancy occurs in a court of record, the
+  # governor shall fill the vacancy by appointment from a list of at least
+  # three nominees certified to the governor by the Judicial Nominating
+  # Commission having authority over the vacancy. ... The appointment shall
+  # be effective upon approval of a majority of all members of the Senate."
+  # (Art. VIII, Sec. 8(1) and (3)). "Each appointee to a court of record
+  # shall be subject to an unopposed retention election at the first general
+  # election held more than three years after appointment. Following initial
+  # voter approval, each Supreme Court justice every tenth year ... shall be
+  # subject to an unopposed retention election at the corresponding general
+  # election. Judicial retention elections shall be held on a nonpartisan
+  # ballot in a manner provided by statute." (Art. VIII, Sec. 9). No justice
+  # ever faces an opponent, so the office's selection is retention. Terms:
+  # "A justice of the Supreme Court is appointed initially to serve until the
+  # first general election held more than three years after the effective
+  # date of the appointment. ... After the first term of appointment under
+  # Subsection (2)(a), the term of office of a justice of the Supreme Court
+  # is 10 years and commences on the first Monday in January following the
+  # date of election." (78A-3-101(2)). "If the justice or judge receives more
+  # yes votes than no votes, the justice or judge is retained for the term of
+  # office provided by law. If the justice or judge does not receive more yes
+  # votes than no votes, the justice or judge is not retained, and a vacancy
+  # exists in the office on the first Monday in January after the regular
+  # general election." (20A-12-201,
+  # https://le.utah.gov/xcode/Title20A/C20A_1800010118000101.xml).
+  #
+  # Ballot nonpartisan: Art. VIII, Sec. 9 (above); 20A-12-201 puts the names
+  # "in the nonpartisan section of the ballot"; and "Selection of judges
+  # shall be based solely upon consideration of fitness for office without
+  # regard to any partisan political consideration." (Art. VIII, Sec. 8(4)).
+  # The 2026 certification and canvass print no party for any justice, only
+  # YES and NO columns.
+  #
+  # Statewide, no seat labels. "NON-PARTISAN JUDICIAL RETENTION ELECTIONS
+  # Supreme Court and Court of Appeals. The Supreme Court and Court of
+  # Appeals serve all counties. Shall JILL M. POHLMAN be retained in the
+  # office of Justice of the Supreme Court of Utah?" (2026 candidate
+  # certification, page 18,
+  # https://vote.utah.gov/wp-content/uploads/2026/09/2026-General-Election-Certification-Amended-09-21.pdf).
+  # The ballot and canvasses name only the person, and the Governor's
+  # releases describe seats only by their former holder or as "newly created
+  # positions", so holders carry no seat.
+  #
+  # Chief Justice: a note, not a seat. Since the 2025 amendment, "Upon any
+  # vacancy in the office of chief justice ... the governor shall appoint a
+  # chief justice from among the members of the Supreme Court, with the
+  # advice and consent of the Senate", for eight years; "On and after October
+  # 14, 2025, a member of the Supreme Court may not serve as chief justice
+  # for more than one term" (78A-3-101(3)). If none is confirmed within 30
+  # days of a vacancy, "the associate chief justice shall act as interim
+  # chief justice" (78A-3-101(4)(a)). The Associate Chief Justice "is elected
+  # by a majority vote of the members of the Supreme Court" for two years
+  # (78A-3-101(6)). Chief Justice Matthew B. Durrant retired 2026-08-31 (see
+  # the holders); who holds the office since then was not found on an open
+  # official page, so no one is named.
+  #
+  # Mandatory retirement: "Except as provided in Subsection (2), a judge
+  # shall retire upon attaining the age of 75 years" (49-17-701,
+  # https://le.utah.gov/xcode/Title49/C49_1800010118000101.xml); no
+  # departure date is computed from it.
+  #
+  # No action link: the court's opinions and case information are on
+  # www.utcourts.gov, which answered robots.txt and its home page with HTTP
+  # 406, and legacy.utcourts.gov's robots.txt disallows /opinions/supopin/
+  # and opinion PDFs. Hand check.
+  #
+  # Curated: Open States does not track courts.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: retention
+    term_years: 10
+    holders_from: curated
+    sources:
+      - https://le.utah.gov/xcode/Title78A/C78A_1800010118000101.xml
+      - https://le.utah.gov/xcode/UC_1800010118000101.xml
+      - https://le.utah.gov/xcode/Title20A/C20A_1800010118000101.xml
+      - https://le.utah.gov/asp/passedbills/passedbills.asp?session=2026GS
+      - https://vote.utah.gov/wp-content/uploads/2026/09/2026-General-Election-Certification-Amended-09-21.pdf
+      - https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+
 holders:
   # Term dates are computed from Art. VII, Sec. 1 ("four years beginning on
   # the first Monday of January next after their election"; see the top),
@@ -440,3 +568,246 @@ holders:
       - https://auditor.utah.gov/about-us/meet-auditor-tina-cannon/
       - https://vote.utah.gov/wp-content/uploads/2025/02/2024-General-Election-Statewide-Canvass-2.pdf
       - https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+
+  # Supreme Court (pass 2). The seven justices, rebuilt from the Governor's
+  # releases (governor.utah.gov), the Senate's extraordinary-session journals
+  # and confirmation letters (le.utah.gov), the Senate's releases
+  # (senate.utah.gov) and the 2022 and 2026 state canvasses
+  # (vote.utah.gov). The court's own site was not read (see the office).
+  # Names as the Governor's releases write them. No party (nonpartisan
+  # ballot).
+  #
+  # Changes since 2025, from the Governor's releases:
+  # - Justice John A. Pearce retired 2025-12-01: "This position results from
+  #   the retirement of Justice John A. Pearce, December 1, 2025."
+  #   (https://governor.utah.gov/press/nominees-announced-for-a-utah-supreme-court-vacancy/).
+  #   John Nielsen filled the seat.
+  # - Justice Diana Hagen resigned 2026-05-08: "Today, Gov. Cox received a
+  #   letter of resignation from Utah Supreme Court Justice Diana Hagen. The
+  #   resignation is effective immediately."
+  #   (https://governor.utah.gov/press/gov-cox-receives-resignation-letter-from-utah-supreme-court-justice-diana-hagen/).
+  # - Chief Justice Matthew B. Durrant retired 2026-08-31: "These vacancies
+  #   result from the retirement of Justice Diana Hagen, on May 8, 2026 and
+  #   Chief Justice Matthew Durrant, on Aug. 31, 2026."
+  #   (https://governor.utah.gov/press/nominees-announced-for-two-utah-supreme-court-vacancies-2/).
+  #   Matthew L. Bell and Michael R. Menssen filled the two seats; the
+  #   release does not say who replaces whom, which does not matter with
+  #   unnumbered seats.
+  # - The two seats added by S.B. 134 went to Jay T. Jorgensen and Stephen
+  #   P. Dent.
+  #
+  # Still serving? Every vacancy since 2025 has a Governor's release
+  # (resignation letter, nominee list, appointment), and a search of those
+  # releases through 2026-12-06 shows no departure after Durrant's. Seven
+  # confirmed justices for seven seats, so all seven are carried as current.
+  # The court's roster page is a hand check.
+  #
+  # took_office_on is each justice's Senate approval date, computed from
+  # Art. VIII, Sec. 8(3): an appointment "shall be effective upon approval of
+  # a majority of all members of the Senate"
+  # (https://le.utah.gov/xcode/UC_1800010118000101.xml). No oath or
+  # swearing-in date was read. Nielsen's is left out (see his row). The
+  # initial term starts on the same day, "the effective date of the
+  # appointment" (78A-3-101(2)(a)).
+  #
+  # Terms, computed: a term ends on the first Monday in January after the
+  # retention election that closes it, when a retained justice's new term
+  # "commences" (78A-3-101(2)(b)) and a non-retained justice's vacancy begins
+  # (20A-12-201) (https://le.utah.gov/xcode/Title78A/C78A_1800010118000101.xml,
+  # https://le.utah.gov/xcode/Title20A/C20A_1800010118000101.xml). No
+  # official page read states these days for a justice.
+  #
+  # Next elections, computed: the first retention is "at the first general
+  # election held more than three years after appointment" (Art. VIII, Sec.
+  # 9), counted from the Senate approval date (Sec. 8(3)), then "every tenth
+  # year"; regular general elections fall "on the first Tuesday after the
+  # first Monday in November of each even-numbered year" (20A-1-201). All
+  # five justices seated in 2025-2026 first face voters on 2030-11-05: three
+  # years after each approval (2028-11-19, 2029-06-17, 2029-09-16) falls
+  # after the 2028-11-07 election.
+  #
+  # Ids: Open States lists none of the seven in data/ut (executive has only
+  # Cox, Henderson and Brown; no file in retired matches; checked
+  # 2026-12-06), so each id is new.
+
+  # "November 15, 2017 ... on this date, the Senate confirmed the following
+  # appointments: Supreme Court Justice Paige Peterson" (sic, Senate letter),
+  # so took_office_on is 2017-11-15, computed from Art. VIII, Sec. 8(3). Her
+  # first retention was 2022, not 2020 (2020-11-03 was under three years
+  # after approval). 2022 canvass: "UTAH SUPREME COURT PAIGE PETERSEN ...
+  # Total Votes Cast Per Retention Option 158,668 [No] 757,044 [Yes] % of
+  # Votes 17.33% 82.67%" (page 23, read in a rendered page), certified by the
+  # State Board of Canvassers addendum: "met pursuant to Utah Code Annotated
+  # section 20A-4-306 at 2:15 PM on November 30, 2022, to compute and
+  # determine the votes for Constitutional Amendment A and Judicial
+  # Retention" (page 22, read in a rendered page). Term 2023-01-02 to
+  # 2033-01-03 computed from 78A-3-101(2)(b) (see above); next retention
+  # 2032-11-02, "every tenth year" (Art. VIII, Sec. 9; 20A-1-201). Name
+  # spelled as the 2022 canvass and the Governor's 2026-10-16 release print
+  # it ("clerked for Utah Supreme Court Justice Paige Petersen").
+  - id: 7cfbb670-f642-41ec-896e-cd453d523b2d
+    office: supreme-court
+    name: Paige Petersen
+    took_office_on: 2017-11-15
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2033-01-03
+    next_election: 2032-11-02
+    next_election_kind: retention
+    sources:
+      - https://le.utah.gov/session/extraordinarysessions/11.15.17.ConfirmedAppointments.pdf
+      - https://vote.utah.gov/wp-content/uploads/2022/12/Signed-2022-General-Election-State-Canvass-Certification.pdf
+      - https://governor.utah.gov/uncategorized/gov-cox-appoints-daniel-obannon-and-alexandra-mareschal-to-utah-court-of-appeals/
+
+  # Retained in 2026, so her row lists both terms. Senate consent, Eleventh
+  # Extraordinary Session, 2022-08-17: "On motion of Senator Iwamoto, the
+  # Senate voted to consent to the appointment of Judge Pohlman on the
+  # following roll call vote: Yeas, 25; Nays, 0; Absent or not voting, 4."
+  # So took_office_on and her initial term's start are 2022-08-17, computed
+  # from Art. VIII, Sec. 8(3). 2026 canvass: "JILL M. POHLMAN Supreme Court
+  # of Utah ... Total Votes Cast Per Candidate 700,106 219,695 % of Votes
+  # 76.11% 23.89%" (page 20, columns YES, NO). Certification: "The
+  # undersigned members of the State Board of Canvassers certify that they
+  # met pursuant to Utah Code Annotated section 20A-4-306 at noon on Monday,
+  # November 23, 2026 ... and that the attached report contains the official
+  # number of votes cast in the 2026 General Election." (page 1), the signed
+  # canvass taken as certification as for pass 1 (see the top). Initial term
+  # to 2027-01-04 and new term 2027-01-04 to 2037-01-05, computed from
+  # 78A-3-101(2)(b) (see above); next retention 2036-11-04, "every tenth
+  # year". Associate Chief Justice on 2026-08-27 ("Associate Chief Justice
+  # Jill Pohlman, Utah Supreme Court", Governor's media advisory), a court
+  # post, not a seat.
+  - id: e163b6fe-c193-463d-878f-218c8335c84d
+    office: supreme-court
+    name: Jill M. Pohlman
+    took_office_on: 2022-08-17
+    terms:
+      - began_on: 2022-08-17
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2037-01-05
+    next_election: 2036-11-04
+    next_election_kind: retention
+    sources:
+      - https://le.utah.gov/Session/ExtraordinarySessions/2022EBJournal.pdf
+      - https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+      - https://vote.utah.gov/wp-content/uploads/2026/09/2026-General-Election-Certification-Amended-09-21.pdf
+      - https://governor.utah.gov/uncategorized/gov-cox-announces-appointments-to-utah-supreme-court/
+
+  # "Gov. Spencer J. Cox announced the appointment of Judge John Nielsen to
+  # serve as the next justice of the Utah Supreme Court, filling the vacancy
+  # created by the pending retirement of Justice John A. Pearce. Justice
+  # Pearce's last day on the Court is December 1." (2025-10-14). Senate
+  # consent: "the appointment of Judge John Nielsen to the Utah Supreme
+  # Court, Nov. 19, 2025" (Governor's release of 2026-03-25), the day of the
+  # Seventh Extraordinary Session, called "For the Senate to consent to
+  # appointments made by the Governor" (proclamation; its journal is not
+  # posted, so the vote itself was not read). took_office_on and his initial
+  # term's start are left out: the Senate approved him 2025-11-19, but the
+  # seat he filled was Pearce's through 2025-12-01, and the court then had
+  # only five seats, so no single day is proven. Initial term ends
+  # 2031-01-06, computed (see above). Next retention 2030-11-05, computed:
+  # three years after 2025-11-19 is 2028-11-19, after the 2028-11-07
+  # election (counting from the 2025-10-14 announcement would give 2028; the
+  # constitution counts from Senate approval).
+  - id: 3e6183af-3bd0-4b0e-ac50-c4d52f86626e
+    office: supreme-court
+    name: John Nielsen
+    terms:
+      - ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://governor.utah.gov/press/gov-cox-announces-appointment-of-judge-john-nielsen-to-the-utah-supreme-court/
+      - https://governor.utah.gov/press/nominees-announced-for-two-3rd-district-court-vacancies-2/
+      - https://le.utah.gov/Session/ExtraordinarySessions/2025E7Proclamation.pdf
+      - https://governor.utah.gov/press/nominees-announced-for-a-utah-supreme-court-vacancy/
+
+  # New seat (S.B. 134). "Gov. Spencer J. Cox today announced the
+  # appointments of Jay T. Jorgensen and Stephen P. Dent to serve on the Utah
+  # Supreme Court. The appointments follow legislation passed earlier this
+  # year expanding the Utah Supreme Court from five to seven justices."
+  # (2026-06-02). Senate consent, Eleventh Extraordinary Session,
+  # 2026-06-17: "On motion of Senator Weiler, the Senate voted to consent to
+  # the appointment of Jay Jorgensen on the following roll call vote: Yeas,
+  # 22; Nays, 7; Absent, 0." (journal p. 22). took_office_on and the initial
+  # term's start, 2026-06-17, computed from Art. VIII, Sec. 8(3); term end
+  # 2031-01-06 and next retention 2030-11-05 computed (see above).
+  - id: 6fad69a1-f676-4fa9-a1f2-1d30f4ad0b9d
+    office: supreme-court
+    name: Jay T. Jorgensen
+    took_office_on: 2026-06-17
+    terms:
+      - began_on: 2026-06-17
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://governor.utah.gov/press/gov-cox-announces-appointments-of-jay-jorgensen-and-stephen-dent-to-the-utah-supreme-court/
+      - https://le.utah.gov/Session/ExtraordinarySessions/11thEXSESS26Journal.pdf
+      - https://senate.utah.gov/utah-senate-requests-public-comment-on-utah-supreme-court-justice-appointees/
+
+  # New seat (S.B. 134). Appointed 2026-06-02 (as Jorgensen). "If confirmed
+  # by the Senate, Mr. Jorgensen and Mr. Dent will fill the newly created
+  # positions on the Utah Supreme Court established through legislation
+  # passed during the 2026 Legislative Session." (Senate release). Senate
+  # consent, 2026-06-17: "On motion of Senator Weiler, the Senate voted to
+  # consent to the appointment of Stephen Dent on the following roll call
+  # vote: Yeas, 24; Nays, 5; Absent, 0." (journal p. 21). took_office_on and
+  # the initial term's start, 2026-06-17, computed from Art. VIII, Sec. 8(3);
+  # term end 2031-01-06 and next retention 2030-11-05 computed (see above).
+  - id: 2eb5ba27-9171-4dde-9ae7-f576162f2d3e
+    office: supreme-court
+    name: Stephen P. Dent
+    took_office_on: 2026-06-17
+    terms:
+      - began_on: 2026-06-17
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://governor.utah.gov/press/gov-cox-announces-appointments-of-jay-jorgensen-and-stephen-dent-to-the-utah-supreme-court/
+      - https://le.utah.gov/Session/ExtraordinarySessions/11thEXSESS26Journal.pdf
+      - https://senate.utah.gov/utah-senate-requests-public-comment-on-utah-supreme-court-justice-appointees/
+
+  # "Gov. Spencer J. Cox today announced the appointments of Judge Matthew L.
+  # Bell and Michael R. Menssen to serve on the Utah Supreme Court ... The
+  # Supreme Court appointments fill vacancies created by the retirement of
+  # Chief Justice Matthew Durrant and the resignation of Justice Diana
+  # Hagen." (2026-08-28). Senate consent, Thirteenth Extraordinary Session,
+  # 2026-09-16: "On motion of Senator Weiler, the Senate voted to consent to
+  # the appointment of Judge Matthew Bell on the following roll call vote:
+  # Yeas, 26; Nays, 2; Absent, 1." (journal p. 42). took_office_on and the
+  # initial term's start, 2026-09-16, computed from Art. VIII, Sec. 8(3);
+  # term end 2031-01-06 and next retention 2030-11-05 computed (see above).
+  - id: 2984d807-29ff-474e-bf9e-a6a1aeb23afa
+    office: supreme-court
+    name: Matthew L. Bell
+    took_office_on: 2026-09-16
+    terms:
+      - began_on: 2026-09-16
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://governor.utah.gov/press/gov-cox-announces-appointments-to-utah-supreme-court-and-third-judicial-district-court/
+      - https://le.utah.gov/Session/ExtraordinarySessions/13thEXSESS26journal.pdf
+
+  # Appointed 2026-08-28 (as Bell, same release). Senate consent,
+  # 2026-09-16: "On motion of Senator Weiler, the Senate voted to consent to
+  # the appointment of Michael Menssen on the following roll call vote: Yeas,
+  # 26; Nays, 2; Absent, 1." (journal p. 43). took_office_on and the initial
+  # term's start, 2026-09-16, computed from Art. VIII, Sec. 8(3); term end
+  # 2031-01-06 and next retention 2030-11-05 computed (see above).
+  - id: 67241eab-1ec5-4c41-9f68-16487137687c
+    office: supreme-court
+    name: Michael R. Menssen
+    took_office_on: 2026-09-16
+    terms:
+      - began_on: 2026-09-16
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://governor.utah.gov/press/gov-cox-announces-appointments-to-utah-supreme-court-and-third-judicial-district-court/
+      - https://le.utah.gov/Session/ExtraordinarySessions/13thEXSESS26journal.pdf

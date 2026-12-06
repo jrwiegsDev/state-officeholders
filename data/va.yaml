@@ -122,6 +122,17 @@
 # Attorney General are statewide elected officials who serve four-year
 # terms", https://vga.virginia.gov/learn/elections/) show no other elected
 # statewide executive.
+#
+# Pass 2 (commissions and courts) checked on 2026-12-06 from
+# research/incoming/p2-batch09-va.md: the General Assembly, not the voters,
+# chooses both, so no office is added.
+# - Supreme Court: "The justices of the Supreme Court shall be chosen by the
+#   vote of a majority of the members elected to each house of the General
+#   Assembly for terms of twelve years." (Art. VI, Sec. 7,
+#   https://law.lis.virginia.gov/constitutionfull/), with no retention vote.
+# - State Corporation Commission: "Members of the Commission shall be
+#   elected by the General Assembly and shall serve for regular terms of six
+#   years." (Art. IX, Sec. 1, same page).
 state: VA
 
 offices:
