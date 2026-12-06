@@ -778,6 +778,13 @@ photo_terms:
     conditions: "Use of the photographs is granted for non-profit use. ... Alteration of the images, other than resizing, is strictly prohibited. ... Any content used should have a link to this disclaimer page along with the electronic mail address of the person(s) responsible for maintaining that particular section."
     noncommercial_only: true
     no_alterations: true
+    # The disclaimer asks for "the electronic mail address of the person(s)
+    # responsible for maintaining that particular section". It names no
+    # maintainer for the photographs; its own policy contact ("Please
+    # contact us by e-mail") is information_systems@house.mi.gov, Michigan
+    # House Information Systems (https://house.mi.gov/disclaimer, read
+    # 2026-12-06; Joe accepted this address, 2026-12-06).
+    notice_email: information_systems@house.mi.gov
     covers_all_photos: true
     terms_url: https://house.mi.gov/disclaimer
     quote: "Use of the photographs is granted for non-profit use."
