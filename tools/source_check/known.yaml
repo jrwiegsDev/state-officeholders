@@ -1,0 +1,18 @@
+# Findings accepted as expected, muted until the day each entry names.
+# Add or change an entry only in a reviewed pull request, with a reason and
+# an official source. A muted finding comes back on its `until` day; an
+# entry that no longer matches any finding is reported for removal.
+#
+# Fields: state (postal code), office (slug in that state's file), kind
+# ("gap": a seat going empty; "empty": nobody serving today), district (only
+# for an office elected by district), until (muted up to, not including,
+# this day), reason, source (https).
+#
+# Example:
+# - state: AZ
+#   office: lieutenant-governor
+#   kind: empty
+#   until: 2027-01-04
+#   reason: New office; its first holder takes office 2027-01-04.
+#   source: https://example.gov/page-that-says-so
+[]

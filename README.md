@@ -62,6 +62,14 @@ uv run ty check
 
 `uv run pre-commit install` runs the checks and the validator before each commit. CI runs all of them on every pull request.
 
+## Source check
+
+A GitHub Actions workflow (`.github/workflows/source-check.yml`, run by hand from the Actions tab) reads every state file and reports what a person should look at: a curated seat whose term ends in the next 45 days with nobody taking over, and a curated office with nobody serving today. It keeps one issue per state with findings (label `source-check`), rewrites it on each run and closes it when the state comes back clean. It never edits a state file. Its token can only read the code and manage issues. Expected findings can be muted in `tools/source_check/known.yaml` (changed only by a reviewed pull request), each with a reason, an official source and an `until` day when it comes back; an entry that no longer matches any finding is reported for removal. Comparisons with Open States and Wikidata come next.
+
+```sh
+uv run python -m tools.source_check --dry-run   # print the findings, touch no issues
+```
+
 ## Status
 
 Started in December 2026. All 50 states have their statewide executive offices and both chambers of each legislature (pass 1). Pass 2, elected commissions and courts of last resort, is nearly done: every state but Texas is in. Elected boards follow in pass 3, and the offices still waiting on a hand check are listed in [research/manual-checks.md](research/manual-checks.md).
