@@ -293,6 +293,16 @@ holders:
         ends_on: 2030-01-15
     next_election: 2029-11-06
     next_election_kind: contested
+    # The Press Kit card "Governor Mikie Sherrill Official Portrait", its
+    # "Download High-Resolution Photo" link, no caption or credit
+    # (https://www.nj.gov/governor/news/presskits/, read 2026-12-06;
+    # research/incoming/photos-nj.md). The card's thumbnail
+    # (gov_MSherrill_72.jpg) and the bio page's photo
+    # (gov_bio_official_new.jpg) are smaller copies, so the high-resolution
+    # file is used.
+    photo:
+      url: https://www.nj.gov/governor/library/official/GovSherrill_hr.jpg
+      page: https://www.nj.gov/governor/news/presskits/
     sources:
       - https://www.nj.gov/treasury/
       - https://www.nj.gov/governor/news/2026/approved/20260120b.shtml
@@ -320,7 +330,63 @@ holders:
     terms:
       - began_on: 2026-11-09
         ends_on: 2030-01-15
+    # The Press Kit card "Lt. Governor Shirley U. Emehelu Official portrait",
+    # its "Download High-Resolution Photo" link, no caption or credit
+    # (https://www.nj.gov/governor/news/presskits/, read 2026-12-06;
+    # research/incoming/photos-nj.md). The file's "_300" name suggests about
+    # 300 px, not high resolution, but it is the largest official file found;
+    # the thumbnail and bio-page photo (ltGov_SEmehelu_72.jpg) is smaller.
+    photo:
+      url: https://www.nj.gov/governor/library/official/ltGov_SEmehelu_300.jpg
+      page: https://www.nj.gov/governor/news/presskits/
     sources:
       - https://www.nj.gov/governor/news/2026/approved/20261109a.shtml
       - https://www.nj.gov/governor/admin/ltgovernor/
       - https://www.nj.gov/governor/news/2026/approved/20260925b.shtml
+
+# Photo terms (DP-9): the official sites whose own terms let a public
+# website show their officeholder photos. A holder's photo counts only when
+# its image file sits on a host listed here for the holder's office. With
+# covers_all_photos false, only the photo entries on holder rows count.
+# Facts from research/incoming/photos-nj.md, read 2026-12-06. Joe approved
+# this entry on 2026-12-06.
+#
+# The Legislature's site is not listed: its footer reads "©2026 New Jersey
+# Office of Legislative Services All rights reserved." and no page grants
+# reuse (https://www.njleg.state.nj.us/disclaimer).
+photo_terms:
+  # The Governor's pages have no terms of their own; their footer links the
+  # portal's "Legal Statement & Disclaimers" (State of New Jersey Conditions
+  # of Use Notice), whose Section F is the grant below. Joe counted the
+  # official portraits as "State information" with no stated restriction
+  # (Joe, 2026-12-06; https://www.nj.gov/nj/legal.shtml). The grant has no
+  # purpose limit and "without obligation to the State" asks no credit. It
+  # names only view, copy or distribute, not modify, so no_alterations is
+  # true (Joe, 2026-12-06). It does not name photos, so covers_all_photos is
+  # false.
+  # Exceptions, same section: "However, the State makes no warranty that
+  # materials contained herein are free of Copyright or Trademark claims or
+  # other restrictions or limitations on free use or display." Section G:
+  # "Use and display of the Seal of the State of New Jersey and the seals and
+  # logos of any state agency are restricted by law and may be used only as
+  # authorized by the law of the State of New Jersey." Every page's footer
+  # also reads "Copyright © State of New Jersey, 1996-"; the grant on the
+  # page that footer links is counted over it.
+  # Only the nj.gov files are used, never copies from the Governor's Flickr
+  # account (https://www.flickr.com/people/203868536@N04/), whose photos
+  # show "All rights reserved" (for example
+  # https://www.flickr.com/photos/203868536@N04/55644148817/), a restriction
+  # "otherwise stated on particular material" (Joe, 2026-12-06).
+  - hosts:
+      - www.nj.gov
+    offices:
+      - governor
+      - lieutenant-governor
+    classification: permission-with-conditions
+    conditions: "The State of New Jersey has made the content of these pages available to the public and anyone may view, copy or distribute State information found here without obligation to the State, unless otherwise stated on particular material or information to which a restriction on free use may apply."
+    noncommercial_only: false
+    no_alterations: true
+    covers_all_photos: false
+    terms_url: https://www.nj.gov/nj/legal.shtml
+    quote: "The State of New Jersey has made the content of these pages available to the public and anyone may view, copy or distribute State information found here without obligation to the State, unless otherwise stated on particular material or information to which a restriction on free use may apply."
+    read_on: 2026-12-06

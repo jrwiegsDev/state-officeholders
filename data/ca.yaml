@@ -354,6 +354,14 @@ holders:
     name: Ricardo Lara
     terms:
       - ends_on: 2027-01-04
+    # The bio page's portrait, alt "Insurance Commissioner Ricardo Lara
+    # portrait", no credit and no download link
+    # (https://www.insurance.ca.gov/0500-about-us/01-commissioner/, read
+    # 2026-12-06; research/incoming/photos-pilot-followup.md). The page's
+    # <picture> also offers a .webp copy; the PNG is the <img src>.
+    photo:
+      url: https://www.insurance.ca.gov/image_gallery/images/Commissioner-portrait_2_300213.png
+      page: https://www.insurance.ca.gov/0500-about-us/01-commissioner/
     sources:
       - https://www.insurance.ca.gov/0500-about-us/01-commissioner
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
@@ -521,3 +529,111 @@ holders:
   # twice, as the former legislator,
   # Darrell-Steinberg-9a11af5e-84e1-445b-b1db-5f9a431e9dc2.yml and
   # Darrell-Steinberg-b16c60c3-a356-48c5-88b9-29adaa61cabf.yml (pick one).
+
+# Photos: official portraits of people whose office's holders come from
+# Open States, keyed by office and Open States person id; each image file's
+# host is listed in photo_terms below for the office. Facts and ids from
+# research/incoming/photos-pilot-followup.md, read 2026-12-06.
+photos:
+  # "Download a high-res portrait of the Governor here." on
+  # https://www.gov.ca.gov/about/ (read 2026-12-06); the link and the page's
+  # <img src> are this file (the srcset also lists 980x1469 and 480x720
+  # copies). No caption or credit (alt="").
+  - office: governor
+    person: ocd-person/19e0dbe3-0e2d-4dec-b5dd-c34618cdc2c3
+    url: https://www.gov.ca.gov/wp-content/uploads/2026/03/OFFICIAL-PORTRAIT.jpg
+    page: https://www.gov.ca.gov/about/
+  # "Download high-resolution photo." on https://oag.ca.gov/about (read
+  # 2026-12-06); the link and the page's <img src> (alt "Attorney General Rob
+  # Bonta") are this file, written relative in the source. No credit.
+  - office: attorney-general
+    person: ocd-person/1529b892-b3da-4958-bb3a-5bf04d7b5e0c
+    url: https://oag.ca.gov/sites/default/files/media/ag-bonta-official-2.jpg
+    page: https://oag.ca.gov/about
+
+# Photo terms (DP-9): the official sites whose own terms let a public
+# website show their officeholder photos. A holder's photo counts only when
+# its image file sits on a host listed here for the holder's office. With
+# covers_all_photos false, only the photo entries on holder rows and in
+# `photos` above count.
+# Facts from research/incoming/photos-pilot-followup.md (which supersedes
+# photos-ca.md where they differ), all read 2026-12-06. Joe approved every
+# entry on 2026-12-06.
+photo_terms:
+  # Exception, same section: "However, the State does make use of
+  # copyrighted data (e.g., photographs) which may require additional
+  # permissions prior to your use. In order to use any information on this
+  # web site not owned or created by the State, you must seek permission
+  # directly from the owning (or holding) sources." So covers_all_photos is
+  # false. "as permitted by law" is read as a hedge, not a noncommercial
+  # limit; nothing forbids altering; credit is not mentioned.
+  # The governor's holders come from Open States, so Newsom's portrait
+  # (https://www.gov.ca.gov/wp-content/uploads/2026/03/OFFICIAL-PORTRAIT.jpg,
+  # "Download a high-res portrait of the Governor here." on
+  # https://www.gov.ca.gov/about/) is listed in `photos` above (Joe,
+  # 2026-12-06).
+  - hosts:
+      - www.gov.ca.gov
+    offices:
+      - governor
+    classification: public-domain
+    covers_all_photos: false
+    terms_url: https://www.gov.ca.gov/conditions-of-use/
+    quote: "In general, information presented on this web site, unless otherwise indicated, is considered in the public domain. It may be distributed or copied as permitted by law."
+    read_on: 2026-12-06
+
+  # Exception, same section: "However, the State does make use of
+  # copyrighted data (e.g., photographs) which may require additional
+  # permissions prior to your use. In order to use any information on this
+  # web site not owned or created by the State, you must seek permission
+  # directly from the owning (or holding) sources." So covers_all_photos is
+  # false. The office offers no official portrait (the about page shows a
+  # bill-signing photo; https://ltg.ca.gov/about/, read 2026-12-06), and its
+  # holders come from Open States, so no photo is recorded.
+  - hosts:
+      - ltg.ca.gov
+    offices:
+      - lieutenant-governor
+    classification: public-domain
+    covers_all_photos: false
+    terms_url: https://ltg.ca.gov/conditions-of-use-terms-of-use/
+    quote: "In general, information presented on this web site, unless otherwise indicated, is considered in the public domain. It may be distributed or copied as permitted by law."
+    read_on: 2026-12-06
+
+  # Exception, same section: "However, the Department does make use of
+  # copyrighted data (e.g., photographs) which may require additional
+  # permission prior to your use. In order to use any information on this
+  # website not owned or created by the Department, you must seek permission
+  # directly from the owning (or holding) sources." So covers_all_photos is
+  # false. The first sentence of the grant has no subject on the page.
+  # The attorney general's holders come from Open States, so Bonta's
+  # portrait (https://oag.ca.gov/sites/default/files/media/ag-bonta-official-2.jpg,
+  # "Download high-resolution photo." on https://oag.ca.gov/about) is listed
+  # in `photos` above (Joe, 2026-12-06).
+  - hosts:
+      - oag.ca.gov
+    offices:
+      - attorney-general
+    classification: public-domain
+    covers_all_photos: false
+    terms_url: https://oag.ca.gov/conditions
+    quote: "Considered in the public domain. It may be distributed or copied as permitted by law."
+    read_on: 2026-12-06
+
+  # Exceptions, same section: "In order to use any information on this
+  # Website not owned or created by CDI you must seek permission directly
+  # from the owning (or holding) sources." and "The use of Department of
+  # Insurance logos, emblems and/or seals without prior authorization is
+  # prohibited." This clause has no photographs sentence, but it is a
+  # site-wide grant that says nothing specific about photos and carries
+  # "unless otherwise indicated", so covers_all_photos is false too (Joe,
+  # 2026-12-06; https://www.insurance.ca.gov/privacy-policy/).
+  - hosts:
+      - www.insurance.ca.gov
+    offices:
+      - insurance-commissioner
+    classification: public-domain
+    covers_all_photos: false
+    terms_url: https://www.insurance.ca.gov/privacy-policy/
+    quote: "Information and content found on this Website, unless otherwise indicated, is considered in the public domain. It may be distributed or copied as permitted by law."
+    read_on: 2026-12-06

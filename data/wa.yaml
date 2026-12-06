@@ -593,6 +593,14 @@ holders:
         ends_on: 2029-01-10
     next_election: 2028-11-07
     next_election_kind: contested
+    # The file the office offers for download: "Download a high-resolution
+    # press photo here" (https://governor.wa.gov/news/photos-media, read
+    # 2026-12-06; research/incoming/photos-pilot-followup.md). No credit. The
+    # file name says "Informal Headshot"; the bio page's photo is a resized
+    # style copy (max_650x650), so the download is used instead.
+    photo:
+      url: https://governor.wa.gov/sites/default/files/2025-02/Gov.%20Ferguson%20Informal%20Headshot.JPG
+      page: https://governor.wa.gov/news/photos-media
     sources:
       - https://www.sos.wa.gov/elections/voters/helpful-information/elected-officials
       - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
@@ -639,6 +647,15 @@ holders:
         ends_on: 2029-01-10
     next_election: 2028-11-07
     next_election_kind: contested
+    # "Download photo of Secretary Hobbs" "(color)", the full-size file behind
+    # the bio page's headshot (alt "Secretary of State Steve Hobbs headshot"),
+    # no credit
+    # (https://www.sos.wa.gov/about-office/secretary-state-steve-hobbs, read
+    # 2026-12-06; research/incoming/photos-pilot-followup.md). The URL keeps
+    # the page's uid query as written.
+    photo:
+      url: https://www.sos.wa.gov/sites/default/files/2022-08/Hobbs.jpg?uid=64cd1d44d0a6a
+      page: https://www.sos.wa.gov/about-office/secretary-state-steve-hobbs
     sources:
       - https://www.sos.wa.gov/about-office/washingtons-secretaries-state-past-and-present
       - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
@@ -660,6 +677,16 @@ holders:
         ends_on: 2029-01-10
     next_election: 2028-11-07
     next_election_kind: contested
+    # The official portrait page's JPG, the file the portrait links to
+    # (https://tre.wa.gov/our-office/meet-mike/official-portrait, read
+    # 2026-12-06; research/incoming/photos-pilot-followup.md). The page's
+    # "Download High-Quality Portrait" button points to a PDF, not an image,
+    # so the JPG is used. The page names no author; beside the portrait it
+    # shows only the license label "Image copyright: CC-BY-SA-4.0", so the
+    # credit is the photo_terms entry's required line.
+    photo:
+      url: https://tre.wa.gov/sites/default/files/2024-02/Pellicciotti%20headshot%202024.jpg
+      page: https://tre.wa.gov/our-office/meet-mike/official-portrait
     sources:
       - https://tre.wa.gov/our-office/meet-mike
       - https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf
@@ -1105,3 +1132,78 @@ holders:
       - https://www.courts.wa.gov/appellate_trial_courts/supreme/bios/?fa=scbios.display_file&fileID=gordon_mccloud
       - https://results.vote.wa.gov/results/20241105/supreme-court-justice-position-09.html
       - https://www.courts.wa.gov/newsinfo/?fa=newsinfo.pressdetail&newsid=51618
+
+# Photo terms (DP-9): the official sites whose own terms let a public
+# website show their officeholder photos. A holder's photo counts only when
+# its image file sits on a host listed here for the holder's office. With
+# covers_all_photos false, only the photo entries on holder rows count.
+# Facts from research/incoming/photos-pilot-followup.md (which supersedes
+# photos-wa.md where they differ), all read 2026-12-06. Joe approved every
+# entry on 2026-12-06.
+photo_terms:
+  # Exception, same section: "Our site may contain text, artwork, photos or
+  # other content that is copyrighted by others and is being used with the
+  # express permission of the copyright holder. Therefore, it is recommended
+  # that you contact our webmaster for permission to use information
+  # contained on this site." So covers_all_photos is false. Credit is
+  # requested, not required, so no credit is set: "Of course, it would be
+  # appropriate to give credit to the Office of the Governor as the source of
+  # this information." (Joe, 2026-12-06; https://governor.wa.gov/privacy-notice)
+  - hosts:
+      - governor.wa.gov
+    offices:
+      - governor
+    classification: public-domain
+    covers_all_photos: false
+    terms_url: https://governor.wa.gov/privacy-notice
+    quote: "This is a public domain website. Most of the information on this site is not copyrighted. You may use, share or copy such information appearing on this site."
+    read_on: 2026-12-06
+
+  # Exception, same section: "Our site may contain text, artwork, photos or
+  # other content that is copyrighted by others and is being used with the
+  # express permission of the copyright holder. Therefore, it is recommended
+  # that you contact our Webmaster or Communications Director for permission
+  # to use information contained on this site." So covers_all_photos is
+  # false. Credit is requested, not required, so no credit is set: "Of
+  # course, it would be appropriate to give credit to the Office of the
+  # Secretary of State as the source of this information." (Joe, 2026-12-06;
+  # https://www.sos.wa.gov/web-sites-privacy-policy). The page's line about
+  # "commercial gain" applies to comments users submit, not to reuse.
+  - hosts:
+      - www.sos.wa.gov
+    offices:
+      - secretary-of-state
+    classification: public-domain
+    covers_all_photos: false
+    terms_url: https://www.sos.wa.gov/web-sites-privacy-policy
+    quote: "This is a public domain web site. Most of the information on this site is not copyrighted. You may use, share or copy such information appearing on this site."
+    read_on: 2026-12-06
+
+  # The license label sits on the official portrait page and links to
+  # https://commons.wikimedia.org/wiki/Category:CC-BY-SA-4.0, not to a
+  # creativecommons.org deed; license_url is the license's own deed. The
+  # same page says "The official portrait of Washington State Treasurer Mike
+  # Pellicciotti can be used to promote upcoming meetings and events"; that
+  # sentence is read as an example use, not a limit on the license (Joe,
+  # 2026-12-06; https://tre.wa.gov/our-office/meet-mike/official-portrait).
+  # CC BY-SA 4.0 requires attribution with a license link, and the page gives
+  # no credit line or author, so the credit below is the line Joe approved
+  # to meet that term (Joe, 2026-12-06). Adaptations (a crop may count) must
+  # be shared under the same license; the license, not the page, carries
+  # that condition. The site-wide notice
+  # (https://tre.wa.gov/policy-and-education/policies-and-legal-affairs/website-policies/privacy-notice,
+  # Section I) excepts "text, artwork, photos or other content that is
+  # copyrighted by others", and the label is on this one page, so
+  # covers_all_photos is false.
+  - hosts:
+      - tre.wa.gov
+    offices:
+      - treasurer
+    classification: open-license
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    credit: Office of the Washington State Treasurer, CC BY-SA 4.0
+    covers_all_photos: false
+    terms_url: https://tre.wa.gov/our-office/meet-mike/official-portrait
+    quote: "Image copyright: CC-BY-SA-4.0"
+    read_on: 2026-12-06

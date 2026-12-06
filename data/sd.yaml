@@ -655,6 +655,14 @@ holders:
       - began_on: 2025-01-27
     next_election: 2030-11-05
     next_election_kind: contested
+    # The about page's portrait, alt "South Dakota Governor Larry Rhoden.",
+    # no credit (https://governor.sd.gov/governor/about.aspx, read
+    # 2026-12-06; research/incoming/photos-sd.md). Open States' image,
+    # /img/Governor-Rhoden-header.jpg, is the site's CSS header banner, not
+    # this portrait, so it is not used.
+    photo:
+      url: https://governor.sd.gov/img/Governor-Rhoden.jpg
+      page: https://governor.sd.gov/governor/about.aspx
     sources:
       - https://governor.sd.gov/governor/about.aspx
       - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Document.aspx?CabId=523E2A2A&DocGuid=20250127-1727-1565-6915-352fced7933d
@@ -681,6 +689,13 @@ holders:
       - began_on: 2025-01-30
     next_election: 2030-11-05
     next_election_kind: contested
+    # The page's portrait, alt "South Dakota Lt. Governor Tony Venhuizen", no
+    # credit (https://governor.sd.gov/governor/lt-governor.aspx, read
+    # 2026-12-06; research/incoming/photos-sd.md). The page's family photo,
+    # /img/LtGovTV-photo-family.jpg, is not used.
+    photo:
+      url: https://governor.sd.gov/img/LtGovTV-photo.jpg
+      page: https://governor.sd.gov/governor/lt-governor.aspx
     sources:
       - https://governor.sd.gov/governor/lt-governor.aspx
       - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Document.aspx?CabId=523E2A2A&DocGuid=20250130-2205-2390-9657-4d7ff58d52a6
@@ -706,6 +721,15 @@ holders:
     took_office_on: 2022-12-05
     terms:
       - began_on: 2023-01-07
+    # The bio page's portrait-style photo, empty alt, no credit
+    # (https://sdsos.gov/about-the-office/about-secretary-johnson.aspx, read
+    # 2026-12-06; research/incoming/photos-sd.md). The page writes the path
+    # relative and with a space ("../general-information/assets/Secretary
+    # Johnson_Pic2024.5.jpg"); the URL below is that path resolved, with the
+    # space as %20. The page's hunting and family photos are not used.
+    photo:
+      url: https://sdsos.gov/general-information/assets/Secretary%20Johnson_Pic2024.5.jpg
+      page: https://sdsos.gov/about-the-office/about-secretary-johnson.aspx
     sources:
       - https://sdsos.gov/about-the-office/about-secretary-johnson.aspx
       - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
@@ -734,6 +758,17 @@ holders:
     took_office_on: 2023-01-07
     terms:
       - began_on: 2023-01-07
+    # The bio page's portrait, empty alt, no credit
+    # (https://atg.sd.gov/OurOffice/bio.aspx, read 2026-12-06;
+    # research/incoming/photos-sd.md). The site header also shows a
+    # headshot, /img/atg.png (alt "Attorney General Headshot"); the bio-page
+    # portrait is used instead. The file name's "_0007a" looks like a
+    # photographer's frame number, but no credit is shown, and a bare frame
+    # number names no one, so it counts as an official portrait with no
+    # other credit (Joe, 2026-12-06; https://atg.sd.gov/OurOffice/bio.aspx).
+    photo:
+      url: https://atg.sd.gov/img/AG_Marty_Jackley_0007a.jpg
+      page: https://atg.sd.gov/OurOffice/bio.aspx
     sources:
       - https://atg.sd.gov/OurOffice/bio.aspx
       - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Default.aspx
@@ -842,6 +877,13 @@ holders:
         ends_on: 2029-01-02
     next_election: 2028-11-07
     next_election_kind: contested
+    # The bio page's headshot, alt "Commissioner Nelson's Photo", no credit
+    # (https://puc.sd.gov/chrisnelsonbio/default.aspx, read 2026-12-06;
+    # research/incoming/photos-sd.md). The PUC home page shows a smaller
+    # copy, 2021Cnelson.gif.
+    photo:
+      url: https://puc.sd.gov/chrisnelsonbio/2021nelsonbio.gif
+      page: https://puc.sd.gov/chrisnelsonbio/default.aspx
     sources:
       - https://puc.sd.gov/chrisnelsonbio/default.aspx
       - https://puc.sd.gov/
@@ -868,6 +910,13 @@ holders:
         ends_on: 2031-01-07
     next_election: 2030-11-05
     next_election_kind: contested
+    # The bio page's headshot, alt "Commissioner Fiegen's Photo", no credit
+    # (https://puc.sd.gov/kristiefiegen/default.aspx, read 2026-12-06;
+    # research/incoming/photos-sd.md). The PUC home page shows a smaller
+    # copy, KristieJ.gif.
+    photo:
+      url: https://puc.sd.gov/kristiefiegen/KristieJ.jpg
+      page: https://puc.sd.gov/kristiefiegen/default.aspx
     sources:
       - https://puc.sd.gov/kristiefiegen/default.aspx
       - https://puc.sd.gov/
@@ -896,6 +945,14 @@ holders:
     terms:
       - began_on: 2021-01-05
         ends_on: 2027-01-05
+    # The bio page's headshot, alt "Commissioner Hanson's Photo", no credit
+    # (https://puc.sd.gov/garysbio/default.aspx, read 2026-12-06;
+    # research/incoming/photos-sd.md). The PUC home page shows a smaller
+    # copy, gary2.gif. Don Haggar, who takes the seat on 2027-01-05, has no
+    # photo on puc.sd.gov yet, so none is listed for him.
+    photo:
+      url: https://puc.sd.gov/garysbio/garylargeshot2.gif
+      page: https://puc.sd.gov/garysbio/default.aspx
     sources:
       - https://puc.sd.gov/garysbio/default.aspx
       - https://puc.sd.gov/
@@ -976,6 +1033,15 @@ holders:
         ends_on: 2029-01-01
     next_election: 2028-11-07
     next_election_kind: retention
+    # The directory page's headshot, alt "South Dakota Supreme Court Chief
+    # Justice Steven R. Jensen", no credit
+    # (https://ujs.sd.gov/sd-unified-judicial-system-directory/steven-r-jensen/,
+    # read 2026-12-06; research/incoming/photos-sd.md). The URL keeps the
+    # page's resize query (?width=345&height=345) as written; the bare
+    # /media/ path was not tried.
+    photo:
+      url: https://ujs.sd.gov/media/bqvoglr1/jensen-website.jpg?width=345&height=345&v=1dca7f62b8608b0
+      page: https://ujs.sd.gov/sd-unified-judicial-system-directory/steven-r-jensen/
     sources:
       - https://ujs.sd.gov/sd-unified-judicial-system-directory/steven-r-jensen/
       - https://ujs.sd.gov/supreme-court/supreme-court-structure/
@@ -1001,6 +1067,14 @@ holders:
         ends_on: 2031-01-01
     next_election: 2030-11-05
     next_election_kind: retention
+    # The directory page's headshot, no credit
+    # (https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-mark-e-salter/,
+    # read 2026-12-06; research/incoming/photos-sd.md). The URL keeps the
+    # page's resize query (?width=345&height=345) as written; the bare
+    # /media/ path was not tried.
+    photo:
+      url: https://ujs.sd.gov/media/y0mak2i3/salter-website.jpg?width=345&height=345&v=1dca7f7f11750b0
+      page: https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-mark-e-salter/
     sources:
       - https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-mark-e-salter/
       - https://ujs.sd.gov/supreme-court/supreme-court-structure/
@@ -1025,6 +1099,14 @@ holders:
         ends_on: 2031-01-01
     next_election: 2030-11-05
     next_election_kind: retention
+    # The directory page's headshot, no credit
+    # (https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-patricia-j-devaney/,
+    # read 2026-12-06; research/incoming/photos-sd.md). The URL keeps the
+    # page's resize query (?width=345&height=345) as written; the bare
+    # /media/ path was not tried.
+    photo:
+      url: https://ujs.sd.gov/media/1iceheld/devaney-website.jpg?width=345&height=345&v=1dca7f5225627d0
+      page: https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-patricia-j-devaney/
     sources:
       - https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-patricia-j-devaney/
       - https://ujs.sd.gov/supreme-court/supreme-court-structure/
@@ -1049,6 +1131,14 @@ holders:
         ends_on: 2033-01-01
     next_election: 2032-11-02
     next_election_kind: retention
+    # The directory page's headshot, no credit
+    # (https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-scott-p-myren/,
+    # read 2026-12-06; research/incoming/photos-sd.md). The URL keeps the
+    # page's resize query (?width=345&height=345) as written; the bare
+    # /media/ path was not tried.
+    photo:
+      url: https://ujs.sd.gov/media/pmed0rsj/myren-website.jpg?width=345&height=345&v=1dca66a1a1fad20
+      page: https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-scott-p-myren/
     sources:
       - https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-scott-p-myren/
       - https://ujs.sd.gov/supreme-court/supreme-court-structure/
@@ -1085,9 +1175,142 @@ holders:
         ends_on: 2031-01-01
     next_election: 2030-11-05
     next_election_kind: retention
+    # The directory page's headshot, no credit
+    # (https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-robert-gusinsky/,
+    # read 2026-12-06; research/incoming/photos-sd.md). The URL keeps the
+    # page's resize query (?width=345&height=345) as written; the bare
+    # /media/ path was not tried.
+    photo:
+      url: https://ujs.sd.gov/media/litjiags/gusinsky-website.jpg?width=345&height=345&v=1dca66aca7c7310
+      page: https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-robert-gusinsky/
     sources:
       - https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-robert-gusinsky/
       - https://ujs.sd.gov/ujs-news/governor-rhoden-appoints-judge-robert-gusinsky-to-the-south-dakota-supreme-court/
       - https://ujs.sd.gov/ujs-news/south-dakota-supreme-court-justice-janine-m-kern-announces-retirement/
       - https://ujs.sd.gov/supreme-court/supreme-court-structure/
       - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+
+# Photo terms (DP-9): the official sites whose own terms let a public
+# website show their officeholder photos. A holder's photo counts only when
+# its image file sits on a host listed here for the holder's office. With
+# covers_all_photos false, only the photo entries on holder rows count.
+# Facts from research/incoming/photos-sd.md, read 2026-12-06. Joe approved
+# these entries on 2026-12-06.
+#
+# One text governs every entry: the State's "South Dakota Online Disclaimer
+# and Limitation of Liability" (article KB0010221 on www.sd.gov, read in a
+# rendered page), which the state portal's own footer links as
+# "Disclaimer". Its grant is the conditions line below. Joe counted a
+# free civic site as "informational use" (Joe, 2026-12-06;
+# https://www.sd.gov/cs?id=kb_article_view&sysparm_article=KB0010221&sys_kb_id=d9449aa41b8c811062c8a8eae54bcbf2&spa=1).
+# The grant names no noncommercial limit and asks no credit. It names
+# only view, copy or distribute, not modify, so no_alterations is true
+# (Joe, 2026-12-06): the photos are shown as served. It does not name
+# photos, so covers_all_photos is false.
+#
+# The same article warns: "The State makes no warranty that the materials
+# contained within this information are free from copyright claims or
+# other restrictions or limitations on free use or display." So a photo
+# with a third party's credit is not covered; none of the portraits listed
+# carries one.
+#
+# Not covered: the Auditor's and the Land Commissioner's sites link no
+# terms at all (not-stated); the Legislature prints "Use by Permission
+# Only." under every member photo (restricted); the Treasurer's site is
+# closed to tools (robots.txt names Claude-Web; hand check).
+photo_terms:
+  # The site's footer "Disclaimer" links //sd.gov/disclaim.aspx, the State's
+  # old disclaimer address, which now ends at a sign-in page. The current
+  # article above is the same disclaimer, so the link is read as pointing to
+  # it (Joe, 2026-12-06; https://governor.sd.gov/governor/about.aspx). A hand
+  # check that the old address meant this article is still open (photos-sd.md
+  # section 6).
+  # One entry for both offices: they share the Governor's site.
+  - hosts:
+      - governor.sd.gov
+    offices:
+      - governor
+      - lieutenant-governor
+    classification: permission-with-conditions
+    conditions: "Anyone may view, copy or distribute information found on the State's website for personal or informational use without owing an obligation to the State."
+    noncommercial_only: false
+    no_alterations: true
+    covers_all_photos: false
+    terms_url: https://www.sd.gov/cs?id=kb_article_view&sysparm_article=KB0010221&sys_kb_id=d9449aa41b8c811062c8a8eae54bcbf2&spa=1
+    quote: "Anyone may view, copy or distribute information found on the State's website for personal or informational use without owing an obligation to the State."
+    read_on: 2026-12-06
+
+  # The site's footer "Information Accuracy" links
+  # http://sd.gov/disclaim.aspx, the State's old disclaimer address, which now
+  # ends at a sign-in page. The current article above is the same disclaimer,
+  # so the link is read as pointing to it (Joe, 2026-12-06;
+  # https://sdsos.gov/about-the-office/about-secretary-johnson.aspx). A hand
+  # check that the old address meant this article is still open (photos-sd.md
+  # section 6).
+  - hosts:
+      - sdsos.gov
+    offices:
+      - secretary-of-state
+    classification: permission-with-conditions
+    conditions: "Anyone may view, copy or distribute information found on the State's website for personal or informational use without owing an obligation to the State."
+    noncommercial_only: false
+    no_alterations: true
+    covers_all_photos: false
+    terms_url: https://www.sd.gov/cs?id=kb_article_view&sysparm_article=KB0010221&sys_kb_id=d9449aa41b8c811062c8a8eae54bcbf2&spa=1
+    quote: "Anyone may view, copy or distribute information found on the State's website for personal or informational use without owing an obligation to the State."
+    read_on: 2026-12-06
+
+  # The site's footer "Site Disclaimer" links http://sd.gov/disclaim.aspx, the
+  # State's old disclaimer address, which now ends at a sign-in page. The
+  # current article above is the same disclaimer, so the link is read as
+  # pointing to it (Joe, 2026-12-06; https://atg.sd.gov/OurOffice/bio.aspx). A
+  # hand check that the old address meant this article is still open
+  # (photos-sd.md section 6).
+  - hosts:
+      - atg.sd.gov
+    offices:
+      - attorney-general
+    classification: permission-with-conditions
+    conditions: "Anyone may view, copy or distribute information found on the State's website for personal or informational use without owing an obligation to the State."
+    noncommercial_only: false
+    no_alterations: true
+    covers_all_photos: false
+    terms_url: https://www.sd.gov/cs?id=kb_article_view&sysparm_article=KB0010221&sys_kb_id=d9449aa41b8c811062c8a8eae54bcbf2&spa=1
+    quote: "Anyone may view, copy or distribute information found on the State's website for personal or informational use without owing an obligation to the State."
+    read_on: 2026-12-06
+
+  # The site's footer "Disclaimer" links https://sd.gov/disclaim.aspx, the
+  # State's old disclaimer address, which now ends at a sign-in page. The
+  # current article above is the same disclaimer, so the link is read as
+  # pointing to it (Joe, 2026-12-06; https://puc.sd.gov/). A hand check that
+  # the old address meant this article is still open (photos-sd.md section 6).
+  - hosts:
+      - puc.sd.gov
+    offices:
+      - public-utilities-commission
+    classification: permission-with-conditions
+    conditions: "Anyone may view, copy or distribute information found on the State's website for personal or informational use without owing an obligation to the State."
+    noncommercial_only: false
+    no_alterations: true
+    covers_all_photos: false
+    terms_url: https://www.sd.gov/cs?id=kb_article_view&sysparm_article=KB0010221&sys_kb_id=d9449aa41b8c811062c8a8eae54bcbf2&spa=1
+    quote: "Anyone may view, copy or distribute information found on the State's website for personal or informational use without owing an obligation to the State."
+    read_on: 2026-12-06
+
+  # The court's footer links "Disclaimer" straight to the article above.
+  # The same footer says "© South Dakota UJS 2026"; the notice claims
+  # ownership and the linked disclaimer grants use, so the grant is counted
+  # (Joe, 2026-12-06;
+  # https://ujs.sd.gov/sd-unified-judicial-system-directory/steven-r-jensen/).
+  - hosts:
+      - ujs.sd.gov
+    offices:
+      - supreme-court
+    classification: permission-with-conditions
+    conditions: "Anyone may view, copy or distribute information found on the State's website for personal or informational use without owing an obligation to the State."
+    noncommercial_only: false
+    no_alterations: true
+    covers_all_photos: false
+    terms_url: https://www.sd.gov/cs?id=kb_article_view&sysparm_article=KB0010221&sys_kb_id=d9449aa41b8c811062c8a8eae54bcbf2&spa=1
+    quote: "Anyone may view, copy or distribute information found on the State's website for personal or informational use without owing an obligation to the State."
+    read_on: 2026-12-06

@@ -304,6 +304,14 @@ holders:
         ends_on: 2031-01-08
     next_election: 2030-11-05
     next_election_kind: contested
+    # "Download official portrait of Governor Ned Lamont", no credit
+    # (https://portal.ct.gov/governor/about-governor-ned-lamont/official-portrait-of-the-governor,
+    # read 2026-12-06; research/incoming/photos-ct.md). This is the portrait
+    # page's own file, not Open States' govlamont.jpg, which no page read
+    # links.
+    photo:
+      url: https://portal.ct.gov/governor/-/media/otg/02-site-images/official-portrait-of-the-governor/governor-ned-lamont.jpeg?rev=66acabdf61e14141a42c7031fdd07d21
+      page: https://portal.ct.gov/governor/about-governor-ned-lamont/official-portrait-of-the-governor
     sources:
       - https://portal.ct.gov/governor/about-governor-ned-lamont
       - https://ctemspublic.tgstg.net/#/home
@@ -327,6 +335,14 @@ holders:
         ends_on: 2031-01-08
     next_election: 2030-11-05
     next_election_kind: contested
+    # "Lt. Governor Bysiewicz official portrait Download image in high
+    # quality", no credit
+    # (https://portal.ct.gov/lt-governor/about-lt-governor-susan-bysiewicz/official-portraits-of-the-lt-governor,
+    # read 2026-12-06; research/incoming/photos-ct.md). The page's second
+    # download, a photo with Governor Lamont, is not used.
+    photo:
+      url: https://portal.ct.gov/lt-governor/-/media/otlg/02-site-images/official-portraits-of-the-lt-governor/lt-governor-susan-bysiewicz.jpg?rev=c3102798446d4c8a9c52bcddbe2b2d0d
+      page: https://portal.ct.gov/lt-governor/about-lt-governor-susan-bysiewicz/official-portraits-of-the-lt-governor
     sources:
       - https://portal.ct.gov/lt-governor/about-lt-governor-susan-bysiewicz
       - https://ctemspublic.tgstg.net/#/home
@@ -436,3 +452,51 @@ holders:
       - https://portal.ct.gov/ag/about-the-ag/william-tong-biography-page
       - https://ctemspublic.tgstg.net/#/home
       - https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results
+
+# Photo terms (DP-9): the official sites whose own terms let a public
+# website show their officeholder photos. A holder's photo counts only when
+# its image file sits on a host listed here for the holder's office. With
+# covers_all_photos false, only the photo entries on holder rows count.
+# Facts from research/incoming/photos-ct.md, read 2026-12-06. Joe approved
+# these entries on 2026-12-06.
+#
+# The Governor and the Lieutenant Governor each give the grant on their own
+# portrait page, both on portal.ct.gov, so there is one entry per office,
+# each citing its own page. Each page says: "You can download or print the
+# portraits for public use." The sentence names download and print, not
+# republishing; Joe counted it as covering a public website (Joe,
+# 2026-12-06;
+# https://portal.ct.gov/governor/about-governor-ned-lamont/official-portrait-of-the-governor
+# and
+# https://portal.ct.gov/lt-governor/about-lt-governor-susan-bysiewicz/official-portraits-of-the-lt-governor).
+# It sets no noncommercial limit, forbids no alteration and
+# asks no credit. It covers "the portraits" on that page only, and other
+# portal.ct.gov images are not covered, so covers_all_photos is false. The
+# portal's shared disclaimer (https://portal.ct.gov/policies/disclaimer)
+# reserves the State Seal and the CT.gov logo and says nothing on photos.
+photo_terms:
+  - hosts:
+      - portal.ct.gov
+    offices:
+      - governor
+    classification: permission-with-conditions
+    conditions: "You can download or print the portraits for public use."
+    noncommercial_only: false
+    no_alterations: false
+    covers_all_photos: false
+    terms_url: https://portal.ct.gov/governor/about-governor-ned-lamont/official-portrait-of-the-governor
+    quote: "You can download or print the portraits for public use."
+    read_on: 2026-12-06
+
+  - hosts:
+      - portal.ct.gov
+    offices:
+      - lieutenant-governor
+    classification: permission-with-conditions
+    conditions: "You can download or print the portraits for public use."
+    noncommercial_only: false
+    no_alterations: false
+    covers_all_photos: false
+    terms_url: https://portal.ct.gov/lt-governor/about-lt-governor-susan-bysiewicz/official-portraits-of-the-lt-governor
+    quote: "You can download or print the portraits for public use."
+    read_on: 2026-12-06

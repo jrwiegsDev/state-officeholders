@@ -811,3 +811,587 @@ holders:
     sources:
       - https://governor.utah.gov/press/gov-cox-announces-appointments-to-utah-supreme-court-and-third-judicial-district-court/
       - https://le.utah.gov/Session/ExtraordinarySessions/13thEXSESS26journal.pdf
+
+# Photos: official portraits of people whose office's holders come from
+# Open States, keyed by office and Open States person id. These are the
+# 103 sitting legislators in the Legislature's feed
+# https://le.utah.gov/data/legislators.json (29 senators, 74
+# representatives; House District 16 has no entry). Each url is the feed's
+# `image` file, https://le.utah.gov/images/legislator/<ID>.jpg, which is
+# also Open States' image; the member pages draw a copy of the same name
+# under /senate/ or /house/ on the same host (the Senate pages link it as
+# "Download Senator Headshot"). The feed path is used so the photo matches
+# what Open States serves (research/incoming/photos-ut.md
+# sections 1b and 4; https://le.utah.gov/data/legislators.json). No credit
+# is shown on the pages or in the feed, so none is given here; the
+# attribution the terms require is the photo_terms credit below. Read
+# 2026-12-06.
+photos:
+  # Scott D. Sandall (Senate District 1, SANDASD)
+  - office: state-senate
+    person: ocd-person/d1a1c031-9dce-4727-a298-ec92cb34fe40
+    url: https://le.utah.gov/images/legislator/SANDASD.jpg
+    page: https://senate.utah.gov/sen/SANDASD/
+  # Chris H. Wilson (Senate District 2, WILSOCH)
+  - office: state-senate
+    person: ocd-person/3acc854e-2a4d-43ff-9cfb-63d527bb8186
+    url: https://le.utah.gov/images/legislator/WILSOCH.jpg
+    page: https://senate.utah.gov/sen/WILSOCH/
+  # John D. Johnson (Senate District 3, JOHNSJD)
+  - office: state-senate
+    person: ocd-person/0c8df9e4-cb46-4dc1-ab5b-6d181efd58e0
+    url: https://le.utah.gov/images/legislator/JOHNSJD.jpg
+    page: https://senate.utah.gov/sen/JOHNSJD/
+  # Calvin R. Musselman (Senate District 4, MUSSECR)
+  - office: state-senate
+    person: ocd-person/036ab735-ad82-450e-a5ca-098b1436cb90
+    url: https://le.utah.gov/images/legislator/MUSSECR.jpg
+    page: https://senate.utah.gov/sen/MUSSECR/
+  # Ann Millner (Senate District 5, MILLNA)
+  - office: state-senate
+    person: ocd-person/6b86542a-9b8a-418f-a275-6c261cdd86d2
+    url: https://le.utah.gov/images/legislator/MILLNA.jpg
+    page: https://senate.utah.gov/sen/MILLNA/
+  # Jerry W Stevenson (Senate District 6, STEVEJW)
+  - office: state-senate
+    person: ocd-person/3a04e48f-6d8c-47aa-b0aa-0e14994cd961
+    url: https://le.utah.gov/images/legislator/STEVEJW.jpg
+    page: https://senate.utah.gov/sen/STEVEJW/
+  # J. Stuart Adams (Senate District 7, ADAMSJS)
+  - office: state-senate
+    person: ocd-person/5b47c889-e555-4d3c-9b30-97d52ee02960
+    url: https://le.utah.gov/images/legislator/ADAMSJS.jpg
+    page: https://senate.utah.gov/sen/ADAMSJS/
+  # Todd Weiler (Senate District 8, WEILET)
+  - office: state-senate
+    person: ocd-person/6d49f384-ea91-41f2-b703-229a0a7452d9
+    url: https://le.utah.gov/images/legislator/WEILET.jpg
+    page: https://senate.utah.gov/sen/WEILET/
+  # Jen Plumb (Senate District 9, PLUMBJ)
+  - office: state-senate
+    person: ocd-person/bd870ade-5b3f-4ed3-9e6f-6bbab93a7d35
+    url: https://le.utah.gov/images/legislator/PLUMBJ.jpg
+    page: https://senate.utah.gov/sen/PLUMBJ/
+  # Luz Escamilla (Senate District 10, ESCAML)
+  - office: state-senate
+    person: ocd-person/6983c74c-3687-4e48-b462-38a80caeb260
+    url: https://le.utah.gov/images/legislator/ESCAML.jpg
+    page: https://senate.utah.gov/sen/ESCAML/
+  # Emily Buss (Senate District 11, BUSSEM)
+  - office: state-senate
+    person: ocd-person/f5149921-03c9-4420-bb21-9b54c19e0c65
+    url: https://le.utah.gov/images/legislator/BUSSEM.jpg
+    page: https://senate.utah.gov/sen/BUSSEM/
+  # Karen Kwan (Senate District 12, KWANK)
+  - office: state-senate
+    person: ocd-person/3ceb7500-0ea7-46ef-9a75-d00d378b86b7
+    url: https://le.utah.gov/images/legislator/KWANK.jpg
+    page: https://senate.utah.gov/sen/KWANK/
+  # Nate Blouin (Senate District 13, BLOUIN)
+  - office: state-senate
+    person: ocd-person/c9f2ef36-ee69-4e91-9da9-6c9311334912
+    url: https://le.utah.gov/images/legislator/BLOUIN.jpg
+    page: https://senate.utah.gov/sen/BLOUIN/
+  # Stephanie Pitcher (Senate District 14, PITCHS)
+  - office: state-senate
+    person: ocd-person/edf0f18c-4b89-4d34-a2eb-6ce79accdaa7
+    url: https://le.utah.gov/images/legislator/PITCHS.jpg
+    page: https://senate.utah.gov/sen/PITCHS/
+  # Kathleen A. Riebe (Senate District 15, RIEBEK)
+  - office: state-senate
+    person: ocd-person/67c6161b-0222-4702-85ce-7409bc5bc86a
+    url: https://le.utah.gov/images/legislator/RIEBEK.jpg
+    page: https://senate.utah.gov/sen/RIEBEK/
+  # Wayne A. Harper (Senate District 16, HARPEWA)
+  - office: state-senate
+    person: ocd-person/c351d354-5397-4f6e-b67d-98c41cea0d2c
+    url: https://le.utah.gov/images/legislator/HARPEWA.jpg
+    page: https://senate.utah.gov/sen/HARPEWA/
+  # Lincoln Fillmore (Senate District 17, FILLML)
+  - office: state-senate
+    person: ocd-person/74f25c67-1e6f-48f1-b3e3-49bbdf85539a
+    url: https://le.utah.gov/images/legislator/FILLML.jpg
+    page: https://senate.utah.gov/sen/FILLML/
+  # Daniel McCay (Senate District 18, MCCAYD)
+  - office: state-senate
+    person: ocd-person/6540aa74-9456-4b29-9b56-cadd31104db2
+    url: https://le.utah.gov/images/legislator/MCCAYD.jpg
+    page: https://senate.utah.gov/sen/MCCAYD/
+  # Kirk A. Cullimore (Senate District 19, CULLIKA)
+  - office: state-senate
+    person: ocd-person/c421a26f-c1c1-4398-be94-d77d312ea3fe
+    url: https://le.utah.gov/images/legislator/CULLIKA.jpg
+    page: https://senate.utah.gov/sen/CULLIKA/
+  # Ronald M. Winterton (Senate District 20, WINTER)
+  - office: state-senate
+    person: ocd-person/5079192a-3d15-4a00-b0c7-2cf29d320035
+    url: https://le.utah.gov/images/legislator/WINTER.jpg
+    page: https://senate.utah.gov/sen/WINTER/
+  # Brady Brammer (Senate District 21, BRAMMB)
+  - office: state-senate
+    person: ocd-person/b8751ce0-ba9b-44a0-8658-9cc9dc5f4c2c
+    url: https://le.utah.gov/images/legislator/BRAMMB.jpg
+    page: https://senate.utah.gov/sen/BRAMMB/
+  # Heidi Balderree (Senate District 22, BALDEH)
+  - office: state-senate
+    person: ocd-person/650616ca-3c57-4995-a514-37644fe1fa8f
+    url: https://le.utah.gov/images/legislator/BALDEH.jpg
+    page: https://senate.utah.gov/sen/BALDEH/
+  # Keith Grover (Senate District 23, GROVEK)
+  - office: state-senate
+    person: ocd-person/7634ce2b-d172-4852-919c-7089eaa38db8
+    url: https://le.utah.gov/images/legislator/GROVEK.jpg
+    page: https://senate.utah.gov/sen/GROVEK/
+  # Keven J. Stratton (Senate District 24, STRATKJ)
+  - office: state-senate
+    person: ocd-person/a919fa9b-f3f7-480f-b578-4a49bb4b572e
+    url: https://le.utah.gov/images/legislator/STRATKJ.jpg
+    page: https://senate.utah.gov/sen/STRATKJ/
+  # Michael K. McKell (Senate District 25, MCKELMK)
+  - office: state-senate
+    person: ocd-person/8ffe791d-6a74-412b-a435-ee04045e0ad0
+    url: https://le.utah.gov/images/legislator/MCKELMK.jpg
+    page: https://senate.utah.gov/sen/MCKELMK/
+  # David P. Hinkins (Senate District 26, HINKIDP)
+  - office: state-senate
+    person: ocd-person/78b7c95c-45a7-40cb-a82c-681db75f9529
+    url: https://le.utah.gov/images/legislator/HINKIDP.jpg
+    page: https://senate.utah.gov/sen/HINKIDP/
+  # Derrin R. Owens (Senate District 27, OWENSD)
+  - office: state-senate
+    person: ocd-person/ef1c9af3-b4f9-4eeb-b63d-a22f01c84262
+    url: https://le.utah.gov/images/legislator/OWENSD.jpg
+    page: https://senate.utah.gov/sen/OWENSD/
+  # Evan J. Vickers (Senate District 28, VICKEEJ)
+  - office: state-senate
+    person: ocd-person/3ee27d8b-c865-4d86-b33e-9cfb34c3bac4
+    url: https://le.utah.gov/images/legislator/VICKEEJ.jpg
+    page: https://senate.utah.gov/sen/VICKEEJ/
+  # Don L. Ipson (Senate District 29, IPSONDL)
+  - office: state-senate
+    person: ocd-person/cbfab19e-80f2-4edc-ae55-08f9e03a6d2f
+    url: https://le.utah.gov/images/legislator/IPSONDL.jpg
+    page: https://senate.utah.gov/sen/IPSONDL/
+  # Thomas W. Peterson (House District 1, PETERT)
+  - office: state-house
+    person: ocd-person/faa88790-ac92-4a09-b00e-7049cc8521b6
+    url: https://le.utah.gov/images/legislator/PETERT.jpg
+    page: https://house.utleg.gov/rep/PETERT/
+  # Michael J. Petersen (House District 2, PETERM)
+  - office: state-house
+    person: ocd-person/e9792114-e077-4663-96c4-94d679c66ace
+    url: https://le.utah.gov/images/legislator/PETERM.jpg
+    page: https://house.utleg.gov/rep/PETERM/
+  # Jason E. Thompson (House District 3, THOMJA)
+  - office: state-house
+    person: ocd-person/d7b06a16-ad92-4d55-af46-93a1f13253e7
+    url: https://le.utah.gov/images/legislator/THOMJA.jpg
+    page: https://house.utleg.gov/rep/THOMJA/
+  # Tiara Auxier (House District 4, AUXIET)
+  - office: state-house
+    person: ocd-person/85745a94-5b45-4ac2-a258-1a1f48dc33db
+    url: https://le.utah.gov/images/legislator/AUXIET.jpg
+    page: https://house.utleg.gov/rep/AUXIET/
+  # Casey Snider (House District 5, SNIDEC)
+  - office: state-house
+    person: ocd-person/5d8ada2a-75c6-4aa6-b359-29720794fb7e
+    url: https://le.utah.gov/images/legislator/SNIDEC.jpg
+    page: https://house.utleg.gov/rep/SNIDEC/
+  # Rob Bishop (House District 6, BISHORW)
+  - office: state-house
+    person: ocd-person/b68ab473-0a2e-41f5-9732-fbffd6738865
+    url: https://le.utah.gov/images/legislator/BISHORW.jpg
+    page: https://house.utleg.gov/rep/BISHORW/
+  # Ryan D. Wilcox (House District 7, WILCORD)
+  - office: state-house
+    person: ocd-person/9657724b-ade7-467e-b77d-b77fb98891c5
+    url: https://le.utah.gov/images/legislator/WILCORD.jpg
+    page: https://house.utleg.gov/rep/WILCORD/
+  # Jason B. Kyle (House District 8, KYLEJB)
+  - office: state-house
+    person: ocd-person/cb6f79ec-b7b4-418e-950e-f5f066489929
+    url: https://le.utah.gov/images/legislator/KYLEJB.jpg
+    page: https://house.utleg.gov/rep/KYLEJB/
+  # Jake Sawyer (House District 9, SAWYEJ)
+  - office: state-house
+    person: ocd-person/dd923550-9fd3-4476-9a43-219a199c8057
+    url: https://le.utah.gov/images/legislator/SAWYEJ.jpg
+    page: https://house.utleg.gov/rep/SAWYEJ/
+  # Jill Koford (House District 10, KOFORJ)
+  - office: state-house
+    person: ocd-person/598a8b34-ab05-4438-b927-77b20437035d
+    url: https://le.utah.gov/images/legislator/KOFORJ.jpg
+    page: https://house.utleg.gov/rep/KOFORJ/
+  # Katy Hall (House District 11, HALLK)
+  - office: state-house
+    person: ocd-person/37301850-0f06-4bbd-ba85-faa7c4d39906
+    url: https://le.utah.gov/images/legislator/HALLK.jpg
+    page: https://house.utleg.gov/rep/HALLK/
+  # Mike Schultz (House District 12, SCHULM)
+  - office: state-house
+    person: ocd-person/d1046a0c-ddd3-4fed-be41-13da161d6231
+    url: https://le.utah.gov/images/legislator/SCHULM.jpg
+    page: https://house.utleg.gov/rep/SCHULM/
+  # Karen M. Peterson (House District 13, PETERK)
+  - office: state-house
+    person: ocd-person/3c2d4efe-dd4e-48cf-a83b-2a15791706a3
+    url: https://le.utah.gov/images/legislator/PETERK.jpg
+    page: https://house.utleg.gov/rep/PETERK/
+  # Karianne Lisonbee (House District 14, LISONK)
+  - office: state-house
+    person: ocd-person/59eb30b5-da7b-4161-85b3-8b48c01f4c2b
+    url: https://le.utah.gov/images/legislator/LISONK.jpg
+    page: https://house.utleg.gov/rep/LISONK/
+  # Ariel Defay (House District 15, DEFAYA)
+  - office: state-house
+    person: ocd-person/6d3d4043-1ec3-454c-a517-4036722c50ee
+    url: https://le.utah.gov/images/legislator/DEFAYA.jpg
+    page: https://house.utleg.gov/rep/DEFAYA/
+  # Stewart E. Barlow (House District 17, BARLOSE)
+  - office: state-house
+    person: ocd-person/b5285658-1e71-48a2-8641-a2bc75957b24
+    url: https://le.utah.gov/images/legislator/BARLOSE.jpg
+    page: https://house.utleg.gov/rep/BARLOSE/
+  # Paul A. Cutler (House District 18, CUTLEP)
+  - office: state-house
+    person: ocd-person/d8c2c3ff-83a7-45f7-88bb-fb01b8cd624e
+    url: https://le.utah.gov/images/legislator/CUTLEP.jpg
+    page: https://house.utleg.gov/rep/CUTLEP/
+  # Raymond P. Ward (House District 19, WARDR)
+  - office: state-house
+    person: ocd-person/dbd3789a-5040-4015-9474-ac27b4a32010
+    url: https://le.utah.gov/images/legislator/WARDR.jpg
+    page: https://house.utleg.gov/rep/WARDR/
+  # Melissa G. Ballard (House District 20, BALLAMG)
+  - office: state-house
+    person: ocd-person/861428f5-6456-4c94-b1ed-838b01a7d845
+    url: https://le.utah.gov/images/legislator/BALLAMG.jpg
+    page: https://house.utleg.gov/rep/BALLAMG/
+  # Sandra Hollins (House District 21, HOLLIS)
+  - office: state-house
+    person: ocd-person/8c8d32a7-32ed-4ef1-a03d-9661ca98fc5a
+    url: https://le.utah.gov/images/legislator/HOLLIS.jpg
+    page: https://house.utleg.gov/rep/HOLLIS/
+  # Jennifer Dailey-Provost (House District 22, DAILEJ)
+  - office: state-house
+    person: ocd-person/b32f9174-73af-4db3-877b-1c368bd4e62e
+    url: https://le.utah.gov/images/legislator/DAILEJ.jpg
+    page: https://house.utleg.gov/rep/DAILEJ/
+  # Hoang Nguyen (House District 23, NGUYEH)
+  - office: state-house
+    person: ocd-person/efcd1f01-061f-4b35-9202-407576e22e77
+    url: https://le.utah.gov/images/legislator/NGUYEH.jpg
+    page: https://house.utleg.gov/rep/NGUYEH/
+  # Grant Amjad Miller (House District 24, MILLGR)
+  - office: state-house
+    person: ocd-person/82be86b6-0047-471e-8983-a061e5cc91e2
+    url: https://le.utah.gov/images/legislator/MILLGR.jpg
+    page: https://house.utleg.gov/rep/MILLGR/
+  # Angela Romero (House District 25, ROMERAY)
+  - office: state-house
+    person: ocd-person/d987aff4-abcf-4f2a-826d-b5741d065d44
+    url: https://le.utah.gov/images/legislator/ROMERAY.jpg
+    page: https://house.utleg.gov/rep/ROMERAY/
+  # Matt MacPherson (House District 26, MACPHM)
+  - office: state-house
+    person: ocd-person/ad88a882-c27b-4ceb-8476-b7a3d2a9dd19
+    url: https://le.utah.gov/images/legislator/MACPHM.jpg
+    page: https://house.utleg.gov/rep/MACPHM/
+  # Anthony E. Loubet (House District 27, LOUBEA)
+  - office: state-house
+    person: ocd-person/7c0df02d-1ef0-4fa9-b708-ccafff35649e
+    url: https://le.utah.gov/images/legislator/LOUBEA.jpg
+    page: https://house.utleg.gov/rep/LOUBEA/
+  # Nicholeen P. Peck (House District 28, PECKNI)
+  - office: state-house
+    person: ocd-person/08c69398-e218-46a2-a843-9f1bfe088caa
+    url: https://le.utah.gov/images/legislator/PECKNI.jpg
+    page: https://house.utleg.gov/rep/PECKNI/
+  # Bridger Bolinder (House District 29, BOLINB)
+  - office: state-house
+    person: ocd-person/3e388e2d-1b4a-49dc-9aa5-38353166e08f
+    url: https://le.utah.gov/images/legislator/BOLINB.jpg
+    page: https://house.utleg.gov/rep/BOLINB/
+  # Jake Fitisemanu (House District 30, FITISJ)
+  - office: state-house
+    person: ocd-person/e68bfc15-5c1f-4903-ac1f-eb8ca44a816a
+    url: https://le.utah.gov/images/legislator/FITISJ.jpg
+    page: https://house.utleg.gov/rep/FITISJ/
+  # Verona Mauga (House District 31, MAUGAV)
+  - office: state-house
+    person: ocd-person/ba4559e4-0f36-4c48-afb9-3e142b670f86
+    url: https://le.utah.gov/images/legislator/MAUGAV.jpg
+    page: https://house.utleg.gov/rep/MAUGAV/
+  # Sahara Hayes (House District 32, HAYESS)
+  - office: state-house
+    person: ocd-person/b0a5ca40-5e04-495c-80e0-2c5d3608273d
+    url: https://le.utah.gov/images/legislator/HAYESS.jpg
+    page: https://house.utleg.gov/rep/HAYESS/
+  # Doug Owens (House District 33, OWENSDO)
+  - office: state-house
+    person: ocd-person/b60609f0-e6df-42fc-bbca-9b67a2ed7254
+    url: https://le.utah.gov/images/legislator/OWENSDO.jpg
+    page: https://house.utleg.gov/rep/OWENSDO/
+  # Carol S. Moss (House District 34, MOSSCS)
+  - office: state-house
+    person: ocd-person/8d06fd93-cc42-47e3-a00c-2229718b7226
+    url: https://le.utah.gov/images/legislator/MOSSCS.jpg
+    page: https://house.utleg.gov/rep/MOSSCS/
+  # Rosalba Dominguez (House District 35, DOMINR)
+  - office: state-house
+    person: ocd-person/6944b102-0d94-4267-916f-59fbd6f2bb18
+    url: https://le.utah.gov/images/legislator/DOMINR.jpg
+    page: https://house.utleg.gov/rep/DOMINR/
+  # James A. Dunnigan (House District 36, DUNNIJA)
+  - office: state-house
+    person: ocd-person/89b3cebe-884b-4798-b063-794d359ea891
+    url: https://le.utah.gov/images/legislator/DUNNIJA.jpg
+    page: https://house.utleg.gov/rep/DUNNIJA/
+  # Ashlee Matthews (House District 37, MATTHA)
+  - office: state-house
+    person: ocd-person/8a770a9d-d24e-4468-9194-fa2ff1f422e3
+    url: https://le.utah.gov/images/legislator/MATTHA.jpg
+    page: https://house.utleg.gov/rep/MATTHA/
+  # Cheryl K. Acton (House District 38, ACTONCK)
+  - office: state-house
+    person: ocd-person/54fcc31c-a3e5-47ea-a044-d1223c6bce65
+    url: https://le.utah.gov/images/legislator/ACTONCK.jpg
+    page: https://house.utleg.gov/rep/ACTONCK/
+  # Ken Ivory (House District 39, IVORYK)
+  - office: state-house
+    person: ocd-person/c76bd4cf-9149-46e8-a001-e2c81c5942d5
+    url: https://le.utah.gov/images/legislator/IVORYK.jpg
+    page: https://house.utleg.gov/rep/IVORYK/
+  # Andrew Stoddard (House District 40, STODDA)
+  - office: state-house
+    person: ocd-person/eac36970-1c63-4b4c-81b1-3a39536bd69d
+    url: https://le.utah.gov/images/legislator/STODDA.jpg
+    page: https://house.utleg.gov/rep/STODDA/
+  # John Arthur (House District 41, ARTHUJ)
+  - office: state-house
+    person: ocd-person/b5f1d356-e619-413b-8b9a-fec2d3d48362
+    url: https://le.utah.gov/images/legislator/ARTHUJ.jpg
+    page: https://house.utleg.gov/rep/ARTHUJ/
+  # Clinton Okerlund (House District 42, OKERLC)
+  - office: state-house
+    person: ocd-person/12581dac-c07b-40a8-b309-3c9ea167f913
+    url: https://le.utah.gov/images/legislator/OKERLC.jpg
+    page: https://house.utleg.gov/rep/OKERLC/
+  # Steve Eliason (House District 43, ELIASS)
+  - office: state-house
+    person: ocd-person/06d334f0-dd19-4a8e-b1c9-5f1ae1d90e26
+    url: https://le.utah.gov/images/legislator/ELIASS.jpg
+    page: https://house.utleg.gov/rep/ELIASS/
+  # Jordan D. Teuscher (House District 44, TEUSCJ)
+  - office: state-house
+    person: ocd-person/4fb12ece-15d9-4fd2-9b0a-e96a0dbdd2ad
+    url: https://le.utah.gov/images/legislator/TEUSCJ.jpg
+    page: https://house.utleg.gov/rep/TEUSCJ/
+  # Tracy Miller (House District 45, MILLET)
+  - office: state-house
+    person: ocd-person/1460f74d-e7af-44a6-8e24-5c3fe8013251
+    url: https://le.utah.gov/images/legislator/MILLET.jpg
+    page: https://house.utleg.gov/rep/MILLET/
+  # Calvin Roberts (House District 46, ROBERC)
+  - office: state-house
+    person: ocd-person/8e452a53-e405-49f9-9031-77d8a9f63bd3
+    url: https://le.utah.gov/images/legislator/ROBERC.jpg
+    page: https://house.utleg.gov/rep/ROBERC/
+  # Mark A. Strong (House District 47, STRONMA)
+  - office: state-house
+    person: ocd-person/5d383c2b-0450-48db-92bf-e20977953cd8
+    url: https://le.utah.gov/images/legislator/STRONMA.jpg
+    page: https://house.utleg.gov/rep/STRONMA/
+  # Doug Fiefia (House District 48, FIEFID)
+  - office: state-house
+    person: ocd-person/ea11beb4-7128-4549-9174-fa7b40cacca8
+    url: https://le.utah.gov/images/legislator/FIEFID.jpg
+    page: https://house.utleg.gov/rep/FIEFID/
+  # Candice B. Pierucci (House District 49, PIERUC)
+  - office: state-house
+    person: ocd-person/b4977f98-8a0d-4e4b-a43f-b8ee80adba2b
+    url: https://le.utah.gov/images/legislator/PIERUC.jpg
+    page: https://house.utleg.gov/rep/PIERUC/
+  # Stephanie Gricius (House District 50, GRICIS)
+  - office: state-house
+    person: ocd-person/236ec233-4d24-4514-82a5-05a028c1de14
+    url: https://le.utah.gov/images/legislator/GRICIS.jpg
+    page: https://house.utleg.gov/rep/GRICIS/
+  # Leah Hansen (House District 51, LHANSEN)
+  - office: state-house
+    person: ocd-person/72df7728-0455-4b7b-9432-745f4365d99e
+    url: https://le.utah.gov/images/legislator/LHANSEN.jpg
+    page: https://house.utleg.gov/rep/LHANSEN/
+  # A. Cory Maloy (House District 52, MALOYC)
+  - office: state-house
+    person: ocd-person/8487aadf-5bd8-46b1-97a3-2db855c534a0
+    url: https://le.utah.gov/images/legislator/MALOYC.jpg
+    page: https://house.utleg.gov/rep/MALOYC/
+  # Kay J. Christofferson (House District 53, CHRISKJ)
+  - office: state-house
+    person: ocd-person/aee56bc8-022b-4351-81c0-9b5050846a8b
+    url: https://le.utah.gov/images/legislator/CHRISKJ.jpg
+    page: https://house.utleg.gov/rep/CHRISKJ/
+  # Kristen Chevrier (House District 54, CHEVRK)
+  - office: state-house
+    person: ocd-person/d428d2ed-8644-459a-b374-7535561a1482
+    url: https://le.utah.gov/images/legislator/CHEVRK.jpg
+    page: https://house.utleg.gov/rep/CHEVRK/
+  # Jon Hawkins (House District 55, HAWKIJ)
+  - office: state-house
+    person: ocd-person/e214e4ef-2df9-41a2-9113-98715f5a791c
+    url: https://le.utah.gov/images/legislator/HAWKIJ.jpg
+    page: https://house.utleg.gov/rep/HAWKIJ/
+  # Val L. Peterson (House District 56, PETERVL)
+  - office: state-house
+    person: ocd-person/8662eb2d-1ff1-4bd2-9a3b-41fa8770cc18
+    url: https://le.utah.gov/images/legislator/PETERVL.jpg
+    page: https://house.utleg.gov/rep/PETERVL/
+  # Nelson T. Abbott (House District 57, ABBOTN)
+  - office: state-house
+    person: ocd-person/00670b53-62f7-4c0f-b229-eb1fad6dbbbc
+    url: https://le.utah.gov/images/legislator/ABBOTN.jpg
+    page: https://house.utleg.gov/rep/ABBOTN/
+  # David Shallenberger (House District 58, SHALLD)
+  - office: state-house
+    person: ocd-person/e26d3225-27da-440d-ac85-cad08bdb5ade
+    url: https://le.utah.gov/images/legislator/SHALLD.jpg
+    page: https://house.utleg.gov/rep/SHALLD/
+  # Mike L. Kohler (House District 59, KOHLEM)
+  - office: state-house
+    person: ocd-person/656dec4e-3c95-43b1-9059-f2259300f88b
+    url: https://le.utah.gov/images/legislator/KOHLEM.jpg
+    page: https://house.utleg.gov/rep/KOHLEM/
+  # Grant Pace (House District 60, PACEG)
+  - office: state-house
+    person: ocd-person/83efadab-9aba-4506-96d7-04a79581348c
+    url: https://le.utah.gov/images/legislator/PACEG.jpg
+    page: https://house.utleg.gov/rep/PACEG/
+  # Lisa Shepherd (House District 61, SHEPHL)
+  - office: state-house
+    person: ocd-person/cc269dc8-cef7-4e8d-a3fc-0d658d1dcfcc
+    url: https://le.utah.gov/images/legislator/SHEPHL.jpg
+    page: https://house.utleg.gov/rep/SHEPHL/
+  # Norman K Thurston (House District 62, THURSNK)
+  - office: state-house
+    person: ocd-person/8e36fabe-9e2a-4ccd-b29a-1395d6318560
+    url: https://le.utah.gov/images/legislator/THURSNK.jpg
+    page: https://house.utleg.gov/rep/THURSNK/
+  # Stephen L. Whyte (House District 63, WHYTESL)
+  - office: state-house
+    person: ocd-person/451ecbcb-42a9-467b-98c7-e0b3e5bd32d3
+    url: https://le.utah.gov/images/legislator/WHYTESL.jpg
+    page: https://house.utleg.gov/rep/WHYTESL/
+  # Jackie Larson (House District 64, LARSOJ)
+  - office: state-house
+    person: ocd-person/c078ef2d-7a7a-469a-a8bc-d6e5c16203c4
+    url: https://le.utah.gov/images/legislator/LARSOJ.jpg
+    page: https://house.utleg.gov/rep/LARSOJ/
+  # Doug Welton (House District 65, WELTOD)
+  - office: state-house
+    person: ocd-person/725abf07-1cca-47a5-a5a7-223d763f5da0
+    url: https://le.utah.gov/images/legislator/WELTOD.jpg
+    page: https://house.utleg.gov/rep/WELTOD/
+  # Troy Shelley (House District 66, SHELLT)
+  - office: state-house
+    person: ocd-person/7e80bacf-6b3d-4f33-b854-06dab80a29bd
+    url: https://le.utah.gov/images/legislator/SHELLT.jpg
+    page: https://house.utleg.gov/rep/SHELLT/
+  # Christine F. Watkins (House District 67, WATKICF)
+  - office: state-house
+    person: ocd-person/052622aa-50ab-47c7-84b8-175d144a9d59
+    url: https://le.utah.gov/images/legislator/WATKICF.jpg
+    page: https://house.utleg.gov/rep/WATKICF/
+  # Scott H. Chew (House District 68, CHEWSH)
+  - office: state-house
+    person: ocd-person/d7a3c337-4395-4e23-9e11-74cb55744f14
+    url: https://le.utah.gov/images/legislator/CHEWSH.jpg
+    page: https://house.utleg.gov/rep/CHEWSH/
+  # Logan Monson (House District 69, MONSOL)
+  - office: state-house
+    person: ocd-person/afd0bd15-a816-44ae-b28e-cecf50dda45b
+    url: https://le.utah.gov/images/legislator/MONSOL.jpg
+    page: https://house.utleg.gov/rep/MONSOL/
+  # Carl R. Albrecht (House District 70, ALBRECR)
+  - office: state-house
+    person: ocd-person/8967df77-dc79-46e0-873c-b79f9cf73e1f
+    url: https://le.utah.gov/images/legislator/ALBRECR.jpg
+    page: https://house.utleg.gov/rep/ALBRECR/
+  # Rex P. Shipp (House District 71, SHIPPRP)
+  - office: state-house
+    person: ocd-person/66ec0903-117f-4006-8e05-e7326330fc63
+    url: https://le.utah.gov/images/legislator/SHIPPRP.jpg
+    page: https://house.utleg.gov/rep/SHIPPRP/
+  # Joseph Elison (House District 72, ELISOJ)
+  - office: state-house
+    person: ocd-person/0d22b3d0-94f2-4f88-95e9-b830480f4be8
+    url: https://le.utah.gov/images/legislator/ELISOJ.jpg
+    page: https://house.utleg.gov/rep/ELISOJ/
+  # Colin W. Jack (House District 73, JACKC)
+  - office: state-house
+    person: ocd-person/2fb1aaec-83c2-41f3-b98a-8a8a34e7301e
+    url: https://le.utah.gov/images/legislator/JACKC.jpg
+    page: https://house.utleg.gov/rep/JACKC/
+  # R. Neil Walter (House District 74, WALTER)
+  - office: state-house
+    person: ocd-person/5b90793c-f90a-4b0e-b9e6-78943bfaab1c
+    url: https://le.utah.gov/images/legislator/WALTER.jpg
+    page: https://house.utleg.gov/rep/WALTER/
+  # Walt Brooks (House District 75, BROOKW)
+  - office: state-house
+    person: ocd-person/5cef5a01-f3ea-4c28-aa39-036449806388
+    url: https://le.utah.gov/images/legislator/BROOKW.jpg
+    page: https://house.utleg.gov/rep/BROOKW/
+
+# Photo terms (DP-9): the official sites whose own terms let a public
+# website show their officeholder photos. A holder's photo counts only when
+# its image file sits on a host listed here for the holder's office. With
+# covers_all_photos false, only the photo entries on holder rows and in
+# `photos` above count.
+# Facts from research/incoming/photos-ut.md, read 2026-12-06. Joe approved
+# this entry on 2026-12-06.
+#
+# Not listed: the Governor's photo policy reserves rights and bars use
+# without permission (https://governor.utah.gov/social-media-photo-policy/);
+# the Attorney General, Treasurer and Auditor print "All Rights Reserved";
+# the Lieutenant Governor's site states no terms; the courts' site is closed
+# to tools (hand check).
+photo_terms:
+  # The Legislature's Terms of Use, linked as "Terms of Use" in the
+  # le.utah.gov footer. The legislators' headshots on senate.utah.gov and
+  # house.utleg.gov are files on le.utah.gov, drawn from the Legislature's
+  # feed https://le.utah.gov/data/legislators.json, so these terms govern
+  # the image files. The grant is "for personal use", but the next sentence
+  # allows commercial publication with "proper attribution of source"; Joe
+  # counted it on 2026-12-06 reading that commercial publication with
+  # attribution is allowed, so a free civic site with attribution is too
+  # (Joe, 2026-12-06; https://le.utah.gov/documents/disclaimer.htm).
+  # The terms give no wording for the attribution; "Utah State Legislature"
+  # is the line Joe approved to meet it (Joe, 2026-12-06). Nothing forbids
+  # altering; the only carve-out is "the design or layout of a web page".
+  # The terms speak of "information" and do not name photos, so
+  # covers_all_photos is false (Joe, 2026-12-06).
+  # Exceptions: the grant's own "Except when specifically stated on a
+  # legislative web site" (the member pages state nothing and show no
+  # credit), and "4. Copyright Limitations: The Legislature makes no
+  # warranty that information on a legislative web site is free from
+  # copyright claims or other restrictions or limitations on free use or
+  # display."
+  # The 103 sitting legislators' headshots (photos-ut.md section 1b, files
+  # https://le.utah.gov/images/legislator/<ID>.jpg) are listed in `photos`
+  # above; both chambers' holders come
+  # from Open States, so they have no holder rows to carry a photo.
+  - hosts:
+      - le.utah.gov
+    offices:
+      - state-senate
+      - state-house
+    classification: permission-with-conditions
+    conditions: "Except when specifically stated on a legislative web site and except for the design or layout of a web page, anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature. A person or entity may not use any part of the information on a legislative web site for commercial purposes or publish the information for commercial gain without proper attribution of source."
+    noncommercial_only: false
+    no_alterations: false
+    credit: Utah State Legislature
+    covers_all_photos: false
+    terms_url: https://le.utah.gov/documents/disclaimer.htm
+    quote: "anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature."
+    read_on: 2026-12-06

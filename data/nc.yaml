@@ -997,3 +997,204 @@ holders:
       - https://www.ncsbe.gov/news/press-releases/2025/05/09/information-voters-challenged-election-protest
       - https://er.ncsbe.gov/enr/20161108/data/results_0.txt
       - https://appellate.nccourts.org/opinion-filings/?c=sc
+
+# Photos: official portraits of people whose office's holders come from
+# Open States, keyed by office and Open States person id. The photo_terms
+# entry below covers every www.ncleg.gov image (covers_all_photos true),
+# so the 139 legislators whose Open States image is an ncleg.gov
+# /Members/MemberImage/ file need no entry here. These are the other 31:
+# their Open States image sits on another host (Ballotpedia, campaign
+# sites, a law firm, a news site, a university, a search-engine
+# thumbnail), which the NCGA statement does not reach, or is missing (Mark
+# Hollo). Each gets the official headshot the NCGA bio page links,
+# /Members/MemberImage/<S|H>/<id>/High, built from the member id (as the bio pages link it;
+# research/incoming/photos-nc.md sections 4 and 7, question 4;
+# https://www.ncleg.gov/Disclaimer). No page shows a credit. Read
+# 2026-12-06.
+photos:
+  # Jerry Tillett (Senate District 1)
+  - office: state-senate
+    person: ocd-person/de679003-a07a-4f53-bb87-fd9bab0af532
+    url: https://www.ncleg.gov/Members/MemberImage/S/1003/High
+    page: https://www.ncleg.gov/Members/Biography/S/1003
+  # Bob Brinson (Senate District 3)
+  - office: state-senate
+    person: ocd-person/0104c116-78b6-4a91-af98-464fdbf12904
+    url: https://www.ncleg.gov/Members/MemberImage/S/448/High
+    page: https://www.ncleg.gov/Members/Biography/S/448
+  # Haseeb Fatmi (Senate District 18)
+  - office: state-senate
+    person: ocd-person/e94fc39b-d33c-4d24-81c7-2cd2cc5aa997
+    url: https://www.ncleg.gov/Members/MemberImage/S/1002/High
+    page: https://www.ncleg.gov/Members/Biography/S/1002
+  # Sophia Chitlik (Senate District 22)
+  - office: state-senate
+    person: ocd-person/c8c4c09a-5b3a-4521-82d4-2e2ded1b6b0a
+    url: https://www.ncleg.gov/Members/MemberImage/S/452/High
+    page: https://www.ncleg.gov/Members/Biography/S/452
+  # Jonah Garson (Senate District 23)
+  - office: state-senate
+    person: ocd-person/3622ded7-77d3-46f8-a62b-dad1c8f3e589
+    url: https://www.ncleg.gov/Members/MemberImage/S/1001/High
+    page: https://www.ncleg.gov/Members/Biography/S/1001
+  # Dana Jones (Senate District 31)
+  - office: state-senate
+    person: ocd-person/93fbb331-6fe5-427f-802d-09881d4913d3
+    url: https://www.ncleg.gov/Members/MemberImage/S/449/High
+    page: https://www.ncleg.gov/Members/Biography/S/449
+  # Caleb Theodros (Senate District 41)
+  - office: state-senate
+    person: ocd-person/a2013778-1144-4936-a0fa-895ad190649f
+    url: https://www.ncleg.gov/Members/MemberImage/S/451/High
+    page: https://www.ncleg.gov/Members/Biography/S/451
+  # Woodson Bradley (Senate District 42)
+  - office: state-senate
+    person: ocd-person/da2ebbae-4f50-4a95-927d-359ed2a9a42b
+    url: https://www.ncleg.gov/Members/MemberImage/S/454/High
+    page: https://www.ncleg.gov/Members/Biography/S/454
+  # Mark Hollo (Senate District 45)
+  - office: state-senate
+    person: ocd-person/1afc84ab-30e5-413a-8975-2a552e050aee
+    url: https://www.ncleg.gov/Members/MemberImage/S/450/High
+    page: https://www.ncleg.gov/Members/Biography/S/450
+  # Wyatt Gable (House District 14)
+  - office: state-house
+    person: ocd-person/89065b80-ca15-43b3-bbe5-c7bb5e3a3843
+    url: https://www.ncleg.gov/Members/MemberImage/H/837/High
+    page: https://www.ncleg.gov/Members/Biography/H/837
+  # Dante Pittman (House District 24)
+  - office: state-house
+    person: ocd-person/d0cbde92-5f2b-4177-822a-f100613a9b30
+    url: https://www.ncleg.gov/Members/MemberImage/H/839/High
+    page: https://www.ncleg.gov/Members/Biography/H/839
+  # Rodney D. Pierce (House District 27)
+  - office: state-house
+    person: ocd-person/230ed41f-56c1-459d-a66d-7ab0a3a8342b
+    url: https://www.ncleg.gov/Members/MemberImage/H/838/High
+    page: https://www.ncleg.gov/Members/Biography/H/838
+  # Bryan Cohn (House District 32)
+  - office: state-house
+    person: ocd-person/e596d2ce-a208-475c-a9c1-15e25ccb3404
+    url: https://www.ncleg.gov/Members/MemberImage/H/827/High
+    page: https://www.ncleg.gov/Members/Biography/H/827
+  # Monika Johnson-Hostler (House District 33)
+  - office: state-house
+    person: ocd-person/018cd1c9-5b84-4f8e-8a1d-6f0326ce1f2f
+    url: https://www.ncleg.gov/Members/MemberImage/H/834/High
+    page: https://www.ncleg.gov/Members/Biography/H/834
+  # Mike Schietzelt (House District 35)
+  - office: state-house
+    person: ocd-person/f6d0fc41-fbfa-4829-aa33-f5977edf1082
+    url: https://www.ncleg.gov/Members/MemberImage/H/840/High
+    page: https://www.ncleg.gov/Members/Biography/H/840
+  # Mike Colvin (House District 42)
+  - office: state-house
+    person: ocd-person/b3b24f9e-5eb4-475e-8b06-7040cfb39fb5
+    url: https://www.ncleg.gov/Members/MemberImage/H/831/High
+    page: https://www.ncleg.gov/Members/Biography/H/831
+  # Tracy Clark (House District 57)
+  - office: state-house
+    person: ocd-person/47d80aae-1c7b-4330-96bd-76db7fe8b060
+    url: https://www.ncleg.gov/Members/MemberImage/H/822/High
+    page: https://www.ncleg.gov/Members/Biography/H/822
+  # Jerry "Alan" Branson (House District 59)
+  - office: state-house
+    person: ocd-person/6ca8b8ee-96ed-4b21-94cf-d67e49f9c1c8
+    url: https://www.ncleg.gov/Members/MemberImage/H/821/High
+    page: https://www.ncleg.gov/Members/Biography/H/821
+  # John M. Blust (House District 62)
+  - office: state-house
+    person: ocd-person/3a96a66b-58e9-4ce5-bc6c-803b19c2746d
+    url: https://www.ncleg.gov/Members/MemberImage/H/234/High
+    page: https://www.ncleg.gov/Members/Biography/H/234
+  # Cody Huneycutt (House District 67)
+  - office: state-house
+    person: ocd-person/702adc2f-f401-4ab4-ac8e-8fcf1a14376b
+    url: https://www.ncleg.gov/Members/MemberImage/H/833/High
+    page: https://www.ncleg.gov/Members/Biography/H/833
+  # Jonathan L. Almond (House District 73)
+  - office: state-house
+    person: ocd-person/a8fb7327-cfc3-4951-a15f-5a60ba05dcba
+    url: https://www.ncleg.gov/Members/MemberImage/H/843/High
+    page: https://www.ncleg.gov/Members/Biography/H/843
+  # Brian Echevarria (House District 82)
+  - office: state-house
+    person: ocd-person/19c32795-3313-4f2f-a1d2-b79ff1dd81fb
+    url: https://www.ncleg.gov/Members/MemberImage/H/828/High
+    page: https://www.ncleg.gov/Members/Biography/H/828
+  # Grant L. Campbell, MD (House District 83)
+  - office: state-house
+    person: ocd-person/aca7632d-5a2a-470c-bb83-6cf374c68172
+    url: https://www.ncleg.gov/Members/MemberImage/H/830/High
+    page: https://www.ncleg.gov/Members/Biography/H/830
+  # Blair Eddins (House District 94)
+  - office: state-house
+    person: ocd-person/b558be80-96b1-4df6-8714-fcba387f8abc
+    url: https://www.ncleg.gov/Members/MemberImage/H/825/High
+    page: https://www.ncleg.gov/Members/Biography/H/825
+  # Todd Carver (House District 95)
+  - office: state-house
+    person: ocd-person/1a7c3ce0-97be-4601-895d-8300458a7e42
+    url: https://www.ncleg.gov/Members/MemberImage/H/842/High
+    page: https://www.ncleg.gov/Members/Biography/H/842
+  # Heather H. Rhyne (House District 97)
+  - office: state-house
+    person: ocd-person/d01232af-826f-441e-85c0-efaedd1ba422
+    url: https://www.ncleg.gov/Members/MemberImage/H/823/High
+    page: https://www.ncleg.gov/Members/Biography/H/823
+  # Beth Helfrich (House District 98)
+  - office: state-house
+    person: ocd-person/cf469ccf-d24e-4ccd-a2fb-041806933b93
+    url: https://www.ncleg.gov/Members/MemberImage/H/832/High
+    page: https://www.ncleg.gov/Members/Biography/H/832
+  # Julia Greenfield (House District 100)
+  - office: state-house
+    person: ocd-person/e9c35f8c-48f0-46e3-bd47-2e9481abc971
+    url: https://www.ncleg.gov/Members/MemberImage/H/829/High
+    page: https://www.ncleg.gov/Members/Biography/H/829
+  # Aisha O. Dew (House District 107)
+  - office: state-house
+    person: ocd-person/9f9d7fb9-9981-412d-b3e2-45c7f67d189a
+    url: https://www.ncleg.gov/Members/MemberImage/H/836/High
+    page: https://www.ncleg.gov/Members/Biography/H/836
+  # Paul Scott (House District 111)
+  - office: state-house
+    person: ocd-person/8f02ce28-e826-48f7-adc1-11f8e5c2ed26
+    url: https://www.ncleg.gov/Members/MemberImage/H/841/High
+    page: https://www.ncleg.gov/Members/Biography/H/841
+  # Jordan Lopez (House District 112)
+  - office: state-house
+    person: ocd-person/196e72cf-7987-4847-8e2f-03b540064e86
+    url: https://www.ncleg.gov/Members/MemberImage/H/835/High
+    page: https://www.ncleg.gov/Members/Biography/H/835
+
+# Photo terms (DP-9): the official sites whose own terms let a public
+# website show their officeholder photos. With covers_all_photos true, any
+# image on the listed hosts for the listed offices counts, Open States'
+# legislator images included. Facts from research/incoming/photos-nc.md,
+# read 2026-12-06. Joe approved this entry on 2026-12-06.
+photo_terms:
+  # From https://www.ncleg.gov/Disclaimer, "Use of Photographs and
+  # Graphics". Exception, the sentence before the grant: "Photographs and
+  # graphics on the North Carolina General Assembly Website may be under
+  # Copyright Protection." The grant names the member photos outright, so
+  # covers_all_photos is true (Joe, 2026-12-06; same page); the member pages
+  # and Open States use the same /Members/MemberImage/ files. The statement
+  # sets no use limit, forbids no alteration and asks no credit.
+  # The nc.gov portal's terms say "Use of any photos or images appearing on
+  # any State of North Carolina website is strictly prohibited", but their
+  # scope sentence reaches sites "with a nc.gov link"
+  # (https://www.nc.gov/disclaimer-terms-use). www.ncleg.gov is not an nc.gov
+  # host and links no nc.gov page, and the Legislature's own statement
+  # governs its own photos (Joe, 2026-12-06; https://www.ncleg.gov/Disclaimer).
+  # No holder photos: legislators come from Open States.
+  - hosts:
+      - www.ncleg.gov
+    offices:
+      - state-senate
+      - state-house
+    classification: public-domain
+    covers_all_photos: true
+    terms_url: https://www.ncleg.gov/Disclaimer
+    quote: "Photos of House and Senate Members on the individual NCGA Website member webpages are not published on the NCGA Website until we receive copyright release from the photographer so these specific photos are considered in the public domain once they are published on the NCGA Website."
+    read_on: 2026-12-06

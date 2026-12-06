@@ -634,3 +634,184 @@ holders:
       - https://www.courts.michigan.gov/news-releases/2025/february/statement-from-michigan-supreme-court-chief-justice-elizabeth-t.-clement
       - https://content.govdelivery.com/accounts/MISOS/bulletins/433dc77
       - https://detroitmi.gov/sites/detroitmi.localhost/files/2026-11/offsumDetroit110326.pdf
+
+# Photos: official portraits of people whose office's holders come from
+# Open States, keyed by office and Open States person id. These are the 18
+# Republican senators' portraits: the full-size file each senator's own
+# /photos/ page links from its first thumbnail, captioned "Senator <Name>",
+# under the grant "Photos are intended for media and public use and may be
+# freely reproduced." Open States' smaller -580x770 copies come from the
+# caucus home page, which carries no grant, so they are not used (Joe,
+# 2026-12-06; research/incoming/photos-mi.md section 1b;
+# https://www.senatorjimrunestad.com/photos/). No caption or credit names a
+# photographer. Not listed: the 19 Democratic senators (senatedems.com is
+# closed to tools) and Chedrick Greene (Open States image on Ballotpedia).
+# Open States ids from the file names in data/mi/legislature of
+# https://github.com/openstates/people, read 2026-12-06.
+photos:
+  # Michael Webber (Senate District 9)
+  - office: state-senate
+    person: ocd-person/be2c96ad-1304-4c25-8cab-2c8ec5d6475f
+    url: https://www.misenategop.com/wp-content/uploads/2023/01/Webber.jpg
+    page: https://www.senatormichaelwebber.com/photos/
+  # Joseph Bellino (Senate District 16)
+  - office: state-senate
+    person: ocd-person/e394293d-abd7-46a9-a60f-6c75e369468e
+    url: https://www.misenategop.com/wp-content/uploads/2023/01/Bellino.jpg
+    page: https://www.senatorjosephbellino.com/photos/
+  # Jonathan Lindsey (Senate District 17)
+  - office: state-senate
+    person: ocd-person/a16e3693-0703-40fb-b508-3b2812079548
+    url: https://www.misenategop.com/wp-content/uploads/2023/01/Lindsey.jpg
+    page: https://www.senatorjonathanlindsey.com/photos/
+  # Thomas Albert (Senate District 18)
+  - office: state-senate
+    person: ocd-person/c96aa62f-6a2c-4d37-9074-2c25875c639b
+    url: https://www.misenategop.com/wp-content/uploads/2023/01/Albert.jpg
+    page: https://www.senatorthomasalbert.com/photos/
+  # Aric Nesbitt (Senate District 20)
+  - office: state-senate
+    person: ocd-person/6d11944d-f19f-4697-811c-0c9dca750c57
+    url: https://www.misenategop.com/wp-content/uploads/2019/01/Nesbitt.jpg
+    page: https://www.senatoraricnesbitt.com/photos/
+  # Lana Theis (Senate District 22)
+  - office: state-senate
+    person: ocd-person/4fa99fea-71fd-4f21-9f75-157e6a946c80
+    url: https://www.misenategop.com/wp-content/uploads/2019/01/Theis.jpg
+    page: https://www.senatorlanatheis.com/photos/
+  # Jim Runestad (Senate District 23)
+  - office: state-senate
+    person: ocd-person/e0a8928d-8ccc-4e1e-9ca5-d7f50642ff91
+    url: https://www.misenategop.com/wp-content/uploads/2019/01/Runestad.jpg
+    page: https://www.senatorjimrunestad.com/photos/
+  # Ruth Johnson (Senate District 24)
+  # Open States and the caucus home page show a 2023/01 copy; the
+  # granted file is in 2019/01, so it may be an older photo
+  # (research/incoming/photos-mi.md section 1b).
+  - office: state-senate
+    person: ocd-person/8d0d58dd-a718-4f8f-bb7f-c530e039c0c5
+    url: https://www.misenategop.com/wp-content/uploads/2019/01/Johnson.jpg
+    page: https://www.senatorruthjohnson.com/photos/
+  # Dan Lauwers (Senate District 25)
+  # Open States and the caucus home page show a 2023/01 copy; the
+  # granted file is in 2019/01, so it may be an older photo
+  # (research/incoming/photos-mi.md section 1b).
+  - office: state-senate
+    person: ocd-person/30afc35e-fa35-448c-b303-e0f6cc456c77
+    url: https://www.misenategop.com/wp-content/uploads/2019/01/Lauwers.jpg
+    page: https://www.senatordanlauwers.com/photos/
+  # Kevin Daley (Senate District 26)
+  # Open States and the caucus home page show a 2023/01 copy; the
+  # granted file is in 2019/01, so it may be an older photo
+  # (research/incoming/photos-mi.md section 1b).
+  - office: state-senate
+    person: ocd-person/cf7ed8de-2df4-41ff-9dcb-489980b031a0
+    url: https://www.misenategop.com/wp-content/uploads/2019/01/Daley.jpg
+    page: https://www.senatorkevindaley.com/photos/
+  # Mark Huizenga (Senate District 30)
+  - office: state-senate
+    person: ocd-person/8564d477-bb39-47a4-87e1-3ceacd7d3abe
+    url: https://www.misenategop.com/wp-content/uploads/2021/11/Huizenga.jpg
+    page: https://www.senatormarkhuizenga.com/photos/
+  # Roger Victory (Senate District 31)
+  - office: state-senate
+    person: ocd-person/cd36ab04-a62b-41fa-8b91-d6c792f6719e
+    url: https://www.misenategop.com/wp-content/uploads/2019/01/Victory.jpg
+    page: https://www.senatorrogervictory.com/photos/
+  # Jon Bumstead (Senate District 32)
+  # Open States and the caucus home page show a 2023/01 copy; the
+  # granted file is in 2019/01, so it may be an older photo
+  # (research/incoming/photos-mi.md section 1b).
+  - office: state-senate
+    person: ocd-person/5a58fa81-639b-4304-87ca-7471ba9ade96
+    url: https://www.misenategop.com/wp-content/uploads/2019/01/Bumstead.jpg
+    page: https://www.senatorjonbumstead.com/photos/
+  # Rick Outman (Senate District 33)
+  - office: state-senate
+    person: ocd-person/9c525554-fb85-45f3-87fa-cf6a3208ce32
+    url: https://www.misenategop.com/wp-content/uploads/2019/01/Outman.jpg
+    page: https://www.senatorrickoutman.com/photos/
+  # Roger Hauck (Senate District 34)
+  - office: state-senate
+    person: ocd-person/b6d8b86d-2975-4d07-83fe-a1841f39806b
+    url: https://www.misenategop.com/wp-content/uploads/2023/01/Hauck.jpg
+    page: https://www.senatorrogerhauck.com/photos/
+  # Michele Hoitenga (Senate District 36)
+  - office: state-senate
+    person: ocd-person/0c9a2c44-5a9a-44cd-8470-5dad5c7b2c53
+    url: https://www.misenategop.com/wp-content/uploads/2023/01/Hoitenga.jpg
+    page: https://www.senatormichelehoitenga.com/photos/
+  # John Damoose (Senate District 37)
+  - office: state-senate
+    person: ocd-person/071e391f-da3d-4e66-ae78-61a63bc23729
+    url: https://www.misenategop.com/wp-content/uploads/2023/01/Damoose.jpg
+    page: https://www.senatorjohndamoose.com/photos/
+  # Ed McBroom (Senate District 38)
+  - office: state-senate
+    person: ocd-person/4fc7e235-2446-405d-9a56-5e010017f617
+    url: https://www.misenategop.com/wp-content/uploads/2019/01/McBroom.jpg
+    page: https://www.senatoredmcbroom.com/photos/
+
+# Photo terms (DP-9): the official sites whose own terms let a public
+# website show their officeholder photos. With covers_all_photos true, any
+# image on the listed hosts for the listed offices counts, Open States'
+# legislator images included. Facts from research/incoming/photos-mi.md,
+# read 2026-12-06. Joe approved these entries on 2026-12-06. No holder
+# photos: legislators come from Open States.
+photo_terms:
+  # From https://house.mi.gov/disclaimer (the sitemap lists it as
+  # https://www.house.mi.gov/Disclaimer): the first two condition sentences
+  # are the Graphics Disclaimer, the third the Content Disclaimer. "non-profit
+  # use" is read as the use, not the organization, so a free civic website
+  # with no ads or fundraising qualifies (Joe, 2026-12-06;
+  # https://house.mi.gov/disclaimer). The terms allow resizing, but
+  # no_alterations is true because they forbid every other alteration
+  # (cropping included); the conditions keep the resizing allowance in the
+  # House's words. The grant names "the photographs", so covers_all_photos
+  # is true (Joe, 2026-12-06; same page). No credit is asked.
+  - hosts:
+      - www.house.mi.gov
+      - house.mi.gov
+    offices:
+      - state-house
+    classification: permission-with-conditions
+    conditions: "Use of the photographs is granted for non-profit use. ... Alteration of the images, other than resizing, is strictly prohibited. ... Any content used should have a link to this disclaimer page along with the electronic mail address of the person(s) responsible for maintaining that particular section."
+    noncommercial_only: true
+    no_alterations: true
+    covers_all_photos: true
+    terms_url: https://house.mi.gov/disclaimer
+    quote: "Use of the photographs is granted for non-profit use."
+    read_on: 2026-12-06
+
+  # The grant appears on each Republican senator's own site, on the /photos/
+  # page that lists the senator's official portrait first ("Click on the
+  # thumbnail to view the full size photo. Photos are intended for media and
+  # public use and may be freely reproduced."), and the image files sit on
+  # the caucus host www.misenategop.com. The caucus's own
+  # https://www.misenategop.com/photos/ says the same of its event photos:
+  # "Photos on the Senate PhotoWire are intended for media and public use and
+  # may be freely reproduced." senate.michigan.gov links www.misenategop.com
+  # as "Senate Republican Caucus", but the chamber's own pages say "MICHIGAN
+  # SENATE Copyright 2026. All rights reserved." (https://senate.michigan.gov/).
+  # Joe counted the caucus grant on 2026-12-06 knowing it covers only the
+  # Republican senators: the Democratic caucus site, senatedems.com, is
+  # closed to tools by its robots.txt (Joe, 2026-12-06;
+  # https://www.senatorjimrunestad.com/photos/). The grant sets no
+  # noncommercial limit, forbids no alteration and asks no credit.
+  - hosts:
+      - www.misenategop.com
+    offices:
+      - state-senate
+    classification: permission-with-conditions
+    conditions: "Photos are intended for media and public use and may be freely reproduced."
+    noncommercial_only: false
+    no_alterations: false
+    # covers_all_photos is false: the grant sits on the senators' /photos/
+    # pages, and Open States' smaller copies come from the caucus home page,
+    # which carries no grant (for four senators they may be different
+    # photos). Only the granted full-size portraits count, listed one by one
+    # in `photos` above (Joe, 2026-12-06).
+    covers_all_photos: false
+    terms_url: https://www.senatorjimrunestad.com/photos/
+    quote: "Photos are intended for media and public use and may be freely reproduced."
+    read_on: 2026-12-06

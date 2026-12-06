@@ -379,3 +379,48 @@ holders:
     sources:
       - https://www.osc.ny.gov/about/comptroller-biography
       - https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00000600000Citywide%20State%20Comptroller%20Citywide%20Recap.csv
+
+# Photo terms (DP-9): the official sites whose own terms let a public
+# website show their officeholder photos. With covers_all_photos true, any
+# image on the listed hosts for the listed offices counts, Open States'
+# legislator images included. Facts from research/incoming/photos-ny.md and
+# photos-pilot-followup.md. Joe approved this entry on 2026-12-06.
+photo_terms:
+  # The grant is on https://www.nysenate.gov/copyright-policy (the same text
+  # is under "Copyright Policy" on https://www.nysenate.gov/policies-and-waivers).
+  # The pilot read it with HTTP 200 on 2026-12-06 (photos-ny.md). A later
+  # re-read the same day answered HTTP 403 with a Cloudflare challenge
+  # (photos-pilot-followup.md); the pilot's reading stands, since a page read
+  # while allowed stays a valid citation (Joe, 2026-12-06).
+  # The page links the license as http://creativecommons.org/licenses/by-nc-nd/3.0/us/;
+  # license_url gives the same deed over https.
+  # The CC+ grant, same page: "Permissions beyond the scope of this license
+  # are defined as follows: ... Pictures & Graphics: A Creative Commons
+  # Attribution-Noncommercial-No Derivative "CC-By-NC-ND" with CC Plus "CC+"
+  # license. The CC+ waives attribution requirements and allows for the
+  # creation of derivative works and commercial usage provided that such
+  # derivative works and commercial usage do not relate to political
+  # fundraising." CC+ lifts the base license's NC and ND terms for pictures
+  # used for anything but political fundraising, and DoPolitics does no
+  # political fundraising, so noncommercial_only and no_alterations are false
+  # (Joe, 2026-12-06; https://www.nysenate.gov/copyright-policy). No credit
+  # is required: "The CC+ waives attribution requirements".
+  # Exceptions, same page: "Official Senate Seal & Logo: Continuation of the
+  # existing Senate copyright." and "Third Party Submissions "3rd Party
+  # Submissions": A Creative Commons Attribution "CC-By" license." (third-party
+  # pictures need credit). covers_all_photos is true because the grant names
+  # "Pictures & Graphics" outright (Joe, 2026-12-06; same page). No holder
+  # photos: the senators come from Open States.
+  - hosts:
+      - www.nysenate.gov
+    offices:
+      - state-senate
+    classification: open-license
+    license: CC BY-NC-ND 3.0 US
+    license_url: https://creativecommons.org/licenses/by-nc-nd/3.0/us/
+    noncommercial_only: false
+    no_alterations: false
+    covers_all_photos: true
+    terms_url: https://www.nysenate.gov/copyright-policy
+    quote: "Text, Pictures and Graphics, Third-Party submissions, Senate Seal and Logo, and Senate generated Video on Senate websites are licensed under a Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License."
+    read_on: 2026-12-06
