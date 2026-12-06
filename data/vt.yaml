@@ -149,6 +149,22 @@
 #   https://legislature.vermont.gov/statutes/fullchapter/03/046).
 # - Insurance, labor and land commissioners: not among the six elected State
 #   offices above.
+#
+# Pass 2 (commissions and courts) checked on 2026-12-06 from
+# research/incoming/p2-batch09-vt.md: Vermont's voters elect neither, so no
+# office is added.
+# - Supreme Court: "The Governor, with the advice and consent of the Senate,
+#   shall fill a vacancy in the office of the Chief justice of the State,
+#   associate justice of the Supreme Court or judge of any other court ...
+#   from a list of nominees presented by a judicial nominating body
+#   established by the General Assembly" (Ch. II, Sec. 32), and after each
+#   six-year term "the question of continuance in office shall be submitted
+#   to the General Assembly" (Sec. 34), not to the voters
+#   (https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont/).
+# - Public Utility Commission: "The Governor shall make the appointment from
+#   the list of qualified candidates. The appointment shall be subject to the
+#   advice and consent of the Senate." (30 V.S.A. Sec. 3(c),
+#   https://legislature.vermont.gov/statutes/fullchapter/30/001).
 state: VT
 
 offices:

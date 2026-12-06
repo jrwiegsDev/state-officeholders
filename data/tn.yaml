@@ -127,6 +127,8 @@
 # office is listed here because voters do not elect it. No elected auditor,
 # superintendent, insurance, labor, agriculture or land commissioner appears
 # in Art. III or Art. VII, nor on the Montgomery County qualifications list.
+#
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch09-tn.md.
 state: TN
 
 offices:
@@ -264,3 +266,265 @@ offices:
     sources:
       - https://loudoncountyvotes.com/archives/2026/August_2026_OfficialResults_SummaryReport.pdf
       - https://loudoncountyvotes.com/archives/2026/November_2026_OfficialResults_SummaryReport.pdf
+
+  # Pass 2: commissions and courts, from research/incoming/p2-batch09-tn.md
+  # (read 2026-12-06).
+  #
+  # Tennessee has no elected commission. Left out because they are appointed:
+  # - Tennessee Public Utility Commission. Lead only: T.C.A. 65-1-101 has
+  #   part-time commissioners appointed by the Governor, the Speaker of the
+  #   Senate and the Speaker of the House (two each, one jointly; staggered
+  #   six-year terms). Every official page that would say so refused tools
+  #   (the commission's pages on www.tn.gov and its docket site answer
+  #   robots.txt with HTTP 403; the Code is on Lexis), so this is a hand
+  #   check. Supporting official evidence that voters do not elect it: the
+  #   Montgomery County Election Commission's "QUALIFICATIONS FOR ELECTED
+  #   OFFICES IN TENNESSEE"
+  #   (https://montgomerytn.gov/storage/departments/election/QUALIFICATIONS%202025.pdf,
+  #   read 2026-12-06) lists the Governor, the legislature, the appellate and
+  #   trial courts and county and city offices, with no utility commission;
+  #   and no utility-commission contest appears in the official Loudon
+  #   (August and November 2026,
+  #   https://loudoncountyvotes.com/archives/2026/August_2026_OfficialResults_SummaryReport.pdf,
+  #   https://loudoncountyvotes.com/archives/2026/November_2026_OfficialResults_SummaryReport.pdf)
+  #   or Shelby (August 2026,
+  #   https://www.electionsshelbytn.gov/wp-content/uploads/2026/08/Shelby-County-Election-Commission-8.6.2026-Tabulation-of-Votes-Recorded-FINAL.pdf)
+  #   reports.
+  # - Tennessee Board of Utility Regulation (publicly owned gas, water and
+  #   wastewater systems): "The Board ... is created by Tennessee Code
+  #   Annotated § 7-82-701, and is given the responsibility of ensuring the
+  #   financial integrity of publicly owned gas, water, and wastewater
+  #   systems. The Board is composed of eleven board members, as shown
+  #   below. Members are appointed to four-year terms."
+  #   (https://comptroller.tn.gov/boards/utilities/board-information/board-members.html,
+  #   read 2026-12-06).
+  # Out of scope: the Court of Appeals and the Court of Criminal Appeals are
+  # intermediate courts below the Supreme Court, though their judges face the
+  # same August retention votes ("Court of Appeals, Eastern William E.
+  # Phillips II", "Court of Criminal Appeals, Eastern Division Stacy L.
+  # Street", Loudon's August 2026 official results, above).
+
+  # Supreme Court: the court of last resort.
+  #
+  # Selection: retention only. Art. VI, Sec. 3 as amended in 2014 (Senate
+  # Joint Resolution No. 2), as printed in the Montgomery County Election
+  # Commission's "NOTICE of ELECTION Constitutional Amendments ... November
+  # 4, 2014"
+  # (https://montgomerytn.gov/storage/departments/election/electioninfo/LEGAL%20NOTICE_CONSTITUTIONAL%20AMENDMENTS.pdf,
+  # read 2026-12-06): "Judges of the Supreme Court or any intermediate
+  # appellate court shall be appointed for a full term or to fill a vacancy
+  # by and at the discretion of the governor; shall be confirmed by the
+  # Legislature; and thereafter, shall be elected in a retention election by
+  # the qualified voters of the state." The notice proves the text, not that
+  # it passed; that the amendment passed on 2014-11-04 is a lead (statewide
+  # result on sos.tn.gov, closed; hand check). Every later ballot read
+  # (2022, 2024, 2026) has Retain/Replace questions only, never a contest.
+  # Ballot wording, from the official August 7, 2014 sample ballot
+  # (Montgomery County): "Shall Sharon Gail Lee be retained or replaced in
+  # office as a Judge of the Supreme Court, At Large?" with "RETAIN" and
+  # "REPLACE".
+  #
+  # Ballot: nonpartisan. The retention questions print no party in any
+  # official report read (Shelby: "Supreme Court Judge, At Large Kyle A.
+  # Hixson Retain ... Replace"), while partisan contests in the same reports
+  # carry "REP"/"DEM". The Montgomery County summary of T.C.A. 2-5-208
+  # ("Ballot Layout Requirements",
+  # https://montgomerytn.gov/storage/departments/election/Ballot%20Layout%20Requirements.pdf,
+  # read 2026-12-06): "If any judicial offices listed above are to be placed
+  # on the ballot as a yes/no retention question, the question shall be
+  # placed at the end of the ballot."
+  #
+  # When: retention questions fall at the August election (2022-08-04,
+  # 2024-08-01 and 2026-08-06 on the official county reports), not in
+  # November; Loudon's November 2026 report has no judicial question. Lead,
+  # not read: all five justices share one eight-year cycle (2014, 2022,
+  # 2030), and an appointee faces retention at the next August election for
+  # the rest of that term (Tarwater 2024; Wagner and Hixson 2026), so every
+  # current term is expected to end 2030-08-31 with the next vote 2030-08-01.
+  # The term-cycle rule (lead: T.C.A. 17-4-114/-115) and the August election
+  # day rule (lead: T.C.A. 2-3-203) were not readable, so no next_election is
+  # computed (hand check).
+  #
+  # Statewide, no districts and no seat labels. Every question reads "At
+  # Large" (2014, 2024, 2026) or "<Statewide>" (Loudon 2022,
+  # https://loudoncountyvotes.com/archives/2022/August_2022_OfficalResults_Summary.pdf).
+  # The grand divisions are a residency limit only (lead: Art. VI, Sec. 2,
+  # "not more than two shall reside in any one of the grand divisions"; no
+  # open official copy) and appear on no official page read for the Supreme
+  # Court: ballots print a grand division only for the Court of Appeals and
+  # the Court of Criminal Appeals, and the Montgomery qualifications sheet
+  # gives a grand-division residency rule only for those two courts
+  # ("Shall reside in the grand division of the state from which they seek
+  # election. (TCA 16-4-102)"), while for the Supreme Court it says
+  # "TENNESSEE SUPREME COURT JUDGE - Basic qualifications of TCA 8-18-101;
+  # and - Shall be at least 35 years of age and a resident of the state for
+  # 5 years. (TN Constitution Article 6, Section 3, TCA 17-1-101, TCA
+  # 17-1-103)"
+  # (https://montgomerytn.gov/storage/departments/election/QUALIFICATIONS%202025.pdf).
+  # So, as decided for Florida's appellate-district rule, no districts and no
+  # seat labels.
+  #
+  # seats: 5 is a lead (Art. VI, Sec. 2, "five judges"; no open official
+  # copy, hand check). It fits the record: Loudon's and Shelby's official
+  # August 2022 reports retain five justices at once (Bivins, Campbell,
+  # Kirby, Lee, Page). term_years: 8 is a lead (Art. VI, Sec. 3, "His term
+  # of service shall be eight years", read in pass 1 in the Blue Book
+  # reprint on a host now closed; hand check).
+  #
+  # Chief Justice: chosen by the court (lead: Jeffrey S. Bivins since
+  # September 2025; the court's site is closed). A note, not a seat voters
+  # fill. Mandatory retirement: none found (lead; hand check).
+  #
+  # What it does and how it reaches residents: NOT VERIFIED, hand check. No
+  # open official page describes the court's work (www.tncourts.gov serves a
+  # JavaScript cookie challenge in place of robots.txt). Leads: it hears the
+  # final appeals in civil and criminal cases, appoints the Attorney General
+  # (Art. VI, Sec. 5, quoted at the top from the Blue Book reprint), and
+  # hears the last appeal of Public Utility Commission rate cases.
+  #
+  # Curated: Open States lists no justice (data/tn/executive and
+  # data/tn/retired, checked 2026-12-06).
+  #
+  # Action link: the Administrative Office of the Courts' "Appellate Case
+  # Search" on its own host, https://pch.tncourts.gov/ (robots.txt HTTP 404;
+  # home page HTTP 200 on 2026-12-06). A rendered search for "Tennessee
+  # Public Utility Commission" listed "M2026-01737-COA-R12-CV ... IN RE
+  # PETITION OF LIMESTONE WATER UTILITY OPERATING COMPANY". Results URLs work
+  # only inside the search session, so the search page is linked.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 5
+    ballot: nonpartisan
+    selection: retention
+    term_years: 8
+    holders_from: curated
+    sources:
+      - https://montgomerytn.gov/storage/departments/election/electioninfo/LEGAL%20NOTICE_CONSTITUTIONAL%20AMENDMENTS.pdf
+      - https://www.electionsshelbytn.gov/wp-content/uploads/2026/08/Shelby-County-Election-Commission-8.6.2026-Tabulation-of-Votes-Recorded-FINAL.pdf
+      - https://loudoncountyvotes.com/archives/2022/August_2022_OfficalResults_Summary.pdf
+      - https://montgomerytn.gov/storage/departments/election/QUALIFICATIONS%202025.pdf
+      - https://montgomerytn.gov/storage/departments/election/Ballot%20Layout%20Requirements.pdf
+    actions:
+      - label: Look up a Tennessee appellate court case
+        url: https://pch.tncourts.gov/
+
+holders:
+  # Supreme Court (pass 2). The five justices, named from the official county
+  # ballot labels (Loudon County Election Commission and Shelby County
+  # Election Commission results, read 2026-12-06). Every date is a lead:
+  # appointments, oaths and terms are on the court's site (www.tncourts.gov),
+  # the Governor's releases (www.tn.gov) and the General Assembly's
+  # confirmation records (capitol.tn.gov), all closed. So took_office_on,
+  # terms and next_election are left out (no-guessing rule), with the leads
+  # in each comment. No party: the ballot names none. No seat labels: every
+  # question is "At Large" (see the office). No row is vacant: no official
+  # page read shows a vacancy. Ids minted: Open States has no file for any of
+  # them (data/tn/executive lists only Bill Lee, Jonathan Skrmetti and Tre
+  # Hargett; data/tn/retired has none of these names; checked 2026-12-06).
+  #
+  # 2026-08-06 retention of Hixson and Wagner: PENDING here. The statewide
+  # count and the State Election Commission's certification are on
+  # sos.tn.gov and tnelectionresults.com (robots.txt HTTP 403): hand check.
+  # County official counts read: Shelby, "Supreme Court Judge, At Large Kyle
+  # A. Hixson Retain ... 67,074 60.74% Replace ... 43,357 39.26% ... Supreme
+  # Court Judge, At Large Mary L. Wagner Retain ... 72,692 64.68% Replace ...
+  # 39,689 35.32%" (Tabulation of Votes Recorded, with an independent
+  # accountants' report dated "August 20, 2026",
+  # https://www.electionsshelbytn.gov/wp-content/uploads/2026/08/Shelby-County-Election-Commission-8.6.2026-Tabulation-of-Votes-Recorded-FINAL.pdf);
+  # Loudon, Hixson 7,619 Retain to 2,033 Replace and Wagner 7,592 to 2,061
+  # ("OFFICIAL RESULTS", report run 08/12/2026,
+  # https://loudoncountyvotes.com/archives/2026/August_2026_OfficialResults_SummaryReport.pdf).
+  # No new term rows: the statewide result is not read, and if retained each
+  # serves the rest of the term expected to end 2030-08-31 (lead), starting
+  # 2026-09-01 (lead), so both are current either way until the hand check.
+  #
+  # Departed in 2026 (not a row): Holly Kirby, retired 2026-06-30 (lead).
+  # Official evidence of her service: "Supreme Ct, At Large H. Kirby ...
+  # Retain 73901 ... Replace 40372" (Shelby's official August 4, 2022
+  # summary,
+  # https://www.electionsshelbytn.gov/wp-content/uploads/2025/09/Final-22-Aug-4-Official-Election-Summary.pdf).
+
+  # Official labels: "Retain Bivins, Supreme Court <Statewide> ... TOTAL ...
+  # Retain 4,550 ... 77.86% ... Replace 1,294 ... 22.14%" (Loudon, OFFICIAL
+  # RESULTS, August 4, 2022) and "Supreme Ct, At Large J. Bivens ... Retain
+  # 70468 ... Replace 44811" (Shelby, OFFICIAL RESULTS, August 4, 2022; the
+  # spelling "Bivens" is Shelby's error, Loudon prints "Bivins"). The first
+  # name Jeffrey expands the official initial "J." (lead, court roster
+  # closed); the middle initial "S." is a lead and is left out. Leads, not
+  # used: Chief Justice since September 2025 (a note, not a seat; see the
+  # office); sworn in 2014-07-16; retained 2022-08-04 for a term 2022-09-01
+  # to 2030-08-31; next retention 2030-08-01. Grand division lead: Middle.
+  - id: bcabbb37-64d6-4c6e-9f7a-038019d02ffe
+    office: supreme-court
+    name: Jeffrey Bivins
+    sources:
+      - https://loudoncountyvotes.com/archives/2022/August_2022_OfficalResults_Summary.pdf
+      - https://www.electionsshelbytn.gov/wp-content/uploads/2025/09/Final-22-Aug-4-Official-Election-Summary.pdf
+
+  # Official labels: "Retain Campbell, Supreme Court <Statewide> ... Retain
+  # 4,555 79.07% ... Replace 1,206 20.93 %" (Loudon, August 4, 2022) and
+  # "Supreme Ct, At Large S. Campbell ... Retain 73708 ... Replace 41142"
+  # (Shelby, August 4, 2022). The first name Sarah expands the official
+  # initial "S." (lead); the middle initial "K." is a lead and is left out.
+  # Leads, not used: appointed by Gov. Lee and confirmed by the General
+  # Assembly in February 2022 (filling Cornelia Clark's seat); retained
+  # 2022-08-04 for a term 2022-09-01 to 2030-08-31; next retention
+  # 2030-08-01. Grand division lead: Middle.
+  - id: 4cbeb199-b316-48b2-a4b2-ab0195018c8f
+    office: supreme-court
+    name: Sarah Campbell
+    sources:
+      - https://loudoncountyvotes.com/archives/2022/August_2022_OfficalResults_Summary.pdf
+      - https://www.electionsshelbytn.gov/wp-content/uploads/2025/09/Final-22-Aug-4-Official-Election-Summary.pdf
+
+  # Official label: "State of Tennessee - Shelby County August 1, 2024 ...
+  # Judicial Retention Supreme Court 1 Retain - Dwight Tarwater 2 Replace -
+  # Dwight Tarwater 41,630 25,751 Total Votes 67,381" (Shelby, Official
+  # Election Results Combined). Loudon's official August 1, 2024 report has
+  # the same question ("Supreme Court, At Large ... Retain 3,835 ... Replace
+  # 1,146") but its scan prints no name
+  # (https://loudoncountyvotes.com/archives/2024/August_2024_OfficialResults_Summary.pdf),
+  # so it is not a source for him. The middle initial "E." is a lead and is
+  # left out. Leads, not used: took office about 2023-09-01 after Justice
+  # Sharon Lee's retirement; retained 2024-08-01 for the rest of the term
+  # (from 2024-09-01) ending 2030-08-31; next retention 2030-08-01. Grand
+  # division lead: East.
+  - id: 7cb5babe-8652-4042-90ad-333dbbdfed90
+    office: supreme-court
+    name: Dwight Tarwater
+    sources:
+      - https://www.electionsshelbytn.gov/wp-content/uploads/2025/09/August-1-2024-Official-Election-Results-Combined.pdf
+
+  # Official labels: "Supreme Court Judge, At Large Mary L. Wagner Retain
+  # 49,937 867 21,875 13 72,692 64.68% Replace 25,587 457 13,638 7 39,689
+  # 35.32%" (Shelby, August 6, 2026) and "Summary Results Report 2026
+  # AUG_LOUDON_ST_FED_PRIM_GEN August 6, 2026 OFFICIAL RESULTS ... Supreme
+  # Court, At Large Mary Wagner ... Retain 7,592 ... Replace 2,061"
+  # (Loudon). 2026 retention pending (see above). Leads, not used: took
+  # office about 2024-09-01, after Justice Roger A. Page's retirement on
+  # 2024-08-31; if retained, the rest of the term from 2026-09-01 to
+  # 2030-08-31; next retention 2030-08-01. Grand division lead: West.
+  - id: c98d19ba-d575-49f4-a791-535c8aeecbe8
+    office: supreme-court
+    name: Mary L. Wagner
+    sources:
+      - https://www.electionsshelbytn.gov/wp-content/uploads/2026/08/Shelby-County-Election-Commission-8.6.2026-Tabulation-of-Votes-Recorded-FINAL.pdf
+      - https://loudoncountyvotes.com/archives/2026/August_2026_OfficialResults_SummaryReport.pdf
+
+  # Official labels: "Supreme Court Judge, At Large Kyle A. Hixson Retain
+  # 46,192 828 20,040 14 67,074 60.74% Replace 28,017 477 14,857 6 43,357
+  # 39.26%" (Shelby, August 6, 2026) and "Supreme Court, At Large Kyle A.
+  # Hixson ... Retain 7,619 2,781 4,640 198 0 Replace 2,033 730 1,242 61 0"
+  # (Loudon, August 6, 2026). 2026 retention pending (see above). Leads, not
+  # used: appointed by Gov. Lee on 2026-01-22 to Holly Kirby's seat; Kirby
+  # retired 2026-06-30 and he took the seat 2026-07-01 (the confirmation
+  # date differs between leads, January vs. 2026-03-05); if retained, the
+  # rest of the term from 2026-09-01 to 2030-08-31; next retention
+  # 2030-08-01. Grand division lead: East.
+  - id: a8d76ba3-ad9f-4567-9faf-2fe293a426e6
+    office: supreme-court
+    name: Kyle A. Hixson
+    sources:
+      - https://www.electionsshelbytn.gov/wp-content/uploads/2026/08/Shelby-County-Election-Commission-8.6.2026-Tabulation-of-Votes-Recorded-FINAL.pdf
+      - https://loudoncountyvotes.com/archives/2026/August_2026_OfficialResults_SummaryReport.pdf

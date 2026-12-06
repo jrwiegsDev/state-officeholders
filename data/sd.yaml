@@ -130,6 +130,7 @@
 # comptroller, agriculture, insurance or labor commissioner. The three Public
 # Utilities Commissioners are elected statewide and are left for a later
 # pass.
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch09-sd.md.
 state: SD
 
 offices:
@@ -406,6 +407,217 @@ offices:
       - https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
       - https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
 
+  # Pass 2: elected commissions and courts of last resort (research notes of
+  # 2026-12-06, research/incoming/p2-batch09-sd.md). South Dakota has one
+  # elected commission, the Public Utilities Commission, and one court of
+  # last resort, the Supreme Court; there is no separate criminal high court
+  # and no intermediate appellate court (circuit courts are trial courts, out
+  # of scope). No body in scope is left out as appointed. The one appointed
+  # body near these offices is the Judicial Qualifications Commission, which
+  # nominates justices for the Governor to choose from ("A vacancy ... in the
+  # office of a Supreme Court justice ... shall be filled by appointment of
+  # the Governor from one of two or more persons nominated by the judicial
+  # qualifications commission.", Const. Art. V, Sec. 7,
+  # https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf;
+  # SDCL chapter 16-1A, https://sdlegislature.gov/api/Statutes/16-1A.html).
+  # It is not elected, so it gets no office.
+  #
+  # Public Utilities Commission. "The Public Utilities Commission shall be
+  # comprised of three commissioners. Each commissioner shall be elected
+  # from, and represent, the state at large. At each general election there
+  # shall be elected one Public Utilities Commissioner ... Each commissioner
+  # shall hold office for a term of six years from the first Tuesday after
+  # the first Monday in January following his election, until his successor
+  # is elected and qualified." (SDCL 49-1-2,
+  # https://sdlegislature.gov/api/Statutes/49-1-2.html, read 2026-12-06).
+  # "South Dakotans elect their three Public Utilities Commissioners to
+  # staggered, six-year terms." (https://puc.sd.gov/whatispuc/default.aspx).
+  # Statewide with no seat names, so no `districts` and no seat labels; the
+  # seats differ only by cycle (Hanson/Haggar 2020/2026/2032, Nelson
+  # 2016/2022/2028, Fiegen 2018/2024/2030). Title and slug: the state's own
+  # "Public Utilities Commissioner" (49-1-2; 49-1-8 names the commission);
+  # no earlier state used it, so `public-utilities-commission` is new (MT,
+  # NE and ND use `public-service-commission`).
+  #
+  # Ballot: party-nominated, at the state party conventions, not in the
+  # primary: "In a year when the Governor is to be elected, the delegates
+  # selected to participate in the state convention shall nominate
+  # candidates for ... public utilities commissioner. In the years when a
+  # President of the United States is to be elected, the delegates shall
+  # nominate a candidate for public utilities commissioner" (SDCL 12-5-21,
+  # https://sdlegislature.gov/api/Statutes/12-5-21.html). The SOS 2026 page:
+  # "The following will be nominated at the 2026 state conventions of each
+  # political party: Public Utilities Commissioner: 6-year term"
+  # (https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-offices-to-be-filled.aspx).
+  # The canvass prints party labels ("Don Haggar - REP", "Frank Kloucek -
+  # DEM"), so holders carry a party.
+  #
+  # Term days follow 49-1-2's own "first Tuesday after the first Monday in
+  # January", an express rule, so SDCL 3-1-2's Saturday option (see the top)
+  # does not apply to this office. Chair: "The members of the commission
+  # shall elect a chairperson by majority vote" (49-1-8,
+  # https://sdlegislature.gov/api/Statutes/49-1-8.html); Nelson is
+  # "Chairman", Fiegen "Vice Chairperson" (https://puc.sd.gov/), a note, not
+  # a seat. Vacancy: the Governor appoints until the next general election,
+  # which fills "the unexpired term" (49-1-5,
+  # https://sdlegislature.gov/api/Statutes/49-1-5.html). No term limit found.
+  #
+  # Docket substitutes are not holders. When a commissioner is recused, "the
+  # Governor shall then appoint an elected constitutional officer, other
+  # than the attorney general, to act as a member of the commission in place
+  # of the disqualified or incapacitated commissioner for the purpose of
+  # such hearing or proceeding only" (49-1-9,
+  # https://sdlegislature.gov/api/Statutes/49-1-9.html). That is why Brock
+  # Greenfield (Commissioner of School and Public Lands, listed above) sat
+  # for Nelson in one docket in late 2026: the EL09-028 docket page lists
+  # "10/26/26 - Commissioner Nelson's Letter to Governor Rhoden regarding
+  # Recusal from Docket", "10/28/26 - Notice of Appointment" and "12/04/26 -
+  # Brock L. Greenfield's Oath"
+  # (https://puc.sd.gov/Dockets/Electric/2009/el09-028.aspx). A one-docket
+  # stand-in holds no seat, so he gets no row here.
+  #
+  # Curated: Open States' data/sd/executive lists no commissioner (only
+  # Rhoden, Jackley, Johnson and Venhuizen; checked 2026-12-06).
+  - slug: public-utilities-commission
+    title: Public Utilities Commissioner
+    category: commission
+    seats: 3
+    ballot: party-nominated
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://sdlegislature.gov/api/Statutes/49-1-2.html
+      - https://sdlegislature.gov/api/Statutes/12-5-21.html
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-offices-to-be-filled.aspx
+      - https://puc.sd.gov/whatispuc/default.aspx
+      - https://puc.sd.gov/
+      - https://sdlegislature.gov/api/Statutes/49-1-5.html
+      - https://sdlegislature.gov/api/Statutes/49-1-8.html
+      - https://sdlegislature.gov/api/Statutes/49-1-9.html
+      - https://puc.sd.gov/consumer/default.aspx
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+    actions:
+      # Loaded 2026-12-06 (HTTP 200): "There are several ways to contact the
+      # PUC to request assistance. Online form E-mail the PUC Call: (605)
+      # 773-3201 or (800) 332-1782".
+      - label: Ask the PUC for help with a utility complaint
+        url: https://puc.sd.gov/consumer/consumercomplaints.aspx
+
+  # Supreme Court. "The Supreme Court is the highest court of the state. It
+  # consists of a chief justice and four associate justices. ... All justices
+  # shall be selected from compact districts established by the Legislature,
+  # and each district shall have one justice." (Const. Art. V, Sec. 2). "The
+  # Supreme Court shall consist of five justices. The term of office of the
+  # justices of the Supreme Court shall be eight years. At the next general
+  # election following the expiration of three years from the date of his
+  # appointment, and every eighth year thereafter, each Supreme Court justice
+  # shall be subject to approval or rejection by the electorate in a
+  # statewide retention election." (SDCL 16-1-2,
+  # https://sdlegislature.gov/api/Statutes/16-1-2.html, read 2026-12-06).
+  #
+  # Selection: retention only. Every seat, open or not, is filled by
+  # appointment ("filled by appointment of the Governor from one of two or
+  # more persons nominated by the judicial qualifications commission", Art.
+  # V, Sec. 7), and the appointee then faces yes-or-no votes; there are no
+  # contested Supreme Court elections. "Supreme Court justices are appointed
+  # by the Governor from a list of nominees selected by the South Dakota
+  # Judicial Qualifications Commission. ... Justices face a nonpolitical
+  # retention election three years after appointment and every eight years
+  # after that." (https://ujs.sd.gov/supreme-court/supreme-court-structure/).
+  # A justice must ask to be on the ballot: "By the first Tuesday in August,
+  # an incumbent justice of the Supreme Court shall request the secretary of
+  # state to place the justice's name on the Supreme Court justice retention
+  # ballot." (ARSD 5:02:06:03.02,
+  # https://sdlegislature.gov/api/Rules/05:02:06:03.02.html).
+  #
+  # Ballot nonpartisan: "Retention of each Supreme Court justice shall, in
+  # the manner provided by law, be subject to approval or rejection on a
+  # nonpolitical ballot" (Art. V, Sec. 7). The retention question names no
+  # party ("SHALL JUSTICE SCOTT P. MYREN REPRESENTING THE FIFTH SUPREME
+  # COURT DISTRICT, WHOSE TERM EXPIRES JANUARY 1, 2025, BE RETAINED IN
+  # OFFICE?", 2024 canvass,
+  # https://sdsos.gov/elections-voting/assets/Archive/2024%20Assets/Recount-Canvass-and-Canvass-Docs-General/2024GeneralElectionCanvassWithCert.pdf),
+  # so no holder has a party.
+  #
+  # Districts are seat labels, not a map. Each justice must come from and
+  # live in one of five whole-county appointment districts (Art. V, Secs. 2
+  # and 6; "One justice is selected from each of five geographic appointment
+  # districts.", structure page), but every voter in the state votes on every
+  # justice: retention is "statewide" (16-1-2), and the 2024 canvass counts
+  # Myren (Fifth District) in all 66 counties, Pennington and Minnehaha
+  # included. So the office has no `districts`, and each justice's district
+  # is the seat label "District 1" to "District 5" (the court's history PDF
+  # writes "District 1"; the official names are "First Supreme Court
+  # District" and so on), as Oklahoma's file labels its appointment
+  # districts. The counties, from SDCL 16-1-1
+  # (https://sdlegislature.gov/api/Statutes/16-1-1.html, "Source: ... SL
+  # 2015, ch 56 (HJR 1005), eff. May 1, 2015"; the structure page matches
+  # county for county), for the record only:
+  # - "First District. The counties of Custer, Pennington, Lawrence, and
+  #   Meade constitute the first Supreme Court district."
+  # - "Second District. The county of Minnehaha constitutes the second
+  #   Supreme Court district."
+  # - "Third District. The counties of Brookings, Kingsbury, Moody, Miner,
+  #   Sanborn, Beadle, Jerauld, Hand, Hyde, Hughes, Sully, Stanley, Brule,
+  #   Buffalo, Jones, Jackson, Lyman, Mellette, Todd, Tripp, Bennett, Oglala
+  #   Lakota, Fall River, Lake, and Haakon constitute the third Supreme Court
+  #   district."
+  # - "Fourth District. The counties of Union, Clay, Yankton, Hutchinson,
+  #   Hanson, Davison, Bon Homme, Douglas, Aurora, Charles Mix, Gregory,
+  #   McCook, Turner and Lincoln constitute the fourth Supreme Court
+  #   district."
+  # - "Fifth District. The counties of Grant, Roberts, Day, Marshall, Clark,
+  #   Brown, McPherson, Edmunds, Faulk, Potter, Walworth, Campbell, Corson,
+  #   Dewey, Ziebach, Perkins, Butte, Codington, Spink, Deuel, Hamlin, and
+  #   Harding constitute the fifth Supreme Court district."
+  # (4 + 1 + 25 + 14 + 22 = 66, every county once.)
+  #
+  # Chief Justice: chosen by the justices, not by voters, so a note, not a
+  # seat. "The Chief Justice of the Supreme Court shall be selected from
+  # among the justices of the Supreme Court by a majority vote of the
+  # justices for a term of four years without limitation in successive
+  # terms." (16-1-2.1, https://sdlegislature.gov/api/Statutes/16-1-2.1.html;
+  # Art. V, Sec. 8). Steven R. Jensen holds it: "selected by his colleagues
+  # on the Supreme Court to serve as Chief Justice in 2021. He was reselected
+  # to a second, four-year term as Chief Justice beginning Jan. 6, 2025."
+  # (https://ujs.sd.gov/sd-unified-judicial-system-directory/steven-r-jensen/).
+  # Mandatory retirement, a note only (no departure day computed): "A
+  # justice of the Supreme Court is automatically retired on the first
+  # Tuesday after the first Monday of January next after the general
+  # election at which members of the Legislature are elected immediately
+  # following the attainment of age seventy" (16-1-4.1,
+  # https://sdlegislature.gov/api/Statutes/16-1-4.1.html). A justice who
+  # runs for a non-judicial elective office forfeits the seat (Art. V, Sec.
+  # 10).
+  #
+  # Curated: Open States has no court data and no file for any justice in
+  # data/sd (checked 2026-12-06).
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 5
+    ballot: nonpartisan
+    selection: retention
+    term_years: 8
+    holders_from: curated
+    sources:
+      - https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
+      - https://sdlegislature.gov/api/Statutes/16-1-2.html
+      - https://sdlegislature.gov/api/Statutes/16-1-1.html
+      - https://sdlegislature.gov/api/Statutes/16-1-2.1.html
+      - https://sdlegislature.gov/api/Statutes/16-1-4.1.html
+      - https://sdlegislature.gov/api/Rules/05:02:06:03.02.html
+      - https://ujs.sd.gov/supreme-court/supreme-court-structure/
+      - https://ujs.sd.gov/supreme-court/
+      - https://sdsos.gov/elections-voting/assets/Archive/2024%20Assets/Recount-Canvass-and-Canvass-Docs-General/2024GeneralElectionCanvassWithCert.pdf
+    actions:
+      # Loaded 2026-12-06 (HTTP 200): "Opinions The opinions posted on this
+      # site are slip (initial) opinions subject to revision and
+      # correction." The list itself is filled in by a search widget.
+      - label: Read South Dakota Supreme Court opinions
+        url: https://ujs.sd.gov/supreme-court/opinions/
+
 holders:
   # One row each for the current holders. Their current terms have no
   # ends_on: each runs until the successor qualifies on a January 2027 day
@@ -595,3 +807,287 @@ holders:
       - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Default.aspx
       - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
       - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+
+  # ---------------- Pass 2: Public Utilities Commission ----------------
+  # Roster: https://puc.sd.gov/ (read 2026-12-06): "Meet the Commissioners
+  # Chris Nelson Chairman Appointed 2011; Elected 2012, 2016, 2022 Term Ends
+  # 2029 Kristie Fiegen Vice Chairperson Appointed 2011; Elected 2012, 2018,
+  # 2024 Term Ends 2031 Gary Hanson Commissioner Elected 2002, 2008, 2014,
+  # 2020 Term Ends 2027". Party: the SOS "Current Elected Officials" page
+  # ("Gary Hanson (R)", "Kristie Fiegen (R)", "Chris Nelson (R)"; it still
+  # shows Fiegen "Term Expires: 2025", stale) and the canvass labels ("-
+  # REP"). Term days are computed from 49-1-2 ("six years from the first
+  # Tuesday after the first Monday in January following his election"), so a
+  # term ends on the day the next begins. Next elections: one seat at each
+  # general election (49-1-2), on the first Tuesday after the first Monday in
+  # November (SDCL 12-2-2, see the top), computed. Ids: Open States lists no
+  # commissioner (see the office); Nelson, Fiegen and Hanson get new ids.
+
+  # "Chris was appointed Jan. 8, 2011, by Gov. Dennis Daugaard to fill a
+  # vacancy on the commission and was elected by South Dakota voters in
+  # November 2012 to continue his service for the remaining four years of
+  # the term. He was re-elected to a full term in November 2016 ... and was
+  # again re-elected by a statewide vote in 2022." (bio). The appointment
+  # day is took_office_on. 2022 canvass: "Public Utilities Commissioner
+  # Jeffrey Barth - DEM Chris Nelson - REP ... Total 103,384 227,167".
+  # Current term 2023-01-03 to 2029-01-02, computed from 49-1-2 (PUC home
+  # "Term Ends 2029"); next election 2028-11-07 (computed). New id.
+  - id: b5c2bbdf-7051-4a17-a17f-ad5e815197f7
+    office: public-utilities-commission
+    name: Chris Nelson
+    party: Republican
+    took_office_on: 2011-01-08
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2029-01-02
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://puc.sd.gov/chrisnelsonbio/default.aspx
+      - https://puc.sd.gov/
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+      - https://sdsos.gov/elections-voting/assets/Archive/2022%20Assets/2022Generalcanvassreport.pdf
+
+  # "She was appointed to the PUC by Gov. Dennis Daugaard on Aug. 9, 2011, to
+  # fill a vacancy on the commission. Kristie was then elected to the
+  # commission in November 2012 and re-elected by South Dakota voters in
+  # November 2018 and again in 2024." (bio). The appointment day is
+  # took_office_on. 2024 canvass: "Public Utilities Commissioner Forrest
+  # Wilson - DEM A. Gideon Oakes - LIB Kristie Fiegen - REP ... Total
+  # 108,029 21,176 272,099". Current term 2025-01-07 to 2031-01-07, computed
+  # from 49-1-2 (PUC home "Term Ends 2031"); next election 2030-11-05
+  # (computed). New id (Open States' retired Fiegen-Scott file is another
+  # person).
+  - id: 4ad73447-7c24-4169-925c-d672ffdee05b
+    office: public-utilities-commission
+    name: Kristie Fiegen
+    party: Republican
+    took_office_on: 2011-08-09
+    terms:
+      - began_on: 2025-01-07
+        ends_on: 2031-01-07
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://puc.sd.gov/kristiefiegen/default.aspx
+      - https://puc.sd.gov/
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+      - https://sdsos.gov/elections-voting/assets/Archive/2024%20Assets/Recount-Canvass-and-Canvass-Docs-General/2024GeneralElectionCanvassWithCert.pdf
+
+  # "He was elected to the PUC in 2002 and reelected in 2008, 2014, and 2020"
+  # (bio). took_office_on 2003-01-07 is computed from 49-1-2 for the 2002
+  # election; no oath record or release giving the day was read (hand
+  # check). 2020 canvass: "Public Utilities Commissioner ... Gary Hanson -
+  # REP Devin Saxon - LIB Remi W. B. Bald Eagle - DEM ... Total 272,378
+  # 20,622 107,494". Current term 2021-01-05 to 2027-01-05, computed from
+  # 49-1-2 (PUC home "Term Ends 2027"; SOS "Term Expires: 2027"). His seat
+  # was on the 2026 ballot and he was not a candidate, so no next election;
+  # Don Haggar takes the seat on 2027-01-05 (below). New id: Open States'
+  # retired Gary-D-Hanson-513e7999-ca94-443a-9981-98f2057c468b.yml is a
+  # different person (a Democrat, Senate District 1, 2009-2010), while the
+  # commissioner served in the Senate as a Republican from Sioux Falls years
+  # earlier (bio: "three terms in the South Dakota Senate"), so it is not
+  # used (Joe, 2026-12-06).
+  - id: e481c3c0-16f3-4f3c-9d1f-0ebf3e29ffa6
+    office: public-utilities-commission
+    name: Gary Hanson
+    party: Republican
+    took_office_on: 2003-01-07
+    terms:
+      - began_on: 2021-01-05
+        ends_on: 2027-01-05
+    sources:
+      - https://puc.sd.gov/garysbio/default.aspx
+      - https://puc.sd.gov/
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+      - https://sdsos.gov/elections-voting/assets/Archive/2020%20Assests/2020GeneralStateCanvassFinal&Certificate.pdf
+
+  # Holder-elect. 2026 canvass, page 10: "Public Utilities Commissioner ...
+  # Don Haggar - REP ... Frank Kloucek - DEM ... Total 174,568 115,225".
+  # Certified 2026-11-10: the signed State Canvass and Certificate (page 1,
+  # "Sworn to before me this 10 day of November, 2026"; quoted at the top)
+  # is the certification. No runoff in the general. His term begins
+  # 2027-01-05, when Hanson's ends, and ends 2033-01-04 (first Monday
+  # 2033-01-03), both computed from 49-1-2; next election 2032-11-02
+  # (computed). Id from Open States' retired file
+  # data/sd/retired/Don-Haggar-69df60a8-10f3-4ac3-8ce2-20dc69599c30.yml, a
+  # Republican House member (District 10), 2013-01-01 to 2018-12-31. The
+  # match is by name only: no official page read ties the commissioner-elect
+  # to that former legislator, so it is approved by Joe 2026-12-06 on the
+  # Barringer precedent, with a hand check to confirm.
+  - id: 69df60a8-10f3-4ac3-8ce2-20dc69599c30
+    office: public-utilities-commission
+    name: Don Haggar
+    party: Republican
+    took_office_on: 2027-01-05
+    terms:
+      - began_on: 2027-01-05
+        ends_on: 2033-01-04
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+      - https://sdlegislature.gov/api/Statutes/49-1-2.html
+
+  # ---------------- Pass 2: Supreme Court ----------------
+  # Roster and seats: https://ujs.sd.gov/supreme-court/supreme-court-structure/
+  # (read 2026-12-06): "First Supreme Court District - The Honorable Justice
+  # Robert Gusinsky Second Supreme Court District - The Honorable Justice
+  # Mark E. Salter Third Supreme Court District - The Honorable Patricia J.
+  # DeVaney Fourth Supreme Court District - The Honorable Steven R. Jensen
+  # Fifth Supreme Court District - The Honorable Scott P. Myren". The SOS
+  # officials page lists the same five with "Term Expires" 2028 (Jensen),
+  # 2030 (Salter, DeVaney, Gusinsky) and 2032 (Myren): the years of their
+  # next retention votes, not the January 1 term ends.
+  #
+  # Term days: each retention question says the term "EXPIRES JANUARY 1" of
+  # the year after the vote (2020, 2022 and 2024 canvasses), and terms are
+  # eight years (16-1-2), so a term retained in year Y runs from January 1
+  # of Y+1 to January 1 of Y+9 (computed). No statute read names the start
+  # day outright (open question). took_office_on is each justice's swearing-
+  # in day from the court's bio. Next elections: computed from 16-1-2 ("every
+  # eighth year thereafter") and SDCL 12-2-2's general-election day; each
+  # matches the SOS "Term Expires" year. No justice was on the 2026 ballot
+  # (canvass pages 1-22 checked), and no seat fell vacant in 2026.
+  #
+  # Ids: Open States has no court data and no file for any of the five in
+  # data/sd (executive, legislature or retired; checked 2026-12-06; the
+  # Jensen files there are other people), so every id is new.
+
+  # District 4; Chief Justice by the court's vote (see the office). "Chief
+  # Justice Steven R. Jensen was appointed to the South Dakota Supreme Court
+  # by Gov. Dennis Daugaard and sworn in on Nov. 3, 2017. He represents the
+  # Supreme Court Fourth District" (bio). 2020 canvass: "SUPREME COURT
+  # RETENTION: SHALL JUSTICE STEVEN JENSEN REPRESENTING THE FIRST SUPREME
+  # COURT DISTRICT, WHOSE TERM EXPIRES JANUARY 1, 2021, BE RETAINED IN
+  # OFFICE? ... Total 296,824 67,717". The ballot's "FIRST" is a slip: his
+  # bio, the structure page and the court's history roster all put him in
+  # the Fourth District since 2017 (he was a First Judicial Circuit judge
+  # before), so the court's pages are followed. Term 2021-01-01 to
+  # 2029-01-01 (computed, see above); next retention 2028-11-07 (computed;
+  # SOS "Term Expires: 2028").
+  - id: 3c87d076-7635-490e-8b89-55089e79bf3e
+    office: supreme-court
+    seat: District 4
+    name: Steven R. Jensen
+    took_office_on: 2017-11-03
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://ujs.sd.gov/sd-unified-judicial-system-directory/steven-r-jensen/
+      - https://ujs.sd.gov/supreme-court/supreme-court-structure/
+      - https://sdsos.gov/elections-voting/assets/Archive/2020%20Assests/2020GeneralStateCanvassFinal&Certificate.pdf
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+
+  # District 2. "Justice Mark E. Salter was appointed to the South Dakota
+  # Supreme Court by Gov. Dennis Daugaard and sworn in on July 9, 2018.
+  # Justice Salter represents the Supreme Court Second District, which
+  # consists of Minnehaha County." (bio). 2022 canvass: "Supreme Court
+  # Justice Retention : Shall Justice Mark E. Salter representing the Second
+  # Supreme Court District, whose term expires January 1, 2023, be retained
+  # in office? ... Total 228,724 56,676". Term 2023-01-01 to 2031-01-01
+  # (computed); next retention 2030-11-05 (computed; SOS "Term Expires:
+  # 2030").
+  - id: c83b6e0c-7368-4c2b-a4dd-e84cfea91c62
+    office: supreme-court
+    seat: District 2
+    name: Mark E. Salter
+    took_office_on: 2018-07-09
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-mark-e-salter/
+      - https://ujs.sd.gov/supreme-court/supreme-court-structure/
+      - https://sdsos.gov/elections-voting/assets/Archive/2022%20Assets/2022Generalcanvassreport.pdf
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+
+  # District 3. "Justice Patricia J. DeVaney was appointed to the South
+  # Dakota Supreme Court by Gov. Kristi Noem and sworn in on May 23, 2019.
+  # She represents the Supreme Court Third District" (bio). 2022 canvass:
+  # "Supreme Court Justice Retention : Shall Justice Patricia J. DeVaney
+  # representing the Third Supreme Court District, whose term expires
+  # January 1, 2023, be retained in office? ... Total 230,126 57,052". Term
+  # 2023-01-01 to 2031-01-01 (computed); next retention 2030-11-05
+  # (computed; SOS "Term Expires: 2030").
+  - id: 6d1d7ecf-01e0-4d3d-97ad-685bd819f2e8
+    office: supreme-court
+    seat: District 3
+    name: Patricia J. DeVaney
+    took_office_on: 2019-05-23
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-patricia-j-devaney/
+      - https://ujs.sd.gov/supreme-court/supreme-court-structure/
+      - https://sdsos.gov/elections-voting/assets/Archive/2022%20Assets/2022Generalcanvassreport.pdf
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+
+  # District 5. "Justice Scott P. Myren was appointed to the South Dakota
+  # Supreme Court by Gov. Kristi Noem and sworn in on Jan. 5, 2021. He
+  # represents the Supreme Court Fifth District" (bio). 2024 canvass:
+  # "SUPREME COURT RETENTION: SHALL JUSTICE SCOTT P. MYREN REPRESENTING THE
+  # FIFTH SUPREME COURT DISTRICT, WHOSE TERM EXPIRES JANUARY 1, 2025, BE
+  # RETAINED IN OFFICE? ... Total 279,216 72,908". Term 2025-01-01 to
+  # 2033-01-01 (computed); next retention 2032-11-02 (computed; SOS "Term
+  # Expires: 2032").
+  - id: de132903-ab6d-40ee-a383-0ad0e8e76cde
+    office: supreme-court
+    seat: District 5
+    name: Scott P. Myren
+    took_office_on: 2021-01-05
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: retention
+    sources:
+      - https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-scott-p-myren/
+      - https://ujs.sd.gov/supreme-court/supreme-court-structure/
+      - https://sdsos.gov/elections-voting/assets/Archive/2024%20Assets/Recount-Canvass-and-Canvass-Docs-General/2024GeneralElectionCanvassWithCert.pdf
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+
+  # District 1. "Justice Robert Gusinsky was appointed to the South Dakota
+  # Supreme Court by Gov. Larry Rhoden and sworn in on Dec. 8, 2025. Justice
+  # Gusinsky represents the Supreme Court First District" (bio). The
+  # appointment was announced "Nov. 4, 2025 ... This vacancy was created by
+  # the retirement of the Honorable Janine M. Kern." (UJS release), and Kern
+  # "will retire from the bench on Dec. 8, 2025" (UJS release). An
+  # appointment counts from the day it takes effect (Joe, 2026-12-06), so
+  # took_office_on and his own first day in the term are 2025-12-08, the
+  # swearing-in in his bio. A later UJS release of 2025-12-29 (found through
+  # https://ujs.sd.gov/ujs-news/?keywords=Gusinsky) says he "began his
+  # duties on Dec. 9, 2025"; the bio's day is used.
+  # First retention: "the first general election following the expiration of
+  # three years from the date of his appointment" (Art. V, Sec. 7; 16-1-2).
+  # Three years from 2025-12-08 end 2028-12-08, after the 2028 general
+  # election, so the first vote is 2030-11-05 (computed), which matches the
+  # SOS "Term Expires: 2030". Counted from the 2025-11-04 announcement it
+  # would be 2028-11-07 instead; that reading is not used. The term ends on
+  # January 1 after the vote, as each retention question words it
+  # ("WHOSE TERM EXPIRES JANUARY 1" of the next year), so 2031-01-01
+  # (computed).
+  - id: 525d2a2b-9e69-434c-bf7f-2370c5a1334c
+    office: supreme-court
+    seat: District 1
+    name: Robert Gusinsky
+    took_office_on: 2025-12-08
+    terms:
+      - began_on: 2025-12-08
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://ujs.sd.gov/sd-unified-judicial-system-directory/justice-robert-gusinsky/
+      - https://ujs.sd.gov/ujs-news/governor-rhoden-appoints-judge-robert-gusinsky-to-the-south-dakota-supreme-court/
+      - https://ujs.sd.gov/ujs-news/south-dakota-supreme-court-justice-janine-m-kern-announces-retirement/
+      - https://ujs.sd.gov/supreme-court/supreme-court-structure/
+      - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
