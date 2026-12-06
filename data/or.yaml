@@ -290,9 +290,17 @@ offices:
   # That release names no winners, and the "2026 May Primary Election
   # Official Results" PDF
   # (https://records.sos.state.or.us/ORSOSCMSearch/Search/RecordViewer.aspx?uri=16180585)
-  # answered HTTP 500, so the winner is unknown and no successor is listed
-  # (hand check). The new term, 2027-01-04 to 2031-01-06, is computed from
-  # Art. II, Sec. 14.
+  # answered HTTP 500. The winner is taken from Multnomah County's final
+  # official summary instead (Arizona precedent, Joe 2026-12-05; this office
+  # approved 2026-12-06): "Commissioner of the Bureau of Labor and Industries
+  # (Vote for 1) ... Chris Lynch 32819 20.26% Christina E Stephenson 128675
+  # 79.45% Write-in 462 0.29% Total 161956"
+  # (https://multco.us/file/2026-05_report_09.pdf/download, county figures
+  # only). With the race absent from November, a majority winner was elected
+  # in May (ORS 249.088(1)), and the incumbent led the only other candidate
+  # four to one in Multnomah County, so Stephenson was re-elected; the
+  # statewide total stays a hand check. The new term, 2027-01-04 to
+  # 2031-01-06, is computed from Art. II, Sec. 14.
   #
   # The action link redirects (301) to https://complaints.boli.oregon.gov/home/landing
   # (title "BOLI COMPLAINTS FILING").
@@ -496,10 +504,11 @@ holders:
   # Stephenson Term of office 2023-2027 ... Christina Stephenson is Oregon's
   # 11th Labor Commissioner." (BOLI). The term's end, 2027-01-04, is computed
   # from Art. II, Sec. 14. No party: the office is nonpartisan (ORS
-  # 249.002(7)). No next election: the 2026 race was decided at the
-  # 2026-05-19 primary, and its winner is a hand check (see the office), so
-  # no row follows hers. Open States has no record of her in data/or, so the
-  # id is new.
+  # 249.002(7)). Re-elected at the 2026-05-19 primary (see the office for
+  # the sources and Joe's 2026-12-06 approval), so a second term follows,
+  # 2027-01-04 to 2031-01-06 (computed from Art. II, Sec. 14). No next
+  # election: Oregon's primary-day rule is not quoted here. Open States has
+  # no record of her in data/or, so the id is new.
   - id: 362f03ee-968b-4a86-b7a1-aacddf0f9b71
     office: labor-commissioner
     name: Christina Stephenson
@@ -507,10 +516,14 @@ holders:
     terms:
       - began_on: 2023-01-02
         ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
     sources:
       - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
       - https://sos.oregon.gov/blue-book/government/Pages/labor-industries-bio.aspx
       - https://www.oregon.gov/boli/about/Pages/about-the-commissioner.aspx
+      - https://multco.us/file/2026-05_report_09.pdf/download
+      - https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/secretary-read-certifies-may-2026-election-results-confirms-historic-turnout
 
   # Supreme Court (pass 2). Positions, titles and term ends are from the Blue
   # Book's "Images of Justices" page
