@@ -102,6 +102,8 @@
 # Oregon has no elected comptroller, land commissioner or utility
 # commission; state lands are run by the State Land Board (Governor,
 # Secretary of State, Treasurer; Blue Book).
+#
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch08-or.md.
 state: OR
 
 offices:
@@ -357,6 +359,102 @@ offices:
       - https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx
       - https://www.oregonlegislature.gov/bills_laws/ors/ors188.html
 
+  # Pass 2: elected commissions and the court of last resort (read
+  # 2026-12-06).
+  #
+  # Left out because voters do not elect it: the Public Utility Commission of
+  # Oregon. "There is created the Public Utility Commission of Oregon. The
+  # commission shall be composed of three members appointed by the Governor,
+  # subject to confirmation by the Senate pursuant to section 4, Article III
+  # of the Oregon Constitution." (ORS 756.014(1),
+  # https://www.oregonlegislature.gov/bills_laws/ors/ors756.html). Oregon has
+  # no other elected utility, railroad, corporation, energy or resource
+  # commission in the constitution or ORS chapters 2, 249 and 756 as read; the
+  # State Land Board is the Governor, Secretary of State and Treasurer, ex
+  # officio (see the top).
+
+  # "The judges of the supreme and other courts shall be elected by the legal
+  # voters of the state or of their respective districts for a term of six
+  # years" (Const. Art. VII (Amended), Sec. 1,
+  # https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx). "The
+  # Supreme Court shall consist of seven judges." (ORS 2.010). "The positions
+  # of the members of the Supreme Court shall be designated by the numbers 1
+  # to 7, following the designation made by section 1, chapter 241, Laws of
+  # Oregon 1929, and each incumbent shall be designated by the same position
+  # number as the judge whom the incumbent succeeds in office." (ORS 2.040,
+  # https://www.oregonlegislature.gov/bills_laws/ors/ors002.html). So every
+  # seat is elected statewide and "Position N" is a seat label, not a
+  # district. Blue Book: "The Oregon Supreme Court has seven justices elected
+  # by nonpartisan statewide ballot to serve six-year terms."
+  # (https://sos.oregon.gov/blue-book/government/Pages/supreme.aspx).
+  #
+  # Ballot: nonpartisan. "'Nonpartisan office' means the office of judge,
+  # Commissioner of the Bureau of Labor and Industries, ..." (ORS
+  # 249.002(7)); the official May 2026 summary printed Position 4's name with
+  # no party. Selection: contested, every race; Oregon has no retention
+  # votes. A majority at the May primary elects outright: "(b) If a candidate
+  # for nonpartisan office receives a majority of votes cast for the office,
+  # that candidate is elected." Otherwise "the two candidates who receive the
+  # highest number of votes are nominated" for November (ORS 249.088(1),
+  # https://www.oregonlegislature.gov/bills_laws/ors/ors249.html).
+  #
+  # Title: the ballot and ORS say "Judge of the Supreme Court" (ballot:
+  # "Judge of the Supreme Court, Position 4"); the court and the Blue Book
+  # say "Justice", which is the title used here, as in tx.yaml and il.yaml.
+  #
+  # Terms: "all officers, except the Governor elected at any regular general
+  # biennial election after the adoption of this amendment shall assume the
+  # duties of their respective offices on the first Monday in January
+  # following such election." (Const. Art. II, Sec. 14). Blue Book history
+  # PDF, footnote 1 to its Supreme Court table: "Since then, terms have
+  # started on the first Monday in January and continued until the first
+  # Monday six years hence or until a successor has been sworn in, if later."
+  # (https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf).
+  #
+  # Vacancies: "the governor shall fill such vacancy by appointment, which
+  # shall expire when a successor has been elected and qualified" (Const.
+  # Art. V, Sec. 16). The appointee then runs for a full six-year term, not
+  # the rest of the predecessor's (an inference from the Blue Book history:
+  # Garrett succeeded Kistler, whose term ran to January 2023, was "elected
+  # 2020" and serves to 1/2027), so positions keep no fixed cycle.
+  #
+  # Chief Justice: a note, not a seat. The court's page: "The court has seven
+  # elected justices. They choose one of their own to serve a six-year term
+  # as Chief Justice."
+  # (https://www.courts.oregon.gov/courts/appellate/supreme/Pages/default.aspx).
+  # "The Chief Justice of the Supreme Court shall be a judge of the court
+  # selected by vote of a majority of the judges of the court" (ORS
+  # 2.045(1)). Meagan A. Flynn (Position 3) is Chief Justice: "chief justice
+  # 2023 to date" (Blue Book history). Her selection day was not read.
+  #
+  # Curated: Open States does not track Oregon's courts (its data/or
+  # executive folder holds only Rayfield, Kotek and Read; checked
+  # 2026-12-06).
+  #
+  # No next_election on any holder: the notes read no date for the 2028 or
+  # 2030 contests and computed none.
+  #
+  # The opinions page loaded on 2026-12-06 (HTTP 200, title "Oregon Judicial
+  # Department : Supreme Court Opinions").
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: nonpartisan
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx
+      - https://www.oregonlegislature.gov/bills_laws/ors/ors002.html
+      - https://www.oregonlegislature.gov/bills_laws/ors/ors249.html
+      - https://sos.oregon.gov/blue-book/government/Pages/supreme.aspx
+      - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
+      - https://www.courts.oregon.gov/courts/appellate/supreme/Pages/default.aspx
+    actions:
+      - label: Read Oregon Supreme Court opinions
+        url: https://www.courts.oregon.gov/publications/sc/Pages/default.aspx
+
 holders:
   # Term dates are computed from Art. II, Sec. 14 ("on the first Monday in
   # January following such election"; see the top), except where a quote
@@ -413,3 +511,226 @@ holders:
       - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
       - https://sos.oregon.gov/blue-book/government/Pages/labor-industries-bio.aspx
       - https://www.oregon.gov/boli/about/Pages/about-the-commissioner.aspx
+
+  # Supreme Court (pass 2). Positions, titles and term ends are from the Blue
+  # Book's "Images of Justices" page
+  # (https://sos.oregon.gov/blue-book/government/Pages/supreme-images.aspx,
+  # read 2026-12-06: name, title, "Position N", "Served since YYYY", "Term
+  # expires M/YYYY"); appointment and election history from the Blue Book
+  # history PDF, pages 15 and 16
+  # (https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf).
+  # Names as the court's Justices page caption writes them
+  # (https://www.courts.oregon.gov/courts/appellate/supreme/Pages/justices.aspx):
+  # "Justice Stephen K. Bushong, Justice Bronson D. James, Justice Aruna
+  # Masih ... Justice Rebecca A. Duncan, Justice Meagan A. Flynn, Justice
+  # Christopher L. Garrett, Justice Roger DeHoog". No vacancy and no 2026
+  # appointment: both pages name the same seven, every "Served since" is 2023
+  # or earlier. No party (nonpartisan ballot, see the office).
+  #
+  # Term days, computed: the Blue Book gives only "1/2027", "1/2029" and
+  # "1/2031"; the first-Monday-in-January rule (Const. Art. II, Sec. 14; Blue
+  # Book footnote 1, quoted at the office) gives 2021-01-04, 2023-01-02,
+  # 2025-01-06, 2027-01-04, 2029-01-01, 2031-01-06 and 2033-01-03.
+  #
+  # First days (decision by Joe, 2026-12-06): took_office_on is the effective
+  # date in the Governor's appointment release for Bushong, Duncan, Flynn,
+  # Garrett and James. The Blue Book history gives a later "Appointed" date
+  # (one to five days later, perhaps the oath; neither source says), noted in
+  # each row's comment. The court's biography table, which may settle the
+  # day, sits behind a SharePoint list that refused an anonymous read (HTTP
+  # 401): hand check.
+  #
+  # No next_election: the notes give no date for the 2028 or 2030 contests,
+  # and none is computed.
+  #
+  # Ids: Open States lists none of these justices in data/or (executive holds
+  # only Rayfield, Kotek and Read; retired has 169 files, tree not
+  # truncated; checked 2026-12-06), except a retired House record for
+  # Garrett (see his row). The other six ids are new.
+
+  # Position 1. "Bushong, Stephen Associate Justice Position 1 Served since
+  # 2023 Term expires 1/2031" (Blue Book images). "Bushong, Stephen K. 2023-
+  # Appointed Jan. 3, 2023 to succeed Balmer; elected 2024" (Blue Book
+  # history). Governor's release of December 28, 2022: "Governor Kate Brown
+  # today announced five appointments to fill judicial vacancies, all
+  # effective January 1, 2023. The Governor appointed Judge Stephen Bushong
+  # and Judge Bronson James to the Oregon Supreme Court". took_office_on is
+  # that effective date (Joe's decision above); the Blue Book's "Appointed"
+  # date is 2023-01-03. Term computed: 2025-01-06 (after the 2024 election)
+  # to 2031-01-06.
+  - id: 4cf4b807-9f4a-4c3c-9026-6cfe319f6fe9
+    office: supreme-court
+    seat: Position 1
+    name: Stephen K. Bushong
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2031-01-06
+    sources:
+      - https://sos.oregon.gov/blue-book/government/Pages/supreme-images.aspx
+      - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
+      - https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kate-brown-appoints-judges-to-oregon-supreme-court--oregon-court-of-appeals--and-multnomah-county-circuit-court-21485
+
+  # Position 2. "Duncan, Rebecca A. Associate Justice Position 2 Served since
+  # 2017 Term expires 1/2031" (Blue Book images). "Duncan, Rebecca 2017–
+  # Appointed July 6, 2017 to succeed Brewer; elected 2018; reelected 2024"
+  # (Blue Book history). Governor's release of May 10, 2017: "The appointment
+  # will be effective immediately after Justice Brewer retires on June 30,
+  # 2017." took_office_on, 2017-07-01, is the day after that retirement
+  # (inferred from the release; Joe's decision above); the Blue Book's
+  # "Appointed" date is 2017-07-06. Term computed: 2025-01-06 (after the 2024
+  # re-election) to 2031-01-06.
+  - id: 70e13d8b-8601-46fe-bc14-2357487c42b6
+    office: supreme-court
+    seat: Position 2
+    name: Rebecca A. Duncan
+    took_office_on: 2017-07-01
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2031-01-06
+    sources:
+      - https://sos.oregon.gov/blue-book/government/Pages/supreme-images.aspx
+      - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
+      - https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-brown-appoints-rebecca-duncan-to-the-oregon-supreme-court-47738
+
+  # Position 3; Chief Justice, chosen by the court (ORS 2.045), so a note
+  # and not a seat: "chief justice 2023 to date" (Blue Book history); the
+  # selection day was not read. "Flynn, Meagan A. Chief Justice Position 3
+  # Served since 2017 Term expires 1/2031" (Blue Book images). "Flynn, Meagan
+  # A. 2017– Appointed April 4, 2017 to succeed Baldwin; elected 2018;
+  # reelected 2024" (Blue Book history). Governor's release of March 31,
+  # 2017: "Both Judge Flynn's and Ms. Torres Mattson's appointments are
+  # effective Saturday, April 1, 2017." took_office_on is that effective date
+  # (Joe's decision above); the Blue Book's "Appointed" date is 2017-04-04.
+  # Term computed: 2025-01-06 (after the 2024 re-election) to 2031-01-06.
+  - id: 6974d4a7-6a48-457c-937c-83296eb84ada
+    office: supreme-court
+    seat: Position 3
+    name: Meagan A. Flynn
+    took_office_on: 2017-04-01
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2031-01-06
+    sources:
+      - https://sos.oregon.gov/blue-book/government/Pages/supreme-images.aspx
+      - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
+      - https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-brown-appoints-flynn-to-supreme-court--torres-mattson-to-multnomah-county-circuit-court-36287
+      - https://www.courts.oregon.gov/courts/appellate/supreme/Pages/default.aspx
+
+  # Position 4, re-elected 2026-05-19. "Garrett, Christopher Associate
+  # Justice Position 4 Served since 2019 Term expires 1/2027" (Blue Book
+  # images). "Garrett, Chris 2019– Appointed Jan. 2, 2019 to succeed
+  # Kistler; elected 2020" (Blue Book history). Governor's release of
+  # December 24, 2018: "The appointment is effective January 1, 2019."
+  # took_office_on is that effective date (Joe's decision above); the Blue
+  # Book's "Appointed" date is 2019-01-02.
+  #
+  # 2026 (Arizona precedent, decision by Joe 2026-12-05): Garrett was the
+  # only candidate printed for Position 4 at the 2026-05-19 primary, and a
+  # majority there elects outright (ORS 249.088(1)(b)); no Supreme Court
+  # contest is on the November 2026 ballot
+  # (https://results.oregonvotes.gov/resultsSW.aspx?type=SWNON&map=CTY, read
+  # 2026-12-06). Certification is taken from two official pages: Multnomah
+  # County's final official summary, "Judge of the Supreme Court, Position 4
+  # (Vote for 1) ... Christopher L Garrett 106039 98.50% Write-in 1610 1.50%
+  # Total 107649 100.00%" (county figures only; report dated 2026-06-15,
+  # footer "Official Results"; its results page says "Final official results
+  # certified on June 15, 2026"), and the Secretary of State's release of
+  # 2026-06-25, "Today, Oregon Secretary of State Tobias Read certified the
+  # results of the 2026 May statewide election." (names no winners). The
+  # statewide abstract (records.sos.state.or.us, uri 16180585) answered HTTP
+  # 500, so Garrett's statewide total is a hand check. One row, two terms:
+  # the current one, computed 2021-01-04 (after the 2020 election) to
+  # 2027-01-04, and the new one, computed 2027-01-04 to 2033-01-03 (six
+  # years, Const. Art. VII (Amended), Sec. 1; first-Monday rule).
+  #
+  # Id (decision by Joe, 2026-12-06; hand check): reused from Open States'
+  # retired file Chris-Garrett-8d72f93b-aa63-4c5a-b55e-0350365f1e8a.yml, a
+  # Democratic House role, district 38, 2011-01-01 to 2014-12-31. The match
+  # is by name and the Governor's release, which says Garrett served "as a
+  # state representative from Lake Oswego and southwest Portland from 2009
+  # to 2013"; the file's 2011-2014 differs from the release's 2009-2013.
+  - id: 8d72f93b-aa63-4c5a-b55e-0350365f1e8a
+    office: supreme-court
+    seat: Position 4
+    name: Christopher L. Garrett
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2021-01-04
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2033-01-03
+    sources:
+      - https://sos.oregon.gov/blue-book/government/Pages/supreme-images.aspx
+      - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
+      - https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-brown-appoints-chris-garrett-to-the-oregon-supreme-court-8423
+      - https://multco.us/file/2026-05_report_09.pdf/download
+      - https://multco.us/info/may-19-2026-election-results-multnomah-county
+      - https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/secretary-read-certifies-may-2026-election-results-confirms-historic-turnout
+      - https://results.oregonvotes.gov/resultsSW.aspx?type=SWNON&map=CTY
+      - https://www.oregonlegislature.gov/bills_laws/ors/ors249.html
+
+  # Position 5. "Masih, Aruna Associate Justice Position 5 Served since 2023
+  # Term expires 1/2031" (Blue Book images). "Masih, Aruna 2023- Appointed
+  # Sep. 1, 2023 to succeed Nelson; elected 2024" (Blue Book history).
+  # took_office_on is the Blue Book's "Appointed" date: the Governor's
+  # release of 2023-08-16 ("Today, Governor Tina Kotek announced that she
+  # will appoint Aruna Masih ... to the Oregon Supreme Court.") gives no
+  # effective date. Term computed: 2025-01-06 (after the 2024 election) to
+  # 2031-01-06.
+  - id: 3a3b5875-dae4-48ba-909f-b550568ad379
+    office: supreme-court
+    seat: Position 5
+    name: Aruna Masih
+    took_office_on: 2023-09-01
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2031-01-06
+    sources:
+      - https://sos.oregon.gov/blue-book/government/Pages/supreme-images.aspx
+      - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
+      - https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-appoints-aruna-masih-to-oregon-supreme-court-50724
+
+  # Position 6. "DeHoog, Roger Associate Justice Position 6 Served since
+  # 2022 Term expires 1/2029" (Blue Book images). "DeHoog, Roger J. 2022-
+  # Appointed Jan. 19, 2022 to succeed Nakamoto; elected 2022" (Blue Book
+  # history). Governor's release of January 19, 2022: "All four
+  # appointments are effective immediately." The two sources agree on
+  # took_office_on. Term computed: 2023-01-02 (after the 2022 election) to
+  # 2029-01-01 (New Year's Day; no rule moving it was found). His is the
+  # next seat up, in 2028; that date was not read.
+  - id: 773c5afa-4925-4b0d-b283-737250806e91
+    office: supreme-court
+    seat: Position 6
+    name: Roger DeHoog
+    took_office_on: 2022-01-19
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2029-01-01
+    sources:
+      - https://sos.oregon.gov/blue-book/government/Pages/supreme-images.aspx
+      - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
+      - https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kate-brown-announces-appointments-to-the-oregon-supreme-court-and-oregon-court-of-appeals-46917
+
+  # Position 7. "James, Bronson D. Associate Justice Position 7 Served since
+  # 2023 Term expires 1/2031" (Blue Book images). "James, Bronson 2023-
+  # Appointed Jan. 3, 2023 to succeed Walters; elected 2024" (Blue Book
+  # history). Governor's release of December 28, 2022 ("all effective
+  # January 1, 2023"): "Bronson James, a judge on the Court of Appeals since
+  # 2017, will fill the Supreme Court vacancy created by the planned
+  # retirement of Chief Justice Martha Walters." took_office_on is that
+  # effective date (Joe's decision above); the Blue Book's "Appointed" date
+  # is 2023-01-03. Term computed: 2025-01-06 (after the 2024 election) to
+  # 2031-01-06.
+  - id: 1a83abdf-afbe-48ff-b72b-ccf0b7fa9042
+    office: supreme-court
+    seat: Position 7
+    name: Bronson D. James
+    took_office_on: 2023-01-01
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2031-01-06
+    sources:
+      - https://sos.oregon.gov/blue-book/government/Pages/supreme-images.aspx
+      - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
+      - https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kate-brown-appoints-judges-to-oregon-supreme-court--oregon-court-of-appeals--and-multnomah-county-circuit-court-21485

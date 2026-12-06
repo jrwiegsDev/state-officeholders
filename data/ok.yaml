@@ -113,6 +113,7 @@
 # Corporation Commission, so Oklahoma has no elected comptroller, agriculture
 # or land commissioner. The Corporation Commission (three seats, six-year
 # staggered terms) is left for a later pass.
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch08-ok.md.
 state: OK
 
 offices:
@@ -456,6 +457,195 @@ offices:
       - https://www.okhouse.gov/
       - https://www.okhouse.gov/posts/news-20261116_2
 
+  # Pass 2: elected commissions and courts of last resort (research notes of
+  # 2026-12-06). Oklahoma has one elected commission, the Corporation
+  # Commission, and two courts of last resort, the Supreme Court (civil) and
+  # the Court of Criminal Appeals. No body in scope is left out as appointed:
+  # both courts' judges are appointed from Judicial Nominating Commission
+  # nominees but then face yes-or-no retention votes, so they are listed with
+  # `selection: retention` ("Appellate judges are first appointed by the
+  # Governor from a list of three names of qualified individuals prepared by
+  # the Judicial Nominating Commission. They are then retained in office by
+  # vote of the people.", https://www.okcca.net/faq/). The Court of Civil
+  # Appeals is intermediate, so out of scope.
+  #
+  # Terms PDF: "Corporation Commissioner (3) Office currently held by Kim
+  # David 6 2028 2nd Monday in January January 8, 2029 (d) Office currently
+  # held by Brian Bingman 6 2030 2nd Monday in January January 13, 2031 (d)
+  # Office currently held by Todd Hiett 6 2026 2nd Monday in January January
+  # 11, 2027 (d) ... (d) Oklahoma Constitution Article 9, Section 15". "The
+  # Corporation Commission comprises three commissioners who are elected by
+  # statewide vote to serve six-year terms. The terms are staggered so one
+  # commissioner vacancy occurs every two years. ... In-term vacancies are
+  # filled by gubernatorial appointment. Appointed commissioners serve until
+  # the next regular election." (https://oklahoma.gov/occ/about/history.html).
+  # All three seats are statewide with no seat names, so no seat labels.
+  # Ballot: party-nominated in closed primaries (see the top); the 2026
+  # candidate list files the five commission filers under party headings
+  # ("CORPORATION COMMISSIONER Republican 00018 JUSTIN HORNBACK ... 00072 BRAD
+  # BOLES ... Democrat 00239 HAROLD D. SPRADLING ... 00579 RHONDA EASTMAN ...
+  # 00585 DONALD ANTHONY CLYTUS", p. 14). Term limit: "The Oklahoma
+  # Legislature passed a law in 2010 imposing term limits for commissioners"
+  # (https://oklahoma.gov/occ/about/commissioners.html); the statute is on
+  # www.oscn.net, which disallows tools (hand check). What it does: it
+  # "presently regulates public utilities ...; oil and gas drilling,
+  # production and environmental protection; the safety aspects of motor
+  # carrier, rail and pipeline transportation" (History page), and it sets
+  # the rates of three investor-owned electric utilities
+  # (https://oklahoma.gov/occ/divisions/public-utility/energy/electric-utility.html).
+  #
+  # Curated: Open States has no commissioner in data/ok/executive (only
+  # Drummond, Stitt, Pinnell and Ziriax; checked 2026-12-06).
+  - slug: corporation-commission
+    title: Corporation Commissioner
+    category: commission
+    seats: 3
+    ballot: party-nominated
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/occ/about/commissioners.html
+      - https://oklahoma.gov/occ/about/history.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+      - https://oklahoma.gov/occ/divisions/public-utility/energy/electric-utility.html
+    actions:
+      # Loaded 2026-12-06 (HTTP 200): "Please use this form to report any
+      # complaints or issues related to regulated utilities or
+      # telecommunications companies." Its button goes to
+      # public.occ.ok.gov/Forms/PUDComplaintForm (not fetched).
+      - label: File a utility complaint with the Corporation Commission
+        url: https://oklahoma.gov/occ/complaints/public-utility/public-utility-complaints-form.html
+
+  # Terms PDF: "Justices of the Supreme Court (Retention) 1 District 1 (Kane)
+  # 6 2026 2nd Monday in January January 11, 2027 (h) ... District 9 (Darby)
+  # 6 2026 2nd Monday in January January 11, 2027 (h) 1 File with Secretary
+  # of State (Oklahoma Constitution Article 7B, Section 2) ... (h) Oklahoma
+  # Constitution Article 7B, Section 5". Selection: the Judicial Nominating
+  # Commission sends the Governor three nominees, "if he fails to do so within
+  # sixty (60) days the Chief Justice of the Supreme Court shall appoint one
+  # (1) of the nominees" (Art. VII-B, Sec. 4, quoted in AG Opinion 2026-16),
+  # and the appointee then faces retention; an open seat is never contested,
+  # so `selection: retention`. Ballot: "Judges cannot be listed on the ballot
+  # by their political party" (https://www.okcca.net/faq/); the official
+  # summaries label retention lines "NOP". So no holder has a party.
+  #
+  # Nine seats, one per numbered judicial district, but the district is a
+  # residency rule, not a voting district: retention is statewide. The
+  # official 2010 summary counts "SUPREME COURT - JAMES R. WINCHESTER 2229 OF
+  # 2229 YES NOP 571,893 65.02%" in every precinct, the same count as "FOR
+  # GOVERNOR 2229 OF 2229"
+  # (https://oklahoma.gov/elections/elections-results/election-results/2010-election-results/10gen.html).
+  # So the office has no `districts` map, and each justice's district is the
+  # seat label ("District 1" to "District 9"). The districts follow the
+  # congressional map "as constituted on January 8, 2019", for example
+  # "Judicial District 4, which is comprised of Congressional District 3 as
+  # constituted on January 8, 2019"
+  # (https://okjnc.com/855/supreme-court-judicial-district-4/) and District 6,
+  # "comprised of Congressional District 1 as constituted on January 8, 2019"
+  # (https://okjnc.com/216/oklahoma-supreme-court-district-6/). No county list
+  # exists; the statute (20 O.S. 2) is on www.oscn.net, which disallows tools,
+  # and the other districts' definitions are unread (hand check).
+  #
+  # Terms begin on the second Monday in January, the Election Board's rule in
+  # the Terms PDF (Joe, 2026-12-06; see the Court of Criminal Appeals below
+  # for the "January 1" dates the court and the JNC use). Chief Justice:
+  # chosen by the justices, not by voters, so it is a note, not a seat. Leads
+  # only (Oklahoma Bar Journal, Durant Democrat) name Dustin P. Rowe Chief
+  # Justice from 2025-01-01 and Dana Kuehn Vice Chief Justice; the court's
+  # own pages are on www.oscn.net (closed). No action link: the court's
+  # opinions and dockets are on www.oscn.net, which disallows tools (hand
+  # check).
+  #
+  # Curated: Open States has no court data.
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 9
+    ballot: nonpartisan
+    selection: retention
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/oag/opinions/ag-opinions/2026/A.G.%20Opinion%202026-16.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2024-terms-of-office.pdf
+      - https://www.okcca.net/faq/
+      - https://oklahoma.gov/elections/elections-results/election-results/2010-election-results/10gen.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+      - https://okjnc.com/855/supreme-court-judicial-district-4/
+      - https://okjnc.com/216/oklahoma-supreme-court-district-6/
+      - https://oklahoma.gov/scsb/news/news-releases/scsb-cites-state-supreme-court-decision-in-rejecting-jewish-char.html
+
+  # Terms PDF: "Judges of the Court of Criminal Appeals (Retention) 2
+  # District 1 (Musseman) 6 2028 2nd Monday in January January 8, 2029 (i)
+  # District 2 (Hudson) 6 2026 2nd Monday in January January 11, 2027 (i)
+  # District 3 (Lumpkin) 6 2026 ... District 4 (Rowland) 6 2030 ... District
+  # 5 (Lewis) 6 2030 2nd Monday in January January 13, 2031 (i) ... (i) Title
+  # 20 O.S. Section 35". "The Oklahoma Court of Criminal Appeals is the
+  # highest court in the State of Oklahoma with appellate jurisdiction in
+  # criminal cases. It is the state court of last resort in criminal
+  # matters." (https://www.okcca.net/). "The State is broken down into five
+  # judicial districts that make up the entirety of the Court. If there is an
+  # opening, the Judicial Nominating Commission first interviews candidates
+  # from the open district seat and selects three applicants to send to the
+  # Governor. The Governor appoints a judge to serve on the Court. The public
+  # then votes to retain the judge every six years."
+  # (https://www.okcca.net/history-of-the-court/). Ballot nonpartisan (FAQ,
+  # as for the Supreme Court).
+  #
+  # Five seats, one per numbered district, retained statewide: the official
+  # 2006 summary counts "COURT OF CRIMINAL APPEALS - DAVID B. LEWIS 2244 OF
+  # 2244 YES NOP 515,666 67.28%" in every precinct, like "FOR GOVERNOR 2244
+  # OF 2244"
+  # (https://oklahoma.gov/elections/elections-results/election-results/2006-election-results/06gen.html).
+  # So no `districts` map; each judge's district is the seat label
+  # ("District 1" to "District 5"). Districts follow the congressional map as
+  # of 2019-01-08: "Judicial District 3, which is comprised of Congressional
+  # District 2 as constituted on January 8, 2019"
+  # (https://okjnc.com/1208/oklahoma-court-of-criminal-appeals-district-3/)
+  # and District 1, "comprised of Congressional District 1 as constituted on
+  # January 8, 2019"
+  # (https://okjnc.com/392/oklahoma-court-of-criminal-appeals-district-1/).
+  # Districts 2, 4 and 5 are unread (statute on www.oscn.net, closed).
+  #
+  # Term boundaries (Joe, 2026-12-06): terms follow the Election Board's
+  # "2nd Monday in January" (Terms PDF, citing 20 O.S. 35). The court and
+  # the JNC use January 1 instead: the court says Lumpkin "will retire at the
+  # end of his present term on January 1, 2027" and the JNC dates the
+  # vacancy "effective January 1, 2027". The statute is on www.oscn.net
+  # (closed), so the conflict is an open question; only Lumpkin's and Fry's
+  # rows use the court's dates (see them). Presiding Judge: chosen by the
+  # court, so a note, not a seat: "The Oklahoma Court of Criminal Appeals has
+  # chosen Judge Gary Lumpkin as Presiding Judge to serve a two-year term
+  # beginning January 1, 2025"
+  # (https://www.okcca.net/court-of-criminal-appeals-leadership-announced/);
+  # William J. Musseman is "Vice Presiding Judge" (Judges page).
+  #
+  # Curated: Open States has no court data.
+  - slug: court-of-criminal-appeals
+    title: Judge of the Court of Criminal Appeals
+    category: court
+    seats: 5
+    ballot: nonpartisan
+    selection: retention
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://www.okcca.net/
+      - https://www.okcca.net/history-of-the-court/
+      - https://www.okcca.net/faq/
+      - https://oklahoma.gov/elections/elections-results/election-results/2006-election-results/06gen.html
+      - https://okjnc.com/1208/oklahoma-court-of-criminal-appeals-district-3/
+      - https://okjnc.com/392/oklahoma-court-of-criminal-appeals-district-1/
+    actions:
+      # Loaded 2026-12-06 (HTTP 200): "2026 OK CR 1 584 P.3d196 ZOU v. STATE
+      # 01/15/2026" ...; the index of years is https://www.okcca.net/cases/.
+      - label: Read Court of Criminal Appeals decisions
+        url: https://www.okcca.net/cases/2026/
+
 holders:
   # Current terms run 2023-01-09 to 2027-01-11: the start is computed from
   # the second-Monday rule (confirmed by the Treasurer's own page), and the
@@ -690,4 +880,473 @@ holders:
         ends_on: 2027-01-11
     sources:
       - https://www.oid.ok.gov/about-oid/commissioner/
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # ---------------- Pass 2: Corporation Commission ----------------
+  # Party: 2024 Roster, "Corporation Commissioner – J. Brian Bingman, R,
+  # Sapulpa / Todd Hiett, R, Kellyville / Kim David, R, Porter" (p. 1), with
+  # the key "R - Republican" (p. 2). Term dates: the commission's
+  # Commissioners page table and the Terms PDF. Next elections are computed
+  # from the Board's "1st Tuesday after 1st Monday" rule (see the top) for
+  # the ballot year in the Terms PDF.
+
+  # "She was sworn in to her first term as a Corporation Commissioner on
+  # January 9, 2023, and currently serves as the Chairman of the Corporation
+  # Commission." (bio). The term ends 2029-01-08, the Terms PDF's "January 8,
+  # 2029" (the second Monday); the commission's table, "Kim David 01/09/2023
+  # 01/09/2029", looks like a slip carried from her start day (Joe,
+  # 2026-12-06). Next election 2028-11-07 (computed for "2028" in the Terms
+  # PDF). Id from Open States' retired file
+  # data/ok/retired/Kim-David-b9481541-4d34-4c68-aaa0-658d95bc2101.yml, a
+  # Republican Oklahoma senator (District 18) whose role ends 2022-11-23. The
+  # match is by name and legislative service (her bio: Senate 2010-2022),
+  # approved by Joe 2026-12-06 on the Barringer precedent.
+  - id: b9481541-4d34-4c68-aaa0-658d95bc2101
+    office: corporation-commission
+    name: Kim David
+    party: Republican
+    took_office_on: 2023-01-09
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://oklahoma.gov/occ/about/commissioners/kim-david.html
+      - https://oklahoma.gov/occ/about/commissioners.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # "J. Brian Bingman was sworn in to his first term as Corporation
+  # Commissioner on January 13, 2025." (bio). Table: "Brian Bingman
+  # 01/13/2025 01/13/2031"; Terms PDF: "January 13, 2031". Next election
+  # 2030-11-05 (computed for "2030"). The name is written as the bio and the
+  # roster write it (the page title says "Brian Bingman"). Id from Open
+  # States' retired file
+  # data/ok/retired/Brian-Bingman-63194a43-c0f7-4aa7-a00b-88cda38d5fd7.yml, a
+  # Republican senator (District 12), 2011-01-01 to 2016-12-31. The match is
+  # by name and legislative service (his bio: Senate President Pro Tempore
+  # until 2016), approved by Joe 2026-12-06 on the Barringer precedent.
+  - id: 63194a43-c0f7-4aa7-a00b-88cda38d5fd7
+    office: corporation-commission
+    name: J. Brian Bingman
+    party: Republican
+    took_office_on: 2025-01-13
+    terms:
+      - began_on: 2025-01-13
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://oklahoma.gov/occ/about/commissioners/brian-bingman.html
+      - https://oklahoma.gov/occ/about/commissioners.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # "After being sworn into office in 2015, Hiett wasted little time delving
+  # into his crucial role" (bio): year only, so took_office_on, 2015-01-12,
+  # is computed from the seat's "2nd Monday in January" rule (Terms PDF, Art.
+  # 9, Sec. 15) for the term after the 2014 election. Current term: table
+  # "Todd Hiett 01/11/2021 01/11/2027". He did not file in 2026 (candidate
+  # list, p. 14) and reaches the 12-year limit in January 2027.
+  #
+  # 2026 result unreadable (Joe's Ohio call, 2026-12-06, on the Georgia and
+  # California precedents): his current term has NO ends_on, so he stays
+  # listed past 2027-01-11, and no holder-elect row is added. The state
+  # results were certified 2026-11-10 (see the top), but the certified count
+  # is only on results.okelections.us (robots.txt HTTP 403), and no other
+  # official page read names the winner. Leads (Wikipedia, News 9, Oklahoma
+  # Voice) say Republican Brad Boles beat Democrat Rhonda Eastman, "Boles
+  # 647,395 (58.42%), Eastman 460,830 (41.58%)". A hand check due before
+  # 2027-01-11 reads the certified result, and a small PR then ends this
+  # term 2027-01-11 and adds the winner. If it is Boles: party Republican
+  # (candidate list p. 14, "Republican ... 00072 BRAD BOLES Marlow, OK");
+  # took_office_on and term start 2027-01-11 (Terms PDF); term end
+  # 2033-01-10 (computed, second Monday of January 2033); next election
+  # 2032-11-02 (computed), contested; id be4edaae-b522-4ce0-bc1d-98b813424f57
+  # from his Open States legislature file (House District 51). Open States
+  # has no Todd Hiett in data/ok (checked 2026-12-06), so the id is new.
+  - id: f6d0feff-2295-431e-b5aa-74ba648b62af
+    office: corporation-commission
+    name: Todd Hiett
+    party: Republican
+    took_office_on: 2015-01-12
+    terms:
+      - began_on: 2021-01-11
+    sources:
+      - https://oklahoma.gov/occ/about/commissioners/todd-hiett.html
+      - https://oklahoma.gov/occ/about/commissioners.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+
+  # ---------------- Pass 2: Supreme Court ----------------
+  # Names: 2024 Roster, "JUSTICES OF THE SUPREME COURT District 1 – Matthew
+  # John Kane, IV, Pawhuska District 2 – Dustin P. Rowe, Tishomingo District
+  # 3 - Noma D. Gurich, Oklahoma City District 4 - Vacant ..." (p. 4).
+  # Districts and retention years: Terms PDF (3/2025). The seat is the
+  # residency district (see the office). No party: nonpartisan ballot.
+  #
+  # Terms: the end is the Terms PDF's next-term date; the start is computed
+  # from the second-Monday rule, six years earlier (2021-01-11, 2023-01-09,
+  # 2025-01-13). A justice appointed mid-term gets no began_on: the model
+  # dates a term from the person's own first day in it, and no oath date is
+  # on an open page. took_office_on is left out for all nine: official pages
+  # give only appointment dates (in each comment), and the oath dates are on
+  # www.oscn.net (closed). Next elections: computed from the Board's
+  # "1st Tuesday after 1st Monday" rule for the Terms PDF's year.
+  #
+  # 2026 retention (Joe's Ohio call, 2026-12-06, on the Georgia and
+  # California precedents): Kane (D1), Kuehn (D6) and Darby (D9) were on the
+  # 2026-11-03 retention ballot (Terms PDF), and Jett (D4) probably was
+  # (computed, see his row). The results were certified 2026-11-10 with the
+  # rest of the general election, but the counts are only on
+  # results.okelections.us (robots.txt HTTP 403), so each keeps the current
+  # term with no ends_on and no next_election (hand check due before
+  # 2027-01-11). If retained, Kane, Kuehn and Darby begin a new term
+  # 2027-01-11 (Terms PDF) to 2033-01-10 (computed, second Monday of January
+  # 2033), with next election 2032-11-02 (computed), retention.
+  #
+  # Ids: Open States has no court data and no file for any justice in data/ok
+  # (checked 2026-12-06; John-Kane in data/ok/legislature is the sitting
+  # House District 11 representative, and Shane-Jett another person), so
+  # every id is new.
+
+  # District 1. "Governor J. Kevin Stitt today announced the appointment of
+  # Judge M. John Kane, IV to the Supreme Court of Oklahoma. ... Kane's
+  # appointment fills the vacancy for District 1 created by the retirement of
+  # John F. Reif." (Governor's release, 2019-09-17; no took_office_on, see
+  # above). Terms PDF: "District 1 (Kane) 6 2026 2nd Monday in January
+  # January 11, 2027 (h)". Current term from 2021-01-11 (computed); no
+  # ends_on while the 2026 retention result is pending (see above).
+  - id: 5cb764a7-75e7-4b0b-8c61-318ea6eacbb9
+    office: supreme-court
+    seat: District 1
+    name: Matthew John Kane, IV
+    terms:
+      - began_on: 2021-01-11
+    sources:
+      - https://oklahoma.gov/governor/newsroom/newsroom/2019/september/governor-stitt-appoints-judge-kane-to-supreme-court-of-oklahoma.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # District 2. "Rowe's appointment fills the vacancy for District 2 created
+  # by former Justice Patrick Wyrick's appointment to become a federal judge"
+  # (Governor's release, 2019-11-20). Terms PDF: "District 2 (Rowe) 6 2028
+  # 2nd Monday in January January 8, 2029 (h)". Term from 2023-01-09
+  # (computed); next election 2028-11-07 (computed). Chief Justice for
+  # 2025-2026 per leads only (see the office): a note, not a seat.
+  - id: 3f418f20-6505-4623-ad03-71aa69f95d94
+    office: supreme-court
+    seat: District 2
+    name: Dustin P. Rowe
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://oklahoma.gov/governor/newsroom/newsroom/2019/november/governor-stitt-appoints-dustin-p--rowe-to-supreme-court-of-oklah.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # District 3. Terms PDF: "District 3 (Gurich) 6 2030 2nd Monday in January
+  # January 13, 2031 (h)". Term from 2025-01-13 (computed); next election
+  # 2030-11-05 (computed). Her first day is not on an open official page.
+  - id: 53ebd193-b9c0-4a77-a069-b5a25870342c
+    office: supreme-court
+    seat: District 3
+    name: Noma D. Gurich
+    terms:
+      - began_on: 2025-01-13
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # District 4. "Today, Governor Kevin Stitt announced his appointment of
+  # Travis Jett to the Supreme Court of Oklahoma." (Governor's release,
+  # Monday, April 14, 2025; "The Oklahoma Supreme Court will announce Jett's
+  # swearing-in ceremony at a later date", so no took_office_on). The
+  # vacancy: "the retirement of the Honorable Yvonne Kauger, effective
+  # December 1, 2024" (JNC notice). He joined the District 4 term mid-term
+  # (Terms PDF: "District 4 (VACANT) 6 2030 2nd Monday in January January 13,
+  # 2031"), so his term has no began_on (no oath date read).
+  #
+  # Probably on the 2026 ballot (computed): the Election Board reads Art. 7B,
+  # Sec. 5 as "James R. Huber, appointed April 6, 2023, will have served 12
+  # months on or before the next general election following appointment and
+  # shall continue in the office until the next general election. Therefore,
+  # the office will appear on the 2024 retention ballot for an unexpired
+  # term." (2024 Terms PDF). Jett, appointed 2025-04-14, had served more than
+  # 12 months by 2026-11-03, so that was his first retention vote, for the
+  # rest of the term to 2031-01-13. The 3/2025 Terms PDF, written while the
+  # seat was vacant, shows "2030". Whether he was on the ballot and the
+  # result are unread (results host and SOS filings closed; hand check), so
+  # no ends_on and no next_election (Joe, 2026-12-06). If retained: the term
+  # runs to 2031-01-13 and the next election is 2030-11-05 (computed); if
+  # not, District 4 is vacant from 2027-01-11 (computed).
+  - id: 1e459513-d9c2-4a2f-a6bb-84023ef093de
+    office: supreme-court
+    seat: District 4
+    name: Travis Jett
+    sources:
+      - https://oklahoma.gov/governor/newsroom/newsroom/2025/governor-stitt-appoints-travis-jett-to-the-oklahoma-supreme-cour.html
+      - https://okjnc.com/855/supreme-court-judicial-district-4/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2024-terms-of-office.pdf
+
+  # District 5. Terms PDF: "District 5 (Winchester) 6 2028 2nd Monday in
+  # January January 8, 2029 (h)". Term from 2023-01-09 (computed); next
+  # election 2028-11-07 (computed). His first day is not on an open official
+  # page (he was on the 2010 retention ballot).
+  - id: 5106b3f0-a289-42b3-b489-275e8329e256
+    office: supreme-court
+    seat: District 5
+    name: James R. Winchester
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+      - https://oklahoma.gov/elections/elections-results/election-results/2010-election-results/10gen.html
+
+  # District 6. "This vacancy is created by the appointment of the Honorable
+  # Dana L. Kuehn to the Supreme Court on July 23, 2021." (JNC notice for the
+  # Court of Criminal Appeals seat she left); the Governor's release is dated
+  # Monday, July 26, 2021. No oath date read, so no took_office_on. She
+  # joined the District 6 term (2021-01-11 to 2027-01-11, computed) mid-term,
+  # so it has no began_on, and no ends_on while her 2026 retention result is
+  # pending (Terms PDF: "District 6 (Kuehn) 6 2026 2nd Monday in January
+  # January 11, 2027 (h)"; see above), so no terms are listed. Vice Chief
+  # Justice per leads only.
+  - id: 8354ea4a-0212-4be8-b0a2-6da8d457ef2d
+    office: supreme-court
+    seat: District 6
+    name: Dana Kuehn
+    sources:
+      - https://okjnc.com/392/oklahoma-court-of-criminal-appeals-district-1/
+      - https://oklahoma.gov/governor/newsroom/newsroom/2021/july/governor-kevin-stitt-appoints-judge-dana-l--kuehn-to-the-supreme.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # District 7. Terms PDF: "District 7 (Edmondson) 6 2030 2nd Monday in
+  # January January 13, 2031 (h)". Term from 2025-01-13 (computed); next
+  # election 2030-11-05 (computed). His first day is not on an open official
+  # page.
+  - id: 062a4502-71d4-4fc3-a32b-7ddccb83288d
+    office: supreme-court
+    seat: District 7
+    name: James E. Edmondson
+    terms:
+      - began_on: 2025-01-13
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # District 8. Terms PDF: "District 8 (Combs) 6 2028 2nd Monday in January
+  # January 8, 2029 (h)". Term from 2023-01-09 (computed); next election
+  # 2028-11-07 (computed). His first day is not on an open official page.
+  - id: 785751fb-8178-46ff-a6fd-45bb2d4dbe56
+    office: supreme-court
+    seat: District 8
+    name: Douglas L. Combs
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # District 9. Terms PDF: "District 9 (Darby) 6 2026 2nd Monday in January
+  # January 11, 2027 (h)". Current term from 2021-01-11 (computed); no
+  # ends_on while the 2026 retention result is pending (see above). His
+  # first day is not on an open official page.
+  - id: 43cff8fe-0e5f-4a16-a902-c6e680d6ac3d
+    office: supreme-court
+    seat: District 9
+    name: Richard Blake Darby
+    terms:
+      - began_on: 2021-01-11
+    sources:
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # ---------------- Pass 2: Court of Criminal Appeals ----------------
+  # Names: 2024 Roster p. 4 and the court's Judges page ("Vice Presiding
+  # Judge William J. Musseman, Judge Scott Rowland, Presiding Judge Gary L.
+  # Lumpkin, Judge Robert L. Hudson, Judge David B. Lewis"). Districts and
+  # retention years: Terms PDF and the court's Past Judges page. The seat is
+  # the residency district (see the office). No party: nonpartisan ballot.
+  # Term dates use the Terms PDF's second-Monday rule (Joe, 2026-12-06; see
+  # the office), except Lumpkin's end and Fry's start, which use the court's
+  # own dates. took_office_on is left out where only an appointment date is
+  # official (oath dates are on www.oscn.net, closed). Next elections are
+  # computed from the Board's "1st Tuesday after 1st Monday" rule.
+  #
+  # 2026 retention: only District 2 (Hudson); District 3 left the ballot when
+  # Lumpkin retired (see his row). Result unread (results host closed), so
+  # Hudson keeps his current term with no ends_on and no next_election (Joe's
+  # Ohio call, 2026-12-06; hand check due before 2027-01-11). If retained:
+  # new term 2027-01-11 (Terms PDF) to 2033-01-10 (computed), next election
+  # 2032-11-02 (computed), retention.
+  #
+  # Ids: Open States has no court data and no file for any of the six in
+  # data/ok (checked 2026-12-06; Jack-Fry and Lewis-Moore in data/ok/retired
+  # are other people), so every id is new.
+
+  # District 1. "Governor Stitt appointed Judge Musseman to the Oklahoma
+  # Court of Criminal Appeals on March 4, 2022." (court bio; no
+  # took_office_on). He was retained in 2024 for the unexpired District 1
+  # term: "William James Musseman, Jr., appointed March 4, 2022, had not
+  # served 12 months on or before the next general election following
+  # appointment, and shall continue in the office until the second general
+  # election following appointment. Therefore, the office will appear on the
+  # 2024 retention ballot for an unexpired term." (2024 Terms PDF). Terms
+  # PDF: "District 1 (Musseman) 6 2028 2nd Monday in January January 8, 2029
+  # (i)". He sat when that term began, so it runs from 2023-01-09
+  # (computed); next election 2028-11-07 (computed). Name as the Election
+  # Board writes it (2024 Terms PDF); the court writes "William J. Musseman".
+  - id: dee77105-122a-4260-a6f2-3b1d57fc5808
+    office: court-of-criminal-appeals
+    seat: District 1
+    name: William James Musseman, Jr.
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2029-01-08
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.okcca.net/judges/william-musseman/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2024-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # District 2. "Judge Robert L. Hudson was appointed to the Court on March
+  # 11, 2015 by Governor, Mary Fallin." (court bio, which also says "in April
+  # of 2015"; no took_office_on). Terms PDF: "District 2 (Hudson) 6 2026 2nd
+  # Monday in January January 11, 2027 (i)". Current term from 2021-01-11
+  # (computed); no ends_on while the 2026 retention result is pending (see
+  # above). The court's "Judges for Retention" page says only "The next
+  # retention election is on November 3, 2026".
+  - id: b9ae5ce8-d85f-47a0-90ac-4ba7f908053d
+    office: court-of-criminal-appeals
+    seat: District 2
+    name: Robert L. Hudson
+    terms:
+      - began_on: 2021-01-11
+    sources:
+      - https://www.okcca.net/judges/robert-l-hudson/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # District 3, outgoing. "he has announced that he will retire at the end of
+  # his present term on January 1, 2027. Appointed to the Oklahoma Court of
+  # Criminal Appeals by Governor Henry Bellmon, Judge Lumpkin began service
+  # on the Court in January 1989 ... His April 29, 2026, notice of
+  # retirement" (court release). Month only, so no took_office_on. He serves
+  # through "January 1, 2027", so the term ends 2027-01-02, the court's date
+  # for Fry's start (Joe, 2026-12-06); the Terms PDF would end the term
+  # 2027-01-11, and the JNC dates the vacancy "effective January 1, 2027".
+  # Term from 2021-01-11 (computed). Retiring and not a 2026 retention
+  # candidate (the Terms PDF's "District 3 (Lumpkin) ... 2026" is superseded
+  # by the retirement), so no next election. Presiding Judge 2025-2026 (see
+  # the office): a note, not a seat.
+  - id: 9b18ca3f-ef69-429e-a491-7187c959b4bb
+    office: court-of-criminal-appeals
+    seat: District 3
+    name: Gary L. Lumpkin
+    terms:
+      - began_on: 2021-01-11
+        ends_on: 2027-01-02
+    sources:
+      - https://www.okcca.net/retirement-announcement-gary-l-lumpkin-presiding-judge-oklahoma-court-of-criminal-appeals/
+      - https://www.okcca.net/court-of-criminal-appeals-leadership-announced/
+      - https://okjnc.com/1208/oklahoma-court-of-criminal-appeals-district-3/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+
+  # District 3, incoming: appointed, not elected. "Governor J. Kevin Stitt
+  # appointed Judge Fry to the Court on October 29, 2026. Judge Fry will
+  # become the 39th Judge to sit on the Oklahoma Court of Criminal Appeals,
+  # and only the second judge to sit in the District 3 seat ... Judge Fry's
+  # appointment will become effective January 2, 2027." (court release). He
+  # was one of the JNC's three nominees ("Mark Ronald Campbell Marion Dale
+  # Fry Bobby Joe Trail", JNC nominations post). took_office_on and the
+  # term's start are the court's 2027-01-02 (Joe, 2026-12-06); the JNC says
+  # "effective January 3, 2027" (okjnc.com home page). No ends_on: his
+  # appointed term runs until his first retention vote, and the end of the
+  # District 3 term, 2033-01-10 (computed from the second-Monday rule),
+  # applies only if he is retained.
+  #
+  # Next election 2028-11-07, retention, computed from the Election Board's
+  # reading of Art. 7B, Sec. 5 in the 2024 Terms PDF (quoted at Musseman):
+  # an appointee who has not served 12 months by the next general election
+  # "shall continue in the office until the second general election
+  # following appointment". The next general election after 2026-10-29 was
+  # 2026-11-03, so his first retention vote is the second one, 2028-11-07
+  # (first Tuesday after the first Monday in November).
+  - id: 79fac00a-bee5-4526-91dd-c32387f35227
+    office: court-of-criminal-appeals
+    seat: District 3
+    name: Marion Fry
+    took_office_on: 2027-01-02
+    terms:
+      - began_on: 2027-01-02
+    next_election: 2028-11-07
+    next_election_kind: retention
+    sources:
+      - https://www.okcca.net/judge-marion-fry-appointed-to-succeed-gary-lumpkin-on-oklahoma-court-of-criminal-appeals/
+      - https://okjnc.com/1273/occa-district-3-nominations/
+      - https://okjnc.com/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2024-terms-of-office.pdf
+
+  # District 4. "Judge Scott Rowland was appointed to the Court of Criminal
+  # Appeals, District No. 4, in November of 2017 by Governor Mary Fallin."
+  # (court bio; month only, and Past Judges lists "2016 *", so no
+  # took_office_on). Terms PDF: "District 4 (Rowland) 6 2030 ...". Term
+  # 2025-01-13 (computed) to 2031-01-13 (Terms PDF); next election 2030-11-05
+  # (computed).
+  - id: 26be1594-e5d6-4ccf-9bdd-437a0f501345
+    office: court-of-criminal-appeals
+    seat: District 4
+    name: Scott Rowland
+    terms:
+      - began_on: 2025-01-13
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://www.okcca.net/judges/scott-rowland/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # District 5. "Governor Brad Henry appointed him as Judge on the Oklahoma
+  # Court of Criminal Appeals on August 4, 2005." (court bio; no
+  # took_office_on). Past Judges: "District 5 ... Lewis, David – 2005 * |
+  # 2006 | 2012 | 2018". Terms PDF: "District 5 (Lewis) 6 2030 2nd Monday in
+  # January January 13, 2031 (i)". Term from 2025-01-13 (computed); next
+  # election 2030-11-05 (computed).
+  - id: ba4ac44c-815d-484a-a01d-7e9f379fea04
+    office: court-of-criminal-appeals
+    seat: District 5
+    name: David B. Lewis
+    terms:
+      - began_on: 2025-01-13
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: retention
+    sources:
+      - https://www.okcca.net/judges/david-b-lewis/
+      - https://www.okcca.net/past-judges/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
