@@ -638,10 +638,19 @@ def test_a_holder_s_photo_sits_on_a_covered_host():
     assert loaded.photo_terms[0].covers_all_photos is False
 
 
-def test_a_photo_on_an_image_service_counts_when_its_page_is_covered():
+def test_a_photo_on_an_image_service_counts_when_that_host_is_listed():
     on_cdn = photo(url="https://cdn.example.net/portrait.jpg")
+    both = terms(hosts=["www.comptroller.example.gov", "cdn.example.net"])
 
-    StateFile.model_validate(with_photos([terms()], [holder(photo=on_cdn)]))
+    StateFile.model_validate(with_photos([both], [holder(photo=on_cdn)]))
+
+
+def test_a_covered_page_does_not_cover_an_image_hosted_elsewhere():
+    on_news_site = photo(url="https://news.example.com/portrait.jpg")
+
+    message = refusal(with_photos([terms()], [holder(photo=on_news_site)]))
+
+    assert "no photo_terms for comptroller cover news.example.com" in message
 
 
 def test_a_photo_needs_terms_covering_its_host():

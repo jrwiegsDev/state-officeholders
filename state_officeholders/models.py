@@ -141,7 +141,7 @@ class Photo(Strict):
     photo" link, not an event photo.
     """
 
-    # The image file.
+    # The image file. Its host must be listed in photo_terms for the office.
     url: HttpsUrl
     # The official page that offers it as the official portrait.
     page: HttpsUrl
@@ -634,13 +634,11 @@ class StateFile(Strict):
         for holder in self.holders:
             if holder.photo is None:
                 continue
-            hosts = {
-                urlsplit(holder.photo.url).hostname,
-                urlsplit(holder.photo.page).hostname,
-            }
-            if not any((host, holder.office) in covered for host in hosts):
+            # The image file's own host must be covered: a covered page may
+            # show an image from elsewhere that its terms do not reach.
+            host = urlsplit(holder.photo.url).hostname
+            if (host, holder.office) not in covered:
                 raise ValueError(
-                    f"{holder.name}: no photo_terms for {holder.office} cover"
-                    f" {' or '.join(sorted(h for h in hosts if h))}"
+                    f"{holder.name}: no photo_terms for {holder.office} cover {host}"
                 )
         return self
