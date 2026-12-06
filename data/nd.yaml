@@ -779,6 +779,13 @@ holders:
         ends_on: 2028-12-01
     next_election: 2028-11-07
     next_election_kind: contested
+    # The bio page's "High-Resolution Photo" button, no note or credit
+    # (https://www.insurance.nd.gov/about-us/commissioner-jon-godfread, read
+    # 2026-12-06; research/incoming/photos-nd.md). The terms forbid altering,
+    # so it is shown as published.
+    photo:
+      url: https://www.insurance.nd.gov/sites/www/files/documents/Communications/112024%20Godfread%20Headshot.jpg
+      page: https://www.insurance.nd.gov/about-us/commissioner-jon-godfread
     sources:
       - https://www.insurance.nd.gov/about-us/commissioner-jon-godfread
       - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26114
@@ -1228,3 +1235,29 @@ holders:
       - https://www.ndcourts.gov/news/north-dakota/north-dakota-supreme-court/general-news/armstrong-appoints-fargo-attorney-mark-friese-to-succeed-crothers-on-north-dakota-supreme-court
       - https://www.ndcourts.gov/supreme-court/justices/mark-a-friese
       - https://www.ndcourts.gov/news/north-dakota/north-dakota-supreme-court/general-news/justice-crothers-announces-retirement
+
+# Photo terms (DP-9): the official sites whose own terms let a public
+# website show their officeholder photos. A holder's photo counts only when
+# its image file sits on a host listed here for the holder's office. With
+# covers_all_photos false, only the photo entries on holder rows count.
+# Facts from research/incoming/photos-nd.md, read 2026-12-06. Joe approved
+# this entry on 2026-12-06.
+photo_terms:
+  # Exception, in the grant itself: "Unless otherwise noted on an individual
+  # document, file, web page or other website items"; the Commissioner's
+  # portrait carries no note or credit. The grant speaks of "the
+  # information" and does not name photos; Joe counted it for the portrait
+  # (Joe, 2026-12-06; https://www.insurance.nd.gov/disclaimer). Because it
+  # names no photos, covers_all_photos is false. No credit is required.
+  - hosts:
+      - www.insurance.nd.gov
+    offices:
+      - insurance-commissioner
+    classification: permission-with-conditions
+    conditions: "copy and distribute the information for non-commercial use, as long as the content remains unaltered."
+    noncommercial_only: true
+    no_alterations: true
+    covers_all_photos: false
+    terms_url: https://www.insurance.nd.gov/disclaimer
+    quote: "Unless otherwise noted on an individual document, file, web page or other website items, the Department grants permission to copy and distribute the information for non-commercial use, as long as the content remains unaltered."
+    read_on: 2026-12-06
