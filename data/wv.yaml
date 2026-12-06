@@ -93,6 +93,8 @@
 # Art. VII, Sec. 1 (above) names exactly six executives, so West Virginia has
 # no elected comptroller or land commissioner; the Auditor handles
 # tax-delinquent land certified to the state.
+#
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch10-wv.md.
 state: WV
 
 offices:
@@ -362,6 +364,110 @@ offices:
       - https://www.wvlegislature.gov/House/roster.cfm
       - https://sos.wv.gov/media/468/download?inline=
 
+  # Pass 2: commissions and courts, from research/incoming/p2-batch10-wv.md
+  # (read 2026-12-06).
+  #
+  # West Virginia elects no commission, so none is an office here. Left out
+  # because it is appointed:
+  # - Public Service Commission: "The Public Service Commission shall
+  #   consist of three members who shall be appointed by the Governor, with
+  #   the advice and consent of the Senate." (§ 24-1-3(b),
+  #   https://code.wvlegislature.gov/24-1-3/). Six-year terms (§ 24-1-3(f));
+  #   "No more than two of the commissioners shall be members of the same
+  #   political party" (§ 24-1-3(c)). The commission's own site was not read:
+  #   its robots.txt closes it to AI agents (a Claude-Web group).
+  # The 2026 Running for Office Guide (https://sos.wv.gov/media/468/download?inline=,
+  # pp. 4-5) lists no commission among the offices voters elect.
+
+  # "The supreme court of appeals shall consist of five justices. ... The
+  # justices shall be elected by the voters of the state for a term of twelve
+  # years, unless sooner removed or retired as authorized in this article."
+  # (Const. Art. VIII, Sec. 2,
+  # https://home.wvlegislature.gov/constitution-of-west-virginia/). "The
+  # Supreme Court of Appeals of West Virginia is West Virginia's highest
+  # court and has judicial and administrative jurisdiction over the entire
+  # state court system." It hears appeals from the Intermediate Court of
+  # Appeals and from circuit court in criminal, juvenile and abuse and
+  # neglect cases, and adopts the rules for admission to the bar and the
+  # codes of conduct for judges and lawyers
+  # (https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/about-the-court).
+  #
+  # Ballot: nonpartisan, contested. "Beginning in 2016, there will no longer
+  # be primary elections held for the office of justice ... All indications
+  # of party identification on election ballots for that office shall be
+  # omitted." (§ 51-1-1, https://code.wvlegislature.gov/51-1-1/). "An
+  # election for the purpose of electing a justice or justices of the
+  # Supreme Court of Appeals shall be held on the same date as the primary
+  # election, as provided by law, upon a nonpartisan ballot by division
+  # printed for this purpose." The plurality winner is elected outright:
+  # "the board of canvassers shall declare and certify the election of the
+  # eligible candidate receiving the highest numbers of votes cast within a
+  # numbered division" (§ 3-5-6a, https://code.wvlegislature.gov/3-5-6a/).
+  # Every seat is contested, unexpired terms included; West Virginia has no
+  # retention vote. The court: "There are five Supreme Court justices (not
+  # judges) who are elected to 12-year terms in nonpartisan statewide
+  # elections." So no holder has a party.
+  #
+  # Statewide, no seat labels. "Each justice shall be elected at large from
+  # the entire state." Divisions are ballot numbers for one election, not
+  # seats: "in each election at which shall be elected more than one justice
+  # of the Supreme Court of Appeals, the election shall be by numbered
+  # division corresponding to the number of justices being elected"
+  # (§ 3-5-6a(a)). Division 1 in 2026 (Armstead's unexpired term) is a
+  # different seat from Division 1 in 2024, so no holder has a seat.
+  # The seats differ only by their cycle: "At the time of the primary
+  # election to be held in the year 2016, and every twelfth year thereafter,
+  # there shall be elected one justice ... in 2020, and every 12 th year
+  # thereafter, two justices ... and ... in 2024, and every twelfth year
+  # thereafter, two justices" (§ 3-1-16(b),
+  # https://code.wvlegislature.gov/3-1-16/). One seat is up in 2028
+  # (Flanigan), two in 2032 (Wooton, Kirkpatrick) and two in 2036 (Bunn,
+  # Trump), as the Secretary of State's Current Office Holders list (8/31/2026,
+  # p. 3, https://sos.wv.gov/media/460/download?inline=) shows in its "Next
+  # Election" column. The primary is held "on the second Tuesday in May 1986
+  # and in each second year thereafter" (§ 3-5-1,
+  # https://code.wvlegislature.gov/3-5-1/), which gives 2028-05-09,
+  # 2032-05-11 and 2036-05-13.
+  #
+  # Chief Justice: chosen by the court, not by voters, so it is not a seat.
+  # "The court shall designate one of its justices to be chief justice of
+  # the court for such term as the court may determine" (§ 51-1-2,
+  # https://code.wvlegislature.gov/51-1-2/). C. Haley Bunn is chief from
+  # 2026-01-01 to 2027-06-30; from 2027 a new chief takes over each July 1
+  # (court release of 2025-12-31, cited on her row).
+  #
+  # Vacancies: the Governor appoints. If more than three years of the term
+  # remain, the seat goes to the next nonpartisan judicial election for the
+  # unexpired term (§ 3-10-3(b), (d), https://code.wvlegislature.gov/3-10-3/).
+  # That is how the 2026 ballot came to fill two unexpired terms
+  # ("WV Supreme Court of Appeals o Division 1 (6 Year Unexpired Term) o
+  # Division 2 (2 Year Unexpired Term)", Running for Office Guide, "Revised
+  # June 26, 2026", p. 4).
+  #
+  # Curated: Open States does not track the court (data/wv/executive has
+  # only Morrisey, McCuskey and Mac Warner; checked 2026-12-06).
+  - slug: supreme-court
+    title: Justice of the Supreme Court of Appeals
+    category: court
+    seats: 5
+    ballot: nonpartisan
+    selection: contested
+    term_years: 12
+    holders_from: curated
+    sources:
+      - https://home.wvlegislature.gov/constitution-of-west-virginia/
+      - https://code.wvlegislature.gov/3-1-16/
+      - https://code.wvlegislature.gov/3-5-6a/
+      - https://code.wvlegislature.gov/51-1-1/
+      - https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/about-the-court
+      - https://sos.wv.gov/media/468/download?inline=
+    actions:
+      # Loaded 2026-12-06 (HTTP 200, plain HTML): "Links to the current term
+      # decisions filed within the Supreme Court are listed in the table
+      # below", headed "FALL 2026 OPINIONS", newest rows dated 11/30/2026.
+      - label: Read West Virginia Supreme Court of Appeals opinions
+        url: https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/opinions
+
 holders:
   # Current terms run 2025-01-13 to 2029-01-15, computed from Art. VII, Sec. 1
   # ("shall commence on the first Monday after the second Wednesday of January
@@ -481,3 +587,160 @@ holders:
       - https://agriculture.wv.gov/commissioner-leonhardt-continues-to-increase-employee-compensation-through-cost-savings/
       - https://sos.wv.gov/media/460/download?inline=
       - https://apps.sos.wv.gov/elections/candidate-search/
+
+  # Supreme Court of Appeals (pass 2), the five justices. Names as the court
+  # writes them (Justices & Staff page, read 2026-12-06,
+  # https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/justices-staff):
+  # "Chief Justice C. Haley Bunn ... Justice William R. Wooton ... Justice
+  # Charles S. Trump, IV ... Justice H.L. Kirkpatrick ... Justice James W.
+  # Flanigan". The Secretary of State's Current Office Holders list
+  # (8/31/2026, p. 3, https://sos.wv.gov/media/460/download?inline=) names
+  # the same five. Nonpartisan office, so no party. No seat labels (see the
+  # office). No Supreme Court race was on the 2026-11-03 general ballot, so
+  # there are no holders-elect.
+  #
+  # Term days: terms "begin on the first day of January" (Const. Art. IV,
+  # Sec. 7), and the court writes the same ("12-year term that began
+  # January 1, 2025"). A 12-year term (Art. VIII, Sec. 2) therefore ends
+  # December 31, written as ends_on the next January 1 (ends_on is the first
+  # day not served). Next elections computed from the cycle years in
+  # § 3-1-16(b) and the primary on "the second Tuesday in May" (§ 3-5-1; see
+  # the office), each contested, since every seat is.
+  #
+  # Ids: Open States lists Bill Flanigan and Charles S. Trump IV in
+  # data/wv/retired (former legislators), so they keep those ids. It has no
+  # file for Bunn, Wooton or Kirkpatrick in any folder (checked 2026-12-06),
+  # so their ids were minted 2026-12-06.
+
+  # "Chief Justice C. Haley Bunn was appointed to the Supreme Court on April
+  # 6, 2022, by Governor Jim Justice, and took office on April 27, 2022. She
+  # was elected on May 14, 2024, to a 12-year term that began January 1,
+  # 2025." (court bio). So her stretch is unbroken from 2022-04-27. Chief
+  # Justice by the court's designation, not a seat: "Justice C. Haley Bunn
+  # has been designated to serve as chief justice for 18 months beginning on
+  # Jan. 1, 2026, and continuing through June 30, 2027, as the Court
+  # transitions the chief justice's rotation from a calendar year to fiscal
+  # year basis." (court release, 2025-12-31). SOS list: "Justice C. Haley
+  # Bunn 12 Years 2036". Term to 2036-12-31 (12 years from 2025-01-01); next
+  # election 2036-05-13, computed (2024 cycle "and every twelfth year
+  # thereafter", § 3-1-16(b)).
+  - id: 72902482-0ac4-4745-b0d2-fba694b8fff0
+    office: supreme-court
+    name: C. Haley Bunn
+    took_office_on: 2022-04-27
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2037-01-01
+    next_election: 2036-05-13
+    next_election_kind: contested
+    sources:
+      - https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/justices-staff/justice-bunn
+      - https://www.courtswv.gov/public-resources/news-publications/press-page/press-releases/justice-bunn-serve-chief-justice
+      - https://sos.wv.gov/media/460/download?inline=
+
+  # "Justice William R. \"Bill\" Wooton was sworn into office on December 30,
+  # 2020, to a 12-year-term on the Supreme Court of Appeals of West Virginia.
+  # He was elected June 9 to a term that began January 1, 2021." (court
+  # bio). Name spelled as the court spells it; the SOS list misspells it:
+  # "Jusice William R. \"Bill\" Wooten 12 Years 2032" (sic). took_office_on
+  # is the term start, 2021-01-01, not the oath day two days earlier,
+  # because the term "began January 1, 2021" (Art. IV, Sec. 7). Term to
+  # 2032-12-31 (12 years from 2021-01-01); next election 2032-05-11,
+  # computed (2020 cycle "and every 12 th year thereafter", § 3-1-16(b)).
+  - id: 10475d80-82f5-45b2-b468-35f22018cad1
+    office: supreme-court
+    name: William R. "Bill" Wooton
+    took_office_on: 2021-01-01
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-05-11
+    next_election_kind: contested
+    sources:
+      - https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/justices-staff/justice-wooton
+      - https://sos.wv.gov/media/460/download?inline=
+
+  # "Justice Charles S. Trump IV was elected in 2024 to a 12-year term on
+  # the Supreme Court of Appeals of West Virginia. His term began January 1,
+  # 2025." (court bio). SOS list: "Justice Charles S. Trump IV 12 Years
+  # 2036". Term to 2036-12-31; next election 2036-05-13, computed as for
+  # Bunn. Id from Open States' retired folder
+  # (Charles-S-Trump-IV-a16d38e6-6769-4bd3-8f7d-246e75850ccf.yml): Senate
+  # District 15, 2014-12-01 to 2025-01-06, birth date 1960-10-03, matching
+  # the court bio's "born October 3, 1960". (Open States' Senate role ends
+  # five days after the term start here; the constitutional day is used.)
+  - id: a16d38e6-6769-4bd3-8f7d-246e75850ccf
+    office: supreme-court
+    name: Charles S. Trump IV
+    took_office_on: 2025-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2037-01-01
+    next_election: 2036-05-13
+    next_election_kind: contested
+    sources:
+      - https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/justices-staff/justice-trump
+      - https://sos.wv.gov/media/460/download?inline=
+
+  # "Justice H.L. Kirkpatrick was elected to the Supreme Court on May 12,
+  # 2026, to serve out the unexpired six-year term of the late Justice Tim
+  # Armstead, and was sworn into office on June 12, 2026." (court bio).
+  # Certified: "Newly elected Justices James W. \"Bill\" Flanigan and H.L.
+  # Kirkpatrick took their oaths of office ... following official
+  # certification of the May 2026 election results. ... Justice Kirkpatrick
+  # was elected to the unexpired term originally held by Justice Tim
+  # Armstead, who died last August; that term runs through 2032." (court
+  # release, 2026-06-12), and the Secretary of State: "Yesterday, June 10,
+  # 2026, the last of West Virginia's 55 counties certified the results of
+  # the 2026 Primary Election." (SOS release). The contests that release
+  # leaves pending concern the closed Republican primary, not this
+  # nonpartisan race. The 2026 vote counts are only on the closed Clarity
+  # host (hand check). He took over from the interim appointee Gerald M.
+  # Titus III, who is not listed. SOS list: "H.L. \"Kirk\" Kirkpatrick 6 Year
+  # Unexpired Term 2032". began_on is his own first day; term to 2032-12-31
+  # (Art. IV, Sec. 7); next election 2032-05-11, computed (Armstead's is a
+  # 2020-cycle seat).
+  - id: be2d834c-1033-4ddc-8e8b-5f156f60c4c7
+    office: supreme-court
+    name: H.L. Kirkpatrick
+    took_office_on: 2026-06-12
+    terms:
+      - began_on: 2026-06-12
+        ends_on: 2033-01-01
+    next_election: 2032-05-11
+    next_election_kind: contested
+    sources:
+      - https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/justices-staff/justice-kirkpatrick
+      - https://www.courtswv.gov/public-resources/news-publications/press-page/press-releases/supreme-court-welcomes-justices
+      - https://sos.wv.gov/article/secretary-state-kris-warner-announces-certification-2026-mid-term-primary-election-full
+      - https://sos.wv.gov/media/460/download?inline=
+
+  # "Justice Flanigan was sworn in Thursday afternoon, June 11, by Justice
+  # Charles S. Trump IV. ... Justice Flanigan was elected to the unexpired
+  # term originally held by Justice Elizabeth D. \"Beth\" Walker, who retired
+  # last year; that term runs through the end of 2028." (court release,
+  # 2026-06-12; "following official certification of the May 2026 election
+  # results", as for Kirkpatrick, and the SOS certification release above).
+  # "Justice James W. \"Bill\" Flanigan joined the Supreme Court of Appeals
+  # of West Virginia in June 2026 after being elected by the citizens of West
+  # Virginia." (court bio). He took over from the interim appointee Thomas H.
+  # Ewing, who is not listed. SOS list: "Bill Flanigan 2 Year Unexpired Term
+  # 2028". Term to 2028-12-31; next election 2028-05-09, computed (Walker's
+  # is the 2016-cycle seat, § 3-1-16(b)). Id from Open States' retired
+  # folder (Bill-Flanigan-84ae4ee5-01d1-402d-8267-787a78dd58e5.yml): House
+  # District 4 from 2024-12-01, ending 2026-06-10, the day before his
+  # swearing-in.
+  - id: 84ae4ee5-01d1-402d-8267-787a78dd58e5
+    office: supreme-court
+    name: James W. "Bill" Flanigan
+    took_office_on: 2026-06-11
+    terms:
+      - began_on: 2026-06-11
+        ends_on: 2029-01-01
+    next_election: 2028-05-09
+    next_election_kind: contested
+    sources:
+      - https://www.courtswv.gov/public-resources/news-publications/press-page/press-releases/supreme-court-welcomes-justices
+      - https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/justices-staff/justice-flanigan
+      - https://sos.wv.gov/article/secretary-state-kris-warner-announces-certification-2026-mid-term-primary-election-full
+      - https://sos.wv.gov/media/460/download?inline=
