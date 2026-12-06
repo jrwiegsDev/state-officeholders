@@ -107,6 +107,7 @@
 #   ballot.
 # Pennsylvania has no elected Secretary of State, comptroller, insurance,
 # labor, agriculture or land commissioner.
+# Pass 2 (commissions and courts) added on 2026-12-06 from research/incoming/p2-batch08-pa.md.
 state: PA
 
 offices:
@@ -364,6 +365,108 @@ offices:
       - https://www.redistricting.state.pa.us/legislative/
       - https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2026/2026-general-election-calendar.pdf
 
+  # Pass 2 (2026-12-06): Pennsylvania has no elected commission. The Public
+  # Utility Commission is appointed, so it is left out: "The Pennsylvania
+  # Public Utility Commission is overseen by a group of five commissioners
+  # appointed by the state's governor for five-year terms. The group includes
+  # a chairman, vice chairman, and three commissioners-at-large."
+  # (https://www.puc.pa.gov/about-the-puc/commissioners/, read 2026-12-06).
+  # The Senate confirms them: "Stephen M. DeFrank was unanimously confirmed by
+  # the Pennsylvania Senate to serve a second term as Commissioner on June 4,
+  # 2025, after being renominated by Governor Josh Shapiro on March 24, 2025."
+  # (https://www.puc.pa.gov/about-the-puc/commissioners/stephen-m-defrank/).
+  # No other utility or resource regulator is elected: "Act 43 of 1937 ...
+  # replaced the Public Service Commission with the Public Utility
+  # Commission" (https://www.puc.pa.gov/about-the-puc/history/). The statute
+  # (66 Pa.C.S. 301) is on www.palegis.us, whose robots.txt answers HTTP 403,
+  # so it was not read (hand check). The Superior and Commonwealth Courts are
+  # intermediate courts, and Pennsylvania has no separate criminal high court.
+
+  # Pass 2 (2026-12-06). "The Supreme Court's administrative powers and
+  # jurisdictional responsibilities are vested with the seven-member court by
+  # the Pennsylvania State Constitution and a collection of statutes known as
+  # the Judicial Code." (https://www.pacourts.us/learn?q=supreme). The
+  # court's roster lists seven justices by name: "Chief Justice Debra Todd
+  # Justices ... Justice Christine Donohue ... Justice Kevin M. Dougherty ...
+  # Justice David N. Wecht ... Justice Sallie Updyke Mundy ... Justice P.
+  # Kevin Brobson ... Justice Daniel D. McCaffery"
+  # (https://www.pacourts.us/courts/supreme-court/supreme-court-justices).
+  # Constitution Art. V (Secs. 10(d), 13, 15, 16) is on www.palegis.us
+  # (robots.txt HTTP 403), so no rule below is quoted from it (hand check).
+  #
+  # Ballot and selection: partisan first, then retention. "When first
+  # selected for full terms of office, justices of the Supreme Court ... run
+  # as a member of a political party. After serving initial 10-year terms,
+  # those jurists who seek reelection do so through "retention elections" in
+  # which they are not affiliated with any political party." and "No
+  # political affiliation is listed for retention candidates." (UJS,
+  # "Judicial Elections and Retention",
+  # https://www.pacourts.us/Storage/media/pdfs/20210224/033231-retentionelections-001750.pdf).
+  # "Pennsylvania has a closed primary system." (types-of-elections page).
+  # The Department of State's 2027 calendar lists the office among those
+  # filed by nomination petition for the primary ballot: "Justice of the
+  # Supreme Court $200 1,000 (including at least 100 in each of five
+  # different counties)" (PDF page 19). So an open seat is filled by a
+  # contested partisan race (`party-nominated`, `selection: contested`, as
+  # for New Mexico and Illinois), and each sitting justice's next vote is a
+  # retention vote, carried on the holder: "The merit retention provision of
+  # Pennsylvania's constitution allows all but magisterial district judges to
+  # be retained with a simple "yes" or "no" vote without ballot reference to
+  # political affiliation." (https://www.pacourts.us/learn/how-judges-are-elected).
+  #
+  # Elections in odd years only: "Judicial elections occur in odd-numbered
+  # years." (how-judges-are-elected page); "Judges and magisterial district
+  # judges (in odd-numbered years)"
+  # (https://www.pa.gov/agencies/vote/elections/types-of-elections). So no
+  # seat was on the 2026 ballot, and there is no holder-elect.
+  #
+  # Term: "10 Year Term Appellate court jurists" (how-judges-are-elected
+  # page). Retirement: "Justices and judges may serve an unlimited number of
+  # terms until they reach the mandatory retirement age of 75 and are
+  # retained or re-elected by the voters." and "Mandatory retirement age for
+  # judges is 75 years" (same page). No departure date is computed from any
+  # birthday. Vacancies: "Vacancies that exist before an election may be
+  # filled by gubernatorial appointment until an election is held. These
+  # selections are subject to Senate confirmation." (same page).
+  #
+  # Statewide, no districts, no seat labels: every justice is elected by the
+  # whole state (signatures "in each of five different counties", 2027
+  # calendar), and the court lists justices by name only.
+  #
+  # Chief Justice: by seniority, a note, not a seat. "As the justice of
+  # longest and continuous service on the Court, Justice Debra Todd now
+  # becomes Chief Justice of Pennsylvania." (UJS release, 2022-10-01,
+  # https://www.pacourts.us/Storage/media/pdfs/20221001/150856-pennsylvaniasupremecourtannouncespassingofchiefjusticemaxbaer.pdf).
+  #
+  # Term dates: the court's bios give month and year only ("Term January
+  # 2026 to January 2036"), and the rule fixing the day (Art. V, Sec. 15,
+  # lead: the first Monday of January after the election) was not readable.
+  # So term dates and took_office_on are left out except where a page states
+  # the day (Brobson), as for Idaho, Georgia and Indiana; each holder's
+  # months are in its comment.
+  #
+  # Curated: Open States does not track courts. The action page loaded (HTTP
+  # 200) on 2026-12-06: "Search Opinions and Postings from Appellate Courts
+  # ... Court Type ... Supreme Court".
+  - slug: supreme-court
+    title: Justice of the Supreme Court
+    category: court
+    seats: 7
+    ballot: party-nominated
+    selection: contested
+    term_years: 10
+    holders_from: curated
+    sources:
+      - https://www.pacourts.us/learn/how-judges-are-elected
+      - https://www.pacourts.us/Storage/media/pdfs/20210224/033231-retentionelections-001750.pdf
+      - https://www.pacourts.us/learn?q=supreme
+      - https://www.pacourts.us/courts/supreme-court/supreme-court-justices
+      - https://www.pa.gov/agencies/vote/elections/types-of-elections
+      - https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2027/2027-election-calendar.pdf
+    actions:
+      - label: Read Pennsylvania Supreme Court opinions
+        url: https://www.pacourts.us/courts/supreme-court/court-opinions
+
 holders:
   # Term dates are computed from Art. IV, Sec. 18 ("four years from the third
   # Tuesday of January next ensuing his election"; see the top), except where
@@ -414,3 +517,175 @@ holders:
       - https://www.patreasury.gov/treasurer/
       - https://www.patreasury.gov/historical-bios/
       - https://philadelphiaresults.azurewebsites.us/ResultsSW.aspx?type=STW&map=CTY&cid=04&eid=61
+
+  # Supreme Court (pass 2, 2026-12-06). All seven from the court's roster
+  # (https://www.pacourts.us/courts/supreme-court/supreme-court-justices) and
+  # each justice's bio. No seat labels: the court does not number or name
+  # seats, and the Chief Justice serves by seniority (see the office).
+  # Party: left out for all seven. The first-term ballot is partisan, but no
+  # readable official page states any justice's party: the bios do not,
+  # retention ballots show none, and the official returns
+  # (www.electionreturns.pa.gov) answer with an Incapsula challenge (hand
+  # check). Term dates and took_office_on: left out except for Brobson (see
+  # the office); the bios' months are quoted in each comment. Next
+  # elections: only the 2027 retention calendar is dated. "Tuesday, November
+  # 2, 2027 Municipal Election" (2027 calendar, PDF page 2,
+  # https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2027/2027-election-calendar.pdf).
+  # The others' next years (2031, 2033, 2035) are expected only, so no date
+  # is given.
+  #
+  # Ids: none of the seven is in Open States' data/pa (executive lists only
+  # Shapiro, Davis, Sunday and Schmidt; retired has only name collisions,
+  # such as Phyllis-Mundy-c44039a1-..., a former state representative, not
+  # Justice Sallie Updyke Mundy; checked 2026-12-06 with gh api and reid.py),
+  # so all seven ids are new.
+
+  # Chief Justice since 2022-10-01 by seniority (see the office). "Chief
+  # Justice Debra Todd Term January 2018 to December 2027 ... Elected a
+  # justice of the Supreme Court of Pennsylvania, 2007; Retained 2017" (bio).
+  # "Todd was elected to the Supreme Court of Pennsylvania in Nov. 2007 and
+  # was retained in November 2017 for a second ten-year term." (UJS release,
+  # 2023-01-20). She took office in January 2008; no page read states the
+  # day, so no took_office_on. Current term January 2018 to December 2027
+  # (bio; days not stated), so no terms.
+  # Next election 2027-11-02 (2027 calendar), but next_election_kind is left
+  # out: her retention declaration was "Not yet filed" on the Department of
+  # State's tracking list ("DECLARATION OF CANDIDACY TRACKING FOR 2027
+  # INCUMBENT RETENTION JUDGES ... SUPREME COURT ... Debra Todd Not yet
+  # filed", Rev. 12/4/26). "Monday, January 4, 2027 Deadline to File Judicial
+  # Declaration of Candidacy for Retention. By this date, elected judges
+  # seeking retention in 2027 must file their declarations of candidacy for
+  # retention election in the office of the Secretary of the Commonwealth."
+  # (2027 calendar). So the 2027 race is a retention vote if she files by
+  # 2027-01-04, and otherwise her seat is filled by a contested election
+  # (lead: the calendar's "Precipitating Nominations for Vacancy by Primary
+  # Election"). Recheck the tracking list after 2027-01-04.
+  - id: 861faa3b-b666-46c5-9278-908bb627c99a
+    office: supreme-court
+    name: Debra Todd
+    next_election: 2027-11-02
+    sources:
+      - https://www.pacourts.us/courts/supreme-court/supreme-court-justices/justice-debra-todd
+      - https://www.pacourts.us/Storage/media/pdfs/20230120/210632-justicedebratoddformallyinstalledasfirstfemalechiefjusticeinhistoryofpasupremecourt.pdf
+      - https://www.pacourts.us/Storage/media/pdfs/20221001/150856-pennsylvaniasupremecourtannouncespassingofchiefjusticemaxbaer.pdf
+      - https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2027/declarations%20of%20candidacy%20tracking%20web.pdf
+      - https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2027/2027-election-calendar.pdf
+
+  # "Justice Christine Donohue Term January 2026 to January 2028 ... Elected
+  # Justice of the Pennsylvania Supreme Court, 2015" (bio). "Jan. 8, 2016 ...
+  # Pennsylvania's judiciary this week welcomed three new members to the
+  # Supreme Court of Pennsylvania, including Justices Christine Donohue,
+  # Kevin Dougherty and David Wecht." (UJS release). She took office in
+  # January 2016; the day is not stated, so no took_office_on.
+  # Retained 2025-11-04. Certification: "Secretary of the Commonwealth Al
+  # Schmidt certified the results of Pennsylvania's 2025 municipal election
+  # today" (release dated December 08, 2025,
+  # https://www.pa.gov/agencies/dos/newsroom/secretary-certifies-2025-election-results),
+  # which covers the judicial retention contests, and the court's bio shows
+  # the new term. Her yes/no totals are only on www.electionreturns.pa.gov
+  # (Incapsula), so they were not read (hand check). Current term January
+  # 2026 to January 2028 (bio; days not stated), so no terms.
+  # Open question: the term ends two years into a ten-year retention term.
+  # That fits the retirement age of 75 (lead), but no page read says why. She
+  # is not on the Department of State's 2027 retention list, and whether her
+  # seat goes to the 2027 ballot (the 2027 fee table lists "Justice of the
+  # Supreme Court"), to 2029 or to an appointment rests on Art. V, Secs.
+  # 13(b) and 16(b), which were not readable. So no next election.
+  - id: 8eb0cbac-c0aa-4c6f-9df1-e4021b9ff427
+    office: supreme-court
+    name: Christine Donohue
+    sources:
+      - https://www.pacourts.us/courts/supreme-court/supreme-court-justices/justice-christine-donohue
+      - https://www.pacourts.us/Storage/media/pdfs/20210518/130517-threethingsyoumaynotknowaboutthenewsupremecourtjustices-004903.pdf
+      - https://www.pa.gov/agencies/dos/newsroom/secretary-certifies-2025-election-results
+
+  # "Justice Kevin M. Dougherty Term January 2026 to January 2036 ... Elected
+  # justice of the Supreme Court of Pennsylvania, 2015" (bio). Took office
+  # in January 2016 (UJS release of 2016-01-08, quoted under Donohue); the
+  # day is not stated, so no took_office_on. Retained 2025-11-04, certified
+  # 2025-12-08 (release quoted under Donohue); totals not read (hand check).
+  # Current term January 2026 to January 2036 (bio; days not stated), so no
+  # terms. Next election expected to be a retention vote in November 2035,
+  # not dated by any page read, so none given.
+  - id: 3b6f8adb-0db8-4e86-86db-be6c7a853173
+    office: supreme-court
+    name: Kevin M. Dougherty
+    sources:
+      - https://www.pacourts.us/courts/supreme-court/supreme-court-justices/justice-kevin-m-dougherty
+      - https://www.pacourts.us/Storage/media/pdfs/20210518/130517-threethingsyoumaynotknowaboutthenewsupremecourtjustices-004903.pdf
+      - https://www.pa.gov/agencies/dos/newsroom/secretary-certifies-2025-election-results
+
+  # "Justice David N. Wecht Term January 2026 to January 2036 ... Judge,
+  # Superior Court of Pennsylvania, 2012-2016." (bio). Took office in
+  # January 2016 (UJS release of 2016-01-08, quoted under Donohue); the day
+  # is not stated, so no took_office_on. Retained 2025-11-04, certified
+  # 2025-12-08 (release quoted under Donohue); totals not read (hand check).
+  # Current term January 2026 to January 2036 (bio; days not stated), so no
+  # terms. Next election expected to be a retention vote in November 2035,
+  # not dated by any page read, so none given.
+  - id: 52b16b1c-61e0-4a1b-bc89-86e62bed9814
+    office: supreme-court
+    name: David N. Wecht
+    sources:
+      - https://www.pacourts.us/courts/supreme-court/supreme-court-justices/justice-david-n-wecht
+      - https://www.pacourts.us/Storage/media/pdfs/20210518/130517-threethingsyoumaynotknowaboutthenewsupremecourtjustices-004903.pdf
+      - https://www.pa.gov/agencies/dos/newsroom/secretary-certifies-2025-election-results
+
+  # "Justice Sallie Updyke Mundy Term January 2018 to January 2028 ...
+  # Elected Justice, The Supreme Court of Pennsylvania, 2017 Appointed
+  # Justice, The Supreme Court of Pennsylvania, July 2016 to December 2017"
+  # (bio). "Pennsylvania's appellate court benches added six new jurists
+  # today when the state Senate confirmed Gov. Tom Wolf's nominations for
+  # judicial vacancies. Among them is Supreme Court Justice Sallie Mundy"
+  # (UJS release). Unbroken since her appointment in July 2016; the day she
+  # took office is not stated, so no took_office_on. Current term January
+  # 2018 to January 2028 (bio; days not stated), so no terms.
+  # Next election 2027-11-02 (2027 calendar), a retention vote: the
+  # Department of State received her declaration on 2026-11-25 ("SUPREME
+  # COURT ... Sallie Updyke Mundy 11/25/2026", tracking list, Rev. 12/4/26).
+  - id: 5b4214d6-cd16-434b-be43-b478e641e238
+    office: supreme-court
+    name: Sallie Updyke Mundy
+    next_election: 2027-11-02
+    next_election_kind: retention
+    sources:
+      - https://www.pacourts.us/courts/supreme-court/supreme-court-justices/judge-sallie-updyke-mundy
+      - https://www.pacourts.us/Storage/media/pdfs/20210518/130552-newlyconfirmedjuriststoserveonappellatecourts-005260.pdf
+      - https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2027/declarations%20of%20candidacy%20tracking%20web.pdf
+      - https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2027/2027-election-calendar.pdf
+
+  # "Justice P. Kevin Brobson Term January 2022 to January 2032 ... Elected
+  # a justice of the Supreme Court of Pennsylvania, 2021" (bio). "Jan. 3,
+  # 2022 ... Chief Justice of Pennsylvania Max Baer today officially welcomed
+  # Justice P. Kevin Brobson as a member of the Supreme Court of
+  # Pennsylvania following his swearing-in ceremony." (UJS release). That
+  # states took_office_on and his term's start, 2022-01-03. The term ends in
+  # January 2032 (bio; day not stated), so no ends_on. Next election
+  # expected to be a retention vote in November 2031, not dated by any page
+  # read, so none given.
+  - id: 734b6601-895d-4075-965d-ca9cfb4dff52
+    office: supreme-court
+    name: P. Kevin Brobson
+    took_office_on: 2022-01-03
+    terms:
+      - began_on: 2022-01-03
+    sources:
+      - https://www.pacourts.us/courts/supreme-court/supreme-court-justices/judge-p-kevin-brobson
+      - https://www.pacourts.us/Storage/media/pdfs/20220104/150343-judgep.kevinbrobsonsworninasnewestjusticeofthesupremecourtofpennsylvania.pdf
+
+  # "Justice Daniel D. McCaffery Term January 2024 to December 2033 ...
+  # Elected to the Pennsylvania Supreme Court in 2023" (bio). "Jan. 11, 2024
+  # ... Chief Justice of Pennsylvania Debra Todd today officially welcomed
+  # Justice Daniel D. McCaffery as a member of the Supreme Court of
+  # Pennsylvania following his ceremonial swearing-in ceremony." (UJS
+  # release). A ceremonial swearing-in is not his first day, which no page
+  # read states (January 2024), so no took_office_on. Current term January
+  # 2024 to December 2033 (bio; days not stated), so no terms. Next election
+  # expected to be a retention vote in November 2033, not dated by any page
+  # read, so none given.
+  - id: b7ca12f9-f1e6-4fe0-a8b8-574162f742df
+    office: supreme-court
+    name: Daniel D. McCaffery
+    sources:
+      - https://www.pacourts.us/courts/supreme-court/supreme-court-justices/justice-daniel-d-mccaffery
+      - https://www.pacourts.us/Storage/media/pdfs/20240111/224426-mccafferyswearingin011124final.pdf

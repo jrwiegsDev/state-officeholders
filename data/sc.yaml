@@ -93,6 +93,17 @@
 # Superintendent of Education, Commissioner of Agriculture), and Art. VI,
 # Sec. 7 names no others, so South Carolina has no elected auditor,
 # insurance, labor or land commissioner.
+#
+# Pass 2 (commissions and courts) checked on 2026-12-06 from
+# research/incoming/p2-batch08-sc.md: the General Assembly, not the voters,
+# chooses both, so no office is added.
+# - Supreme Court: "The members of the Supreme Court shall be elected by a
+#   joint public vote of the General Assembly for a term of ten years" (Art.
+#   V, Sec. 3, https://www.scstatehouse.gov/scconstitution/A05.pdf), with no
+#   retention vote.
+# - Public Service Commission: "The commission is composed of seven members
+#   to be elected by the General Assembly" (S.C. Code 58-3-20(A),
+#   https://www.scstatehouse.gov/code/t58c003).
 state: SC
 
 offices:

@@ -96,6 +96,25 @@
 # and the two chambers under "State Offices"
 # (https://www.sos.ri.gov/divisions/civics-and-education/your-government/offices-you-vote-for-in-rhode-island),
 # and the 2026 results have no other statewide contest.
+#
+# Pass 2 (commissions and courts) checked on 2026-12-06 from
+# research/incoming/p2-batch08-ri.md: Rhode Island elects neither, so no
+# office is added.
+# - Supreme Court: "The governor shall fill any vacancy of any justice of the
+#   Rhode Island Supreme Court by nominating, on the basis of merit, a person
+#   from a list submitted by an independent non-partisan judicial nominating
+#   commission, and by and with the advice and consent of the senate, and by
+#   and with the separate advice and consent of the house of representatives,
+#   shall appoint said person as a justice of the Rhode Island Supreme Court"
+#   (Art. X, Sec. 4,
+#   https://rilegislature.gov/riconstitution/Constitution/ConstFull.aspx).
+#   Justices "shall hold office during good behavior" (R.I. Gen. Laws
+#   8-16.1-7, https://webserver.rilegislature.gov/Statutes/TITLE8/8-16.1/8-16.1-7.htm),
+#   with no retention vote.
+# - Public Utilities Commission: "three (3) electors ... appointed by the
+#   governor with the advice and consent of the senate. The term of each
+#   commissioner shall be six (6) years" (R.I. Gen. Laws 39-1-4(a),
+#   https://webserver.rilegislature.gov/Statutes/TITLE39/39-1/39-1-4.htm).
 state: RI
 
 offices:
