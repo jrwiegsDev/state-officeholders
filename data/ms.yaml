@@ -1314,3 +1314,37 @@ holders:
       - https://www.sos.ms.gov/content/documents/ed_pubs/pubs/BlueBook24-28/9%20%E2%80%93%20Judicial.pdf
       - https://www.sos.ms.gov/elections/electionresults/2020%20GE%20Statewide%20Recapitulation%20Report.pdf
       - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+
+# District parts (added 2026-12-06; Joe approved district_parts, option (a)):
+# the Miss. Code 9-3-1 county lists quoted in the comments above the three
+# offices on this map, converted to Census codes from
+# state_officeholders/counties.txt (TIGER2026). Names as 9-3-1 writes them
+# ("shall constitute the First District"). If 2026 2nd Ex. Sess. HB 1
+# becomes law, its redraw needs dated entries here.
+district_parts:
+  supreme-court:
+    - district: "1"
+      name: First District
+      counties: ["28011", "28021", "28029", "28049", "28051", "28053", "28055",
+                 "28063", "28069", "28075", "28079", "28089", "28099", "28101",
+                 "28103", "28121", "28123", "28125", "28133", "28149", "28151",
+                 "28163"]
+      sources:
+        - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+    - district: "2"
+      name: Second District
+      counties: ["28001", "28005", "28023", "28031", "28035", "28037", "28039",
+                 "28041", "28045", "28047", "28059", "28061", "28065", "28067",
+                 "28073", "28077", "28085", "28091", "28109", "28111", "28113",
+                 "28127", "28129", "28131", "28147", "28153", "28157"]
+      sources:
+        - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+    - district: "3"
+      name: Third District
+      counties: ["28003", "28007", "28009", "28013", "28015", "28017", "28019",
+                 "28025", "28027", "28033", "28043", "28057", "28071", "28081",
+                 "28083", "28087", "28093", "28095", "28097", "28105", "28107",
+                 "28115", "28117", "28119", "28135", "28137", "28139", "28141",
+                 "28143", "28145", "28155", "28159", "28161"]
+      sources:
+        - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm

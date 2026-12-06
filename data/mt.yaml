@@ -1144,3 +1144,41 @@ holders:
       - https://courts.mt.gov/external/library/docs/judgesbio2.pdf
       - https://www.lccountymt.gov/files/assets/county/v/1/treasurer-clerk-and-recorder/documents/2012generalsummary.pdf
       - https://www.lccountymt.gov/files/assets/county/v/1/treasurer-clerk-and-recorder/documents/elections/new-folder/2020-general-election-summary-results-digitized.pdf
+
+# District parts (added 2026-12-06; Joe approved district_parts, option (a)):
+# the MCA 69-1-104 House district lists quoted in the comments above the
+# public-service-commission office, written as Census SLDL codes (three
+# digits, zero-padded, "001" to "100"), which DoPolitics matches exactly
+# against Montana's state house map (DoPolitics, 2026-12-06).
+district_parts:
+  public-service-commission:
+    - district: "1"
+      house_districts: ["019", "020", "021", "022", "023", "026", "027", "028",
+                        "029", "030", "031", "032", "033", "034", "035", "036",
+                        "038", "043", "044", "045"]
+      sources:
+        - https://mca.legmt.gov/bills/mca/title_0690/chapter_0010/part_0010/section_0040/0690-0010-0010-0040.html
+    - district: "2"
+      house_districts: ["039", "040", "041", "042", "046", "047", "048", "049",
+                        "050", "051", "052", "053", "054", "055", "056", "057",
+                        "058", "059", "061", "062"]
+      sources:
+        - https://mca.legmt.gov/bills/mca/title_0690/chapter_0010/part_0010/section_0040/0690-0010-0010-0040.html
+    - district: "3"
+      house_districts: ["037", "060", "063", "064", "065", "066", "067", "068",
+                        "069", "070", "071", "072", "073", "074", "075", "077",
+                        "078", "079", "085", "086"]
+      sources:
+        - https://mca.legmt.gov/bills/mca/title_0690/chapter_0010/part_0010/section_0040/0690-0010-0010-0040.html
+    - district: "4"
+      house_districts: ["001", "002", "006", "008", "009", "010", "012", "013",
+                        "014", "087", "088", "089", "090", "093", "094", "095",
+                        "096", "097", "098", "100"]
+      sources:
+        - https://mca.legmt.gov/bills/mca/title_0690/chapter_0010/part_0010/section_0040/0690-0010-0010-0040.html
+    - district: "5"
+      house_districts: ["003", "004", "005", "007", "011", "015", "016", "017",
+                        "018", "024", "025", "076", "080", "081", "082", "083",
+                        "084", "091", "092", "099"]
+      sources:
+        - https://mca.legmt.gov/bills/mca/title_0690/chapter_0010/part_0010/section_0040/0690-0010-0010-0040.html

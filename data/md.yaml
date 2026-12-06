@@ -760,3 +760,41 @@ holders:
       - https://msa.maryland.gov/msa/mdmanual/29ap/html/apappoint.html
       - https://elections.maryland.gov/elections/archive/2022/general_results/gen_results_2022_9_1.html
       - https://msa.maryland.gov/msa/mdmanual/29ap/html/ap.html
+
+# District parts (added 2026-12-06; Joe approved district_parts, option (a)):
+# the circuit lists quoted in the comments above the supreme-court office,
+# converted to Census codes from state_officeholders/counties.txt
+# (TIGER2026). Circuit 2's "Baltimore" is Baltimore County (24005); Circuit
+# 6 is Baltimore City, the Census's "Baltimore city" (24510). No names: the
+# quoted text names only the First Appellate Judicial Circuit.
+district_parts:
+  supreme-court:
+    - district: "1"
+      counties: ["24011", "24015", "24019", "24029", "24035", "24039", "24041",
+                 "24045", "24047"]
+      sources:
+        - https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html
+    - district: "2"
+      counties: ["24005", "24025"]
+      sources:
+        - https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html
+    - district: "3"
+      counties: ["24001", "24013", "24021", "24023", "24027", "24043"]
+      sources:
+        - https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html
+    - district: "4"
+      counties: ["24033"]
+      sources:
+        - https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html
+    - district: "5"
+      counties: ["24003", "24009", "24017", "24037"]
+      sources:
+        - https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html
+    - district: "6"
+      counties: ["24510"]
+      sources:
+        - https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html
+    - district: "7"
+      counties: ["24031"]
+      sources:
+        - https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html
