@@ -1,0 +1,46 @@
+# Checks the state files for seats about to go empty and curated offices with
+# nobody listed, and keeps one GitHub issue per state with findings
+# (label: source-check). It reports and never edits a state file.
+#
+# Run by hand from the Actions tab ("Run workflow"). A weekly schedule is
+# switched on in a separate change once the first runs' issues look right.
+name: Source check
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print the findings only; open, edit and close no issues"
+        type: boolean
+        default: true
+
+# The built-in token may only read the code and manage issues.
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.0
+      - name: Install dependencies
+        run: uv sync --locked
+      - name: Make sure the label exists
+        if: ${{ !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          gh label create source-check --force --color FBCA04
+          --description "Found by the weekly source check"
+      - name: Check the state files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            uv run python -m tools.source_check --dry-run
+          else
+            uv run python -m tools.source_check
+          fi
