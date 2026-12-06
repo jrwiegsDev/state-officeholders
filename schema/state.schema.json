@@ -696,6 +696,19 @@
           "default": null,
           "title": "Credit"
         },
+        "notice_email": {
+          "anyOf": [
+            {
+              "format": "email",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Notice Email"
+        },
         "covers_all_photos": {
           "default": false,
           "title": "Covers All Photos",

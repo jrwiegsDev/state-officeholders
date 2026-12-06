@@ -382,6 +382,10 @@ class PhotoTerms(Strict):
     no_alterations: bool = False
     # The credit line the terms require, if any.
     credit: Text | None = None
+    # An email address the terms ask reusers to show with a photo, such as
+    # house.mi.gov's "the electronic mail address of the person(s)
+    # responsible for maintaining that particular section".
+    notice_email: EmailStr | None = None
     # True when the terms name photos outright, so any image on these hosts
     # for these offices counts (Open States' legislator images too). False
     # when they carve photos out ("the State does make use of copyrighted

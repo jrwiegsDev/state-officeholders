@@ -802,3 +802,17 @@ def test_a_person_photo_needs_an_ocd_person_id():
     bare_uuid = person_photo(person=str(uuid.uuid4()))
 
     assert "person" in refusal(senate_photos([bare_uuid]))
+
+
+def test_photo_terms_can_name_a_notice_email():
+    with_notice = terms(notice_email="information_systems@example.gov")
+
+    loaded = StateFile.model_validate(with_photos([with_notice]))
+
+    assert loaded.photo_terms[0].notice_email == "information_systems@example.gov"
+
+
+def test_a_notice_email_must_be_an_email_address():
+    message = refusal(with_photos([terms(notice_email="not an address")]))
+
+    assert "notice_email" in message
