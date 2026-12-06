@@ -494,3 +494,112 @@ def test_a_person_contact_sits_beside_the_office_contact():
     StateFile.model_validate(
         with_contacts([contact(), person], [office(holders_from="openstates")])
     )
+
+
+def parts(district="1", counties=("17031",), **changes):
+    """A district list on Illinois's supreme-court map."""
+    return {
+        "district": district,
+        "counties": list(counties),
+        "sources": ["https://example.gov/districts"],
+    } | changes
+
+
+def with_parts(entries, holders=()):
+    data = state([court()], holders)
+    data["district_parts"] = {"supreme-court": entries}
+    return data
+
+
+def test_a_map_lists_the_counties_each_district_is_made_of():
+    holders = [holder(office="supreme-court", district="1")]
+    entries = [parts(name="First Judicial District"), parts("2", ["17043", "17089"])]
+
+    StateFile.model_validate(with_parts(entries, holders))
+
+
+def test_district_parts_need_an_office_elected_from_that_map():
+    data = state([office()])
+    data["district_parts"] = {"supreme-court": [parts()]}
+
+    assert "no office here is elected from supreme-court" in refusal(data)
+
+
+def test_the_legislature_s_maps_take_no_district_parts():
+    data = with_parts([parts()])
+    data["district_parts"] = {"upper": [parts()]}
+
+    assert "Census maps the legislature" in refusal(data)
+
+
+def test_a_district_gives_counties_or_house_districts_not_both():
+    both = parts(house_districts=["1"])
+
+    assert "counties or house_districts" in refusal(with_parts([both]))
+
+
+def test_a_district_lists_each_part_once():
+    twice = parts(counties=["17031", "17031"])
+
+    assert "lists a part more than once" in refusal(with_parts([twice]))
+
+
+def test_a_county_belongs_to_the_state():
+    indiana = parts(counties=["18097"])
+
+    assert "county 18097 is not in IL" in refusal(with_parts([indiana]))
+
+
+def test_a_county_code_is_a_census_code():
+    made_up = parts(counties=["17999"])
+
+    assert "17999 is not a Census county code" in refusal(with_parts([made_up]))
+
+
+def test_a_county_sits_in_one_district_at_a_time():
+    entries = [parts("1", ["17031"]), parts("2", ["17031", "17043"])]
+
+    assert "17031 is in districts 1 and 2" in refusal(with_parts(entries))
+
+
+def test_a_redistricting_adds_a_dated_list():
+    entries = [
+        parts("1", ["17031"]),
+        parts("2", ["17043"]),
+        parts("1", ["17043"], takes_effect_on="2027-01-01"),
+        parts("2", ["17031"], takes_effect_on="2027-01-01"),
+    ]
+
+    StateFile.model_validate(with_parts(entries))
+
+
+def test_a_new_list_cannot_overlap_an_old_one_still_in_effect():
+    entries = [
+        parts("1", ["17031"]),
+        parts("2", ["17043"]),
+        parts("2", ["17031"], takes_effect_on="2027-01-01"),
+    ]
+
+    message = refusal(with_parts(entries))
+
+    assert "17031 is in districts 1 and 2 on 2027-01-01" in message
+
+
+def test_a_district_is_listed_once_per_day():
+    entries = [parts(), parts(counties=["17043"])]
+
+    assert "lists district 1 twice" in refusal(with_parts(entries))
+
+
+def test_every_holder_s_district_has_a_list():
+    holders = [holder(office="supreme-court", district="2")]
+
+    message = refusal(with_parts([parts()], holders))
+
+    assert "no list for district 2" in message
+
+
+def test_a_district_can_be_made_of_house_districts():
+    entries = [parts(counties=[], house_districts=["1", "2"])]
+
+    StateFile.model_validate(with_parts(entries))

@@ -8,6 +8,8 @@ from collections import Counter, defaultdict
 from collections.abc import Iterable
 from datetime import date
 from enum import StrEnum
+from functools import cache
+from importlib.resources import files
 from typing import Annotated, Self
 from uuid import UUID
 
@@ -20,6 +22,29 @@ HttpsUrl = Annotated[str, Field(pattern=r"^https://\S+$")]
 Text = Annotated[str, Field(min_length=1)]
 # A person's id in Open States, as its files write it.
 OpenStatesId = Annotated[str, Field(pattern=r"^ocd-person/[0-9a-f-]{36}$")]
+# A county's Census GEOID: 2-digit state FIPS and 3-digit county FIPS.
+CountyCode = Annotated[str, Field(pattern=r"^[0-9]{5}$")]
+
+# Each state's 2-digit Census FIPS code, the start of its counties' codes.
+STATE_FIPS = {
+    "AL": "01", "AK": "02", "AZ": "04", "AR": "05", "CA": "06", "CO": "08",
+    "CT": "09", "DE": "10", "FL": "12", "GA": "13", "HI": "15", "ID": "16",
+    "IL": "17", "IN": "18", "IA": "19", "KS": "20", "KY": "21", "LA": "22",
+    "ME": "23", "MD": "24", "MA": "25", "MI": "26", "MN": "27", "MS": "28",
+    "MO": "29", "MT": "30", "NE": "31", "NV": "32", "NH": "33", "NJ": "34",
+    "NM": "35", "NY": "36", "NC": "37", "ND": "38", "OH": "39", "OK": "40",
+    "OR": "41", "PA": "42", "RI": "44", "SC": "45", "SD": "46", "TN": "47",
+    "TX": "48", "UT": "49", "VT": "50", "VA": "51", "WA": "53", "WV": "54",
+    "WI": "55", "WY": "56",
+}  # fmt: skip
+
+
+@cache
+def county_codes() -> frozenset[str]:
+    """Return the Census county codes listed in counties.txt."""
+    text = files("state_officeholders").joinpath("counties.txt").read_text()
+    lines = (line for line in text.splitlines() if line and line[0] != "#")
+    return frozenset(line.split("\t", 1)[0] for line in lines)
 
 
 class Category(StrEnum):
@@ -245,6 +270,41 @@ class DistrictName(Strict):
     note: Text | None = None
 
 
+class DistrictParts(Strict):
+    """What one district of a map is made of, from a given day.
+
+    DoPolitics builds the district's shape by joining these parts, so the
+    map needs no shapefile. A map that splits a county gets no lists.
+    """
+
+    # The district as holders write it, such as "1".
+    district: Text
+    # The district's name as the state writes it, such as "First Supreme
+    # Court District"; without one, DoPolitics shows "District 1".
+    name: Text | None = None
+    # The first day this list applies. None means it was in effect before
+    # any day the file tracks; a redistricting adds a dated entry.
+    takes_effect_on: date | None = None
+    # The counties the district is made of, by Census code ("17031").
+    counties: list[CountyCode] = []
+    # Or the state House districts it is made of (Montana's Public Service
+    # Commission), as the lower chamber's map writes them.
+    house_districts: list[Text] = []
+    sources: list[HttpsUrl] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def check_parts(self) -> Self:
+        """Check that the district is made of one kind of part, each once."""
+        if bool(self.counties) == bool(self.house_districts):
+            raise ValueError(
+                f"district {self.district}: give counties or house_districts, not both"
+            )
+        parts = self.counties or self.house_districts
+        if len(set(parts)) != len(parts):
+            raise ValueError(f"district {self.district} lists a part more than once")
+        return self
+
+
 class StateFile(Strict):
     """Everything in one state's file."""
 
@@ -255,6 +315,8 @@ class StateFile(Strict):
     contacts: list[Contact] = []
     # Districts whose names are not plain numbers, by map ("upper", "lower").
     district_names: dict[Slug, list[DistrictName]] = {}
+    # What each district of a court's or commission's map is made of, by map.
+    district_parts: dict[Slug, list[DistrictParts]] = {}
 
     @model_validator(mode="after")
     def check_across_fields(self) -> Self:
@@ -387,4 +449,75 @@ class StateFile(Strict):
                     raise ValueError(f"{entry.name}: no district, so give a note")
                 if len(set(entry.codes)) != len(entry.codes):
                     raise ValueError(f"{entry.name} lists a code more than once")
+        return self
+
+    @model_validator(mode="after")
+    def check_district_parts(self) -> Self:
+        """Check that each map's lists cover its districts and never overlap."""
+        offices = {office.slug: office for office in self.offices}
+        maps = {office.districts for office in self.offices if office.districts}
+        state_fips = STATE_FIPS.get(self.state)
+        for map_slug, entries in self.district_parts.items():
+            if map_slug in ("upper", "lower"):
+                raise ValueError(
+                    f"district_parts {map_slug}: Census maps the legislature"
+                )
+            if map_slug not in maps:
+                raise ValueError(f"no office here is elected from {map_slug}")
+
+            keys = Counter((entry.district, entry.takes_effect_on) for entry in entries)
+            for (district, day), count in keys.items():
+                if count > 1:
+                    when = f" from {day}" if day else ""
+                    raise ValueError(
+                        f"{map_slug} lists district {district}{when} twice"
+                    )
+
+            for entry in entries:
+                for code in entry.counties:
+                    if code[:2] != state_fips:
+                        raise ValueError(
+                            f"{map_slug} district {entry.district}: county {code}"
+                            f" is not in {self.state}"
+                        )
+                    if code not in county_codes():
+                        raise ValueError(
+                            f"{map_slug} district {entry.district}: {code} is not"
+                            " a Census county code"
+                        )
+
+            # The lists in effect change only on the days entries start, so
+            # checking each of those days checks every day.
+            starts = sorted({entry.takes_effect_on or date.min for entry in entries})
+            for day in starts:
+                current: dict[str, DistrictParts] = {}
+                for entry in entries:
+                    start = entry.takes_effect_on or date.min
+                    held = current.get(entry.district)
+                    if start <= day and (
+                        held is None or start > (held.takes_effect_on or date.min)
+                    ):
+                        current[entry.district] = entry
+                owner: dict[str, str] = {}
+                for entry in current.values():
+                    for part in entry.counties + entry.house_districts:
+                        if part in owner:
+                            when = "" if day == date.min else f" on {day}"
+                            raise ValueError(
+                                f"{map_slug}: {part} is in districts {owner[part]}"
+                                f" and {entry.district}{when}"
+                            )
+                        owner[part] = entry.district
+
+            used = {
+                holder.district
+                for holder in self.holders
+                if holder.district and offices[holder.office].districts == map_slug
+            }
+            missing = sorted(used - {entry.district for entry in entries})
+            if missing:
+                raise ValueError(
+                    f"district_parts {map_slug}: no list for district"
+                    f" {', '.join(missing)}"
+                )
         return self

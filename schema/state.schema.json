@@ -205,6 +205,76 @@
       "title": "DistrictName",
       "type": "object"
     },
+    "DistrictParts": {
+      "additionalProperties": false,
+      "description": "What one district of a map is made of, from a given day.\n\nDoPolitics builds the district's shape by joining these parts, so the\nmap needs no shapefile. A map that splits a county gets no lists.",
+      "properties": {
+        "district": {
+          "minLength": 1,
+          "title": "District",
+          "type": "string"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name"
+        },
+        "takes_effect_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Takes Effect On"
+        },
+        "counties": {
+          "default": [],
+          "items": {
+            "pattern": "^[0-9]{5}$",
+            "type": "string"
+          },
+          "title": "Counties",
+          "type": "array"
+        },
+        "house_districts": {
+          "default": [],
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "House Districts",
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "pattern": "^https://\\S+$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "district",
+        "sources"
+      ],
+      "title": "DistrictParts",
+      "type": "object"
+    },
     "Holder": {
       "additionalProperties": false,
       "description": "A person holding an office whose holders are listed in this file.",
@@ -523,6 +593,19 @@
         }
       },
       "title": "District Names",
+      "type": "object"
+    },
+    "district_parts": {
+      "default": {},
+      "patternProperties": {
+        "^[a-z][a-z0-9-]*$": {
+          "items": {
+            "$ref": "#/$defs/DistrictParts"
+          },
+          "type": "array"
+        }
+      },
+      "title": "District Parts",
       "type": "object"
     }
   },
