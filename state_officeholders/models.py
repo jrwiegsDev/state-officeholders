@@ -328,6 +328,24 @@ class DistrictParts(Strict):
         return self
 
 
+class PersonPhoto(Strict):
+    """An official portrait of a person whose office's holders come from Open States.
+
+    Curated holders carry their portrait in Holder.photo; this list does the
+    same for Open States people, keyed by office and ocd-person id as contacts
+    are. The same rule applies: an official portrait the office itself offers.
+    """
+
+    office: Slug
+    person: OpenStatesId
+    # The image file. Its host must be listed in photo_terms for the office.
+    url: HttpsUrl
+    # The official page that offers it as the official portrait.
+    page: HttpsUrl
+    # The credit line shown on or beside the photo, if any.
+    credit: Text | None = None
+
+
 class PhotoClass(StrEnum):
     """How an official page lets a public website show a site's photos."""
 
@@ -410,6 +428,9 @@ class StateFile(Strict):
     district_parts: dict[Slug, list[DistrictParts]] = {}
     # Official sites whose terms let a public website show their photos.
     photo_terms: list[PhotoTerms] = []
+    # Official portraits of people in offices whose holders come from Open
+    # States (curated holders use Holder.photo).
+    photos: list[PersonPhoto] = []
 
     @model_validator(mode="after")
     def check_across_fields(self) -> Self:
@@ -617,7 +638,12 @@ class StateFile(Strict):
 
     @model_validator(mode="after")
     def check_photos(self) -> Self:
-        """Check that photo terms name offices here, and each photo is covered."""
+        """Check that photo terms name offices here, and each photo is covered.
+
+        A photo counts only when its image file's own host is listed for the
+        office: a covered page may show an image from elsewhere that its terms
+        do not reach.
+        """
         slugs = {office.slug for office in self.offices}
         covered: dict[tuple[str, str], PhotoTerms] = {}
         for terms in self.photo_terms:
@@ -640,5 +666,25 @@ class StateFile(Strict):
             if (host, holder.office) not in covered:
                 raise ValueError(
                     f"{holder.name}: no photo_terms for {holder.office} cover {host}"
+                )
+
+        offices = {office.slug: office for office in self.offices}
+        seen: set[tuple[str, str]] = set()
+        for photo in self.photos:
+            who = f"photo of {photo.person}"
+            office = offices.get(photo.office)
+            if office is None:
+                raise ValueError(f"{who}: no office {photo.office} here")
+            if office.holders_from is HoldersFrom.CURATED:
+                raise ValueError(
+                    f"{who}: {photo.office} is curated, so give the holder a photo"
+                )
+            if (photo.office, photo.person) in seen:
+                raise ValueError(f"{who}: listed twice for {photo.office}")
+            seen.add((photo.office, photo.person))
+            host = urlsplit(photo.url).hostname
+            if (host, photo.office) not in covered:
+                raise ValueError(
+                    f"{who}: no photo_terms for {photo.office} cover {host}"
                 )
         return self

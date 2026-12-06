@@ -724,3 +724,81 @@ def test_a_host_is_written_as_in_the_url():
     message = refusal(with_photos([terms(hosts=["https://WWW.example.gov/"])]))
 
     assert "hosts" in message
+
+
+def senate(**changes):
+    """A state senate elected by district, its holders from Open States."""
+    senate_fields = {
+        "slug": "state-senate",
+        "title": "State Senator",
+        "category": "legislature",
+        "districts": "upper",
+        "holders_from": "openstates",
+        "term_years": 4,
+    }
+    return office(**(senate_fields | changes))
+
+
+PERSON = "ocd-person/12345678-1234-1234-1234-123456789abc"
+
+
+def person_photo(**changes):
+    """A valid portrait of an Open States senator on the senate's site."""
+    return {
+        "office": "state-senate",
+        "person": PERSON,
+        "url": "https://www.senate.example.gov/photos/1.jpg",
+        "page": "https://www.senate.example.gov/members/1",
+    } | changes
+
+
+def senate_photos(photos, **terms_changes):
+    covering = terms(
+        hosts=["www.senate.example.gov"], offices=["state-senate"], **terms_changes
+    )
+    return state([senate()]) | {"photo_terms": [covering], "photos": list(photos)}
+
+
+def test_an_open_states_person_s_photo_loads():
+    loaded = StateFile.model_validate(senate_photos([person_photo()]))
+
+    assert loaded.photos[0].person == PERSON
+
+
+def test_a_person_photo_needs_terms_covering_its_host():
+    elsewhere = person_photo(url="https://news.example.com/1.jpg")
+
+    message = refusal(senate_photos([elsewhere]))
+
+    assert "no photo_terms for state-senate cover news.example.com" in message
+
+
+def test_a_person_photo_names_an_office_in_the_file():
+    message = refusal(senate_photos([person_photo(office="state-house")]))
+
+    assert "no office state-house here" in message
+
+
+def test_a_curated_office_s_holder_carries_the_photo_instead():
+    data = with_photos([terms()]) | {
+        "photos": [
+            person_photo(
+                office="comptroller",
+                url="https://www.comptroller.example.gov/portrait.jpg",
+            )
+        ]
+    }
+
+    assert "comptroller is curated, so give the holder a photo" in refusal(data)
+
+
+def test_a_person_has_one_photo_per_office():
+    message = refusal(senate_photos([person_photo(), person_photo()]))
+
+    assert "listed twice for state-senate" in message
+
+
+def test_a_person_photo_needs_an_ocd_person_id():
+    bare_uuid = person_photo(person=str(uuid.uuid4()))
+
+    assert "person" in refusal(senate_photos([bare_uuid]))
