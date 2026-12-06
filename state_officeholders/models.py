@@ -1,4 +1,4 @@
-"""The shape of a state file: offices, holders and contacts Open States lacks, district names.
+"""The shape of a state file: offices, holders and contacts, district names, photos.
 
 Every file in data/ is read into a StateFile. A file that breaks a rule fails
 validation, and the error names the file, the field and the reason.
@@ -11,6 +11,7 @@ from enum import StrEnum
 from functools import cache
 from importlib.resources import files
 from typing import Annotated, Self
+from urllib.parse import urlsplit
 from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, EmailStr, Field, model_validator
@@ -22,6 +23,11 @@ HttpsUrl = Annotated[str, Field(pattern=r"^https://\S+$")]
 Text = Annotated[str, Field(min_length=1)]
 # A person's id in Open States, as its files write it.
 OpenStatesId = Annotated[str, Field(pattern=r"^ocd-person/[0-9a-f-]{36}$")]
+# A host name as it appears in a URL, lowercase: "www.gov.ca.gov".
+Host = Annotated[
+    str,
+    Field(pattern=r"^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$"),
+]
 # A county's Census GEOID: 2-digit state FIPS and 3-digit county FIPS.
 CountyCode = Annotated[str, Field(pattern=r"^[0-9]{5}$")]
 
@@ -127,6 +133,22 @@ class Office(Strict):
     actions: list[ActionLink] = []
 
 
+class Photo(Strict):
+    """A holder's official portrait, on a site whose photo_terms cover the office.
+
+    Only a portrait the office itself offers as its official portrait counts,
+    with no credit to anyone else: a bio page photo or a "download high-res
+    photo" link, not an event photo.
+    """
+
+    # The image file.
+    url: HttpsUrl
+    # The official page that offers it as the official portrait.
+    page: HttpsUrl
+    # The credit line shown on or beside the photo, if any.
+    credit: Text | None = None
+
+
 class Term(Strict):
     """One term a person serves in an office.
 
@@ -173,6 +195,7 @@ class Holder(Strict):
     # A sitting judge may face a yes-or-no retention vote where an open seat
     # would be contested, so the kind belongs to the person, not the office.
     next_election_kind: Selection | None = None
+    photo: Photo | None = None
     sources: list[HttpsUrl] = Field(min_length=1)
 
     @model_validator(mode="after")
@@ -305,6 +328,74 @@ class DistrictParts(Strict):
         return self
 
 
+class PhotoClass(StrEnum):
+    """How an official page lets a public website show a site's photos."""
+
+    # The site says its content, photos included, is in the public domain.
+    PUBLIC_DOMAIN = "public-domain"
+    # The site grants a named open license, such as CC BY-SA 4.0.
+    OPEN_LICENSE = "open-license"
+    # The site permits reuse on conditions the website meets.
+    PERMISSION_WITH_CONDITIONS = "permission-with-conditions"
+
+
+class PhotoTerms(Strict):
+    """An official site whose own terms let a public website show its photos.
+
+    Only sites with such proof are listed; a site that reserves its rights or
+    says nothing is left out, and its photos are not shown.
+    """
+
+    # The hosts the photos are served from, exactly as the image URLs write
+    # them: the site and any image service it links photos from.
+    hosts: list[Host] = Field(min_length=1)
+    # The offices whose holders' photos these terms cover.
+    offices: list[Slug] = Field(min_length=1)
+    classification: PhotoClass
+    # The license's name and text, for an open license.
+    license: Text | None = None
+    license_url: HttpsUrl | None = None
+    # The conditions in the site's words, for people to read.
+    conditions: Text | None = None
+    # The same conditions for a website to follow without reading them.
+    noncommercial_only: bool = False
+    # A photo the terms say may not be altered is shown as published: never
+    # cropped, resized or recompressed.
+    no_alterations: bool = False
+    # The credit line the terms require, if any.
+    credit: Text | None = None
+    # True when the terms name photos outright, so any image on these hosts
+    # for these offices counts (Open States' legislator images too). False
+    # when they carve photos out ("the State does make use of copyrighted
+    # data (e.g., photographs)"), so only holders' own photo entries count.
+    covers_all_photos: bool = False
+    # The page with the terms, and the sentence that grants reuse.
+    terms_url: HttpsUrl
+    quote: Text
+    read_on: date
+
+    @model_validator(mode="after")
+    def check_class_fields(self) -> Self:
+        """Check that each kind of terms gives what it rests on, and only that."""
+        where = ", ".join(self.hosts)
+        if self.classification is PhotoClass.OPEN_LICENSE and self.license is None:
+            raise ValueError(f"photo_terms {where}: an open license needs its name")
+        if self.classification is not PhotoClass.OPEN_LICENSE and (
+            self.license or self.license_url
+        ):
+            raise ValueError(
+                f"photo_terms {where}: license only for an open-license entry"
+            )
+        if (
+            self.classification is PhotoClass.PERMISSION_WITH_CONDITIONS
+            and self.conditions is None
+        ):
+            raise ValueError(f"photo_terms {where}: give the conditions")
+        if len(set(self.hosts)) != len(self.hosts):
+            raise ValueError(f"photo_terms {where}: a host is listed twice")
+        return self
+
+
 class StateFile(Strict):
     """Everything in one state's file."""
 
@@ -317,6 +408,8 @@ class StateFile(Strict):
     district_names: dict[Slug, list[DistrictName]] = {}
     # What each district of a court's or commission's map is made of, by map.
     district_parts: dict[Slug, list[DistrictParts]] = {}
+    # Official sites whose terms let a public website show their photos.
+    photo_terms: list[PhotoTerms] = []
 
     @model_validator(mode="after")
     def check_across_fields(self) -> Self:
@@ -519,5 +612,35 @@ class StateFile(Strict):
                 raise ValueError(
                     f"district_parts {map_slug}: no list for district"
                     f" {', '.join(missing)}"
+                )
+        return self
+
+    @model_validator(mode="after")
+    def check_photos(self) -> Self:
+        """Check that photo terms name offices here, and each photo is covered."""
+        slugs = {office.slug for office in self.offices}
+        covered: dict[tuple[str, str], PhotoTerms] = {}
+        for terms in self.photo_terms:
+            for slug in terms.offices:
+                if slug not in slugs:
+                    raise ValueError(f"photo_terms: no office {slug} here")
+                for host in terms.hosts:
+                    if (host, slug) in covered:
+                        raise ValueError(
+                            f"photo_terms: {host} is listed twice for {slug}"
+                        )
+                    covered[(host, slug)] = terms
+
+        for holder in self.holders:
+            if holder.photo is None:
+                continue
+            hosts = {
+                urlsplit(holder.photo.url).hostname,
+                urlsplit(holder.photo.page).hostname,
+            }
+            if not any((host, holder.office) in covered for host in hosts):
+                raise ValueError(
+                    f"{holder.name}: no photo_terms for {holder.office} cover"
+                    f" {' or '.join(sorted(h for h in hosts if h))}"
                 )
         return self

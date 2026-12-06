@@ -603,3 +603,115 @@ def test_a_district_can_be_made_of_house_districts():
     entries = [parts(counties=[], house_districts=["1", "2"])]
 
     StateFile.model_validate(with_parts(entries))
+
+
+def terms(**changes):
+    """Valid photo terms: a public-domain site covering the comptroller."""
+    return {
+        "hosts": ["www.comptroller.example.gov"],
+        "offices": ["comptroller"],
+        "classification": "public-domain",
+        "terms_url": "https://www.comptroller.example.gov/terms",
+        "quote": "Content on this site is in the public domain.",
+        "read_on": "2026-12-06",
+    } | changes
+
+
+def photo(**changes):
+    """A valid official portrait on the comptroller's site."""
+    return {
+        "url": "https://www.comptroller.example.gov/portrait.jpg",
+        "page": "https://www.comptroller.example.gov/about",
+    } | changes
+
+
+def with_photos(photo_terms, holders=()):
+    return state([office()], holders) | {"photo_terms": list(photo_terms)}
+
+
+def test_a_holder_s_photo_sits_on_a_covered_host():
+    loaded = StateFile.model_validate(with_photos([terms()], [holder(photo=photo())]))
+
+    portrait = loaded.holders[0].photo
+    assert portrait is not None
+    assert portrait.page.endswith("/about")
+    assert loaded.photo_terms[0].covers_all_photos is False
+
+
+def test_a_photo_on_an_image_service_counts_when_its_page_is_covered():
+    on_cdn = photo(url="https://cdn.example.net/portrait.jpg")
+
+    StateFile.model_validate(with_photos([terms()], [holder(photo=on_cdn)]))
+
+
+def test_a_photo_needs_terms_covering_its_host():
+    elsewhere = photo(
+        url="https://comptroller.example.gov/portrait.jpg",
+        page="https://comptroller.example.gov/about",
+    )
+
+    message = refusal(with_photos([terms()], [holder(photo=elsewhere)]))
+
+    assert "no photo_terms for comptroller cover comptroller.example.gov" in message
+
+
+def test_a_photo_needs_terms_covering_the_holder_s_office():
+    other_office = terms(offices=["treasurer"])
+    treasurer = office(slug="treasurer", title="Treasurer")
+    data = state([office(), treasurer], [holder(photo=photo())])
+
+    message = refusal(data | {"photo_terms": [other_office]})
+
+    assert "no photo_terms for comptroller cover" in message
+
+
+def test_photo_terms_name_an_office_in_the_file():
+    message = refusal(with_photos([terms(offices=["governor"])]))
+
+    assert "photo_terms: no office governor here" in message
+
+
+def test_an_open_license_needs_its_name():
+    message = refusal(with_photos([terms(classification="open-license")]))
+
+    assert "an open license needs its name" in message
+
+
+def test_an_open_license_records_its_conditions():
+    licensed = terms(
+        classification="open-license",
+        license="CC BY-NC-ND 3.0 US",
+        license_url="https://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+        noncommercial_only=True,
+        no_alterations=True,
+        credit="New York State Senate",
+        covers_all_photos=True,
+    )
+
+    loaded = StateFile.model_validate(with_photos([licensed]))
+
+    assert loaded.photo_terms[0].no_alterations is True
+
+
+def test_a_license_only_on_an_open_license_entry():
+    message = refusal(with_photos([terms(license="CC BY 4.0")]))
+
+    assert "license only for an open-license entry" in message
+
+
+def test_a_permission_gives_its_conditions():
+    permission = terms(classification="permission-with-conditions")
+
+    assert "give the conditions" in refusal(with_photos([permission]))
+
+
+def test_a_host_is_covered_once_per_office():
+    message = refusal(with_photos([terms(), terms()]))
+
+    assert "www.comptroller.example.gov is listed twice for comptroller" in message
+
+
+def test_a_host_is_written_as_in_the_url():
+    message = refusal(with_photos([terms(hosts=["https://WWW.example.gov/"])]))
+
+    assert "hosts" in message

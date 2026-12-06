@@ -378,6 +378,17 @@
           ],
           "default": null
         },
+        "photo": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Photo"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
         "sources": {
           "items": {
             "pattern": "^https://\\S+$",
@@ -506,6 +517,170 @@
       "title": "Office",
       "type": "object"
     },
+    "Photo": {
+      "additionalProperties": false,
+      "description": "A holder's official portrait, on a site whose photo_terms cover the office.\n\nOnly a portrait the office itself offers as its official portrait counts,\nwith no credit to anyone else: a bio page photo or a \"download high-res\nphoto\" link, not an event photo.",
+      "properties": {
+        "url": {
+          "pattern": "^https://\\S+$",
+          "title": "Url",
+          "type": "string"
+        },
+        "page": {
+          "pattern": "^https://\\S+$",
+          "title": "Page",
+          "type": "string"
+        },
+        "credit": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Credit"
+        }
+      },
+      "required": [
+        "url",
+        "page"
+      ],
+      "title": "Photo",
+      "type": "object"
+    },
+    "PhotoClass": {
+      "description": "How an official page lets a public website show a site's photos.",
+      "enum": [
+        "public-domain",
+        "open-license",
+        "permission-with-conditions"
+      ],
+      "title": "PhotoClass",
+      "type": "string"
+    },
+    "PhotoTerms": {
+      "additionalProperties": false,
+      "description": "An official site whose own terms let a public website show its photos.\n\nOnly sites with such proof are listed; a site that reserves its rights or\nsays nothing is left out, and its photos are not shown.",
+      "properties": {
+        "hosts": {
+          "items": {
+            "pattern": "^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Hosts",
+          "type": "array"
+        },
+        "offices": {
+          "items": {
+            "pattern": "^[a-z][a-z0-9-]*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Offices",
+          "type": "array"
+        },
+        "classification": {
+          "$ref": "#/$defs/PhotoClass"
+        },
+        "license": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "License"
+        },
+        "license_url": {
+          "anyOf": [
+            {
+              "pattern": "^https://\\S+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "License Url"
+        },
+        "conditions": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Conditions"
+        },
+        "noncommercial_only": {
+          "default": false,
+          "title": "Noncommercial Only",
+          "type": "boolean"
+        },
+        "no_alterations": {
+          "default": false,
+          "title": "No Alterations",
+          "type": "boolean"
+        },
+        "credit": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Credit"
+        },
+        "covers_all_photos": {
+          "default": false,
+          "title": "Covers All Photos",
+          "type": "boolean"
+        },
+        "terms_url": {
+          "pattern": "^https://\\S+$",
+          "title": "Terms Url",
+          "type": "string"
+        },
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "read_on": {
+          "format": "date",
+          "title": "Read On",
+          "type": "string"
+        }
+      },
+      "required": [
+        "hosts",
+        "offices",
+        "classification",
+        "terms_url",
+        "quote",
+        "read_on"
+      ],
+      "title": "PhotoTerms",
+      "type": "object"
+    },
     "Selection": {
       "description": "How voters choose who holds the office.",
       "enum": [
@@ -607,6 +782,14 @@
       },
       "title": "District Parts",
       "type": "object"
+    },
+    "photo_terms": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/PhotoTerms"
+      },
+      "title": "Photo Terms",
+      "type": "array"
     }
   },
   "required": [
