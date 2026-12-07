@@ -258,6 +258,15 @@
           "title": "House Districts",
           "type": "array"
         },
+        "upper_districts": {
+          "default": [],
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Upper Districts",
+          "type": "array"
+        },
         "sources": {
           "items": {
             "pattern": "^https://\\S+$",
@@ -417,6 +426,17 @@
       "title": "HoldersFrom",
       "type": "string"
     },
+    "MemberKind": {
+      "description": "How a board member who is not elected by voters gets the seat.",
+      "enum": [
+        "appointed",
+        "ex_officio",
+        "student",
+        "other"
+      ],
+      "title": "MemberKind",
+      "type": "string"
+    },
     "Office": {
       "additionalProperties": false,
       "description": "One elected office in the state.",
@@ -501,6 +521,14 @@
           },
           "title": "Actions",
           "type": "array"
+        },
+        "other_members": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/OtherMember"
+          },
+          "title": "Other Members",
+          "type": "array"
         }
       },
       "required": [
@@ -515,6 +543,80 @@
         "sources"
       ],
       "title": "Office",
+      "type": "object"
+    },
+    "OtherMember": {
+      "additionalProperties": false,
+      "description": "Seats on an elected body that voters do not fill.\n\nDoPolitics shows one sentence per entry on the office tile, such as \"The\nboard also has 3 members appointed by the Governor.\" Elected seats stay\ncounted in Office.seats.",
+      "properties": {
+        "count": {
+          "minimum": 1,
+          "title": "Count",
+          "type": "integer"
+        },
+        "how": {
+          "$ref": "#/$defs/MemberKind"
+        },
+        "by": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "By"
+        },
+        "title": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Title"
+        },
+        "office": {
+          "anyOf": [
+            {
+              "pattern": "^[a-z][a-z0-9-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Office"
+        },
+        "voting": {
+          "title": "Voting",
+          "type": "boolean"
+        },
+        "sources": {
+          "items": {
+            "pattern": "^https://\\S+$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "count",
+        "how",
+        "voting",
+        "sources"
+      ],
+      "title": "OtherMember",
       "type": "object"
     },
     "PersonPhoto": {

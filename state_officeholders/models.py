@@ -96,6 +96,19 @@ class HoldersFrom(StrEnum):
     CURATED = "curated"  # listed in this file
 
 
+class MemberKind(StrEnum):
+    """How a board member who is not elected by voters gets the seat."""
+
+    APPOINTED = "appointed"  # named by an official, such as the Governor
+    EX_OFFICIO = "ex_officio"  # holds the seat by holding another office
+    STUDENT = "student"  # a student seat, chosen by students or their board
+    OTHER = "other"  # chosen some other way; say how in by
+
+
+# Maps Census publishes and DoPolitics already loads; no district_parts.
+CENSUS_MAPS = ("upper", "lower", "congressional")
+
+
 class Strict(BaseModel):
     """A misspelled or unknown field is an error instead of being ignored."""
 
@@ -109,6 +122,39 @@ class ActionLink(Strict):
     url: HttpsUrl
 
 
+class OtherMember(Strict):
+    """Seats on an elected body that voters do not fill.
+
+    DoPolitics shows one sentence per entry on the office tile, such as "The
+    board also has 3 members appointed by the Governor." Elected seats stay
+    counted in Office.seats.
+    """
+
+    count: int = Field(ge=1)
+    how: MemberKind
+    # Who chooses them, ready to show: "the Governor". Needed unless ex officio.
+    by: Text | None = None
+    # For ex officio seats, the office's title ready to show ("the Lieutenant
+    # Governor"), and its slug when that office is in this file.
+    title: Text | None = None
+    office: Slug | None = None
+    voting: bool
+    sources: list[HttpsUrl] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def check_kind(self) -> Self:
+        """Check that each kind of seat says who fills it."""
+        if self.how is MemberKind.EX_OFFICIO:
+            if self.title is None:
+                raise ValueError("ex officio members need the office's title")
+        else:
+            if self.by is None:
+                raise ValueError(f"{self.how} members need by: who chooses them")
+            if self.title is not None or self.office is not None:
+                raise ValueError("title and office are only for ex officio members")
+        return self
+
+
 class Office(Strict):
     """One elected office in the state."""
 
@@ -118,6 +164,9 @@ class Office(Strict):
     # Seats in each district, or in total when the office is statewide.
     seats: int = Field(ge=1)
     # The map that splits the office into districts; None means statewide.
+    # "upper" and "lower" are the legislature's Census maps, and
+    # "congressional" the state's current U.S. House districts (holders give
+    # the district number, "1"); district_parts never describe these.
     districts: Slug | None = None
     # Districts that elect a different number of seats, by district code.
     seats_by_district: dict[Text, Annotated[int, Field(ge=1)]] = {}
@@ -131,6 +180,9 @@ class Office(Strict):
     holders_from: HoldersFrom
     sources: list[HttpsUrl] = Field(min_length=1)
     actions: list[ActionLink] = []
+    # Appointed, ex officio and student seats on a body whose other seats
+    # voters elect.
+    other_members: list[OtherMember] = []
 
 
 class Photo(Strict):
@@ -313,16 +365,21 @@ class DistrictParts(Strict):
     # Or the state House districts it is made of (Montana's Public Service
     # Commission), as the lower chamber's map writes them.
     house_districts: list[Text] = []
+    # Or the state Senate districts (Kansas's State Board of Education), as
+    # the upper chamber's map writes them.
+    upper_districts: list[Text] = []
     sources: list[HttpsUrl] = Field(min_length=1)
 
     @model_validator(mode="after")
     def check_parts(self) -> Self:
         """Check that the district is made of one kind of part, each once."""
-        if bool(self.counties) == bool(self.house_districts):
+        kinds = [self.counties, self.house_districts, self.upper_districts]
+        if sum(bool(kind) for kind in kinds) != 1:
             raise ValueError(
-                f"district {self.district}: give counties or house_districts, not both"
+                f"district {self.district}: give one of counties, house_districts"
+                " or upper_districts"
             )
-        parts = self.counties or self.house_districts
+        parts = self.counties or self.house_districts or self.upper_districts
         if len(set(parts)) != len(parts):
             raise ValueError(f"district {self.district} lists a part more than once")
         return self
@@ -570,16 +627,29 @@ class StateFile(Strict):
         return self
 
     @model_validator(mode="after")
+    def check_other_members(self) -> Self:
+        """Check that ex officio seats name offices in this file."""
+        slugs = {office.slug for office in self.offices}
+        for office in self.offices:
+            for member in office.other_members:
+                if member.office is not None and member.office not in slugs:
+                    raise ValueError(
+                        f"{office.slug}: ex officio office {member.office} is not"
+                        " in this file"
+                    )
+                if member.office == office.slug:
+                    raise ValueError(f"{office.slug} cannot sit on itself ex officio")
+        return self
+
+    @model_validator(mode="after")
     def check_district_parts(self) -> Self:
         """Check that each map's lists cover its districts and never overlap."""
         offices = {office.slug: office for office in self.offices}
         maps = {office.districts for office in self.offices if office.districts}
         state_fips = STATE_FIPS.get(self.state)
         for map_slug, entries in self.district_parts.items():
-            if map_slug in ("upper", "lower"):
-                raise ValueError(
-                    f"district_parts {map_slug}: Census maps the legislature"
-                )
+            if map_slug in CENSUS_MAPS:
+                raise ValueError(f"district_parts {map_slug}: Census draws this map")
             if map_slug not in maps:
                 raise ValueError(f"no office here is elected from {map_slug}")
 
@@ -618,7 +688,8 @@ class StateFile(Strict):
                         current[entry.district] = entry
                 owner: dict[str, str] = {}
                 for entry in current.values():
-                    for part in entry.counties + entry.house_districts:
+                    parts = entry.counties + entry.house_districts
+                    for part in parts + entry.upper_districts:
                         if part in owner:
                             when = "" if day == date.min else f" on {day}"
                             raise ValueError(
