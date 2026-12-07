@@ -529,13 +529,34 @@ def test_the_legislature_s_maps_take_no_district_parts():
     data = with_parts([parts()])
     data["district_parts"] = {"upper": [parts()]}
 
-    assert "Census maps the legislature" in refusal(data)
+    assert "Census draws this map" in refusal(data)
+
+
+def test_the_congressional_map_takes_no_district_parts():
+    board = office(slug="board", category="board", districts="congressional")
+    data = state([board])
+    data["district_parts"] = {"congressional": [parts()]}
+
+    assert "Census draws this map" in refusal(data)
+
+
+def test_an_office_can_be_elected_by_congressional_district():
+    board = office(slug="board", category="board", districts="congressional")
+    seated = holder(office="board", district="3")
+
+    StateFile.model_validate(state([board], [seated]))
 
 
 def test_a_district_gives_counties_or_house_districts_not_both():
     both = parts(house_districts=["1"])
 
-    assert "counties or house_districts" in refusal(with_parts([both]))
+    assert "one of counties, house_districts" in refusal(with_parts([both]))
+
+
+def test_a_district_cannot_mix_counties_and_senate_districts():
+    both = parts(upper_districts=["001"])
+
+    assert "one of counties, house_districts" in refusal(with_parts([both]))
 
 
 def test_a_district_lists_each_part_once():
@@ -603,6 +624,77 @@ def test_a_district_can_be_made_of_house_districts():
     entries = [parts(counties=[], house_districts=["1", "2"])]
 
     StateFile.model_validate(with_parts(entries))
+
+
+def test_a_district_can_be_made_of_senate_districts():
+    entries = [parts(counties=[], upper_districts=["001", "002", "003", "004"])]
+
+    StateFile.model_validate(with_parts(entries))
+
+
+def test_two_districts_cannot_share_a_senate_district():
+    entries = [
+        parts(counties=[], upper_districts=["001", "002"]),
+        parts(district="2", counties=[], upper_districts=["002", "003"]),
+    ]
+
+    assert "002 is in districts 1 and 2" in refusal(with_parts(entries))
+
+
+def member(**changes):
+    """Valid appointed seats: three members named by the Governor."""
+    return {
+        "count": 3,
+        "how": "appointed",
+        "by": "the Governor",
+        "voting": True,
+        "sources": ["https://example.gov/board"],
+    } | changes
+
+
+def test_an_office_can_list_appointed_and_ex_officio_members():
+    governor = office(slug="governor", title="Governor")
+    board = office(
+        slug="board",
+        category="board",
+        other_members=[
+            member(),
+            member(
+                count=1,
+                how="ex_officio",
+                by=None,
+                title="the Governor",
+                office="governor",
+                voting=False,
+            ),
+        ],
+    )
+
+    StateFile.model_validate(state([governor, board]))
+
+
+def test_appointed_members_say_who_appoints_them():
+    board = office(other_members=[member(by=None)])
+
+    assert "need by: who chooses them" in refusal(state([board]))
+
+
+def test_ex_officio_members_need_the_office_title():
+    board = office(other_members=[member(how="ex_officio", by=None)])
+
+    assert "need the office's title" in refusal(state([board]))
+
+
+def test_only_ex_officio_members_name_an_office():
+    board = office(other_members=[member(title="the Governor")])
+
+    assert "only for ex officio members" in refusal(state([board]))
+
+
+def test_an_ex_officio_office_must_be_in_the_file():
+    seat = member(how="ex_officio", by=None, title="the Governor", office="governor")
+
+    assert "is not in this file" in refusal(state([office(other_members=[seat])]))
 
 
 def terms(**changes):
