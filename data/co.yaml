@@ -69,6 +69,15 @@
 #   6(1)). The statutes that create each of them were not read.
 #
 # Pass 2 (commissions and courts) added on 2026-12-05 from research/incoming/p2-batch02-co.md.
+# Pass 3 (elected boards) added on 2026-12-07 from research/incoming/p3-batch02-co.md:
+# the State Board of Education and the University of Colorado Regents. Left
+# out because they are appointed: the State Board of Land Commissioners
+# ("five persons to be appointed by the governor", Art. IX, Sec. 9(1)), the
+# CSU System Board of Governors and every other public university board
+# (C.R.S. Title 23), and the State Board for Community Colleges, which is
+# seated by congressional district but "appointed by the governor with the
+# consent of the senate" (C.R.S. 23-60-104(2)(a)(I)). The Regional
+# Transportation District board is elected but regional, not a state board.
 state: CO
 
 offices:
@@ -330,6 +339,125 @@ offices:
     actions:
       - label: Read Colorado Supreme Court opinions
         url: https://www.coloradojudicial.gov/supreme-court/opinions
+
+  # Pass 3 (elected boards) added on 2026-12-07 from
+  # research/incoming/p3-batch02-co.md. Both boards are party-nominated:
+  # "nominations for ... member of the state board of education, regent of
+  # the university of Colorado, ... may be made by primary election under
+  # section 1 - 4 - 101 or by assembly or convention" (C.R.S. 1-4-502(1),
+  # https://olls.info/crs/crs2026-title-01.pdf). Terms begin "on the second
+  # Tuesday of January next after their election" (C.R.S. 1-1-201), and the
+  # seats are "voted on at the general election immediately prior to the
+  # expiration of the regular terms for those offices" (C.R.S. 1-4-204).
+  #
+  # Districts: both boards seat one member from each of Colorado's current
+  # congressional districts, so they follow whatever U.S. House map is in
+  # force, today the 2021 plan: "On November 1, 2021, the court upheld the
+  # Independent Congressional Redistricting Commission's congressional
+  # redistricting plan." (https://redistricting.colorado.gov/, read
+  # 2026-12-07), with "minor map adjustments requested by the Colorado
+  # Secretary of State and county clerks, as approved by the Colorado Supreme
+  # Court on March 18, 2022"
+  # (https://redistricting.colorado.gov/content/congressional-final-approved).
+  # The certified 2026 abstract heads each board race with the same county
+  # lists as the 2024 U.S. House races. The at-large member of each board
+  # gives no district (statewide_seats).
+  #
+  # Every board's own site is closed to tools (www.cde.state.co.us and
+  # ed.cde.state.co.us by robots.txt, regents.cu.edu by the University's terms,
+  # which ban robots), and so is the Secretary of State since 2026-12-06
+  # (terms ban robots). Its pages cited here were read before it closed; those
+  # citations stay valid. Hand checks for both rosters are in the research
+  # notes.
+
+  # Const. Art. IX, Sec. 1(1): "Said board shall consist of a member from
+  # each congressional district of the state and, if the total number of such
+  # congressional districts is an even number, one additional member ... If
+  # the total number of congressional districts of the state is an even
+  # number, the additional member of said board shall be elected from the
+  # state at large." C.R.S. 22-2-105(1): "The state board of education
+  # consists of one member elected from each congressional district in the
+  # state and, if the total number of congressional districts of the state is
+  # an even number, one member elected from the state at large."
+  # 22-2-105(3): "members shall be elected for terms of six years." The 2026
+  # offices list: "State Board of Education | 1 | 6 Years | State Board of
+  # Education | 3 | 6 Years | State Board of Education | 7 | 6 Years".
+  #
+  # The at-large seat exists only while the district count is even (it lapsed
+  # 2002-2022 with 7 districts); with 8 districts today the board has 9
+  # members. Seat cycles (22-2-105(1)): 2026 = CD 1, 3, 7; 2028 = CD 5, 6 and
+  # at large; 2030 = CD 2, 4, 8. Vacancies go to "the vacancy committee of the
+  # party congressional central committee of the same political party as the
+  # vacating board member" (22-2-105.5(3)(a)), until the next regular
+  # election. Members serve "without compensation" and appoint the
+  # Commissioner of Education (Art. IX, Sec. 1). Duty: "to exercise general
+  # supervision over the public schools of the state" (22-2-106(1)(a)).
+  #
+  # Action link: CDE's own pages are closed, so the redistricting commission's
+  # congressional plan page (the board's districts) stands in (HTTP 200,
+  # 2026-12-07).
+  - slug: state-board-of-education
+    title: Member of the State Board of Education
+    category: board
+    seats: 1
+    districts: congressional
+    statewide_seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://olls.info/crs/crs2026-title-00.pdf
+      - https://olls.info/crs/crs2026-title-22.pdf
+      - https://www.coloradosos.gov/pubs/elections/vote/officeUpForElection.html
+    actions:
+      - label: See the congressional district maps that are also the board's districts
+        url: https://redistricting.colorado.gov/content/congressional-final-approved
+
+  # Const. Art. IX, Sec. 12: "There shall be nine regents of the university
+  # of Colorado who shall be elected in the manner prescribed by law for terms
+  # of six years each." C.R.S. 23-20-102 puts them in three groups of three:
+  # "At the general election held in 2022, and each six years thereafter,
+  # three regents shall be elected, one ... of the first congressional
+  # district; one ... of the fourth congressional district; and one ... of the
+  # eighth congressional district" ((2)(a)(II)); 1976 + 6n: CD 3, CD 5 and
+  # one "elected at large by the qualified electors of this state" ((2)(b));
+  # 2002 + 6n: CD 2, 6, 7 ((2)(c)(II)). So: 2026 = CD 2, 6, 7; 2028 = CD 1, 4,
+  # 8; 2030 = CD 3, 5 and at large. SB 22-013 moved the second at-large seat
+  # to CD 8 from 2022.
+  #
+  # "The board of regents has general supervision of the university and
+  # control and direction of all funds of and appropriations to the
+  # university" (C.R.S. 23-20-111); the Regents elect the university's
+  # president (Art. IX, Sec. 13). Vacancies: "The governor of the state shall
+  # fill all vacancies that may occur in the board of regents. The persons so
+  # appointed shall hold their offices until the next general election"
+  # (C.R.S. 23-20-105(1)).
+  #
+  # The CU Boulder 2026-27 catalog lists all nine regents by seat, for
+  # example "Elliott Hood – At large; term expires 2031" and "Nolbert Chavez
+  # – District 7; term expires 2027"
+  # (https://catalog.colorado.edu/about-cu-boulder/administration/, read
+  # 2026-12-07). regents.cu.edu is not cited: the University's terms ban
+  # robots. Action link: the Regents' agendas portal and regents.cu.edu are
+  # closed, so the congressional plan page stands in, as above.
+  - slug: university-of-colorado-regents
+    title: Regent of the University of Colorado
+    category: board
+    seats: 1
+    districts: congressional
+    statewide_seats: 1
+    ballot: party-nominated
+    selection: contested
+    term_years: 6
+    holders_from: curated
+    sources:
+      - https://olls.info/crs/crs2026-title-00.pdf
+      - https://olls.info/crs/crs2026-title-23.pdf
+      - https://catalog.colorado.edu/about-cu-boulder/administration/
+    actions:
+      - label: See the congressional district maps that are also the Regents' districts
+        url: https://redistricting.colorado.gov/content/congressional-final-approved
 
 holders:
   # Every date below is computed from Art. IV, Sec. 1(1) ("commencing on the
@@ -732,3 +860,373 @@ holders:
       - https://www.coloradojudicial.gov/sites/default/files/2026-02/SupremeCourt_Nominees_February2026.pdf
       - https://www.coloradojudicial.gov/system/files/opinions-2026-06/25SC53.pdf
       - https://www.coloradojudicial.gov/supreme-court/supreme-court-judges-and-staff
+
+  # State Board of Education and University of Colorado Regents (pass 3,
+  # 2026-12-07). Rows come from the Secretary of State's 2024 Biennial
+  # Abstract directory, PDF pages 7-8 ("Name Party Home City District Term"),
+  # read from a copy downloaded 2026-12-05, before the host closed. It gives
+  # each member's current term only as years, so term days are computed from
+  # C.R.S. 1-1-201 ("the second Tuesday of January next after their
+  # election"): 2021-01-12, 2023-01-10, 2025-01-14, 2027-01-12, 2029-01-09,
+  # 2031-01-14, 2033-01-11. Next elections are computed from C.R.S. 1-4-201
+  # ("on the Tuesday succeeding the first Monday of November in every even -
+  # numbered year") with each seat's cycle in the statute (see the offices):
+  # 2028-11-07, 2030-11-05, 2032-11-02. took_office_on is left out wherever
+  # no page read gives the first day: the 2018 and 2022 directories that
+  # would chain earlier terms are on the now-closed host (hand check).
+  #
+  # 2026 results: the certified statewide abstract, PDF pages 8 (Education)
+  # and 9 (Regents), read in a rendered page on 2026-12-04, certified
+  # 2026-11-27 ("Secretary of State Jena Griswold today certified the
+  # statewide 2026 General Election, making the results of the election
+  # official and final."). The re-elected members keep one row with a second
+  # term, 2027-01-12 to 2033-01-11 (computed). Party is the directory's "DEM"
+  # or "REP".
+
+  # 2024 directory: "Kathy Plomer DEM Broomfield At-large 2023-2029". The
+  # at-large seat was re-created in 2022 "for a six - year term"
+  # (22-2-105(1)).
+  - id: 6701b9be-7c1c-4c34-b7c8-e09c03f3c902
+    office: state-board-of-education
+    name: Kathy Plomer
+    party: Democrat
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2029-01-09
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+
+  # 2024 directory: "Lisa Escárcega DEM Denver 1 2021-2027". Re-elected,
+  # PDF page 8: "State Board of Education Member - Congressional District 1
+  # ... Lisa Escárcega (DEM) 246,459 82.49 %; Frederick Espinoza (REP) 46,520
+  # 15.57 %; Clayton Casciato (LBR) 5,794 1.94 %".
+  - id: 29d07b8e-1c42-4ca2-8084-7d423b891216
+    office: state-board-of-education
+    district: "1"
+    name: Lisa Escárcega
+    party: Democrat
+    terms:
+      - began_on: 2021-01-12
+        ends_on: 2027-01-12
+      - began_on: 2027-01-12
+        ends_on: 2033-01-11
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+
+  # 2024 directory: "Kathy Gebhardt DEM Boulder 2 2025-2031".
+  - id: e86b1978-0e33-475f-a1c6-4178a57a2344
+    office: state-board-of-education
+    district: "2"
+    name: Kathy Gebhardt
+    party: Democrat
+    terms:
+      - began_on: 2025-01-14
+        ends_on: 2031-01-14
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+
+  # 2024 directory: "Sherri M Wright REP Cortez 3 2025-2027", a remainder
+  # term after a 2024 vacancy. Her first day is not stated: she was named by
+  # the party vacancy committee in late 2024 (a lead only; CDE's release is on
+  # a closed host), and a remainder term need not start in January, so the
+  # first term has no began_on (hand check). Re-elected, PDF page 8: "State
+  # Board of Education Member - Congressional District 3 ... Sherri M Wright
+  # (REP) 166,317 50.92 %; Barb Clementi (DEM) 160,324 49.08 %".
+  - id: 1fd5c93d-00fd-4ddc-a508-9762fe12bbeb
+    office: state-board-of-education
+    district: "3"
+    name: Sherri M Wright
+    party: Republican
+    terms:
+      - ends_on: 2027-01-12
+      - began_on: 2027-01-12
+        ends_on: 2033-01-11
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+
+  # 2024 directory: "Kristi "KBB" Burton Brown REP Lone Tree 4 2025-2031".
+  - id: b5259db8-5e67-40d4-9ec4-012fb5ab1797
+    office: state-board-of-education
+    district: "4"
+    name: Kristi "KBB" Burton Brown
+    party: Republican
+    terms:
+      - began_on: 2025-01-14
+        ends_on: 2031-01-14
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+
+  # 2024 directory: "Steven J. Durham REP Colorado Springs 5 2023-2029".
+  - id: 3accf9d1-44f2-4901-8815-1eaf53ddddd6
+    office: state-board-of-education
+    district: "5"
+    name: Steven J. Durham
+    party: Republican
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2029-01-09
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+
+  # 2024 directory: "Rebecca McClellan DEM Centennial 6 2023-2029".
+  - id: 779018a9-8ded-474c-ad92-30790645842c
+    office: state-board-of-education
+    district: "6"
+    name: Rebecca McClellan
+    party: Democrat
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2029-01-09
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+
+  # 2024 directory: "Karla Esser DEM Lakewood 7 2021-2027". Re-elected, PDF
+  # page 8: "State Board of Education Member - Congressional District 7 ...
+  # Karla Esser (DEM) 218,966 59.97 %; Steve Barton (REP) 134,332 36.79 %;
+  # Ross Klopf (LBR) 11,798 3.23 %".
+  - id: df348dae-4f91-4571-a5d0-8fd172e485ba
+    office: state-board-of-education
+    district: "7"
+    name: Karla Esser
+    party: Democrat
+    terms:
+      - began_on: 2021-01-12
+        ends_on: 2027-01-12
+      - began_on: 2027-01-12
+        ends_on: 2033-01-11
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+
+  # 2024 directory: "Yazmin Navarro REP Johnstown 8 2025-2031". The CD 8
+  # seat was first filled in 2022 "for a two - year term" (22-2-105(1)).
+  - id: bd4a3eed-3eb2-451b-9170-76c1a57c6015
+    office: state-board-of-education
+    district: "8"
+    name: Yazmin Navarro
+    party: Republican
+    terms:
+      - began_on: 2025-01-14
+        ends_on: 2031-01-14
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+
+  # Regents: the 2024 directory rows, each confirmed by the CU Boulder
+  # 2026-27 catalog (https://catalog.colorado.edu/about-cu-boulder/administration/,
+  # read 2026-12-07), which lists the same nine regents in the same seats.
+  #
+  # 2024 directory: "Elliott Hood DEM Boulder At-large 2025-2031"; catalog:
+  # "Elliott Hood – At large; term expires 2031".
+  - id: 492a354a-3617-4844-a73f-a4d077127de5
+    office: university-of-colorado-regents
+    name: Elliott Hood
+    party: Democrat
+    terms:
+      - began_on: 2025-01-14
+        ends_on: 2031-01-14
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://catalog.colorado.edu/about-cu-boulder/administration/
+
+  # 2024 directory: "Wanda L. James DEM Denver 1 2023-2029"; catalog: "Wanda
+  # James – District 1; term expires 2029".
+  - id: a2813ed2-e243-4947-8798-eaa28fb74e79
+    office: university-of-colorado-regents
+    district: "1"
+    name: Wanda L. James
+    party: Democrat
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2029-01-09
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://catalog.colorado.edu/about-cu-boulder/administration/
+
+  # 2024 directory: "Callie Rennison DEM Superior 2 2021-2027"; catalog:
+  # "Callie Rennison – District 2; term expires 2027". She was not on the 2026
+  # ballot; Edie Hooton succeeds her (next row).
+  - id: 487ff9c7-7cf1-4878-ba10-614d210c212c
+    office: university-of-colorado-regents
+    district: "2"
+    name: Callie Rennison
+    party: Democrat
+    terms:
+      - began_on: 2021-01-12
+        ends_on: 2027-01-12
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://catalog.colorado.edu/about-cu-boulder/administration/
+
+  # Holder-elect. PDF page 9: "Regent of the University of Colorado -
+  # Congressional District 2 ... Marty Neilson (REP) 92,005 25.94 %; Edie
+  # Hooton (DEM) 250,766 70.70 %; Richard Friend (LBR) 11,939 3.37 %". Dates
+  # computed from C.R.S. 1-1-201; next election from the 2002 + 6n cycle
+  # (23-20-102(2)(c)(II)).
+  # Id: Open States' retired Edie-Hooton-55c2b573-abb5-4055-b2d2-0a3a9318f27f.yml
+  # (lower house, District 10, Boulder, ended 2023-01-09), matched by name and
+  # home area only. No official page read says the regent-elect is the former
+  # representative (hand check). Reused as for Bethel in Georgia (Joe,
+  # 2026-12-05).
+  - id: 55c2b573-abb5-4055-b2d2-0a3a9318f27f
+    office: university-of-colorado-regents
+    district: "2"
+    name: Edie Hooton
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+        ends_on: 2033-01-11
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+
+  # 2024 directory: "Ray Scott REP Grand Junction 3 2025-2031"; catalog: "Ray
+  # Scott – District 3; term expires 2031".
+  # Id: Open States' retired Ray-Scott-01d42abe-6bf4-4e30-b58c-a52a29b8c809.yml
+  # (upper house, District 7, ended 2023-01-09), matched by name and home area
+  # (Grand Junction) only; hand check, as for Hooton.
+  - id: 01d42abe-6bf4-4e30-b58c-a52a29b8c809
+    office: university-of-colorado-regents
+    district: "3"
+    name: Ray Scott
+    party: Republican
+    terms:
+      - began_on: 2025-01-14
+        ends_on: 2031-01-14
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://catalog.colorado.edu/about-cu-boulder/administration/
+
+  # 2024 directory: "Frank McNulty REP Highlands Ranch 4 2023-2029"; catalog:
+  # "Frank McNulty – District 4; term expires 2029".
+  # Id: Open States' retired Frank-McNulty-51266e93-ad44-4510-832d-278edae338da.yml
+  # (lower house, District 43, 2011-2014), matched by name and home area
+  # (Highlands Ranch) only; hand check, as for Hooton.
+  - id: 51266e93-ad44-4510-832d-278edae338da
+    office: university-of-colorado-regents
+    district: "4"
+    name: Frank McNulty
+    party: Republican
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2029-01-09
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://catalog.colorado.edu/about-cu-boulder/administration/
+
+  # 2024 directory: "Ken Montera REP Colorado Springs 5 2025-2031"; catalog:
+  # "Ken Montera – District 5; term expires 2031". A lead says he was first
+  # appointed to a vacancy in December 2021; the Governor's release is on a
+  # host that refused (hand check), so no took_office_on.
+  - id: dc75a43e-c5c2-4b9d-b331-c27ca0ded33d
+    office: university-of-colorado-regents
+    district: "5"
+    name: Ken Montera
+    party: Republican
+    terms:
+      - began_on: 2025-01-14
+        ends_on: 2031-01-14
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://catalog.colorado.edu/about-cu-boulder/administration/
+
+  # 2024 directory: "Ilana Spiegel DEM Englewood 6 2021-2027"; the catalog
+  # writes "Ilana Dubin Spiegel – District 6; term expires 2027"; the ballot
+  # spelling is kept. Re-elected, PDF page 9: "Regent of the University of
+  # Colorado - Congressional District 6 ... Veanessa Burbage (REP) 93,650
+  # 32.68 %; Ilana Spiegel (DEM) 180,556 63.01 %; Joe Johnson (LBR) 12,358
+  # 4.31 %".
+  - id: e31d8084-8143-4877-8972-5c33fa415a46
+    office: university-of-colorado-regents
+    district: "6"
+    name: Ilana Spiegel
+    party: Democrat
+    terms:
+      - began_on: 2021-01-12
+        ends_on: 2027-01-12
+      - began_on: 2027-01-12
+        ends_on: 2033-01-11
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+      - https://catalog.colorado.edu/about-cu-boulder/administration/
+
+  # 2024 directory: "Nolbert Chavez DEM Lakewood 7 2021-2027"; catalog:
+  # "Nolbert Chavez – District 7; term expires 2027". Re-elected, PDF page 9:
+  # "Regent of the University of Colorado - Congressional District 7 ... Paul
+  # Mueller (REP) 140,099 38.55 %; Nolbert Chavez (DEM) 208,164 57.28 %;
+  # BetteRose Ryan (LBR) 15,125 4.16 %".
+  - id: 59783a17-9d64-408f-931e-c5037be85fa4
+    office: university-of-colorado-regents
+    district: "7"
+    name: Nolbert Chavez
+    party: Democrat
+    terms:
+      - began_on: 2021-01-12
+        ends_on: 2027-01-12
+      - began_on: 2027-01-12
+        ends_on: 2033-01-11
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      - https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+      - https://catalog.colorado.edu/about-cu-boulder/administration/
+
+  # 2024 directory: "Mark VanDriel REP Greeley 8 2023-2029"; catalog: "Mark
+  # VanDriel – District 8; term expires 2029". The CD 8 regent seat was first
+  # filled at the 2022 election (23-20-102(2)(a)(II)), so this term is the
+  # seat's first and his first day is its first day (computed, 1-1-201).
+  - id: e40d5567-beba-4198-afe9-ea2105b2fbf5
+    office: university-of-colorado-regents
+    district: "8"
+    name: Mark VanDriel
+    party: Republican
+    took_office_on: 2023-01-10
+    terms:
+      - began_on: 2023-01-10
+        ends_on: 2029-01-09
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.coloradosos.gov/pubs/elections/Results/2024/2024BiennialAbstract.pdf
+      - https://catalog.colorado.edu/about-cu-boulder/administration/
