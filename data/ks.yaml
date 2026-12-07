@@ -434,6 +434,8 @@ offices:
       - https://www.ksrevisor.gov/statutes/chapters/ch20/020_001_0001.html
       - https://klrd.gov/2026/03/02/briefing-book-2026-kansas-school-finance-system-overview/
       - https://klrd.gov/2025/05/22/legislative-highlights-2025/
+      # Duty source added 2026-12-07 for DoPolitics, to which klrd.gov's robots.txt now answers HTTP 403: K.S.A. 60-2101 (https://www.ksrevisor.gov/statutes/chapters/ch60/060_021_0001.html: "The supreme court shall have jurisdiction to correct, modify, vacate or reverse any act, order or judgment of a district court or court of appeals in order to assure that any such act, order or judgment is just, legal and free of abuse."), read 2026-12-07.
+      - https://www.ksrevisor.gov/statutes/chapters/ch60/060_021_0001.html
       - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
 
 holders:

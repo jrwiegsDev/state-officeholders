@@ -380,6 +380,8 @@ offices:
       - https://www.azcourts.gov/AZ-Supreme-Court
       - https://www.azleg.gov/ars/12/00101.htm
       - https://www.azleg.gov/const/6/4.htm
+      # Duty source added 2026-12-07 for DoPolitics, which sees azleg.gov constitution pages only as a script shell: https://www.azcourts.gov/guidetoazcourts/Appellate-Courts ("The Supreme Court’s primary judicial duties under Article VI § 5 of the Arizona Constitution are to review appeals and to provide rules of procedure for all the courts in Arizona."), read 2026-12-07.
+      - https://www.azcourts.gov/guidetoazcourts/Appellate-Courts
       - https://www.azleg.gov/const/6/37.htm
       - https://www.azleg.gov/const/6/38.htm
       - https://www.azleg.gov/const/6/3.htm

@@ -359,6 +359,8 @@ offices:
     sources:
       - https://psc.alabama.gov/about-us/
       - https://alaleg.gov/code-of-alabama?section=37-1-3
+      # Duty source added 2026-12-07 for DoPolitics, which sees the alaleg.gov Code page only as a script shell: https://psc.alabama.gov/electricity/ ("The Electricity Policy Division is responsible for regulatory oversight of rates and services of electric investor-owned utilities (IOU) in the state, as prescribed in Title 37, Code of Alabama, 1975, as amended."), read 2026-12-07.
+      - https://psc.alabama.gov/electricity/
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
       - https://www.sos.alabama.gov/sites/default/files/05-29-2026/GOP%20Results.xlsx
       - https://governor.alabama.gov/newsroom/2026/06/governor-ivey-announces-public-service-commission-appointments/

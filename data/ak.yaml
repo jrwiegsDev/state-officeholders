@@ -75,6 +75,8 @@ offices:
       # Duty sources added 2026-12-05 for DoPolitics: the office's regulations page (state agencies' adopted regulations are filed and published by the Lieutenant Governor) and notaries page (the Lieutenant Governor commissions notaries).
       - https://ltgov.alaska.gov/information/regulations/
       - https://ltgov.alaska.gov/notaries-public/
+      # Duty source added 2026-12-07 for DoPolitics, whose fetch of ltgov.alaska.gov fails TLS even with certifi: https://www.elections.alaska.gov/petitions-and-ballot-measures/the-process/ ("A three member initiative committee files an initiative petition with the lieutenant governor" and "Within 60 calendar days after receipt, the lieutenant governor notifies the initiative committee if the application is denied or certified."), read 2026-12-07.
+      - https://www.elections.alaska.gov/petitions-and-ballot-measures/the-process/
     actions:
       # Loaded 2026-12-04 with the heading "Voter Information Lookup".
       - label: Look up your voter registration
@@ -202,6 +204,8 @@ offices:
     holders_from: curated
     sources:
       - https://ltgov.alaska.gov/information/alaskas-constitution/
+      # Duty source added 2026-12-07 for DoPolitics, whose fetch of ltgov.alaska.gov fails TLS even with certifi: https://courts.alaska.gov/admin/docs/profile.pdf (Profile of the Alaska Court System 2026; its structure chart: "Supreme Court Final appellate jurisdiction in civil and criminal cases Hears all appeals from Superior Court decisions in civil cases"; and "The Chief Justice of the Alaska Supreme Court is the administrative head of the Alaska Court System."), read 2026-12-07.
+      - https://courts.alaska.gov/admin/docs/profile.pdf
       - https://ajc.alaska.gov/retention/retlaw.html
       - https://ajc.alaska.gov/retention/current2026.html
       - https://courts.alaska.gov/main/ctinfo.htm

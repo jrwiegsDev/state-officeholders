@@ -413,6 +413,9 @@ offices:
       - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-399
       - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf
       - https://www.courts.michigan.gov/courts/supreme-court/about-msc/
+      # Duty sources added 2026-12-07 for DoPolitics, which sees the court's about page only as a script shell: MCL 600.215 (https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-215: "The supreme court has jurisdiction and power over: ... any case brought before it for review in accordance with the court rules promulgated by the supreme court.") and MCL 600.223 (https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-223: "The supreme court has authority to promulgate and amend general rules governing practices and procedure in the supreme court and all other courts of record"), both read 2026-12-07.
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-215
+      - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-223
       - https://detroitmi.gov/sites/detroitmi.localhost/files/2026-11/offsumDetroit110326.pdf
     actions:
       - label: Search Michigan Supreme Court cases, opinions and orders
