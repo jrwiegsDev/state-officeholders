@@ -456,6 +456,9 @@ offices:
       - https://www.legis.iowa.gov/docs/code/46.22.pdf
       - https://www.legis.iowa.gov/docs/code/46.17.pdf
       - https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf
+      # Duty sources added 2026-12-07 for DoPolitics, whose 25 MB cap the Red Book PDF exceeds: Code 602.4102 (https://www.legis.iowa.gov/docs/code/602.4102.pdf: "The supreme court has appellate jurisdiction only in cases in chancery, and constitutes a court for the correction of errors at law. The jurisdiction of the supreme court is coextensive with the state.") and Code 602.4201 (https://www.legis.iowa.gov/docs/code/602.4201.pdf: "The supreme court may prescribe all rules of pleading, practice, evidence, and procedure, and the forms of process, writs, and notices, for all proceedings in all courts of this state"), both read 2026-12-07.
+      - https://www.legis.iowa.gov/docs/code/602.4102.pdf
+      - https://www.legis.iowa.gov/docs/code/602.4201.pdf
 
 holders:
   # Term dates are computed from the rules quoted at the top (Art. IV, Sec.

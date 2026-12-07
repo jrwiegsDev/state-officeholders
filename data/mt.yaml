@@ -518,6 +518,8 @@ offices:
       - https://psc.mt.gov/About-Us/What-We-Do
       - https://psc.mt.gov/About-Us/Commissioners/
       - https://psc.mt.gov/Consumers/How-The-PSC-Can-Help
+      # Duty source added 2026-12-07 for DoPolitics, whose fetch of psc.mt.gov fails TLS even with certifi: MCA 69-3-102 (https://mca.legmt.gov/bills/mca/title_0690/chapter_0030/part_0010/section_0020/0690-0030-0010-0020.html: "The commission is hereby invested with full power of supervision, regulation, and control of such public utilities"), read 2026-12-07.
+      - https://mca.legmt.gov/bills/mca/title_0690/chapter_0030/part_0010/section_0020/0690-0030-0010-0020.html
     actions:
       # Loaded 2026-12-05 (HTTP 200): "This form is for requesting assistance
       # with a consumer issue pertaining to a utility regulated by the

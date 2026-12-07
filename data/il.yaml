@@ -93,6 +93,8 @@ offices:
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con5.htm
       - https://illinoiscomptroller.gov/
+      # Duty source added 2026-12-07 for DoPolitics, to which illinoiscomptroller.gov answered HTTP 500: https://www.illinois.gov/government/executive-branch.html ("The Comptroller is designated by law as the state's chief fiscal control officer and is responsible for the legal, efficient, and effective operations of state government."), read 2026-12-07.
+      - https://www.illinois.gov/government/executive-branch.html
     actions:
       # "This application allows taxpayers to learn whether they can claim an
       # uncashed check worth more than $5, issued within the last ten years."
