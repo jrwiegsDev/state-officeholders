@@ -858,3 +858,26 @@ holders:
       - https://elections.clarkcountynv.gov/electionresultsTV/results.aspx
       - https://www.leg.state.nv.us/Division/Research/Documents/Directory2017.pdf
       - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_Ongoing.pdf
+
+openstates_overrides:
+  # Nevada: two resignations Open States missed. Its 2026-11-19 legislators update seated the members elected
+  # 2026-11-03 but still lists Nicole Cannizzaro (SD6) and Selena Torres-Fossett (AD3, file "Selena Torres"). since
+  # is the resignation day the Legislature's "Current" roster prints for each (no resignation letter was read, so
+  # if one took effect at the end of the day the first vacant day is a day later). Both seats are filled by Clark
+  # County appointment (lead, Const. Art. 4, Sec. 12); none yet on 2026-12-07. The other 61 seats match Open States.
+  - office: state-senate
+    district: "6"
+    kind: vacant
+    since: 2026-11-20
+    sources:
+      - url: https://www.leg.state.nv.us/App/Legislator/A/Senate/Current
+        quote: "Vacant No. 6 Clark (Part) Senator Nicole Cannizzaro resigned from the Senate on November 20th, 2026."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "3"
+    kind: vacant
+    since: 2026-11-16
+    sources:
+      - url: https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current
+        quote: "Vacant No. 3 Clark (Part) Assemblymember Selena Torres-Fossett resigned from the Assembly on November 16th, 2026."
+        read_on: 2026-12-07

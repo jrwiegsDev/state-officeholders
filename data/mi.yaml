@@ -251,12 +251,19 @@ offices:
   # senator for terms or partial terms that combined total more than 12
   # years" (Art. IV, Sec. 54).
   #
-  # District 35: the Manual 2025-2026 lists "Vacant State Senator" (p. 183)
-  # and the Senate's site has an "Interim District 35" office
-  # (https://senate.michigan.gov/senators/interim-district-35/). Open States
-  # lists Chedrick Greene in District 35 from 2026-05-21 (checked
-  # 2026-12-04), from Ballotpedia, Wikipedia and senatedems.com. Whether a
-  # special election filled the seat in 2026 was not researched (hand check).
+  # District 35: Chedrick Greene has held the seat since 2026-05-21, as Open
+  # States says. Senate Journal No. 46 of that day prints the Board of State
+  # Canvassers' certificate ("Chedrick Greene was duly elected State Senator
+  # for the partial term ending January 1, 2027", from the May 5, 2026
+  # special) and his oath ("A swearing in was conducted for Senator Greene,
+  # who took and subscribed to the Constitutional Oath of Office"), read
+  # 2026-12-07 at
+  # https://www.legislature.mi.gov/documents/2025-2026/journal/Senate/htm/2026-SJ-05-21-046.htm.
+  # The Legislature's list shows "Chedrick Greene Senate District 35"
+  # (https://www.legislature.mi.gov/Legislature/Legislators, read 2026-12-07).
+  # The Manual 2025-2026's "Vacant State Senator" (p. 183) and the Senate's
+  # "Interim District 35" page
+  # (https://senate.michigan.gov/senators/interim-district-35/) are stale.
   #
   # Open States writes all 38 districts as plain numbers, 1 to 38, so no
   # district_names are needed.

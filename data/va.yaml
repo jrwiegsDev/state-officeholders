@@ -358,3 +358,38 @@ holders:
       - https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/EXECUTIVE-ORDER-ONE_1.17.pdf
       - https://www.governor.virginia.gov/executive-actions/
       - https://enr.elections.virginia.gov/results/public/virginia/2025-November-General
+
+openstates_overrides:
+  # Virginia, House District 20: Sonia Vásquez Luna won the 2026-11-03 special election, and her House profile reads
+  # "Member Since: November 5, 2026", so since is that day. A special-election winner's term "shall commence as soon
+  # as he shall qualify" (§ 24.2-201, https://law.lis.virginia.gov/vacode/24.2-201/, quoted at the state-house
+  # office above) and runs to 2028-01-12, so no until. The results data reads "isOfficialResults": true,
+  # "publishDate": "2026-12-07T18:16:05Z" (taken as certification; the signed certificate is unread). Open States
+  # ended Michelle E. Maldonado's lower 20 role 2026-06-03 and lists no one; it has no person file for Vásquez Luna
+  # (two committee files name her with no person_id), so her id is new. Name as the House writes it; the results
+  # print "Sonia Ruth Vasquez Luna". The other 139 seats match Open States (checked 2026-12-07).
+  - office: state-house
+    district: "20"
+    kind: holder
+    since: 2026-11-05
+    person:
+      id: 9bb986cc-5725-4438-b273-94bbd693d3dc
+      name: Sonia Vásquez Luna
+      party: Democratic
+      contacts:
+        phone: "(804) 698-1020"
+        office_address: "General Assembly Building, 201 North 9th Street, Richmond, Virginia 23219, Room 921"
+        email: DelSVasquezLuna@house.virginia.gov
+    sources:
+      - url: https://house.vga.virginia.gov/members/H0408
+        quote: "Sonia Vásquez Luna 20th District D - County of Prince William (part); Cities of Manassas and Manassas Park Member Since: November 5, 2026"
+        read_on: 2026-12-07
+      - url: https://house.vga.virginia.gov/members/H0408
+        quote: "Room Number: 921 ... Office: (804) 698-1020 Email Address: DelSVasquezLuna@house.virginia.gov"
+        read_on: 2026-12-07
+      - url: https://house.vga.virginia.gov/members
+        quote: "Vásquez Luna, Sonia Capitol Office: 921 District: 20 ... Capitol Phone: (804) 698-1020"
+        read_on: 2026-12-07
+      - url: https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General/data
+        quote: "Sonia Ruth Vasquez Luna 16825; Nathaniel \"Nate\" Fritzen 7150; Write-In 54"
+        read_on: 2026-12-07

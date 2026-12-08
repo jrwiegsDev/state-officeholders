@@ -424,3 +424,67 @@ photo_terms:
     terms_url: https://www.nysenate.gov/copyright-policy
     quote: "Text, Pictures and Graphics, Third-Party submissions, Senate Seal and Logo, and Senate generated Video on Senate websites are licensed under a Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License."
     read_on: 2026-12-06
+
+openstates_overrides:
+  # New York, Senate District 35: Majority Leader Andrea Stewart-Cousins died; the Governor's statement is dated
+  # November 27, 2026 and her Senate page reads "Served from January 1, 2007 - November 27, 2026". since is
+  # 2026-11-28, the first day after her last day served (Joe, 2026-12-07; no official page gives the hour). Open
+  # States still lists her. No until: if she was re-elected on 2026-11-03, Public Officers Law § 42(3) has the
+  # Governor proclaim a special election, so the seat may stay vacant past 2027-01-01 (the 2026 winner and any
+  # proclamation are hand checks).
+  - office: state-senate
+    district: "35"
+    kind: vacant
+    since: 2026-11-28
+    sources:
+      - url: https://www.nysenate.gov/senators/andrea-stewart-cousins
+        quote: "former New York State Senator Andrea Stewart-Cousins Served from January 1, 2007 - November 27, 2026 ... This Senator is no longer serving in the New York State Senate."
+        read_on: 2026-12-07
+      - url: https://www.nysenate.gov/district/35
+        quote: "NY Senate District 35 Vacant Senatorial Seat"
+        read_on: 2026-12-07
+      - url: https://www.governor.ny.gov/news/statement-governor-kathy-hochul-passing-senate-majority-leader-andrea-stewart-cousins
+        quote: "Statement from Governor Kathy Hochul on the Passing of Senate Majority Leader Andrea Stewart-Cousins ... November 27, 2026"
+        read_on: 2026-12-07
+  # Senate District 12 (Joe's option A, 2026-12-07): Mike Gianaris served to 2026-08-10, so the seat is vacant from
+  # 2026-08-11. No special election can fill it: the vacancy came after April 1 of the term's last year (§ 42(4)(b),
+  # quoted below), and the NYC Board of Elections lists none for 2026 (https://www.vote.nyc/page/election-results-summary,
+  # read 2026-12-07). Aber Kawas won the 2026-11-03 general for the term that begins 2027-01-01 ("The political year
+  # and legislative term shall begin on the first day of January", Art. XIII, Sec. 4, quoted at the top of this file),
+  # so the seat is vacant until then and his from then. The Senate's site already lists him as "New York State
+  # Senator", but no oath is recorded (hand check). Open States ended Gianaris 2026-08-07 and lists no one.
+  - office: state-senate
+    district: "12"
+    kind: vacant
+    since: 2026-08-11
+    until: 2027-01-01
+    sources:
+      - url: https://www.nysenate.gov/senators/michael-gianaris
+        quote: "Served from January 1, 2011 – August 10, 2026"
+        read_on: 2026-12-07
+      - url: https://www.nysenate.gov/legislation/laws/PBO/42
+        quote: "A special election shall not be held to fill a vacancy in the office of state senator or in the office of member of assembly, unless the vacancy occurs before the first day of April of the last year of the term of office ..."
+        read_on: 2026-12-07
+  # Kawas has no Open States file (no hit for "kawas" in data/ny), so his id is new. Contacts: the Albany office on
+  # his Senate contact page.
+  - office: state-senate
+    district: "12"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 9764c2ac-9a34-4980-bfd9-6bb355fe0b7b
+      name: Aber Kawas
+      party: Democratic
+      contacts:
+        phone: "(518) 455-3486"
+        office_address: "Capitol Building, Room 427, Albany, NY 12247"
+    sources:
+      - url: https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00001700012Crossover%20State%20Senator%2012th%20Senatorial%20District%20Recap.csv
+        quote: "Aber Kawas (Democratic) 49,489 ... Han-Khon To (Republican) 16,821 ... We certify this statement to be correct ... on Tuesday, December 1, 2026."
+        read_on: 2026-12-07
+      - url: https://www.nysenate.gov/senators/aber-kawas
+        quote: "New York State Senator Aber Kawas ( D ) 12th Senate District"
+        read_on: 2026-12-07
+      - url: https://www.nysenate.gov/senators/aber-kawas/contact
+        quote: "Albany Office Capitol Building, Room 427 Albany, NY 12247 Phone: (518) 455-3486"
+        read_on: 2026-12-07

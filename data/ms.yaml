@@ -1348,3 +1348,25 @@ district_parts:
                  "28143", "28145", "28155", "28159", "28161"]
       sources:
         - https://billstatus.ls.state.ms.us/documents/20262E/html/HB/0001-0099/HB0001SG.htm
+
+openstates_overrides:
+  # Mississippi, Senate District 33: vacant, but Open States still lists Jeff Tate (upper 33 from 2020-01-07, no
+  # end_date). since is a "no later than" date: the Senate roster dated November 17, 2026 is the first page read that
+  # shows the seat vacant. Tate last voted 2026-07-15 ("Yeas--Barnett, Barrett, ... Sparks, Tate, Taylor, ..." on
+  # S.B. 2001, https://billstatus.ls.state.ms.us/20261E/pdf/votes/senate/0010005.pdf, read 2026-12-07), so the true
+  # day lies between. Why and when he left is on no official page read (hand check). The other 173 seats match Open
+  # States; SD34 and HD70 and HD77 are vacant too, but Open States already lists no one there.
+  - office: state-senate
+    district: "33"
+    kind: vacant
+    since: 2026-11-17
+    sources:
+      - url: https://billstatus.ls.state.ms.us/members/s_roster.pdf
+        quote: "Vacant District 33 Clarke, Lauderdale ... Updated November 17, 2026"
+        read_on: 2026-12-07
+      - url: https://www.legislature.ms.gov/member/?fiscalyear=26&chamber=S
+        quote: "Vacant ... District 33"
+        read_on: 2026-12-07
+      - url: https://billstatus.ls.state.ms.us/20262E/pdf/votes/senate/0020004.pdf
+        quote: "Vacancies--2."
+        read_on: 2026-12-07

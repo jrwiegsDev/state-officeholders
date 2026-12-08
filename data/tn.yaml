@@ -528,3 +528,42 @@ holders:
     sources:
       - https://www.electionsshelbytn.gov/wp-content/uploads/2026/08/Shelby-County-Election-Commission-8.6.2026-Tabulation-of-Votes-Recorded-FINAL.pdf
       - https://loudoncountyvotes.com/archives/2026/August_2026_OfficialResults_SummaryReport.pdf
+
+openstates_overrides:
+  # Tennessee, 2026-11-03: legislators' terms run "from the day of the general election" (Art. II, Sec. 3, as quoted
+  # at the state-house office above from the Blue Book reprint, a hand check), so members elected 2026-11-03 took
+  # office that day; since is computed from that rule. Open States still lists the 2025-26 members (last Tennessee legislator scrape
+  # 2026-10-22), and the General Assembly's roster is closed to tools (capitol.tn.gov robots.txt "User-agent: * /
+  # Disallow: /"), so only seats settled by an open certified county canvass are here. Shelby County's certification
+  # (scanned, read by OCR 2026-12-07; names to confirm by eye, hand check) covers both: "CERTIFICATION OF ELECTION
+  # RESULTS FOR THE STATE AND FEDERAL GENERAL ELECTION HELD NOVEMBER 3, 2026 ... electing ... Tennessee House of
+  # Representatives Districts 83, 84, 85, 86, 87, 88, 91, 93, 95, 96, 97, 98, and 99, and that we have canvassed the
+  # returns ... this 22nd day of November, 2026." (page 38). Only the two firm seats, where the winner was the only
+  # candidate, are written (Joe, 2026-12-07); House 59, 93, 97 and Senate 5 wait for the roster or state canvass
+  # (hand checks). No contacts: the only roster that prints them is closed. Neither winner has an Open States file.
+  # HD84: Open States ended Joe Towns 2026-08-31 and lists no one.
+  - office: state-house
+    district: "84"
+    kind: holder
+    since: 2026-11-03
+    person:
+      id: 6fd5c616-0a36-46a3-b806-1ddbea99b97c
+      name: Matthew Szalaj
+      party: Democratic
+    sources:
+      - url: https://www.electionsshelbytn.gov/wp-content/uploads/2026/11/Cert-Results-Nov-3-2026-Election-.pdf
+        quote: "Tennessee House of Representatives District 84 / 1 Matthew Szalaj - Democratic | 10,903 / Total Votes | 10,903"
+        read_on: 2026-12-07
+  # HD96: Open States still lists Gabby Salinas; Telisa Franklin was the only candidate.
+  - office: state-house
+    district: "96"
+    kind: holder
+    since: 2026-11-03
+    person:
+      id: 4197dc9a-067b-43f7-ac04-3ca12937eaf8
+      name: Telisa Franklin
+      party: Democratic
+    sources:
+      - url: https://www.electionsshelbytn.gov/wp-content/uploads/2026/11/Cert-Results-Nov-3-2026-Election-.pdf
+        quote: "Tennessee House of Representatives District 96 / 1 Telisa Franklin - Democratic | 14,951 / Total Votes | 14,951"
+        read_on: 2026-12-07
