@@ -1103,3 +1103,131 @@ def test_override_contacts_check_email_and_links():
     assert "website" in refusal(
         with_overrides([override(kind="holder", person=bad_site)])
     )
+
+
+# Official map files for a body's own map.
+
+
+def district_map(**changes):
+    """A valid map file entry for the court's map."""
+    return {
+        "url": "https://maps.example.gov/court-districts.zip",
+        "format": "shapefile-zip",
+        "code_field": "DISTRICT",
+        "source": {
+            "url": "https://maps.example.gov/court",
+            "quote": "Download the official court district shapefile",
+            "read_on": "2026-12-08",
+        },
+    } | changes
+
+
+def with_maps(entries, holders=(), map_slug="supreme-court"):
+    """A state file with the court and the given map entries."""
+    data = state([court()], holders)
+    data["district_maps"] = {map_slug: list(entries)}
+    return data
+
+
+def justice(district="1", **changes):
+    """A holder of a seat on the court."""
+    return holder(office="supreme-court", district=district, party=None, **changes)
+
+
+def test_a_district_map_loads():
+    loaded = StateFile.model_validate(with_maps([district_map()]))
+
+    entry = loaded.district_maps["supreme-court"][0]
+    assert entry.code_field == "DISTRICT"
+    assert entry.layer is None
+
+
+def test_a_district_map_can_name_its_layer_and_districts():
+    named = district_map(
+        layer="Court_2021", names={"1": "First Supreme Court District"}
+    )
+
+    loaded = StateFile.model_validate(with_maps([named]))
+
+    entry = loaded.district_maps["supreme-court"][0]
+    assert entry.layer == "Court_2021"
+    assert entry.names["1"] == "First Supreme Court District"
+
+
+def test_a_redistricting_adds_a_dated_map():
+    later = district_map(takes_effect_on="2029-01-02")
+
+    loaded = StateFile.model_validate(with_maps([district_map(), later]))
+
+    assert len(loaded.district_maps["supreme-court"]) == 2
+
+
+def test_a_map_is_listed_once_per_day():
+    message = refusal(with_maps([district_map(), district_map()]))
+
+    assert "district_maps supreme-court lists a map twice" in message
+
+
+def test_a_district_map_must_be_a_zipped_shapefile():
+    assert "format" in refusal(with_maps([district_map(format="geojson")]))
+
+
+def test_a_district_map_needs_its_code_field_and_source():
+    no_field = district_map()
+    del no_field["code_field"]
+    no_source = district_map()
+    del no_source["source"]
+
+    assert "code_field" in refusal(with_maps([no_field]))
+    assert "source" in refusal(with_maps([no_source]))
+
+
+def test_a_district_map_must_use_https():
+    plain = district_map(url="http://maps.example.gov/court.zip")
+
+    assert "url" in refusal(with_maps([plain]))
+
+
+def test_district_map_names_use_whole_number_codes():
+    padded = district_map(names={"01": "First District"})
+
+    assert "names" in refusal(with_maps([padded]))
+
+
+def test_census_maps_take_no_district_map():
+    message = refusal(with_maps([district_map()], map_slug="upper"))
+
+    assert "district_maps upper: Census draws this map" in message
+
+
+def test_a_district_map_needs_an_office_elected_from_it():
+    message = refusal(with_maps([district_map()], map_slug="regents"))
+
+    assert "no office here is elected from regents" in message
+
+
+def test_a_map_has_district_parts_or_a_district_map_not_both():
+    data = with_maps([district_map()])
+    data["district_parts"] = {"supreme-court": [parts()]}
+
+    message = refusal(data)
+
+    assert "supreme-court: give district_parts or district_maps, not both" in message
+
+
+def test_holders_on_a_mapped_body_write_whole_number_districts():
+    loaded = StateFile.model_validate(with_maps([district_map()], [justice("2")]))
+
+    assert loaded.holders[0].district == "2"
+
+
+def test_a_mapped_body_refuses_a_lettered_district():
+    message = refusal(with_maps([district_map()], [justice("2A")]))
+
+    assert "district 2A is not a whole number written unpadded" in message
+
+
+def test_a_mapped_body_refuses_a_padded_district():
+    message = refusal(with_maps([district_map()], [justice("02")]))
+
+    assert "district 02 is not a whole number written unpadded" in message
