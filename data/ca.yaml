@@ -322,8 +322,12 @@ offices:
 
 holders:
   # Every current term ends 2027-01-04, when the next begins (guide). The
-  # dates these holders took office and began their terms, and their party
-  # preferences, are not on an official page read yet (hand checks).
+  # dates these holders took office and began their terms are not on an
+  # official page read yet (hand checks). Party preferences for Cohen, Ma and
+  # Lara: the Secretary of State's "November 8, 2022, General Election
+  # STATEMENT OF VOTE SUMMARY PAGES" (https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf), read by hand by Joe on 2026-12-08
+  # (quoted under each). "DEM" is written "Democrat", as for every other
+  # curated holder.
 
   # "Malia M. Cohen State Controller and Chair, Franchise Tax Board. State
   # Controller Malia M. Cohen was elected in November 2022"
@@ -331,20 +335,26 @@ holders:
   - id: 97456a67-65b7-47b2-911b-aeb7cf78751e
     office: comptroller
     name: Malia M. Cohen
+    # "Controller ... Malia M. Cohen, DEM 5,936,856 55.3%" (2022 Statement of Vote).
+    party: Democrat
     terms:
       - ends_on: 2027-01-04
     sources:
       - https://www.ftb.ca.gov/about-ftb/bios/Controller.html
+      - https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
 
   # treasurer.ca.gov writes her name "Treasurer Fiona Ma, CPA".
   - id: 917e9318-dce2-4a5e-ba5e-0e464bc5ff55
     office: treasurer
     name: Fiona Ma, CPA
+    # "Treasurer ... Fiona Ma*, DEM 6,287,076 58.8%" (2022 Statement of Vote).
+    party: Democrat
     terms:
       - ends_on: 2027-01-04
     sources:
       - https://www.treasurer.ca.gov/
+      - https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
 
   # "Ricardo Lara is California's 8th Insurance Commissioner since voters
@@ -352,6 +362,8 @@ holders:
   - id: a5f23dc3-1bbc-4c37-8e94-b9ab279107d4
     office: insurance-commissioner
     name: Ricardo Lara
+    # "Insurance Commissioner ... Ricardo Lara*, DEM 6,355,915 59.9%" (2022 Statement of Vote).
+    party: Democrat
     terms:
       - ends_on: 2027-01-04
     # The bio page's portrait, alt "Insurance Commissioner Ricardo Lara
@@ -364,6 +376,7 @@ holders:
       page: https://www.insurance.ca.gov/0500-about-us/01-commissioner/
     sources:
       - https://www.insurance.ca.gov/0500-about-us/01-commissioner
+      - https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
 
   # cde.ca.gov: "State Superintendent Tony Thurmond".

@@ -472,20 +472,26 @@ holders:
   # "she was elected Lieutenant Governor and served nearly two terms before
   # succeeding Branstad as Governor of Iowa in May 2017. She was elected in
   # November 2018 to her first full term in office and re-elected in November
-  # 2022 to a second term." The page gives no day in May 2017, so
-  # took_office_on is left out. Her current term, 2023-01-10 to 2027-01-12, is
+  # 2022 to a second term." Her current term, 2023-01-10 to 2027-01-12, is
   # computed from Art. IV, Sec. 15 ("the Tuesday after the second Monday of
-  # January next after their election"). Party left out: no official page
-  # read states it (hand check: the Iowa Official Register refused). She was
-  # not on the 2026 ballot.
+  # January next after their election"). Party and first day: the 2025-2026
+  # Iowa Official Register, "KIM REYNOLDS Governor St. Charles (R) Term:
+  # Expires January 2027. Profession: Elected to second term as Governor in
+  # November 2022. Sworn in as Governor on May 24, 2017." (https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf, page 3,
+  # "EXECUTIVE BRANCH ELECTED OFFICIALS"; read by hand by Joe on 2026-12-08,
+  # since legis.iowa.gov served tools a script challenge). "(R)" is
+  # Republican. She was not on the 2026 ballot.
   - id: 3895278c-5226-4b70-bce0-d2ac15b3bce1
     office: governor
     name: Kim Reynolds
+    party: Republican
+    took_office_on: 2017-05-24
     terms:
       - began_on: 2023-01-10
         ends_on: 2027-01-12
     sources:
       - https://governor.iowa.gov/meet-governor-kim-reynolds
+      - https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf
 
   # "Gov. Reynolds today announced she has appointed Chris Cournoyer as
   # Lieutenant Governor of Iowa." (press release dated 2024-12-16). "Chris

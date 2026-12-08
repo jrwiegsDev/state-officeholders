@@ -534,15 +534,15 @@ holders:
   # representative (District 158) whose role ends 2019-01-14; the Auditor's
   # biography says he served in the House 2013-2019.
   #
-  # No next election and no holder-elect: he was on the 2026-11-03 ballot,
-  # and the statewide winner is pending. The Secretary of State's results
-  # refuse tools, and the Board of State Canvassers' deadline is 2026-12-08
-  # (RSMo 115.511.2). Candidates on the official county abstracts: Scott
-  # Fitzpatrick (REP, incumbent), Quentin Wilson (DEM), Dustin Coffell (LIB).
-  # News reports him re-elected, which is not official. Once the Board's
-  # statement is read (hand check), add the winner's term, 2027-01-11 to
-  # 2031-01-13, computed from RSMo 29.015: as a second term on this row if
-  # he won, or as a new row if not.
+  # Re-elected 2026-11-03: "Official Results As announced by the Board of
+  # State Canvassers on December 04, 2026 ... State Auditor 3214 of 3214
+  # Precincts Reported Scott Fitzpatrick Republican 1,063,466 50.894% Quentin
+  # Wilson Democratic 972,268 46.529% Dustin Coffell Libertarian 53,847
+  # 2.577%" (https://enr.sos.mo.gov/, the statewide All Results page for the
+  # 2026 General Election; read by hand by Joe on 2026-12-08, since the host
+  # refuses tools). His second term, 2027-01-11 to 2031-01-13, is computed
+  # from RSMo 29.015. Next election 2030-11-05, computed from RSMo 115.121;
+  # the Auditor has no term limit (Art. IV, Sec. 17, quoted at the top).
   - id: b97b03ba-eee1-4f52-8815-3d7e61dbbc22
     office: auditor
     name: Scott Fitzpatrick
@@ -551,7 +551,12 @@ holders:
     terms:
       - began_on: 2023-01-09
         ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
     sources:
+      - https://enr.sos.mo.gov/
       - https://auditor.mo.gov/aboutus/auditor
       - https://auditor.mo.gov/AboutUs/Historical
       - https://kceb.org/wp/wp-content/uploads/2026/11/2026-General-Election-Summary-OFFICIAL.pdf
@@ -684,20 +689,28 @@ holders:
   # SUPREME COURT JUDGE - PAUL C. WILSON ... YES 78,295 62.46% NO 47,055
   # 37.54%" (Jackson County outside Kansas City, Jackson County Election
   # Board, OFFICIAL, page 4).
-  # So, following the California precedent (data/ca.yaml, Groban), the
-  # current term has no ends_on and he stays listed while certification is
-  # pending; there is no second term and no next_election. Follow-up (hand
-  # check): once the Board's statement is read, end this term 2027-01-01
-  # (the day after December 31, 2026, its stated end) and, if he is
-  # retained, add the term 2027-01-01 to 2039-01-01 (2027-01-01 to
-  # 2038-12-31, computed from Sec. 25(c)(1) and Sec. 19) with next retention
-  # 2038-11-02 (computed from Sec. 25(c)(1) and RSMo 115.121.1).
+  # Retained: "Official Results As announced by the Board of State
+  # Canvassers on December 04, 2026 ... Missouri Supreme Court 3214 of 3214
+  # Precincts Reported Paul C. Wilson Yes Votes 1,162,969 62.840% No Votes
+  # 687,720 37.160%" (https://enr.sos.mo.gov/, the statewide All Results page
+  # for the 2026 General Election; read by hand by Joe on 2026-12-08, since
+  # the host refuses tools). So the current term ends 2027-01-01 (the day
+  # after December 31, 2026, its stated end), and the new term runs
+  # 2027-01-01 to 2039-01-01 (2027-01-01 to 2038-12-31, computed from Sec.
+  # 25(c)(1) and Sec. 19), with the next retention vote on 2038-11-02
+  # (computed from Sec. 25(c)(1) and RSMo 115.121.1).
   - id: 51ff232a-1987-4736-b143-df16b7983798
     office: supreme-court
     name: Paul C. Wilson
     terms:
       - began_on: 2015-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2039-01-01
+    next_election: 2038-11-02
+    next_election_kind: retention
     sources:
+      - https://enr.sos.mo.gov/
       - https://www.courts.mo.gov/page.jsp?id=59001
       - https://kceb.org/wp/wp-content/uploads/2026/11/2026-General-Election-Summary-OFFICIAL.pdf
       - https://jcebmo.org/wp-content/uploads/ALL-Election-Summary-Official.pdf
