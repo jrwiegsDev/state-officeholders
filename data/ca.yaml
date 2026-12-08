@@ -326,7 +326,8 @@ holders:
   # official page read yet (hand checks). Party preferences for Cohen, Ma and
   # Lara: the Secretary of State's "November 8, 2022, General Election
   # STATEMENT OF VOTE SUMMARY PAGES" (https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf), read by hand by Joe on 2026-12-08
-  # (quoted under each), written in Open States' word ("DEM" is Democratic).
+  # (quoted under each). "DEM" is written "Democrat", as for every other
+  # curated holder.
 
   # "Malia M. Cohen State Controller and Chair, Franchise Tax Board. State
   # Controller Malia M. Cohen was elected in November 2022"
@@ -335,7 +336,7 @@ holders:
     office: comptroller
     name: Malia M. Cohen
     # "Controller ... Malia M. Cohen, DEM 5,936,856 55.3%" (2022 Statement of Vote).
-    party: Democratic
+    party: Democrat
     terms:
       - ends_on: 2027-01-04
     sources:
@@ -348,7 +349,7 @@ holders:
     office: treasurer
     name: Fiona Ma, CPA
     # "Treasurer ... Fiona Ma*, DEM 6,287,076 58.8%" (2022 Statement of Vote).
-    party: Democratic
+    party: Democrat
     terms:
       - ends_on: 2027-01-04
     sources:
@@ -362,7 +363,7 @@ holders:
     office: insurance-commissioner
     name: Ricardo Lara
     # "Insurance Commissioner ... Ricardo Lara*, DEM 6,355,915 59.9%" (2022 Statement of Vote).
-    party: Democratic
+    party: Democrat
     terms:
       - ends_on: 2027-01-04
     # The bio page's portrait, alt "Insurance Commissioner Ricardo Lara
