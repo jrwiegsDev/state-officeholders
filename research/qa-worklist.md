@@ -279,11 +279,11 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### www.sos.ca.gov (1 item)
 
-- [ ] **CA, Cohen, Ma, Lara party preferences; Cohen, Ma, Lara, Thurmond start dates** (added 2026-12-04)
+- [x] **CA, Cohen, Ma, Lara party preferences; Cohen, Ma, Lara, Thurmond start dates** (added 2026-12-04)
   - Open: <https://www.sos.ca.gov/elections/prior-elections/statewide-election-results>
   - Look for: **Needed by 2027-01-04** (current terms end 2027-01-04). Find the 2022 Statement of Vote (or another official page) giving Cohen's, Ma's and Lara's party preferences and the day each of the four took office and began the current term (likely 2023-01-02).
   - We have now: Names and term end 2027-01-04 only; no party, took_office_on or began_on (data/ca.yaml:324-326, :331-377)
-  - Found:
+  - Found: (Joe, 2026-12-08) Parties: all three DEM, from the 2022 Statement of Vote summary pages, https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf. Start dates: not on that page; still open in manual-checks.md.
 
 ### FL (5 items)
 
@@ -420,13 +420,13 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### www.legis.iowa.gov (1 item)
 
-- [ ] **IA, Governor Kim Reynolds's party; first days for Reynolds (May 2017) and Naig (2018)** (added 2026-12-04)
+- [x] **IA, Governor Kim Reynolds's party; first days for Reynolds (May 2017) and Naig (2018)** (added 2026-12-04)
   - Open: <https://www.legis.iowa.gov/resources/officialRegister> [JavaScript challenge page; the Register PDF on the same host loaded]
   - Also: <https://www.legis.iowa.gov/docs/publications/REDBK/1597038.pdf>
   - Look for: **Needed by 2027-01-12** (Reynolds's term ends 2027-01-12). Find Reynolds's party, the exact day she became Governor in May 2017, and Mike Naig's first day as Secretary of Agriculture in 2018.
   - We have now: Reynolds: no party, no took_office_on (data/ia.yaml:469-477); Naig: no took_office_on, 'since November 2018' (data/ia.yaml:604-607)
   - Second pass: the Official Register PDF named under 'Also' is 461 MB (Content-Length 461822730); a 2026-12-07 download stopped at the 60-second limit, so it was not read.
-  - Found:
+  - Found: (Joe, 2026-12-08) 2025-2026 Official Register (the PDF under 'Also', downloaded in full): Reynolds "(R)" and "Sworn in as Governor on May 24, 2017". Naig: no first day given ("elected ... in November 2018"); still open in manual-checks.md.
 
 ### IL (5 items)
 
@@ -622,19 +622,19 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### enr.sos.mo.gov (2 items)
 
-- [ ] **MO, State Auditor 2026: statewide count, Board of State Canvassers' statement, winner** (added 2026-12-04)
+- [x] **MO, State Auditor 2026: statewide count, Board of State Canvassers' statement, winner** (added 2026-12-04)
   - Open: <https://enr.sos.mo.gov/> [Cloudflare challenge on robots.txt: a person can still open it]
   - Also: <https://www.sos.mo.gov/>
   - Look for: **Needed by 2027-01-11** (Fitzpatrick's term ends 2027-01-11 (Board statement due 2026-12-08)). Find the statewide official count and the Board's statement for State Auditor: whether Scott Fitzpatrick (R) beat Quentin Wilson (D) and Dustin Coffell (L), to add the 2027-01-11 to 2031-01-13 term.
   - We have now: County counts only (Kansas City, Jackson County) and news lead: data/mo.yaml:263-266, 537-545
-  - Found:
+  - Found: (Joe, 2026-12-08) Fitzpatrick (Republican) 1,063,466 (50.894%) over Wilson and Coffell; "Official Results As announced by the Board of State Canvassers on December 04, 2026".
 
-- [ ] **MO, Supreme Court Judge Paul C. Wilson's 2026 retention: statewide totals and Board statement** (added 2026-12-05)
+- [x] **MO, Supreme Court Judge Paul C. Wilson's 2026 retention: statewide totals and Board statement** (added 2026-12-05)
   - Open: <https://enr.sos.mo.gov/> [Cloudflare challenge on robots.txt: a person can still open it]
   - Also: <https://www.sos.mo.gov/>
   - Look for: **Needed by 2027-01-01** (Wilson's term ends 2026-12-31 (Board statement due 2026-12-08)). Find the statewide Yes/No totals and the Board of State Canvassers' statement; if retained, add the 2027-01-01 to 2038-12-31 term.
   - We have now: County counts only, term left open: data/mo.yaml:675-694
-  - Found:
+  - Found: (Joe, 2026-12-08) Retained: Yes 1,162,969 (62.840%), No 687,720 (37.160%); same Board statement of December 04, 2026.
 
 ### MS (3 items)
 
