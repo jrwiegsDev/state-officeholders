@@ -1045,3 +1045,26 @@ holders:
     next_election_kind: contested
     sources:
       - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=37
+
+district_maps:
+  # The Legislature's official shapefiles for the two maps that split parishes (see each office for the act and
+  # its whole-parish lists). Moved from DoPolitics' own list (DP-13) into the data, 2026-12-08. Each zip holds one
+  # shapefile with a NAD83 geographic .prj (GCS_North_American_1983) and its district number in DISTRICT_I, "1" to
+  # "5" (PSC, 819,312 bytes) and "1" to "7" (Supreme Court, 1,347,641 bytes), checked from a download on 2026-12-08.
+  # No takes_effect_on: both maps were in effect before any day this file tracks.
+  public-service-commission:
+    - url: https://redist.legis.la.gov/2023_07/Adopted%20Plans%20From%20the%202022%201st%20Extraordinary%20Session/Public%20Service%20Commssion/Shapefiles%20and%20KML%20Files/HB2_PSC_221ES.zip
+      format: shapefile-zip
+      code_field: DISTRICT_I
+      source:
+        url: https://redist.legis.la.gov/2023_07/2023PSE
+        quote: "Public Service Commission ACT 2 (HB2) ... SHAPEFILES HB2_PSC_221ES.zip"
+        read_on: 2026-12-08
+  supreme-court:
+    - url: https://redist.legis.la.gov/2024_Files/2024_RS/2024LASSCAct7/Shapefile/Act_7_-__RS_(2024)_-_LASC.zip
+      format: shapefile-zip
+      code_field: DISTRICT_I
+      source:
+        url: https://redist.legis.la.gov/2024_Files/2024LASSCAct7
+        quote: "LA Supreme Court (SB255) ... SHAPEFILES Act_7_-__RS_(2024)_-_LASC.zip"
+        read_on: 2026-12-08

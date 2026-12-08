@@ -1204,3 +1204,27 @@ holders:
       - https://nebraskajudicial.gov/courts/supreme-court/supreme-court-justices
       - https://nebraskalegislature.gov/pdf/bluebook/bluebook_2024.pdf
       - https://sos.nebraska.gov/sites/default/files/doc/elections/2022/2022%20General%20Canvass%20Book.pdf
+
+district_maps:
+  # The Secretary of State's official shapefiles for the two maps that split counties, the maps the statutes name
+  # (PSC21-39001, 75-101.01; SUP21-39001, 24-201.02; quoted at each office). Moved from DoPolitics' own list (DP-13)
+  # into the data, 2026-12-08. Each zip holds one shapefile with a NAD83 geographic .prj (GCS_North_American_1983)
+  # and its district number in DISTRICT, "1" to "5" (PSC, 301,994 bytes) and "1" to "6" (Supreme Court, 324,309
+  # bytes), checked from a download on 2026-12-08. No takes_effect_on: both maps were in effect before any day this
+  # file tracks.
+  public-service-commission:
+    - url: https://sos.nebraska.gov/sites/default/files/doc/PSC21-39001.zip
+      format: shapefile-zip
+      code_field: DISTRICT
+      source:
+        url: https://sos.nebraska.gov/elections/district-subdivision-maps
+        quote: "GIS Shapefiles (.zip) ... Public Service Commission: PSC21-39001"
+        read_on: 2026-12-08
+  supreme-court:
+    - url: https://sos.nebraska.gov/sites/default/files/doc/SUP21-39001.zip
+      format: shapefile-zip
+      code_field: DISTRICT
+      source:
+        url: https://sos.nebraska.gov/elections/district-subdivision-maps
+        quote: "GIS Shapefiles (.zip) ... Supreme Court: SUP21-39001"
+        read_on: 2026-12-08
