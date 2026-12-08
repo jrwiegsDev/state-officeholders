@@ -908,3 +908,198 @@ def test_a_notice_email_must_be_an_email_address():
     message = refusal(with_photos([terms(notice_email="not an address")]))
 
     assert "notice_email" in message
+
+
+# Overrides for Open States legislature seats.
+
+MOVED_UP = str(uuid.uuid4())  # a member who left the house for the senate
+
+
+def source(**changes):
+    """A valid quoted source for an override."""
+    return {
+        "url": "https://www.house.example.gov/members",
+        "quote": "District 12 Vacant",
+        "read_on": "2026-12-07",
+    } | changes
+
+
+def override(**changes):
+    """A valid override: house district 12 vacant from 2026-12-07."""
+    return {
+        "office": "state-house",
+        "district": "12",
+        "kind": "vacant",
+        "since": "2026-12-07",
+        "sources": [source()],
+    } | changes
+
+
+def seated(person_id=MOVED_UP, name="B. Member", **changes):
+    """A valid holder override naming a person."""
+    person = {"id": person_id, "name": name, "party": "Democratic"}
+    return override(kind="holder", person=person, **changes)
+
+
+def with_overrides(overrides, offices=None, holders=()):
+    """A state file with a house and the given overrides."""
+    data = state(offices if offices is not None else [house()], holders)
+    data["openstates_overrides"] = list(overrides)
+    return data
+
+
+def test_a_vacant_seat_loads():
+    loaded = StateFile.model_validate(with_overrides([override()]))
+
+    assert loaded.openstates_overrides[0].kind == "vacant"
+    assert loaded.openstates_overrides[0].person is None
+
+
+def test_a_holder_override_loads_with_its_person():
+    loaded = StateFile.model_validate(with_overrides([seated()]))
+    person = loaded.openstates_overrides[0].person
+
+    assert person is not None
+    assert person.name == "B. Member"
+
+
+def test_a_person_moving_between_chambers_needs_an_override_in_each_seat():
+    senate_seat = seated(office="state-senate", district="2")
+    house_seat = seated(person_id=str(uuid.uuid4()), name="C. Member")
+
+    loaded = StateFile.model_validate(
+        with_overrides([senate_seat, house_seat], offices=[house(), senate()])
+    )
+
+    assert len(loaded.openstates_overrides) == 2
+
+
+def test_a_holder_override_needs_a_person():
+    message = refusal(with_overrides([override(kind="holder")]))
+
+    assert "a holder override needs a person" in message
+
+
+def test_a_vacant_seat_names_no_person():
+    vacant_with_person = seated() | {"kind": "vacant"}
+
+    assert "a vacant seat names no person" in refusal(
+        with_overrides([vacant_with_person])
+    )
+
+
+def test_an_override_ends_after_it_starts():
+    backwards = override(until="2026-12-07")
+
+    assert "until must come after since" in refusal(with_overrides([backwards]))
+
+
+def test_an_override_needs_a_quoted_source():
+    assert "sources" in refusal(with_overrides([override(sources=[])]))
+    unquoted = override(sources=[{"url": "https://www.house.example.gov"}])
+    assert "quote" in refusal(with_overrides([unquoted]))
+
+
+def test_an_override_needs_an_office_in_the_file():
+    message = refusal(with_overrides([override(office="state-assembly")]))
+
+    assert "no office state-assembly here" in message
+
+
+def test_an_override_is_only_for_offices_from_open_states():
+    curated_house = house(holders_from="curated")
+
+    message = refusal(with_overrides([override()], offices=[curated_house]))
+
+    assert "state-house is curated, so list its holders instead" in message
+
+
+def test_an_override_is_only_for_legislature_seats():
+    commission = house(category="commission")
+
+    message = refusal(with_overrides([override()], offices=[commission]))
+
+    assert "only legislature seats take overrides" in message
+
+
+def test_a_nonpartisan_chamber_s_override_names_no_party():
+    unicameral = house(ballot="nonpartisan")
+
+    message = refusal(with_overrides([seated()], offices=[unicameral]))
+
+    assert "state-house is nonpartisan" in message
+
+
+def test_two_overrides_of_one_seat_may_follow_each_other():
+    vacant = override(until="2027-01-05")
+    filled = seated(since="2027-01-05")
+
+    loaded = StateFile.model_validate(with_overrides([vacant, filled]))
+
+    assert len(loaded.openstates_overrides) == 2
+
+
+def test_two_overrides_of_one_seat_may_not_overlap():
+    vacant = override()  # no until: applies from 2026-12-07 on
+    filled = seated(since="2027-01-05")
+
+    message = refusal(with_overrides([vacant, filled]))
+
+    assert "state-house district 12: two overrides apply on 2027-01-05" in message
+
+
+def test_a_person_holds_one_seat_at_a_time():
+    one = seated(district="12")
+    other = seated(district="14", since="2026-12-08")
+
+    message = refusal(with_overrides([one, other]))
+
+    assert f"person {MOVED_UP}: holds two seats on 2026-12-08" in message
+
+
+def test_an_override_person_shares_an_id_only_with_the_same_person():
+    curated = holder(id=MOVED_UP, name="Someone Else")
+
+    message = refusal(
+        with_overrides([seated()], offices=[office(), house()], holders=[curated])
+    )
+
+    assert "B. Member shares an id with Someone Else" in message
+
+
+def test_an_override_person_can_carry_official_contacts():
+    contacts = {"phone": "916-319-2003", "office_address": "1021 O Street, Room 4240"}
+    person = {"id": MOVED_UP, "name": "B. Member", "contacts": contacts}
+
+    loaded = StateFile.model_validate(
+        with_overrides([override(kind="holder", person=person)])
+    )
+    found = loaded.openstates_overrides[0].person
+
+    assert found is not None
+    assert found.contacts is not None
+    assert found.contacts.phone == "916-319-2003"
+
+
+def test_override_contacts_give_at_least_one_way_to_reach_the_person():
+    person = {"id": MOVED_UP, "name": "B. Member", "contacts": {}}
+
+    message = refusal(with_overrides([override(kind="holder", person=person)]))
+
+    assert "give a phone, office_address, email, website or contact_form" in message
+
+
+def test_override_contacts_check_email_and_links():
+    bad_email = {"id": MOVED_UP, "name": "B. Member", "contacts": {"email": "nope"}}
+    bad_site = {
+        "id": MOVED_UP,
+        "name": "B. Member",
+        "contacts": {"website": "http://example.gov"},
+    }
+
+    assert "email" in refusal(
+        with_overrides([override(kind="holder", person=bad_email)])
+    )
+    assert "website" in refusal(
+        with_overrides([override(kind="holder", person=bad_site)])
+    )
