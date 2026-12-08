@@ -4,6 +4,7 @@ Every file in data/ is read into a StateFile. A file that breaks a rule fails
 validation, and the error names the file, the field and the reason.
 """
 
+import re
 from collections import Counter, defaultdict
 from collections.abc import Iterable
 from datetime import date
@@ -496,6 +497,41 @@ class DistrictParts(Strict):
         return self
 
 
+class MapFormat(StrEnum):
+    """The kind of file an official district map comes in."""
+
+    SHAPEFILE_ZIP = "shapefile-zip"  # a zip holding a shapefile and its .prj
+
+
+# A district code a map file can hold: a whole number, written unpadded.
+MapCode = Annotated[str, Field(pattern=r"^[1-9][0-9]*$")]
+
+
+class DistrictMap(Strict):
+    """An official map file for a body's districts, from a given day.
+
+    For a map that splits counties, so district_parts cannot describe it.
+    DoPolitics loads the file and draws each district from its shape.
+    """
+
+    # The file, on an official state host.
+    url: HttpsUrl
+    format: MapFormat
+    # The .shp file's name without extension; needed when the zip holds
+    # more than one.
+    layer: Text | None = None
+    # The attribute holding each district's number as holders write it.
+    code_field: Text
+    # The first day the map applies. None means it was in effect before any
+    # day the file tracks; a redistricting adds a dated entry.
+    takes_effect_on: date | None = None
+    # The state's name for each district, by number, where the law gives one
+    # ("First Equalization District"); otherwise DoPolitics shows "District 1".
+    names: dict[MapCode, Text] = {}
+    # The official page that offers the file as the map.
+    source: Quote
+
+
 class PersonPhoto(Strict):
     """An official portrait of a person whose office's holders come from Open States.
 
@@ -598,6 +634,8 @@ class StateFile(Strict):
     district_names: dict[Slug, list[DistrictName]] = {}
     # What each district of a court's or commission's map is made of, by map.
     district_parts: dict[Slug, list[DistrictParts]] = {}
+    # Official map files for a body's own map that splits counties, by map.
+    district_maps: dict[Slug, list[DistrictMap]] = {}
     # Official sites whose terms let a public website show their photos.
     photo_terms: list[PhotoTerms] = []
     # Official portraits of people in offices whose holders come from Open
@@ -867,6 +905,40 @@ class StateFile(Strict):
             day = first_overlap(overrides)
             if day is not None:
                 raise ValueError(f"person {person_id}: holds two seats on {day}")
+        return self
+
+    @model_validator(mode="after")
+    def check_district_maps(self) -> Self:
+        """Check that map files belong to a body's own map, dated once each."""
+        offices = {office.slug: office for office in self.offices}
+        maps = {office.districts for office in self.offices if office.districts}
+        for map_slug, entries in self.district_maps.items():
+            if map_slug in CENSUS_MAPS:
+                raise ValueError(f"district_maps {map_slug}: Census draws this map")
+            if map_slug not in maps:
+                raise ValueError(f"no office here is elected from {map_slug}")
+            if map_slug in self.district_parts:
+                raise ValueError(
+                    f"{map_slug}: give district_parts or district_maps, not both"
+                )
+            days = Counter(entry.takes_effect_on for entry in entries)
+            for day, count in days.items():
+                if count > 1:
+                    when = f" from {day}" if day else ""
+                    raise ValueError(
+                        f"district_maps {map_slug} lists a map{when} twice"
+                    )
+            # The file holds whole-number codes, so holders must write them so.
+            for holder in self.holders:
+                if offices[holder.office].districts != map_slug:
+                    continue
+                if holder.district is not None and not re.fullmatch(
+                    r"[1-9][0-9]*", holder.district
+                ):
+                    raise ValueError(
+                        f"{holder.name}: district {holder.district} is not a whole"
+                        f" number written unpadded, as the {map_slug} map file holds"
+                    )
         return self
 
     @model_validator(mode="after")

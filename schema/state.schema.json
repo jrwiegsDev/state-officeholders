@@ -154,6 +154,73 @@
       "title": "Contact",
       "type": "object"
     },
+    "DistrictMap": {
+      "additionalProperties": false,
+      "description": "An official map file for a body's districts, from a given day.\n\nFor a map that splits counties, so district_parts cannot describe it.\nDoPolitics loads the file and draws each district from its shape.",
+      "properties": {
+        "url": {
+          "pattern": "^https://\\S+$",
+          "title": "Url",
+          "type": "string"
+        },
+        "format": {
+          "$ref": "#/$defs/MapFormat"
+        },
+        "layer": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Layer"
+        },
+        "code_field": {
+          "minLength": 1,
+          "title": "Code Field",
+          "type": "string"
+        },
+        "takes_effect_on": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Takes Effect On"
+        },
+        "names": {
+          "default": {},
+          "patternProperties": {
+            "^[1-9][0-9]*$": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "title": "Names",
+          "type": "object"
+        },
+        "source": {
+          "$ref": "#/$defs/Quote"
+        }
+      },
+      "required": [
+        "url",
+        "format",
+        "code_field",
+        "source"
+      ],
+      "title": "DistrictMap",
+      "type": "object"
+    },
     "DistrictName": {
       "additionalProperties": false,
       "description": "How Open States names a district, and the map districts it stands for.",
@@ -424,6 +491,14 @@
         "curated"
       ],
       "title": "HoldersFrom",
+      "type": "string"
+    },
+    "MapFormat": {
+      "description": "The kind of file an official district map comes in.",
+      "enum": [
+        "shapefile-zip"
+      ],
+      "title": "MapFormat",
       "type": "string"
     },
     "MemberKind": {
@@ -1164,6 +1239,19 @@
         }
       },
       "title": "District Parts",
+      "type": "object"
+    },
+    "district_maps": {
+      "default": {},
+      "patternProperties": {
+        "^[a-z][a-z0-9-]*$": {
+          "items": {
+            "$ref": "#/$defs/DistrictMap"
+          },
+          "type": "array"
+        }
+      },
+      "title": "District Maps",
       "type": "object"
     },
     "photo_terms": {
