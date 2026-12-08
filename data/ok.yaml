@@ -1350,3 +1350,478 @@ holders:
       - https://www.okcca.net/past-judges/
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+openstates_overrides:
+  # Oklahoma House, 2026-11-18: the 61st Legislature's House took office on the 15th day after the 2026-11-03
+  # general, computed from the Election Board's Terms of Office PDF ("State House of Representatives (101) 2 2026
+  # 15th day after General November 22, 2028 (g)"; its Senate row reads "Even-numbered districts 4 2026 15th day
+  # after General November 18, 2026 (f)"; re-read 2026-12-07 at
+  # https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf). The House row's 2028
+  # date is the drafting slip noted at the state-house office above. Members took the oath 2026-11-17, and "Three
+  # members will take their oaths at a later date" (https://www.okhouse.gov/posts/news-20261116_2; which three is a
+  # hand check). The roster https://www.okhouse.gov/representatives (page data: "selectedLegislature": {"title":
+  # "61st Legislature" ... "current": true}; read 2026-12-07) lists 101 members; these 24 seats differ from Open
+  # States, whose last Oklahoma person-file change was 2026-10-22. New members' pages still say
+  # "Representative-Elect", a label older than the oath post. Party in Open States' words (the House prints
+  # "Democrat"). Contacts: the Capitol office and the official @okhouse.gov address from each member page. No
+  # Senate overrides: oksenate.gov answers with a Sucuri bot challenge, so the Senate roster is a hand check.
+  - office: state-house
+    district: "1"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 09dd96c5-509f-4f83-a65c-4ffc1394a2d7
+      name: Chris White
+      party: Republican
+      contacts:
+        phone: "(405) 557-7363"
+        office_address: "2300 N. Lincoln Blvd., Room 336, Oklahoma City, OK 73105"
+        email: chris.white@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/chris-white
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "Chris White, House District 1"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "9"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 8c136b1c-f172-478d-b552-f623a609bf0d
+      name: Scotty Stokes
+      party: Republican
+      contacts:
+        phone: "(405) 557-7380"
+        office_address: "2300 N. Lincoln Blvd., Room 336, Oklahoma City, OK 73105"
+        email: scotty.stokes@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/scotty-stokes
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "16"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 07a269f6-7672-4169-8937-80005701500d
+      name: David Nelson
+      party: Republican
+      contacts:
+        phone: "(405) 557-7373"
+        office_address: "2300 N. Lincoln Blvd., Room 300, Oklahoma City, OK 73105"
+        email: david.nelson@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/david-nelson
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "19"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: d0d2253e-8186-4c80-b6af-86a12d32f420
+      name: Michael Brittingham
+      party: Republican
+      contacts:
+        phone: "(405) 557-7382"
+        office_address: "2300 N. Lincoln Blvd., Room 304, Oklahoma City, OK 73105"
+        email: michael.brittingham@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/michael-brittingham
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "26"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: da1cb7bd-ff09-41a5-a434-df6e82273aea
+      name: Leah Longest
+      party: Republican
+      contacts:
+        phone: "(405) 557-7345"
+        office_address: "2300 N. Lincoln Blvd., Room 341, Oklahoma City, OK 73105"
+        email: leah.longest@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/leah-longest
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "37"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 2e5d1e8c-3f5f-41f4-aec6-8d554031631b
+      name: Spencer Grace
+      party: Republican
+      contacts:
+        phone: "(405) 557-7355"
+        office_address: "2300 N. Lincoln Blvd., Room 347, Oklahoma City, OK 73105"
+        email: spencer.grace@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/spencer-grace
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "38"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 69966f96-5445-4e39-bb86-b7d1505d53f7
+      name: Madison Bolay
+      party: Republican
+      contacts:
+        phone: "(405) 557-7332"
+        office_address: "2300 N. Lincoln Blvd., Room 244, Oklahoma City, OK 73105"
+        email: madison.bolay@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/madison-bolay
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "40"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: ab828948-70d0-46ee-8d0a-c26356d71ac5
+      name: Kinsley Jordan
+      party: Republican
+      contacts:
+        phone: "(405) 557-7317"
+        office_address: "2300 N. Lincoln Blvd., Room 243, Oklahoma City, OK 73105"
+        email: kinsley.jordan@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/kinsley-jordan
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "47"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 176dd5f4-38cf-482f-89f0-712b59fd8b37
+      name: Toby Thompson
+      party: Republican
+      contacts:
+        phone: "(405) 557-7333"
+        office_address: "2300 N. Lincoln Blvd., Room 302, Oklahoma City, OK 73105"
+        email: toby.thompson@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/toby-thompson
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "51"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 495770f1-0d71-4ae3-a900-3cd5e020364d
+      name: Cole Stevens
+      party: Republican
+      contacts:
+        phone: "(405) 557-7405"
+        office_address: "2300 N. Lincoln Blvd., Room 347, Oklahoma City, OK 73105"
+        email: cole.stevens@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/cole-stevens
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "54"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 7b6925e2-419a-4481-be33-cee7e744c746
+      name: Heath Kufahl
+      party: Republican
+      contacts:
+        phone: "(405) 557-7343"
+        office_address: "2300 N. Lincoln Blvd., Room 346, Oklahoma City, OK 73105"
+        email: heath.kufahl@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/heath-kufahl
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "64"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 52dcf7ca-eb06-4f95-bd57-02b07a2e022f
+      name: Kathy Suttles
+      party: Democratic
+      contacts:
+        phone: "(405) 557-7398"
+        office_address: "2300 N. Lincoln Blvd., Room 543, Oklahoma City, OK 73105"
+        email: kathy.suttles@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/kathy-suttles
+        quote: "Democrat ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "65"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: aabee8cb-0ed9-4c77-b244-0954daf201d3
+      name: Sam Mitchell
+      party: Republican
+      contacts:
+        phone: "(405) 557-7305"
+        office_address: "2300 N. Lincoln Blvd., Room 346, Oklahoma City, OK 73105"
+        email: sam.mitchell@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/sam-mitchell
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "69"
+    kind: holder
+    since: 2026-11-18
+    # Open States id from data/ok/retired/Sheila-Dills-1763a358-... (lower 69, ended 2022-11-23); the same person per the oath post quoted below and her member page: "57th Legislature, 58th Legislature".
+    person:
+      id: 1763a358-764f-4d38-8b4b-159ce3827e7e
+      name: Sheila Dills
+      party: Republican
+      contacts:
+        phone: "(405) 557-7331"
+        office_address: "2300 N. Lincoln Blvd., Room 405, Oklahoma City, OK 73105"
+        email: sheila.dills@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/sheila-dills
+        quote: "Republican ... Tenure: 57th Legislature, 58th Legislature, 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "Sheila Dills previously represented House District 69 from 2018-2022"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "75"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: f87bf6c8-76eb-4b54-8eab-ca8395e31274
+      name: Joe Watkins
+      party: Democratic
+      contacts:
+        phone: "(405) 557-7356"
+        office_address: "2300 N. Lincoln Blvd., Room 604, Oklahoma City, OK 73105"
+        email: joe.watkins@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/joe-watkins
+        quote: "Democrat ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  # HD77: Open States lists no one (it ended John Waldron on 2026-10-01); the new member still needs a holder override.
+  - office: state-house
+    district: "77"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 441a3b40-b32e-4363-a0a8-765d5641cfd6
+      name: Kristina Gabriel
+      party: Democratic
+      contacts:
+        phone: "(405) 557-7410"
+        office_address: "2300 N. Lincoln Blvd., Room 500, Oklahoma City, OK 73105"
+        email: kristina.gabriel@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/kristina-gabriel
+        quote: "Democrat ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "81"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: bbb5d63f-d909-4ac1-a67c-8d4fa99c81be
+      name: Troy Talley
+      party: Republican
+      contacts:
+        phone: "(405) 557-7360"
+        office_address: "2300 N. Lincoln Blvd., Room 300, Oklahoma City, OK 73105"
+        email: troy.talley@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/troy-talley
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "83"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: bd4fed4a-373b-4e34-9fe4-0e3aebce07d6
+      name: Dalton Gau
+      party: Democratic
+      contacts:
+        phone: "(405) 557-7409"
+        office_address: "2300 N. Lincoln Blvd., Room 603, Oklahoma City, OK 73105"
+        email: dalton.gau@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/dalton-gau
+        quote: "Democrat ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "84"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 5016b50c-487b-4c2b-b46f-71396b12edf1
+      name: Jeffrey Perez
+      party: Democratic
+      contacts:
+        phone: "(405) 557-7348"
+        office_address: "2300 N. Lincoln Blvd., Room 511, Oklahoma City, OK 73105"
+        email: jeffrey.perez@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/jeffrey-perez
+        quote: "Democrat ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "85"
+    kind: holder
+    since: 2026-11-18
+    # Open States id from data/ok/retired/Chelsey-Branham-5178de3f-... (lower 83, ended 2020-11-15); the same person per the oath post quoted below and her member page: "57th Legislature".
+    person:
+      id: 5178de3f-caae-4043-949b-12ff3c2e2262
+      name: Chelsey Branham
+      party: Democratic
+      contacts:
+        phone: "(405) 557-7392"
+        office_address: "2300 N. Lincoln Blvd., Room 601, Oklahoma City, OK 73105"
+        email: chelsey.branham@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/chelsey-branham
+        quote: "Democrat ... Tenure: 57th Legislature, 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "Chelsey Branham previously represented House District 83 from 2018-2020"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "91"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 86bf351b-fa99-4f2e-9f93-5e5a5e3376a9
+      name: Roberto Seda
+      party: Republican
+      contacts:
+        phone: "(405) 557-7337"
+        office_address: "2300 N. Lincoln Blvd., Room 246, Oklahoma City, OK 73105"
+        email: roberto.seda@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/roberto-seda
+        quote: "Republican ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "95"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: ec8968b1-c45e-4da6-bd45-91bb03c507cf
+      name: Tegan Malone
+      party: Democratic
+      contacts:
+        phone: "(405) 557-7314"
+        office_address: "2300 N. Lincoln Blvd., Room 602, Oklahoma City, OK 73105"
+        email: tegan.malone@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/tegan-malone
+        quote: "Democrat ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  # HD99: Open States lists no one (it ended Ajay Pittman on 2026-02-11); the new member still needs a holder override.
+  - office: state-house
+    district: "99"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 2b6f277f-88d9-4c0a-8609-7eb41d5eb896
+      name: Herschel Brown
+      party: Democratic
+      contacts:
+        phone: "(405) 557-7393"
+        office_address: "2300 N. Lincoln Blvd., Room 543, Oklahoma City, OK 73105"
+        email: herschel.brown@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/herschel-brown
+        quote: "Democrat ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07
+  - office: state-house
+    district: "100"
+    kind: holder
+    since: 2026-11-18
+    person:
+      id: 86d2f7f2-ab39-4add-9cbd-d0cfac8d00f2
+      name: Chaunté Gilmore
+      party: Democratic
+      contacts:
+        phone: "(405) 557-7403"
+        office_address: "2300 N. Lincoln Blvd., Room 544, Oklahoma City, OK 73105"
+        email: chaunte.gilmore@okhouse.gov
+    sources:
+      - url: https://www.okhouse.gov/representatives/chaunte-gilmore
+        quote: "Democrat ... Tenure: 61st Legislature - Present"
+        read_on: 2026-12-07
+      - url: https://www.okhouse.gov/posts/news-20261116_2
+        quote: "The members of the Oklahoma House of Representatives took their oaths of office Tuesday, Nov. 17, 2026, in the House Chamber."
+        read_on: 2026-12-07

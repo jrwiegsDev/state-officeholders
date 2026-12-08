@@ -765,3 +765,31 @@ holders:
     sources:
       - https://www.courts.mo.gov/page.jsp?id=203
       - https://www.courts.mo.gov/page.jsp?id=90130
+
+openstates_overrides:
+  # Missouri, Senate District 18: vacant, but Open States still lists Cindy O'Laughlin (upper 18 from 2019-01-09, no
+  # end_date). The State Board of Education named her Interim Commissioner of Education "effective December 1, 2026",
+  # and accepting state office vacates a legislator's seat (Art. III, Sec. 12, quoted below). So since is a "no later
+  # than" date: if she resigned before taking the post, the seat fell vacant earlier. She was still serving on
+  # 2026-09-16 (Senate Journal, veto session: "O'Laughlin" present, https://www.senate.mo.gov/26info/Journals/VDay0109161-2.pdf,
+  # read 2026-12-07). No resignation letter is published; the Senate has not met since (hand check). No until: the
+  # seat was on the 2026 ballot and the winner, who takes office when the General Assembly convenes (2027-01-06,
+  # computed from Art. III, Sec. 20), is unread, so the January pass replaces this row. The nine other official
+  # vacancies (SD10; HD29, 95, 99, 110, 114, 149, 159, 160) already show no one in Open States, so they have none.
+  - office: state-senate
+    district: "18"
+    kind: vacant
+    since: 2026-12-01
+    sources:
+      - url: https://www.senate.mo.gov/senators/index
+        quote: "Vacant District 18"
+        read_on: 2026-12-07
+      - url: https://www.senate.mo.gov/Senators/VacantSenator?district=18
+        quote: "Vacant District 18 ... Counties Adair, Audrain, Clark, Knox, Lewis, Macon, Marion, Monroe, Putnam, Ralls, Randolph, Schuyler, Scotland, and Shelby"
+        read_on: 2026-12-07
+      - url: https://dese.mo.gov/missouri-state-board-education-names-cindy-olaughlin-interim-commissioner-national-search-permanent
+        quote: "The Missouri State Board of Education (State Board) voted today to appoint Missouri State Senator Cindy O'Laughlin as Interim Commissioner of Education, effective December 1, 2026"
+        read_on: 2026-12-07
+      - url: https://revisor.mo.gov/main/OneSection.aspx?section=III++++12&bid=31750&constit=y
+        quote: "When any senator or representative accepts any office or employment under the United States, this state or any municipality thereof, his office shall thereby be vacated"
+        read_on: 2026-12-07

@@ -298,12 +298,14 @@ offices:
   # are elected together in presidential years, so the next regular election
   # is 2028-11-07, computed. One seat was on the 2026 ballot: "ONE MEMBER OF
   # THE STATE SENATE District 33 TO FILL THE REMAINING TWO YEARS OF A
-  # FOUR-YEAR TERM" (2026 proclamation, page 2). The official results' Lincoln
-  # County page, which shows the district-wide total ("Precincts Fully: 59 /
-  # 59"), gives Rex A. Wilson (Republican) 5,138 and William Neil Griffin
-  # (Democrat) 2,472; Open States already lists Rex Wilson (Republican) in
-  # District 33 from 2026-01-12. "There are currently 26 Democrats, 16
-  # Republicans, and Others in the Senate."
+  # FOUR-YEAR TERM" (2026 proclamation, page 2). The official results' county
+  # "all contests" pages give each county's votes only; just the "Precincts
+  # Fully: 59 / 59" line is district-wide. Summed over the three counties'
+  # pages (read 2026-12-07; Wilson 5,138 on Lincoln, 4,844 on Otero and 470
+  # on Chaves), Rex A. Wilson (Republican) has 10,452 and William Neil
+  # Griffin (Democrat) 6,353, computed. Open States already lists Rex Wilson
+  # (Republican) in District 33 from 2026-01-12. "There are currently 26
+  # Democrats, 16 Republicans, and Others in the Senate."
   # (https://www.nmlegis.gov/Members/Political_Composition). Open States has
   # a member for each of the 42 districts, written as plain numbers (checked
   # 2026-12-04).
@@ -914,3 +916,47 @@ holders:
       - https://nmcourts.gov/wp-content/uploads/2024/03/Supreme-Court-Justice-Briana-H.-Zamora-takes-the-oath-of-office.pdf
       - https://electionstats.sos.nm.gov/contest/11088
       - https://nmcourts.gov/wp-content/uploads/2026/11/NM-Supreme-Court-Staggered-Terms-Updated-11.17.26.pdf
+
+openstates_overrides:
+  # New Mexico House, Districts 37 and 41: appointed members Open States lacks (it ended Joanne Ferrary on 2026-08-12
+  # and Susan Herrera on 2026-07-29, scraper dates, and lists no one). No official page read gives either
+  # appointment day: the member pages say only "Representative since 2026", and the Governor's press archive for
+  # August-October 2026 has no legislative appointment. since is 2026-12-07, the day both were first seen on the
+  # roster, the only date a page proves (hand checks). Both also won the full term from 2027-01-01, so nothing
+  # changes then. Contacts: the official nmlegis.gov email only (Joe, 2026-12-07); their pages print no Capitol
+  # phone or room ("Office Phone: 505-"). Neither has an Open States file, so their ids are new. District 64 is
+  # vacant too, but Open States already lists no one there, so it has no override.
+  - office: state-house
+    district: "37"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 820abe44-f2f0-4a37-8d41-875a17230eb0
+      name: Lori Martinez
+      party: Democratic
+      contacts:
+        email: lori.martinez@nmlegis.gov
+    sources:
+      - url: https://www.nmlegis.gov/Members/Legislator_List?T=R
+        quote: "Lori Martinez - (D) District: 37"
+        read_on: 2026-12-07
+      - url: https://www.nmlegis.gov/Members/Legislator?SponCode=HMALO
+        quote: "Representative Lori Martinez - (D) District: 37 County: Doña Ana Service: Representative since 2026"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "41"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 44e91a1c-81f7-40f1-a1b3-1808aebeadcc
+      name: Yolanda Jaramillo
+      party: Democratic
+      contacts:
+        email: yolanda.jaramillo@nmlegis.gov
+    sources:
+      - url: https://www.nmlegis.gov/Members/Legislator_List?T=R
+        quote: "Yolanda Jaramillo - (D) District: 41"
+        read_on: 2026-12-07
+      - url: https://www.nmlegis.gov/Members/Legislator?SponCode=HJAYO
+        quote: "Representative Yolanda Jaramillo - (D) District: 41 County: Rio Arriba, Sandoval, Santa Fe & Taos Service: Representative since 2026"
+        read_on: 2026-12-07
