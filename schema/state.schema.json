@@ -545,6 +545,71 @@
       "title": "Office",
       "type": "object"
     },
+    "OpenStatesOverride": {
+      "additionalProperties": false,
+      "description": "A legislature seat where Open States lags or is wrong, fixed for a time.\n\nDoPolitics applies it on top of Open States: in force from since up to,\nnot including, until, it replaces every Open States role in the seat. A\nvacant seat shows as vacant; a holder seat shows the person named. A\nperson who left one seat for another needs an override in each seat.",
+      "properties": {
+        "office": {
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "title": "Office",
+          "type": "string"
+        },
+        "district": {
+          "minLength": 1,
+          "title": "District",
+          "type": "string"
+        },
+        "kind": {
+          "$ref": "#/$defs/OverrideKind"
+        },
+        "since": {
+          "format": "date",
+          "title": "Since",
+          "type": "string"
+        },
+        "until": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Until"
+        },
+        "person": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OverridePerson"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/Quote"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "office",
+        "district",
+        "kind",
+        "since",
+        "sources"
+      ],
+      "title": "OpenStatesOverride",
+      "type": "object"
+    },
     "OtherMember": {
       "additionalProperties": false,
       "description": "Seats on an elected body that voters do not fill.\n\nDoPolitics shows one sentence per entry on the office tile, such as \"The\nboard also has 3 members appointed by the Governor.\" Elected seats stay\ncounted in Office.seats.",
@@ -617,6 +682,134 @@
         "sources"
       ],
       "title": "OtherMember",
+      "type": "object"
+    },
+    "OverrideContacts": {
+      "additionalProperties": false,
+      "description": "How to reach an override's person, as an official roster prints it.\n\nOnly government contacts shown on a page in the override's sources; leave\nout any the roster does not print.",
+      "properties": {
+        "phone": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Phone"
+        },
+        "office_address": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Office Address"
+        },
+        "email": {
+          "anyOf": [
+            {
+              "format": "email",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Email"
+        },
+        "website": {
+          "anyOf": [
+            {
+              "pattern": "^https://\\S+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Website"
+        },
+        "contact_form": {
+          "anyOf": [
+            {
+              "pattern": "^https://\\S+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Contact Form"
+        }
+      },
+      "title": "OverrideContacts",
+      "type": "object"
+    },
+    "OverrideKind": {
+      "description": "What an override says about a seat Open States fills wrongly.",
+      "enum": [
+        "vacant",
+        "holder"
+      ],
+      "title": "OverrideKind",
+      "type": "string"
+    },
+    "OverridePerson": {
+      "additionalProperties": false,
+      "description": "The person who holds a seat, where Open States lists someone else.",
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "party": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Party"
+        },
+        "contacts": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OverrideContacts"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ],
+      "title": "OverridePerson",
       "type": "object"
     },
     "PersonPhoto": {
@@ -843,6 +1036,34 @@
       "title": "PhotoTerms",
       "type": "object"
     },
+    "Quote": {
+      "additionalProperties": false,
+      "description": "An official page and the sentence on it that states a fact.",
+      "properties": {
+        "url": {
+          "pattern": "^https://\\S+$",
+          "title": "Url",
+          "type": "string"
+        },
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "read_on": {
+          "format": "date",
+          "title": "Read On",
+          "type": "string"
+        }
+      },
+      "required": [
+        "url",
+        "quote",
+        "read_on"
+      ],
+      "title": "Quote",
+      "type": "object"
+    },
     "Selection": {
       "description": "How voters choose who holds the office.",
       "enum": [
@@ -959,6 +1180,14 @@
         "$ref": "#/$defs/PersonPhoto"
       },
       "title": "Photos",
+      "type": "array"
+    },
+    "openstates_overrides": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/OpenStatesOverride"
+      },
+      "title": "Openstates Overrides",
       "type": "array"
     }
   },

@@ -10,6 +10,7 @@ from datetime import date
 from enum import StrEnum
 from functools import cache
 from importlib.resources import files
+from itertools import pairwise
 from typing import Annotated, Self
 from urllib.parse import urlsplit
 from uuid import UUID
@@ -330,6 +331,116 @@ class Contact(Strict):
         return self
 
 
+class Quote(Strict):
+    """An official page and the sentence on it that states a fact."""
+
+    url: HttpsUrl
+    quote: Text
+    read_on: date
+
+
+class OverrideKind(StrEnum):
+    """What an override says about a seat Open States fills wrongly."""
+
+    VACANT = "vacant"  # nobody holds the seat
+    HOLDER = "holder"  # the person named holds it
+
+
+class OverrideContacts(Strict):
+    """How to reach an override's person, as an official roster prints it.
+
+    Only government contacts shown on a page in the override's sources; leave
+    out any the roster does not print.
+    """
+
+    phone: Text | None = None
+    office_address: Text | None = None
+    email: EmailStr | None = None
+    website: HttpsUrl | None = None
+    contact_form: HttpsUrl | None = None
+
+    @model_validator(mode="after")
+    def check_given(self) -> Self:
+        """Check that at least one contact is given."""
+        given = (
+            self.phone,
+            self.office_address,
+            self.email,
+            self.website,
+            self.contact_form,
+        )
+        if all(field is None for field in given):
+            raise ValueError(
+                "contacts: give a phone, office_address, email, website or"
+                " contact_form, or leave contacts out"
+            )
+        return self
+
+
+class OverridePerson(Strict):
+    """The person who holds a seat, where Open States lists someone else."""
+
+    # The Open States person's uuid (from their file name) if they have a file,
+    # otherwise a new one from uuid4. Never change it afterwards.
+    id: UUID
+    name: Text
+    # In Open States' words: "Democratic", "Republican", "Independent".
+    party: Text | None = None
+    contacts: OverrideContacts | None = None
+
+
+class OpenStatesOverride(Strict):
+    """A legislature seat where Open States lags or is wrong, fixed for a time.
+
+    DoPolitics applies it on top of Open States: in force from since up to,
+    not including, until, it replaces every Open States role in the seat. A
+    vacant seat shows as vacant; a holder seat shows the person named. A
+    person who left one seat for another needs an override in each seat.
+    """
+
+    # An office here whose holders come from Open States.
+    office: Slug
+    # The district exactly as Open States writes it: "12", not "012" or "AD12".
+    district: Text
+    kind: OverrideKind
+    # The first day the seat is vacant or the person holds it.
+    since: date
+    # The day the override stops applying, when known.
+    until: date | None = None
+    # The person, for a holder override only.
+    person: OverridePerson | None = None
+    sources: list[Quote] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def check_kind(self) -> Self:
+        """Check that a holder override names a person, a vacancy none, and the dates."""
+        where = f"{self.office} district {self.district}"
+        if self.kind is OverrideKind.HOLDER and self.person is None:
+            raise ValueError(f"override {where}: a holder override needs a person")
+        if self.kind is OverrideKind.VACANT and self.person is not None:
+            raise ValueError(f"override {where}: a vacant seat names no person")
+        if self.until is not None and self.until <= self.since:
+            raise ValueError(f"override {where}: until must come after since")
+        return self
+
+    def span(self) -> tuple[date, date]:
+        """Return the days the override applies, with no until far off."""
+        return (self.since, self.until or date.max)
+
+
+def first_overlap(overrides: Iterable[OpenStatesOverride]) -> date | None:
+    """Return the first day two of the overrides both apply, or None.
+
+    Sorted by start, spans that never overlap each end by the next one's
+    start, so checking neighbors checks every pair.
+    """
+    spans = sorted(override.span() for override in overrides)
+    for (_, ends), (began, _) in pairwise(spans):
+        if began < ends:
+            return began
+    return None
+
+
 class DistrictName(Strict):
     """How Open States names a district, and the map districts it stands for."""
 
@@ -492,6 +603,9 @@ class StateFile(Strict):
     # Official portraits of people in offices whose holders come from Open
     # States (curated holders use Holder.photo).
     photos: list[PersonPhoto] = []
+    # Legislature seats where Open States lags or is wrong: vacant, or held by
+    # someone it does not list there.
+    openstates_overrides: list[OpenStatesOverride] = []
 
     @model_validator(mode="after")
     def check_across_fields(self) -> Self:
@@ -709,6 +823,50 @@ class StateFile(Strict):
                     f"district_parts {map_slug}: no list for district"
                     f" {', '.join(missing)}"
                 )
+        return self
+
+    @model_validator(mode="after")
+    def check_overrides(self) -> Self:
+        """Check that overrides fix Open States legislature seats, never two at once."""
+        offices = {office.slug: office for office in self.offices}
+        holder_names = {holder.id: holder.name for holder in self.holders}
+        by_seat: defaultdict[tuple[str, str], list[OpenStatesOverride]] = defaultdict(
+            list
+        )
+        by_person: defaultdict[UUID, list[OpenStatesOverride]] = defaultdict(list)
+        for override in self.openstates_overrides:
+            where = f"override {override.office} district {override.district}"
+            office = offices.get(override.office)
+            if office is None:
+                raise ValueError(f"{where}: no office {override.office} here")
+            if office.holders_from is not HoldersFrom.OPENSTATES:
+                raise ValueError(
+                    f"{where}: {office.slug} is curated, so list its holders instead"
+                )
+            if office.category is not Category.LEGISLATURE:
+                raise ValueError(f"{where}: only legislature seats take overrides")
+            person = override.person
+            if person is not None:
+                if person.party is not None and office.ballot is Ballot.NONPARTISAN:
+                    raise ValueError(f"{where}: {office.slug} is nonpartisan")
+                named = holder_names.get(person.id)
+                if named is not None and named != person.name:
+                    raise ValueError(
+                        f"{where}: {person.name} shares an id with {named}"
+                    )
+                by_person[person.id].append(override)
+            by_seat[(override.office, override.district)].append(override)
+
+        for (slug, district), overrides in by_seat.items():
+            day = first_overlap(overrides)
+            if day is not None:
+                raise ValueError(
+                    f"{slug} district {district}: two overrides apply on {day}"
+                )
+        for person_id, overrides in by_person.items():
+            day = first_overlap(overrides)
+            if day is not None:
+                raise ValueError(f"person {person_id}: holds two seats on {day}")
         return self
 
     @model_validator(mode="after")
