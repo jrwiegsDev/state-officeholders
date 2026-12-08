@@ -637,3 +637,552 @@ photo_terms:
     terms_url: https://www.insurance.ca.gov/privacy-policy/
     quote: "Information and content found on this Website, unless otherwise indicated, is considered in the public domain. It may be distributed or copied as permitted by law."
     read_on: 2026-12-06
+
+openstates_overrides:
+  # California, 2026-12-07: the 2027-28 Legislature took office at noon (Senate FAQ: "The Legislature
+  # convenes on the first Monday in December of even-numbered years." https://www.senate.ca.gov/citizens-guide/faqs;
+  # SoS 2026 primary guide: "Member of the State Assembly | 2 years | Dec. 7, 2026 | 80", read 2026-12-04 at
+  # https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf).
+  # No changed seat had a 2025-26 special election (https://www.sos.ca.gov/elections/prior-elections/special-elections),
+  # so every since is 2026-12-07, computed from that rule. Open States had no data/ca person change since 2026-11-05.
+  # Sworn in per the chamber rosters; state certification is due 2026-12-11 (hand check). Contacts are the
+  # Capitol office only: member websites (asmdc.org, asmrc.org, sdNN.senate.ca.gov) are caucus sites and left out.
+  - office: state-house
+    district: "3"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: bddfa275-6175-46e7-9342-c45cb3eceec4
+      name: Dom Belza
+      party: Republican
+      contacts:
+        phone: "(916) 319-2003"
+        office_address: "1021 O Street, Suite 4240, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/03
+        quote: "Dom Belza District: 03 Party: Republican"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 4240 319-2003"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "7"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 62a3048b-129a-418d-a513-0fe091bb685c
+      name: Amy L. Slavensky
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2007"
+        office_address: "1021 O Street, Suite 5730, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/07
+        quote: "Amy L. Slavensky District: 07 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 5730 319-2007"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "12"
+    kind: holder
+    since: 2026-12-07
+    # Open States id from data/ca/retired/Jackie-Elward-b1a29eb8-... (Rohnert Park mayor); same person per https://elward.asmdc.org/biography
+    person:
+      id: b1a29eb8-4e76-48f6-94bb-b4ade902445f
+      name: Jackie N. Elward
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2012"
+        office_address: "1021 O Street, Suite 5310, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/12
+        quote: "Jackie N. Elward District: 12 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 5310 319-2012"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "27"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 5e8562ea-c815-4f24-803b-abc06cf00d2e
+      name: Brian Pacheco
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2027"
+        office_address: "1021 O Street, Suite 4350, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/27
+        quote: "Brian Pacheco District: 27 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 4350 319-2027"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "31"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 49af44ec-7daa-4b5b-99f2-a12b9dea75e6
+      name: Annalisa Perea
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2031"
+        office_address: "1021 O Street, Suite 4110, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/31
+        quote: "Annalisa Perea District: 31 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 4110 319-2031"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "33"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: c7e40abf-ea70-40ae-9781-061d4c461acf
+      name: Hipolito A. Cerros
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2033"
+        office_address: "1021 O Street, Suite 5350, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/33
+        quote: "Hipolito A. Cerros District: 33 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 5350 319-2033"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "34"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 94d79b2f-b598-4278-ba1f-4e3ccfe8fa5c
+      name: Charles F. Hughes
+      party: Republican
+      contacts:
+        phone: "(916) 319-2034"
+        office_address: "1021 O Street, Suite 4540, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/34
+        quote: "Charles F. Hughes District: 34 Party: Republican"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 4540 319-2034"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "35"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 30cace34-f7c9-4b14-b400-74a42ba282d7
+      name: Andrae Gonzales
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2035"
+        office_address: "1021 O Street, Suite 5340, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/35
+        quote: "Andrae Gonzales District: 35 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 5340 319-2035"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "36"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 00d390c9-b72b-45a2-b38e-6ef08deea460
+      name: Ida S. Obeso-Martinez
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2036"
+        office_address: "1021 O Street, Suite 4330, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/36
+        quote: "Ida S. Obeso-Martinez District: 36 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 4330 319-2036"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "42"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: a924231e-3b8f-4a99-88f5-f54c62f85ded
+      name: Deborah Klein Lopez
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2042"
+        office_address: "1021 O Street, Suite 6220, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/42
+        quote: "Deborah Klein Lopez District: 42 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 6220 319-2042"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "47"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 28e4f613-802c-4b03-9cbf-a1712fdcd8c8
+      name: Leila Namvar
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2047"
+        office_address: "1021 O Street, Suite 4230, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/47
+        quote: "Leila Namvar District: 47 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 4230 319-2047"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "58"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 81fbb3b8-fd26-4b5d-aa1d-5ec29db9d4ac
+      name: Clarissa Cervantes
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2058"
+        office_address: "1021 O Street, Suite 5110, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/58
+        quote: "Clarissa Cervantes District: 58 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 5110 319-2058"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "65"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 4d61c059-373d-41bd-b8b7-f76a3de61203
+      name: Ayanna E. Davis
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2065"
+        office_address: "1021 O Street, Suite 5630, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/65
+        quote: "Ayanna E. Davis District: 65 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 5630 319-2065"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "66"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 1d571ec5-2353-49e1-88c7-40d74daef5aa
+      name: Paul H. Seo
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2066"
+        office_address: "1021 O Street, Suite 5330, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/66
+        quote: "Paul H. Seo District: 66 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 5330 319-2066"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "67"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: ee6e0d61-1706-4e50-9845-3a8c45c97baf
+      name: Mark Pulido
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2067"
+        office_address: "1021 O Street, Suite 5530, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/67
+        quote: "Mark Pulido District: 67 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 5530 319-2067"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "68"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 74b3d079-b4ef-47c4-a5d0-1a9cac1d348e
+      name: Jessie Lopez
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2068"
+        office_address: "1021 O Street, Suite 5540, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/68
+        quote: "Jessie Lopez District: 68 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 5540 319-2068"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "70"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 23bab279-2024-4744-bd6a-9dda8aabfc7c
+      name: Paula Swift
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2070"
+        office_address: "1021 O Street, Suite 4720, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/70
+        quote: "Paula Swift District: 70 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 4720 319-2070"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "72"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: d6d393b4-ae42-41d0-a839-3b21b05440f5
+      name: Chris Kluwe
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2072"
+        office_address: "1021 O Street, Suite 4320, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/72
+        quote: "Chris Kluwe District: 72 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 4320 319-2072"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "74"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 66a5c96a-1188-4718-b3f4-58a91b3d45c1
+      name: Sergio Farias
+      party: Democratic
+      contacts:
+        phone: "(916) 319-2074"
+        office_address: "1021 O Street, Suite 5240, Sacramento, CA 95814"
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/74
+        quote: "Sergio Farias District: 74 Party: Democrat"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 5240 319-2074"
+        read_on: 2026-12-07
+  # AD32: no official page gives the reason; Stan Ellis's term (2025 special) ended 2026-12-07, so vacant from then at the latest (hand check).
+  - office: state-house
+    district: "32"
+    kind: vacant
+    since: 2026-12-07
+    sources:
+      - url: https://www.assembly.ca.gov/assemblymembers/32
+        quote: "Member Vacant District: 32 Party: Vacant"
+        read_on: 2026-12-07
+      - url: https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_COM_2027_R_20261208.PDF
+        quote: "Vacancy, 32nd District 319-2032"
+        read_on: 2026-12-07
+  # Open States id: moved up from the Assembly; its file still lists the Assembly seat, which has its own override.
+  - office: state-senate
+    district: "2"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 32e06e60-77ac-4c5e-af1e-2110b602dc97
+      name: Damon Connolly
+      party: Democratic
+      contacts:
+        phone: "(916) 651-4002"
+        office_address: "1021 O Street, Suite 8630, Sacramento, CA 95814-4900"
+    sources:
+      - url: https://www.senate.ca.gov/senators
+        quote: "Damon Connolly (D) District 02 Capitol Office 1021 O Street, Suite 8630, Sacramento, CA 95814-4900; (916) 651-4002"
+        read_on: 2026-12-07
+      - url: https://www.senate.ca.gov/dailyfile/publications/download/SEN_STD_2027_R_20261207.PDF
+        quote: "2027–28 REGULAR SESSION ... SENATE CONVENES AT 12 NOON MONDAY, DECEMBER 7, 2026 (FLOOR SESSION) FIRST DAY IN SESSION"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "4"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 0d64afc5-7051-4fc5-a33f-1cc1e4eb8ea3
+      name: Alexandra Duarte
+      party: Republican
+      contacts:
+        phone: "(916) 651-4004"
+        office_address: "1021 O Street, Suite 7240, Sacramento, CA 95814-4900"
+    sources:
+      - url: https://www.senate.ca.gov/senators
+        quote: "Alexandra Duarte (R) District 04 Capitol Office 1021 O Street, Suite 7240, Sacramento, CA 95814-4900; (916) 651-4004"
+        read_on: 2026-12-07
+      - url: https://www.senate.ca.gov/dailyfile/publications/download/SEN_STD_2027_R_20261207.PDF
+        quote: "2027–28 REGULAR SESSION ... SENATE CONVENES AT 12 NOON MONDAY, DECEMBER 7, 2026 (FLOOR SESSION) FIRST DAY IN SESSION"
+        read_on: 2026-12-07
+  # Phone from the web roster; Daily File No. 1 prints 651-4410 for SD10 (other seats match 651-40DD).
+  - office: state-senate
+    district: "10"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: ce910e6d-e557-4d33-aaae-e278759d726d
+      name: Scott Sakakihara
+      party: Democratic
+      contacts:
+        phone: "(916) 651-4010"
+        office_address: "1021 O Street, Suite 8530, Sacramento, CA 95814-4900"
+    sources:
+      - url: https://www.senate.ca.gov/senators
+        quote: "Scott Sakakihara (D) District 10 Capitol Office 1021 O Street, Suite 8530, Sacramento, CA 95814-4900; (916) 651-4010"
+        read_on: 2026-12-07
+      - url: https://www.senate.ca.gov/dailyfile/publications/download/SEN_STD_2027_R_20261207.PDF
+        quote: "2027–28 REGULAR SESSION ... SENATE CONVENES AT 12 NOON MONDAY, DECEMBER 7, 2026 (FLOOR SESSION) FIRST DAY IN SESSION"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "12"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 9f7b2157-d1f4-4b43-b984-830c958fda15
+      name: Nathan F. Magsig
+      party: Republican
+      contacts:
+        phone: "(916) 651-4012"
+        office_address: "1021 O Street, Suite 7150, Sacramento, CA 95814-4900"
+    sources:
+      - url: https://www.senate.ca.gov/senators
+        quote: "Nathan F. Magsig (R) District 12 Capitol Office 1021 O Street, Suite 7150, Sacramento, CA 95814-4900; (916) 651-4012"
+        read_on: 2026-12-07
+      - url: https://www.senate.ca.gov/dailyfile/publications/download/SEN_STD_2027_R_20261207.PDF
+        quote: "2027–28 REGULAR SESSION ... SENATE CONVENES AT 12 NOON MONDAY, DECEMBER 7, 2026 (FLOOR SESSION) FIRST DAY IN SESSION"
+        read_on: 2026-12-07
+  # Open States id: moved up from the Assembly; its file still lists the Assembly seat, which has its own override.
+  - office: state-senate
+    district: "14"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: d2a8e29a-5eac-4e2a-a686-d1bdb04927e7
+      name: Esmeralda Z. Soria
+      party: Democratic
+      contacts:
+        phone: "(916) 651-4014"
+        office_address: "1021 O Street, Suite 7620, Sacramento, CA 95814-4900"
+    sources:
+      - url: https://www.senate.ca.gov/senators
+        quote: "Esmeralda Z. Soria (D) District 14 Capitol Office 1021 O Street, Suite 7620, Sacramento, CA 95814-4900; (916) 651-4014"
+        read_on: 2026-12-07
+      - url: https://www.senate.ca.gov/dailyfile/publications/download/SEN_STD_2027_R_20261207.PDF
+        quote: "2027–28 REGULAR SESSION ... SENATE CONVENES AT 12 NOON MONDAY, DECEMBER 7, 2026 (FLOOR SESSION) FIRST DAY IN SESSION"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "24"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: b9f5bb76-007c-4004-a6dc-5bffb0ecf1e7
+      name: Brian Goldsmith
+      party: Democratic
+      contacts:
+        phone: "(916) 651-4024"
+        office_address: "1021 O Street, Suite 7610, Sacramento, CA 95814-4900"
+    sources:
+      - url: https://www.senate.ca.gov/senators
+        quote: "Brian Goldsmith (D) District 24 Capitol Office 1021 O Street, Suite 7610, Sacramento, CA 95814-4900; (916) 651-4024"
+        read_on: 2026-12-07
+      - url: https://www.senate.ca.gov/dailyfile/publications/download/SEN_STD_2027_R_20261207.PDF
+        quote: "2027–28 REGULAR SESSION ... SENATE CONVENES AT 12 NOON MONDAY, DECEMBER 7, 2026 (FLOOR SESSION) FIRST DAY IN SESSION"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "26"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 4a4d37e4-296b-466e-8304-25b71dca3dfb
+      name: Sara Hernandez
+      party: Democratic
+      contacts:
+        phone: "(916) 651-4026"
+        office_address: "1021 O Street, Suite 7530, Sacramento, CA 95814-4900"
+    sources:
+      - url: https://www.senate.ca.gov/senators
+        quote: "Sara Hernandez (D) District 26 Capitol Office 1021 O Street, Suite 7530, Sacramento, CA 95814-4900; (916) 651-4026"
+        read_on: 2026-12-07
+      - url: https://www.senate.ca.gov/dailyfile/publications/download/SEN_STD_2027_R_20261207.PDF
+        quote: "2027–28 REGULAR SESSION ... SENATE CONVENES AT 12 NOON MONDAY, DECEMBER 7, 2026 (FLOOR SESSION) FIRST DAY IN SESSION"
+        read_on: 2026-12-07
+  # Open States id: moved up from the Assembly; its file still lists the Assembly seat, which has its own override.
+  - office: state-senate
+    district: "34"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 87062971-b583-4983-8ac5-4af98bef354d
+      name: Avelino Valencia
+      party: Democratic
+      contacts:
+        phone: "(916) 651-4034"
+        office_address: "1021 O Street, Suite 6610, Sacramento, CA 95814-4900"
+    sources:
+      - url: https://www.senate.ca.gov/senators
+        quote: "Avelino Valencia (D) District 34 Capitol Office 1021 O Street, Suite 6610, Sacramento, CA 95814-4900; (916) 651-4034"
+        read_on: 2026-12-07
+      - url: https://www.senate.ca.gov/dailyfile/publications/download/SEN_STD_2027_R_20261207.PDF
+        quote: "2027–28 REGULAR SESSION ... SENATE CONVENES AT 12 NOON MONDAY, DECEMBER 7, 2026 (FLOOR SESSION) FIRST DAY IN SESSION"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "36"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: fad61150-013d-43b8-bf85-40f8fd274ff7
+      name: Chris Duncan
+      party: Democratic
+      contacts:
+        phone: "(916) 651-4036"
+        office_address: "1021 O Street, Suite 6730, Sacramento, CA 95814-4900"
+    sources:
+      - url: https://www.senate.ca.gov/senators
+        quote: "Chris Duncan (D) District 36 Capitol Office 1021 O Street, Suite 6730, Sacramento, CA 95814-4900; (916) 651-4036"
+        read_on: 2026-12-07
+      - url: https://www.senate.ca.gov/dailyfile/publications/download/SEN_STD_2027_R_20261207.PDF
+        quote: "2027–28 REGULAR SESSION ... SENATE CONVENES AT 12 NOON MONDAY, DECEMBER 7, 2026 (FLOOR SESSION) FIRST DAY IN SESSION"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "40"
+    kind: holder
+    since: 2026-12-07
+    person:
+      id: 5e8dea40-f92f-4b78-b911-d87346857918
+      name: Mara Elliott
+      party: Democratic
+      contacts:
+        phone: "(916) 651-4040"
+        office_address: "1021 O Street, Suite 7110, Sacramento, CA 95814-4900"
+    sources:
+      - url: https://www.senate.ca.gov/senators
+        quote: "Mara Elliott (D) District 40 Capitol Office 1021 O Street, Suite 7110, Sacramento, CA 95814-4900; (916) 651-4040"
+        read_on: 2026-12-07
+      - url: https://www.senate.ca.gov/dailyfile/publications/download/SEN_STD_2027_R_20261207.PDF
+        quote: "2027–28 REGULAR SESSION ... SENATE CONVENES AT 12 NOON MONDAY, DECEMBER 7, 2026 (FLOOR SESSION) FIRST DAY IN SESSION"
+        read_on: 2026-12-07
