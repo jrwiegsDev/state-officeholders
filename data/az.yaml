@@ -9,19 +9,23 @@
 # Treasurer's own sites, all read 2026-12-04, and Pima County's Official
 # Canvass of the 2026 general election, read 2026-12-05.
 #
-# The 2026 results were first read on 2026-12-04 and 2026-12-05 on the
-# Secretary of State's statewide results site, hosted by its vendor at
-# app.enhancedvoting.com.
-# The 2026-12-05 robots.txt rule has since closed it (the parent
-# enhancedvoting.com has "User-agent: Claude-Web" / "Disallow: /"), so the
-# results are now cited from Pima County's Official Canvass
+# The 2026 results are cited from the Secretary of State's signed Official
+# Canvass (https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf,
+# a scan; read by hand by Joe on 2026-12-08, since azsos.gov refuses
+# tools). Its p. 18: "2026 GENERAL ELECTION OFFICIAL CANVASS CERTIFICATION
+# I, Adrian Fontes, Secretary of State, do hereby certify that the foregoing
+# canvass is a true, correct and complete tabulation of the votes cast at
+# the 2026 General Election held in the State of Arizona on the 3rd day of
+# November, 2026. ... this 23rd day of November, 2026", with the affirming
+# signatures of Katie Hobbs (Governor) and Kris Mayes (Attorney General).
+# Every statewide total quoted below, first read on 2026-12-04 and
+# 2026-12-05 on the Secretary of State's vendor results site (since closed
+# to tools by a robots.txt rule), matches the signed canvass.
+# Pima County's Official Canvass
 # (https://content.civicplus.com/api/assets/az-pimacounty/9cc92aa3-6e30-4ca4-a512-728b56970fa6,
 # linked as "2026 General Election - Canvass (PDF)" from
-# https://www.pima.gov/election-results), headed "OFFICIAL RESULTS Summary
-# Results Report General Election County of Pima, State of Arizona November
-# 3, 2026". It gives each candidate and the party printed beside them, and
-# shows each winner leading in Pima, but only Pima's totals. The statewide
-# totals quoted below come from the closed site and are hand checks.
+# https://www.pima.gov/election-results) is kept as a secondary source for
+# its county totals.
 #
 # Who runs elections: the elected Secretary of State. "The Arizona Secretary
 # of State acts as the Chief Election Officer." (Voter Education Guide, PDF
@@ -44,27 +48,29 @@
 # next after the regular general election in 1970." Applied to the calendar
 # that gives 2023-01-02, 2027-01-04 and 2031-01-06; each of those dates below
 # is computed from that rule. The rule does not cover the State Mine
-# Inspector (Art. XIX, not read), so that office's term dates are unknown.
+# Inspector, and no rule read gives that office's start day (see the
+# office), so its term dates are unknown.
 #
 # Ballot: party primaries nominate. "A primary election serves to narrow down
 # each recognized political party's candidates. The candidates that win the
 # nomination in the primary election advance to the general election."
 # (https://www.azcleanelections.gov/how-to-vote/primary-election)
 #
-# Certification: Pima County's Board of Supervisors received its canvass
-# on 2026-11-17 ("MEMORANDUM Date: November 17, 2026 ... I present the
-# results of the November 3, 2026 General Election for your approval."), and
-# Clean Elections gives the schedule: "November 9 - November 19, 2026: County
-# Canvass of Election - The County Board of Supervisors formally adopts the
-# official canvass of election (the final results) in a public meeting.
-# November 23, 2026: State Canvass of Election" (https://www.azcleanelections.gov/state-general-results,
-# read 2026-12-05). The holders-elect below are taken as certified on those
-# two pages. Joe approved this on 2026-12-05 (option a: keep the
-# holders-elect, so the site does not show outgoing officials after
-# 2027-01-04). That the state canvass was held and adopted, and the
-# statewide totals, are hand checks. (The closed results site, read
-# 2026-12-04, was headed "OFFICIAL RESULTS Last Updated Monday, November 23,
-# 2026", with every statewide contest at "Localities reporting 15/15".)
+# Certification: the signed state canvass of 2026-11-23 (quoted above;
+# Report Date/Time 11/20/2026) certifies the 2026 results, so the
+# holders-elect below rest on it. Clean Elections gives the same schedule:
+# "November 23, 2026: State Canvass of Election"
+# (https://www.azcleanelections.gov/state-general-results, read 2026-12-05).
+#
+# 2024 results (Corporation Commission) are from the signed 2024 Official
+# Canvass (https://apps.azsos.gov/election/2024/ge/canvass/20241105_GeneralCanvass_Signed.pdf,
+# a scan; read by hand by Joe on 2026-12-08). Its p. 18: "2024 GENERAL
+# ELECTION OFFICIAL CANVASS CERTIFICATION I, Adrian Fontes, Arizona
+# Secretary of State, do hereby certify that the foregoing canvass is a
+# true, correct and complete tabulation of the votes cast at the 2024
+# General Election held in the State of Arizona on the 5th day of November,
+# 2024. ... this 25th day of November, 2024", affirmed by Katie Hobbs
+# (Governor) and Kris Mayes (Attorney General).
 #
 # Appointed offices left out: none confirmed. Arizona elects no auditor,
 # comptroller, insurance, agriculture or land commissioner (Clean Elections'
@@ -201,8 +207,17 @@ offices:
   # Guide, PDF p. 18: "STATE MINE INSPECTOR (VOTE FOR 1): 4 YEAR TERM ... The
   # Arizona Mine Inspector is in charge of inspecting the safety and
   # conditions of mines in the state". Clean Elections: the Mine Inspector
-  # "can serve up to four consecutive terms." The office is in Const. Art.
-  # XIX, not read, so its term dates are unknown. Open States has no holder.
+  # "can serve up to four consecutive terms." Art. XIX
+  # (https://www.azleg.gov/const/19/0.htm): the inspector "shall be elected
+  # at general elections, and shall serve for four years", with no start
+  # day. No statute read gives one either (2026-12-08): A.R.S. 27-121
+  # (https://www.azleg.gov/ars/27/00121.htm) says only "For terms of office
+  # beginning in 2023 and after"; 38-211 covers appointed officers; 38-232
+  # (https://www.azleg.gov/ars/38/00232.htm) has the oath taken "at or
+  # before commencement of the term of office"; 38-295
+  # (https://www.azleg.gov/ars/38/00295.htm) has an officer serve "until a
+  # successor has qualified". So the term dates are unknown. Open States has
+  # no holder.
   # No action link: asmi.az.gov answers robots.txt with HTTP 403.
   - slug: mine-inspector
     title: State Mine Inspector
@@ -215,6 +230,7 @@ offices:
     sources:
       - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
       - https://www.azcleanelections.gov/how-government-works/mine-inspector
+      - https://www.azleg.gov/const/19/0.htm
 
   # Clean Elections: "Arizona has 30 legislative districts. ... Each district
   # elects one senator and two representatives." The Senate is "made up of
@@ -393,20 +409,18 @@ offices:
 holders:
   # Every term date below is computed from Art. V, Sec. 1(A) (see the top):
   # current terms 2023-01-02 to 2027-01-04, next terms 2027-01-04 to
-  # 2031-01-06. Winners and the parties printed beside them are from Pima
-  # County's Official Canvass (Summary Results Report pages given below),
-  # taken as certified on it and the state canvass date (see the top). The
-  # statewide totals quoted below come from the closed results site and are
-  # hand checks.
+  # 2031-01-06. Winners, parties and statewide totals are from the signed
+  # 2026 state canvass (see the top); Pima County's Official Canvass is
+  # quoted for its county totals.
   # A re-elected holder keeps one row, dated to the term now running.
 
   # "Sworn in January 2, 2023 Arizona's 24th Governor" (azgovernor.gov).
   # Pima canvass, p. 2: "Governor and Lieutenant Governor HOBBS, KATIE (DEM)
   # / GILES, JOHN 264,440 ... BIGGS, ANDY (REP) / KERR, SINE 136,914".
-  # Statewide (closed site, read 2026-12-04; hand check): "Katie Hobbs
-  # (DEM) / John Giles (PND) Democratic 55.63% 1,434,824; Andy Biggs (REP) /
-  # Sine Kerr (REP) Republican 42.43% 1,094,393". Re-elected 2026 (certified,
-  # see the top); next term begins 2027-01-04,
+  # Statewide (results site, read 2026-12-04): "Katie Hobbs (DEM) / John
+  # Giles (PND) Democratic 55.63% 1,434,824; Andy Biggs (REP) / Sine Kerr
+  # (REP) Republican 42.43% 1,094,393"; the totals match the signed state
+  # canvass. Re-elected 2026 (certified, see the top); next term begins 2027-01-04,
   # ends 2031-01-06, both computed from Art. V, Sec. 1(A)'s "four years
   # beginning on the first Monday of January".
   - id: 6e522a2a-e7b7-4713-a40f-c897e4341a87
@@ -422,6 +436,7 @@ holders:
     sources:
       - https://azgovernor.gov/governor/meet-governor-katie-hobbs
       - https://content.civicplus.com/api/assets/az-pimacounty/9cc92aa3-6e30-4ca4-a512-728b56970fa6
+      - https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
       - https://www.azcleanelections.gov/state-general-results
 
   # The first Lieutenant Governor. Art. V, Sec. 1(C): "For any winning
@@ -430,8 +445,8 @@ holders:
   # lieutenant governor." Pima canvass, p. 2: "HOBBS, KATIE (DEM) / GILES,
   # JOHN 264,440", with no party beside Giles. Party: the guide (PDF p. 22)
   # reads "John Giles (Hobbs) Party: Independent", so he is written
-  # Independent (the closed results site, read 2026-12-04, printed "(PND)";
-  # hand check). Term 2027-01-04 to 2031-01-06, computed from Art. V,
+  # Independent (the signed state canvass, see the top, prints "(PND)"
+  # beside him). Term 2027-01-04 to 2031-01-06, computed from Art. V,
   # Sec. 1(A)'s "four years beginning on the first Monday of January".
   - id: 5c1097a1-137c-422f-9906-99b9c9503687
     office: lieutenant-governor
@@ -443,6 +458,7 @@ holders:
         ends_on: 2031-01-06
     sources:
       - https://content.civicplus.com/api/assets/az-pimacounty/9cc92aa3-6e30-4ca4-a512-728b56970fa6
+      - https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
       - https://www.azcleanelections.gov/state-general-results
       - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
       - https://www.azleg.gov/const/5/1.htm
@@ -453,9 +469,9 @@ holders:
   # strengthened election integrity". took_office_on is computed from that
   # and Art. V, Sec. 1(A)'s "first Monday of January". Pima canvass, p. 6:
   # "Secretary of State FONTES, ADRIAN (DEM) 255,823 ... KOLODIN, ALEXANDER
-  # (REP) 142,361". Statewide (closed site, read 2026-12-04; hand check):
-  # "Adrian Fontes Democratic 54.88% 1,402,340; Alexander Kolodin Republican
-  # 43.56% 1,113,173". Re-elected 2026 (certified, see the top); next term begins 2027-01-04,
+  # (REP) 142,361". Statewide (results site, read 2026-12-04; matches the
+  # signed state canvass): "Adrian Fontes Democratic 54.88% 1,402,340;
+  # Alexander Kolodin Republican 43.56% 1,113,173". Re-elected 2026 (certified, see the top); next term begins 2027-01-04,
   # ends 2031-01-06, both computed from Art. V, Sec. 1(A)'s "four years
   # beginning on the first Monday of January".
   - id: 45ff1caf-0d6b-4915-9e34-5f4694907a07
@@ -471,14 +487,15 @@ holders:
     sources:
       - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
       - https://content.civicplus.com/api/assets/az-pimacounty/9cc92aa3-6e30-4ca4-a512-728b56970fa6
+      - https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
       - https://www.azcleanelections.gov/state-general-results
 
   # "She is honored to serve as Arizona's 27th Attorney General" (azag.gov);
   # no page read gives the day she took office, so it is left out. Guide,
   # PDF p. 26: "Kris Mayes Party: Democratic". Pima canvass, p. 7:
   # "Attorney General MAYES, KRIS (DEM) 261,381 ... PETERSEN, WARREN (REP)
-  # 144,219". Statewide (closed site, read 2026-12-04; hand check): "Kris
-  # Mayes Democratic 55.49% 1,414,242; Warren Petersen Republican 44.43%
+  # 144,219". Statewide (results site, read 2026-12-04; matches the signed
+  # state canvass): "Kris Mayes Democratic 55.49% 1,414,242; Warren Petersen Republican 44.43%
   # 1,132,437". Re-elected 2026 (certified, see the top); next term begins 2027-01-04,
   # ends 2031-01-06, both computed from Art. V, Sec. 1(A)'s "four years
   # beginning on the first Monday of January".
@@ -495,6 +512,7 @@ holders:
       - https://www.azag.gov/kris-mayes
       - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
       - https://content.civicplus.com/api/assets/az-pimacounty/9cc92aa3-6e30-4ca4-a512-728b56970fa6
+      - https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
       - https://www.azcleanelections.gov/state-general-results
 
   # "The Honorable Kimberly Yee serves as the 36th Treasurer of Arizona. ...
@@ -515,8 +533,8 @@ holders:
       - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
 
   # Pima canvass, p. 7: "State Treasurer MANSOUR, NICK (DEM) 254,018 ...
-  # NORTON, ELIJAH (REP) 149,196". Statewide (closed site, read 2026-12-04; hand check):
-  # "State Treasurer ... Nick Mansour Democratic 53.86% 1,360,017; Elijah
+  # NORTON, ELIJAH (REP) 149,196". Statewide (results site, read 2026-12-04;
+  # matches the signed state canvass): "State Treasurer ... Nick Mansour Democratic 53.86% 1,360,017; Elijah
   # Norton Republican 46.05% 1,162,900". Certified (see the top). Term 2027-01-04 to
   # 2031-01-06, computed from Art. V, Sec. 1(A)'s "four years beginning on
   # the first Monday of January".
@@ -530,26 +548,41 @@ holders:
         ends_on: 2031-01-06
     sources:
       - https://content.civicplus.com/api/assets/az-pimacounty/9cc92aa3-6e30-4ca4-a512-728b56970fa6
+      - https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
       - https://www.azcleanelections.gov/state-general-results
 
-  # "Tom Horne, State Superintendent of Public Instruction" (azed.gov, read
-  # in batch 1 before its robots.txt was known to answer HTTP 403; not
-  # re-read). The name needs a hand check, and so do his party and the date
-  # he took office, which no official page read gives. The term dates are
-  # the office's, computed from Art. V, Sec. 1(A).
+  # Holds office: "SUPERINTENDENT TOM HORNE Superintendent of Public
+  # Instruction Term Expires 01-04-2027 Concurrent with term of office
+  # Predecessor Kathy Hoffman" (State Board of Education,
+  # https://azsbe.az.gov/about/leadership/superintendent-tom-horne) and
+  # "About Superintendent Tom Horne"
+  # (https://www.azed.gov/adeinfo/about-state-superintendent), both read by
+  # hand by Joe on 2026-12-08, since both hosts refuse tools. Party: "Thomas
+  # Horne ... 2022, Superintendent of Public Instruction, Republican"
+  # (Clean Elections historical candidate data, CSV export from
+  # https://www.azcleanelections.gov/arizona-elections/historical-candidate-data,
+  # read by hand by Joe on 2026-12-08). took_office_on is computed: he
+  # succeeded Hoffman for the 2023-2027 term, which began 2023-01-02 under
+  # Art. V, Sec. 1(A)'s "first Monday of January"; no page read gives the day
+  # itself. The term dates are the office's, computed from the same rule.
   - id: 14b8b5c9-7bc0-4a7c-a621-13fd99b63484
     office: superintendent-of-public-instruction
     name: Tom Horne
+    party: Republican
+    took_office_on: 2023-01-02
     terms:
       - began_on: 2023-01-02
         ends_on: 2027-01-04
     sources:
-      - https://www.azed.gov/
+      - https://azsbe.az.gov/about/leadership/superintendent-tom-horne
+      - https://www.azed.gov/adeinfo/about-state-superintendent
+      - https://www.azcleanelections.gov/arizona-elections/historical-candidate-data
+      - https://www.azleg.gov/const/5/1.htm
 
   # Pima canvass, p. 7: "Superintendent of Public Instruction RUIZ, TERESA
   # LEYBA (DEM) 251,294 ... YEE, KIMBERLY (REP) 152,061" (surname first).
-  # Statewide (closed site, read 2026-12-04; hand check): "Superintendent of
-  # Public Instruction ... Teresa Leyba Ruiz Democratic 53.22% 1,346,133;
+  # Statewide (results site, read 2026-12-04; matches the signed state
+  # canvass): "Superintendent of Public Instruction ... Teresa Leyba Ruiz Democratic 53.22% 1,346,133;
   # Kimberly Yee Republican 46.66% 1,180,320". Certified (see the top).
   # Term 2027-01-04 to 2031-01-06, computed from Art. V, Sec. 1(A)'s "four
   # years beginning on the first Monday of January".
@@ -563,23 +596,27 @@ holders:
         ends_on: 2031-01-06
     sources:
       - https://content.civicplus.com/api/assets/az-pimacounty/9cc92aa3-6e30-4ca4-a512-728b56970fa6
+      - https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
       - https://www.azcleanelections.gov/state-general-results
 
   # Governor's release, "September 12, 2025 ... Today, Governor Katie Hobbs
   # appointed Walter Lesley "Les" Presmyk to serve as the State Mine
   # Inspector. ... Governor Hobbs' appointment comes after the resignation of
   # Paul Marsh on August 15th." took_office_on is the appointment date; no
-  # swearing-in date was found. He serves the rest of Marsh's term, whose
-  # dates are in Art. XIX (not read), so they are left out. Guide, PDF p. 29:
+  # swearing-in date was found. He serves the rest of Marsh's term ("only
+  # for the unexpired term", A.R.S. 38-295(C)), whose days no rule read
+  # gives (see the office), so they are left out. Guide, PDF p. 29:
   # "Walter "Les" Presmyk Party: Republican". His name is written as the
   # guide and results print it.
   #
-  # Left out: Brian Matlock (Democratic), who won the 2026 race (Pima
+  # Left out: Brian Matlock (Democrat), who won the 2026 race (Pima
   # canvass, p. 8: "State Mine Inspector MATLOCK, BRIAN (DEM) 247,101 ...
-  # PRESMYK, WALTER "LES" (REP) 153,264"; statewide, from the closed site
-  # read 2026-12-04, a hand check: "Brian Matlock Democratic 52.73%
-  # 1,314,969; Walter "Les" Presmyk Republican 47.16% 1,175,949"). The day his term begins is in Art. XIX, not read, so
-  # he is listed once it is known (hand check).
+  # PRESMYK, WALTER "LES" (REP) 153,264"; statewide, from the results site
+  # read 2026-12-04, matching the signed state canvass: "Brian Matlock
+  # Democratic 52.73% 1,314,969; Walter "Les" Presmyk Republican 47.16%
+  # 1,175,949"). Neither Art. XIX nor any statute read gives the day his
+  # term begins (see the office), so he is listed once an official page
+  # gives it (hand check).
   - id: 35d33565-7334-4a19-b4da-1c99e82bd0a7
     office: mine-inspector
     name: Walter "Les" Presmyk
@@ -594,11 +631,10 @@ holders:
   # Myers Vice Chair Rachel Walden Lea Márquez Peterson Kevin Thompson René
   # Lopez". No seat is vacant, and none was filled by appointment in 2026.
   #
-  # Party: the ballot names it, but an official page giving it was read only
-  # for Kevin Thompson. The commissioners' own pages give none, and the 2022
-  # and 2024 results are on Secretary of State hosts that refuse tools (the
-  # vendor results host has no 2022 or 2024 page), so party is left out for
-  # the other four (hand check).
+  # Party: all five are Republicans. Myers from Clean Elections' 2022
+  # candidate data; Walden, Márquez Peterson and Lopez from the signed 2024
+  # state canvass (see the top); Thompson from the 2026 results (each quoted
+  # on the row).
   #
   # Term days. Art. XV, Sec. 1(B) (https://www.azleg.gov/const/15/1.htm)
   # gives a day only for the two seats added in 2002: "The two additional
@@ -612,19 +648,21 @@ holders:
   # (open question 6 in p2-batch01-az.md), so none of them has term dates or
   # a computed took_office_on. For the seats elected in 2022 and 2026 no rule
   # read gives the day at all (Art. XV, Sec. 1; A.R.S. 40-101 and 40-102 are
-  # silent); the holders' pages give only the month.
+  # silent, and so are the general Title 38 sections read on 2026-12-08:
+  # 38-211, 38-232 and 38-295, quoted at the Mine Inspector office); the
+  # holders' pages give only the month.
   #
   # 2026 result, Pima canvass, p. 8 (see the top): "Vote For 2 Corporation
   # Commissioner HILL, JONATHON (DEM) 227,004 ... PRATTE, CLARA (DEM) 239,857
   # ... HEAP, RALPH (REP) 125,910 ... THOMPSON, KEVIN (REP) 139,373 ... CEASE,
   # MIKE (GRN) 11,434". Statewide, read in a rendered page on 2026-12-05 on
-  # the results site before the 2026-12-05 robots.txt rule closed it (hand
-  # check): "Corporation Commissioner Vote for 2 ... Clara Pratte Democratic
+  # the results site before the 2026-12-05 robots.txt rule closed it:
+  # "Corporation Commissioner Vote for 2 ... Clara Pratte Democratic
   # 27.23% 1,276,108 ... Jonathon Hill Democratic 26.14% 1,224,900 ... Kevin
   # Thompson Republican 23.29% 1,091,206 ... Ralph Heap Republican 21.79%
   # 1,020,919 ... Mike Cease Green 1.51% 70,804", "Localities reporting
-  # 15/15". Taken as certified on the county canvass and the state canvass
-  # date (see the top); the signed canvass is a hand check.
+  # 15/15". The totals match the signed state canvass, which certifies the
+  # result (see the top).
   # The winners are Clara Pratte, Democrat (guide, PDF p. 31: "Clara Pratte
   # Party: Democratic"), and Jonathon Hill, Democrat (guide, PDF p. 30:
   # "Jonathon Hill Party: Democratic";
@@ -647,16 +685,29 @@ holders:
   # began in January 2023, with Thompson's (same election), and ends in
   # January 2027; no page or rule read gives either day, so took_office_on
   # and terms are left out. Not on the 2026 ballot, so no next election.
+  # Party: "Nick Myers ... 2022, Corporation Commissioner, Republican"
+  # (Clean Elections historical candidate data, CSV export from
+  # https://www.azcleanelections.gov/arizona-elections/historical-candidate-data,
+  # read by hand by Joe on 2026-12-08).
   - id: e37553f7-0460-429a-94a4-81983e717128
     office: corporation-commission
     name: Nick Myers
+    party: Republican
     sources:
       - https://azcc.gov/nick-myers/biography
       - https://azcc.gov/
+      - https://www.azcleanelections.gov/arizona-elections/historical-candidate-data
 
   # "In January 2023, Kevin was sworn in to a four-year term as a
   # Commissioner with the Arizona Corporation Commission." (his page). The
-  # day is not stated, so took_office_on and terms are left out. Party from
+  # day, 2023-01-03, is from a newspaper, not an official page (Joe supplied
+  # it, 2026-12-08): an Arizona Republic photo caption, "Kevin Thompson
+  # (left) is sworn in as a commissioner of the Arizona Corporation
+  # Commission, by Arizona Supreme Court Justice Clint Bolick (right) during
+  # a swearing-in ceremony at The Arizona Corporation Commission building in
+  # Phoenix on Jan. 3, 2023."
+  # (https://www.azcentral.com/picture-gallery/news/local/arizona/2023/01/04/az-regulators-pick-oconnor-chairman/10985477002/).
+  # No rule gives the term's days, so terms are left out. Party from
   # the Pima canvass, p. 8 ("THOMPSON, KEVIN (REP) 139,373") and the
   # guide (PDF p. 31: "Kevin Thompson Party: Republican"). Lost re-election
   # on 2026-11-03 (see above), so no next election. His guide statement's
@@ -666,8 +717,10 @@ holders:
     office: corporation-commission
     name: Kevin Thompson
     party: Republican
+    took_office_on: 2023-01-03
     sources:
       - https://azcc.gov/kevin-thompson/biography
+      - https://www.azcentral.com/picture-gallery/news/local/arizona/2023/01/04/az-regulators-pick-oconnor-chairman/10985477002/
       - https://content.civicplus.com/api/assets/az-pimacounty/9cc92aa3-6e30-4ca4-a512-728b56970fa6
       - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
 
@@ -681,13 +734,19 @@ holders:
   # year ... for the election of ... state, county and precinct officers
   # whose terms expire at the end of the year in which the election is being
   # held or in the following year": 2028-11-07. First term, so eligible.
+  # Party: signed 2024 state canvass (see the top), p. 14: "Corporation
+  # Commissioner (REP) Rene Lopez * ... 1,481,992 (REP) Lea Marquez Peterson
+  # * ... 1,440,681 (REP) Rachel Walden * ... 1,525,622 (DEM) Ylenia Aguilar
+  # ... 1,336,868" ("* Winner").
   - id: 1864a263-244f-4c9d-9592-f80aa40db235
     office: corporation-commission
     name: Rachel Walden
+    party: Republican
     next_election: 2028-11-07
     next_election_kind: contested
     sources:
       - https://azcc.gov/Rachel-Walden/biography
+      - https://apps.azsos.gov/election/2024/ge/canvass/20241105_GeneralCanvass_Signed.pdf
       - https://www.azleg.gov/const/15/1.htm
       - https://www.azleg.gov/ars/16/00211.htm
 
@@ -697,25 +756,33 @@ holders:
   # No next election: this is her second consecutive elected term, and Art.
   # XV, Sec. 1(A) says "No member of the corporation commission shall hold
   # that office for more than two consecutive terms."
+  # Party: signed 2024 state canvass, p. 14: "(REP) Lea Marquez Peterson *
+  # ... 1,440,681" (see Walden).
   - id: fa03eea9-4d22-4cfd-a39f-b24d7dd9705c
     office: corporation-commission
     name: Lea Márquez Peterson
+    party: Republican
     sources:
       - https://azcc.gov/lmarquezpeterson/biography
+      - https://apps.azsos.gov/election/2024/ge/canvass/20241105_GeneralCanvass_Signed.pdf
       - https://www.azleg.gov/const/15/1.htm
 
   # "Commissioner René Lopez began his first term on the Arizona Corporation
   # Commission in January 2025." (his page). Month only, so no
   # took_office_on; no term dates (see above). Next election computed as for
   # Walden: his four-year term expires in January 2029, so A.R.S. 16-211
-  # puts the election on 2028-11-07. First term, so eligible.
+  # puts the election on 2028-11-07. First term, so eligible. Party: signed
+  # 2024 state canvass, p. 14: "(REP) Rene Lopez * ... 1,481,992" (see
+  # Walden).
   - id: 1b676dbc-8671-4d43-b0cd-a30a75114728
     office: corporation-commission
     name: René Lopez
+    party: Republican
     next_election: 2028-11-07
     next_election_kind: contested
     sources:
       - https://azcc.gov/Rene-Lopez/biography
+      - https://apps.azsos.gov/election/2024/ge/canvass/20241105_GeneralCanvass_Signed.pdf
       - https://www.azleg.gov/const/15/1.htm
       - https://www.azleg.gov/ars/16/00211.htm
 
@@ -798,17 +865,14 @@ holders:
   # Pima canvass, p. 11 (see the top): "Retain Justice of the Supreme Court:
   # LOPEZ IV, JOHN YES / SÍ 189,480 ... NO 144,639". Statewide, read in a
   # rendered page on 2026-12-05 on the results site before the 2026-12-05
-  # robots.txt rule closed it (hand check): "Shall Justice John Lopez IV,
-  # Justice of the Supreme Court be retained in office? ... Be retained YES
-  # 59.26% 1,180,798 ... Be retained NO 40.74% 811,829 ... Localities
-  # reporting 15/15". Taken as certified on the county canvass and the state
-  # canvass date (see the top). The signed canvass and his certificate of
-  # retention (Sec. 38(D)) are hand checks. Same person, same seat: one row
+  # robots.txt rule closed it: "Shall Justice John Lopez IV, Justice of the
+  # Supreme Court be retained in office? ... Be retained YES 59.26%
+  # 1,180,798 ... Be retained NO 40.74% 811,829 ... Localities reporting
+  # 15/15". The totals match the signed state canvass, which certifies the
+  # result (see the top). His certificate of retention (Sec. 38(D)) is not
+  # read (hand check). Same person, same seat: one row
   # with two terms. The new term, 2027-01-04 to 2033-01-03, is computed from
   # A.R.S. 12-101 (first Monday in January); next vote 2032-11-02, computed.
-  # (Joe approved certifying on the vendor results site on 2026-12-05; once
-  # that site was closed, he approved the same day resting it on the county
-  # canvass and the state canvass date instead, option a.)
   - id: c1203c61-5b94-47db-867a-bfc8303eda95
     office: supreme-court
     name: John R. Lopez IV
@@ -825,6 +889,7 @@ holders:
       - https://www.azcourts.gov/meetthejustices/Vice-Chief-Justice-John-R-Lopez-IV
       - https://jpr.azcourts.gov/Judicial-Performance-Reports/2020-Judicial-Performance-Reports/2020-Supreme-Court-Reports
       - https://content.civicplus.com/api/assets/az-pimacounty/9cc92aa3-6e30-4ca4-a512-728b56970fa6
+      - https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
       - https://www.azcleanelections.gov/state-general-results
       - https://jpr.azcourts.gov/Portals/2/148/documents/2026RetentionJudges.pdf
 

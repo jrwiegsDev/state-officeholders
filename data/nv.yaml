@@ -25,23 +25,26 @@
 # 293.395(2), (3); Const. Art. 5, Sec. 4). That canvass was due 2026-11-24,
 # computed from the fourth-Tuesday rule.
 #
-# No 2026 statewide result is listed. The Secretary of State (www.nvsos.gov),
-# its statewide results site (silverstateelection.nv.gov) and the Supreme
-# Court (nvcourts.gov) refuse tools behind Incapsula and Cloudflare, so the
-# canvass and the winners are hand checks. The Governor's newsroom (latest
-# item 2026-11-19) and proclamations list (latest 2026-11-11) carry no
-# canvass or election proclamation. The official canvasses that were read,
-# Clark County's "2026 General Election Official Results Updated 11/13/26
-# 01:39 PM" (https://elections.clarkcountynv.gov/ElectionResults_NV/EnrEng/EnrMain)
-# and Washoe County's "FINAL OFFICIAL RESULTS" dated 11/13/2026
-# (https://www.washoecounty.gov/voters/results/datafiles/Washoe2026GENERALSummaryFinal.pdf),
-# count only those two counties, so no winner is named from them. All six
+# 2026 results: the statewide canvass. "State of Nevada 2026 Official
+# General Election Returns. This is the official abstract of the votes cast
+# at the November 3, 2026, General Election, as canvassed by the Justices of
+# the Supreme Court on Tuesday, November 24, 2026, Carson City, Nevada.
+# Compiled by FRANCISCO V. AGUILAR Secretary of State"
+# (https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000;
+# read by hand by Joe on 2026-12-08, since www.nvsos.gov refuses tools).
+# Each winner's statewide total is quoted at their row below. All six
 # executive offices were on the 2026-11-03 ballot, and every current term
-# ends 2027-01-04 (below). The State Treasurer and the Attorney General
-# change holder whatever the result: Conine and Ford were term-limited
-# ("State Treasurer Conine TERM LIMITED Nevada Const. Art.5, §19(2)" and
-# "Attorney General Ford TERM LIMITED", Clark County's "All Offices Up for
-# Election in 2026" list).
+# ends 2027-01-04 (below), the day the winners' terms begin. The State
+# Treasurer and the Attorney General changed holder whatever the result:
+# Conine and Ford were term-limited ("State Treasurer Conine TERM LIMITED
+# Nevada Const. Art.5, §19(2)" and "Attorney General Ford TERM LIMITED",
+# Clark County's "All Offices Up for Election in 2026" list). Before the
+# abstract was read, only Clark County's "2026 General Election Official
+# Results Updated 11/13/26 01:39 PM"
+# (https://elections.clarkcountynv.gov/ElectionResults_NV/EnrEng/EnrMain)
+# and Washoe County's "FINAL OFFICIAL RESULTS" dated 11/13/2026
+# (https://www.washoecounty.gov/voters/results/datafiles/Washoe2026GENERALSummaryFinal.pdf)
+# could be read; they count only those two counties.
 #
 # Governor and Lieutenant Governor: elected separately. The Lieutenant
 # Governor "shall be elected at the same time and places and in the same
@@ -123,15 +126,9 @@ offices:
   #
   # Open States lists Governor Joe Lombardo, 2023-01-02 to 2027-01-04
   # (checked 2026-12-04), matching the first-Monday rule (NRS 223.030) and
-  # Washoe's "Term End: 1/4/2027". So holders come from Open States.
-  #
-  # The 2026 winner is pending a hand check: the Supreme Court's canvass was
-  # not read (see the top). Lombardo was on the ballot. Open States has no
-  # successor, so once the canvass is read, this office should turn
-  # `curated`: Lombardo's row (id d2c166cc-f53f-491d-9c4a-6c3fc68274fe, from
-  # his Open States file), took_office_on 2023-01-02, with a second term
-  # 2027-01-04 to 2031-01-06 if re-elected, or ending 2027-01-04 with the
-  # winner's row beginning that day (NRS 223.030, computed).
+  # Washoe's "Term End: 1/4/2027", but no successor. Curated since the 2026
+  # canvass was read (see the top), so the Governor-elect, Aaron D. Ford, can
+  # be listed: Lombardo's row ends 2027-01-04 and Ford's begins that day.
   - slug: governor
     title: Governor
     category: statewide
@@ -139,7 +136,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.leg.state.nv.us/Const/NvConst.html
       - https://www.leg.state.nv.us/NRS/NRS-223.html
@@ -164,12 +161,9 @@ offices:
   # Open States lists Lieutenant Governor Stavros Anthony, 2023-01-02 to
   # 2027-01-04 (checked 2026-12-04), matching the first-Monday rule and the
   # LCB Guide ("Lieutenant Governor and President of the Senate Stavros
-  # Anthony (R) 2023–current"). So holders come from Open States.
-  #
-  # The 2026 winner is pending a hand check, as for the Governor. Anthony was
-  # on the ballot. Once read, this office should turn `curated`, with
-  # Anthony's row (id e730bc7c-c97e-4428-8bc7-f1e9708cb878, from his Open
-  # States file), took_office_on 2023-01-02, re-elected or ending 2027-01-04.
+  # Anthony (R) 2023–current"). Curated since the 2026 canvass was read, as
+  # for the Governor: Anthony lost to Sandra Jauregui, so his row ends
+  # 2027-01-04 and hers begins that day.
   - slug: lieutenant-governor
     title: Lieutenant Governor
     category: statewide
@@ -177,7 +171,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.leg.state.nv.us/Const/NvConst.html
       - https://www.leg.state.nv.us/NRS/NRS-224.html
@@ -200,14 +194,10 @@ offices:
   # Open States lists Secretary of State Francisco V. Aguilar, ending
   # 2027-01-04, with no start date (checked 2026-12-04). The term end is
   # right (first-Monday rule; Washoe: "Term Start: 1/6/2023 Term End:
-  # 1/4/2027"), so holders come from Open States; its missing start date is
-  # all it lacks. When Aguilar first took office is not stated on any page
-  # read (the office's site refuses; hand check).
-  #
-  # The 2026 winner is pending a hand check, as for the Governor. Aguilar was
-  # on the ballot. Once read, this office should turn `curated`, with
-  # Aguilar's row (id b71b3b3a-2122-43ec-a5e8-1ac394f13cf0, from his Open
-  # States file), re-elected or ending 2027-01-04.
+  # 1/4/2027"). Curated since the 2026 canvass was read, as for the
+  # Governor: Aguilar was re-elected, so his row carries a second term. When
+  # he first took office is not stated on any page read (the office's site
+  # refuses; hand check).
   - slug: secretary-of-state
     title: Secretary of State
     category: statewide
@@ -215,7 +205,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.leg.state.nv.us/Const/NvConst.html
       - https://www.leg.state.nv.us/NRS/NRS-293.html
@@ -293,17 +283,11 @@ offices:
   #
   # Open States lists Attorney General Aaron D. Ford, 2019-01-07 to
   # 2027-01-04 (checked 2026-12-04), matching his page ("took office on
-  # January 7, 2019") and the first-Monday rule. So holders come from Open
-  # States. Ford was term-limited (Clark County list, quoted at the top) and
-  # ran for Governor in 2026, so this office changes holder on 2027-01-04.
-  #
-  # The 2026 winner is pending a hand check, as for the Governor. Once read,
-  # this office should turn `curated`, with Ford's row (id
-  # 05db3ab9-9801-410f-9d35-2f184df77f8e, from his Open States file),
-  # took_office_on 2019-01-07, ending 2027-01-04, and the winner's term
-  # 2027-01-04 to 2031-01-06 (computed). One candidate, Nicole J. Cannizzaro,
-  # is in Open States' legislature folder (id
-  # d2ca0a59-3bf1-4e1c-b4d7-9da33a4c5152).
+  # January 7, 2019") and the first-Monday rule. Ford was term-limited
+  # (Clark County list, quoted at the top) and was elected Governor in 2026.
+  # Curated since the 2026 canvass was read, as for the Governor: Ford's row
+  # ends 2027-01-04 and the Attorney General-elect's, Nicole Cannizzaro's,
+  # begins that day.
   - slug: attorney-general
     title: Attorney General
     category: statewide
@@ -311,7 +295,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.leg.state.nv.us/Const/NvConst.html
       - https://www.leg.state.nv.us/NRS/NRS-228.html
@@ -501,14 +485,118 @@ offices:
       - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges
 
 holders:
-  # Current terms run 2023-01-02 to 2027-01-04, computed from the
+  # Executives. Current terms run 2023-01-02 to 2027-01-04, computed from the
   # first-Monday rule (Clark County's statement of it, and NRS 282.010; see
   # the top) except where a quote below states a date; Washoe's officials
-  # page gives the 2027-01-04 end. Neither row has a successor: the 2026
-  # results for both offices are pending the Supreme Court's canvass (hand
-  # check). Once it is read, add each winner's row with the term 2027-01-04
-  # to 2031-01-06 (computed from the same rule). Ids are Open States' where
-  # it lists the person, in any folder (an id is the person).
+  # page gives the 2027-01-04 end. The 2026 winners' terms run 2027-01-04 to
+  # 2031-01-06, computed from the same rule. Winners, parties and totals are
+  # from the statewide abstract of the 2026-11-24 canvass (see the top; read
+  # by hand by Joe on 2026-12-08), which prints "(DEM)" and "(REP)", written
+  # Democrat and Republican. Names: the common name each person goes by, as
+  # for Conine and Matthews; where the abstract prints a longer form (a
+  # middle name or a nickname) the row says which was used. No next_election
+  # is given for the executives, as before. Ids are Open States' where it
+  # lists the person, in any folder (an id is the person); a person who
+  # moves to another office keeps the id on a second row.
+
+  # Open States: "Joe Lombardo", Governor from 2023-01-02 to 2027-01-04 (id
+  # from his file, data/nv/executive). The abstract prints "Joseph Lombardo
+  # (REP) 43.89% 482,325"; the name is his common one, as Open States and his
+  # office's page ("Governor Joe Lombardo") write it. took_office_on is the
+  # first day of his first term, computed from NRS 223.030. Lost the 2026
+  # election, so his row ends 2027-01-04. Party: the abstract's "(REP)".
+  - id: d2c166cc-f53f-491d-9c4a-6c3fc68274fe
+    office: governor
+    name: Joe Lombardo
+    party: Republican
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+    sources:
+      - https://www.gov.nv.gov/about/governor-joe-lombardo/
+      - https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
+
+  # Governor-elect. "Governor: Aaron D. Ford (DEM) 51.72% 568,433; Joseph
+  # Lombardo (REP) 43.89% 482,325; Danielle Ford (NPP) 32,028; None of These
+  # Candidates 16,228" (statewide abstract, see the top; read by hand by Joe
+  # on 2026-12-08). The name as the abstract and Open States print it. Same
+  # id as his Attorney General row (Open States, data/nv/executive). Term
+  # 2027-01-04 to 2031-01-06, computed from NRS 223.030's "1st Monday of
+  # January next succeeding his or her election".
+  - id: 05db3ab9-9801-410f-9d35-2f184df77f8e
+    office: governor
+    name: Aaron D. Ford
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
+      - https://www.leg.state.nv.us/NRS/NRS-223.html
+
+  # Open States: "Stavros Anthony", Lieutenant Governor from 2023-01-02 to
+  # 2027-01-04 (id from his file, data/nv/executive); LCB Guide: "Lieutenant
+  # Governor and President of the Senate Stavros Anthony (R) 2023–current".
+  # took_office_on computed from the first-Monday rule. Lost the 2026
+  # election ("Stavros Anthony (REP) 40.91% 446,365", abstract), so his row
+  # ends 2027-01-04.
+  - id: e730bc7c-c97e-4428-8bc7-f1e9708cb878
+    office: lieutenant-governor
+    name: Stavros Anthony
+    party: Republican
+    took_office_on: 2023-01-02
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+    sources:
+      - https://www.leg.state.nv.us/Division/Research/Documents/GuideToTheLegislature2025-2026.pdf
+      - https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
+
+  # Lieutenant Governor-elect. "Lieutenant Governor: Sandra Jauregui (DEM)
+  # 54.53% 595,050; Stavros Anthony (REP) 40.91% 446,365; Janine Hansen
+  # (IAP) 30,295; None 19,435" (statewide abstract, see the top; read by hand
+  # by Joe on 2026-12-08). Open States id from her file in data/nv/retired:
+  # a Democratic Assembly member (District 41) from 2016-11-09 whose role
+  # ends 2026-11-18. Term 2027-01-04 to 2031-01-06, computed from the
+  # first-Monday rule.
+  - id: 25e09131-39e3-4c58-96b0-6c1ac9e74b19
+    office: lieutenant-governor
+    name: Sandra Jauregui
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/state
+
+  # Re-elected 2026: "Secretary of State: Francisco "Cisco" Aguilar (DEM)
+  # 57.09% 622,251; Jim Marchant (REP) 39.15% 426,733; Brad Lee Barnhill
+  # (IAP) 16,456; John T. Kennedy (LPN) 9,608; None 14,976" (statewide
+  # abstract, see the top; read by hand by Joe on 2026-12-08). Name: the
+  # abstract's own signature line, "Compiled by FRANCISCO V. AGUILAR
+  # Secretary of State", and Open States write "Francisco V. Aguilar"; the
+  # ballot's nickname in quotes is left out. Id from his Open States file
+  # (data/nv/executive). Current term 2023-01-02 to 2027-01-04 and second
+  # term 2027-01-04 to 2031-01-06, computed from the first-Monday rule.
+  # took_office_on is left out: his first day is on no page read (hand
+  # check).
+  - id: b71b3b3a-2122-43ec-a5e8-1ac394f13cf0
+    office: secretary-of-state
+    name: Francisco V. Aguilar
+    party: Democrat
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
+      - https://www.washoecounty.gov/voters/electeds/index.php
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/state
 
   # "STATE TREASURER Zach Conine (D) nevadatreasurer.gov" (LCB, "Major
   # Elected Officers, January 2025"). Washoe: "STATE TREASURER 4 Year Term
@@ -538,15 +626,33 @@ holders:
       - https://www.washoecounty.gov/voters/electeds/index.php
       - https://www.leg.state.nv.us/Division/Research/Publications/PHoN/PHoN.pdf
 
+  # Treasurer-elect. "State Treasurer: Tya Mathis-Coleman (DEM) 55.23%
+  # 599,162; Drew Johnson (REP) 42.80% 464,398; None 21,374" (statewide
+  # abstract, see the top; read by hand by Joe on 2026-12-08). The name as
+  # the abstract prints it. Term 2027-01-04 to 2031-01-06, computed from the
+  # first-Monday rule. Open States has no record of her in data/nv (checked
+  # 2026-12-08), so the id is new.
+  - id: b747ddaf-1148-4d18-937b-5ee538518752
+    office: treasurer
+    name: Tya Mathis-Coleman
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/state
+
   # "Andy Matthews took office as Nevada's 23rd state Controller on Jan. 2,
   # 2023." (his office's home page). That states took_office_on and the
   # current term's start, matching the first-Monday rule; the end,
   # 2027-01-04, is computed from that rule, and Washoe agrees ("Term End:
-  # 1/4/2027"). "STATE CONTROLLER Andy Matthews (R)" (LCB). He was on the
-  # 2026 ballot; the result is pending (see above). Party: LCB, "(R)". Open
-  # States id from its retired folder: a Republican Nevada Assembly member
-  # (District 37) whose role ends 2022-11-09, before his first day as
-  # Controller.
+  # 1/4/2027"). "STATE CONTROLLER Andy Matthews (R)" (LCB). Lost the 2026
+  # election ("Andy Matthews (REP) 43.25% 467,699", statewide abstract, see
+  # the top), so his row ends 2027-01-04. Party: LCB, "(R)". Open States id
+  # from its retired folder: a Republican Nevada Assembly member (District
+  # 37) whose role ends 2022-11-09, before his first day as Controller.
   - id: bbf6f3fd-1d49-482f-a406-98f9efc8561c
     office: comptroller
     name: Andy Matthews
@@ -559,6 +665,66 @@ holders:
       - https://www.controller.nv.gov/
       - https://www.leg.state.nv.us/Division/Research/Documents/MajorElectedOfficers.pdf
       - https://www.washoecounty.gov/voters/electeds/index.php
+      - https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
+
+  # Controller-elect. "State Controller: Michael MacDougall (DEM) 54.48%
+  # 589,213; Andy Matthews (REP) 43.25% 467,699; None 24,575" (statewide
+  # abstract, see the top; read by hand by Joe on 2026-12-08). The name as
+  # the abstract prints it. Term 2027-01-04 to 2031-01-06, computed from the
+  # first-Monday rule. Open States has no record of him in data/nv (checked
+  # 2026-12-08), so the id is new.
+  - id: fdafc631-153a-47a2-87c3-badc705589e5
+    office: comptroller
+    name: Michael MacDougall
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/state
+
+  # Open States: "Aaron D. Ford", Attorney General from 2019-01-07 to
+  # 2027-01-04 (id from his file, data/nv/executive); his office's page:
+  # "took office on January 7, 2019". Current term 2023-01-02 to 2027-01-04,
+  # computed from the first-Monday rule. Term-limited (Clark County list,
+  # quoted at the top) and elected Governor in 2026 (his Governor row above,
+  # same id), so this row ends 2027-01-04.
+  - id: 05db3ab9-9801-410f-9d35-2f184df77f8e
+    office: attorney-general
+    name: Aaron D. Ford
+    party: Democrat
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+    sources:
+      - https://ag.nv.gov/About/AG_Aaron_Ford/
+      - https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:3ed65e70-a9c1-4933-8e51-ffd768802ea2/original/as/officesup-all-2026.pdf
+      - https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
+
+  # Attorney General-elect. "Attorney General: Nicole Jeanette Cannizzaro
+  # (DEM) 56.49% 613,597; Adriana Fralick (REP) 41.28% 448,319" (statewide
+  # abstract, see the top; read by hand by Joe on 2026-12-08). Name: her
+  # common name, as Open States and the Legislature ("Senator Nicole
+  # Cannizzaro", https://www.leg.state.nv.us/App/Legislator/A/Senate/Current)
+  # write it; the abstract's middle name "Jeanette" is left out, as for the
+  # other executives. Open States id from her file in data/nv/legislature
+  # (Senate District 6; she resigned 2026-11-20, see the overrides). Term
+  # 2027-01-04 to 2031-01-06, computed from the first-Monday rule.
+  - id: d2ca0a59-3bf1-4e1c-b4d7-9da33a4c5152
+    office: attorney-general
+    name: Nicole Cannizzaro
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
+      - https://www.leg.state.nv.us/App/Legislator/A/Senate/Current
+      - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/state
 
   # Supreme Court (pass 2). The seven justices, from the LCB's Directory of
   # State and Local Government (updated April 30, 2025, page 141,
@@ -618,16 +784,13 @@ holders:
   # That gives 2028-11-07 for Seats A and E and 2030-11-05 for C, F and G,
   # matching Clark's "6-year term expires in 2028" and "2030".
   #
-  # 2026 (Seats B and D): both incumbents were unopposed. The statewide
-  # canvass (the justices and the Secretary of State, due 2026-11-24 under
-  # NRS 293.395(2), computed from the fourth-Tuesday rule) and the
-  # Governor's certificates of election (NRS 293.395(3)) could not be read:
-  # the Secretary of State (www.nvsos.gov), its results site
-  # (silverstateelection.nv.gov) and the court refuse tools. Following the
-  # California precedent (data/ca.yaml, Groban and Evans: no ends_on while
-  # certification is pending), their current terms carry no ends_on, no
-  # second term and no next_election, so each stays listed past 2027-01-04
-  # until the canvass is read. Hand check.
+  # 2026 (Seats B and D): both incumbents were unopposed and re-elected over
+  # "None of These Candidates", which cannot win (NRS 293.269(2)), in the
+  # statewide abstract of the canvass held 2026-11-24 (see the top; read by
+  # hand by Joe on 2026-12-08). Each current term ends 2027-01-04 and the
+  # new one runs 2027-01-04 to 2033-01-03, computed from the first-Monday
+  # rule, with the next election 2032-11-02 (NRS 2.030(5) and NRS
+  # 293.12755).
   #
   # Ids: Open States lists none of the seven in data/nv (executive has five
   # files: Ford, Aguilar, Lombardo, Anthony, Sisolak; legislature and retired
@@ -684,11 +847,12 @@ holders:
   # for 1) ... Pickering, Kristina NP ... 121,803 ... None of these
   # candidates ... 37,022" (page 11,
   # https://www.washoecounty.gov/voters/results/datafiles/Washoe2026GENERALSummaryFinal.pdf).
-  # The statewide canvass is unread (see above), so the current term has no
-  # ends_on and no new term or next election is listed. Computed for when it
-  # is read: the current term ends 2027-01-04, and the new term runs
-  # 2027-01-04 to 2033-01-03 (first-Monday rule), with the next election
-  # 2032-11-02 (NRS 2.030(5) and NRS 293.12755).
+  # Statewide: "Justice of the Supreme Court, Seat B: Kristina Pickering (NP)
+  # 75.86% 657,703; None of These Candidates 24.14% 209,318" (abstract of
+  # the 2026-11-24 canvass, see the top; read by hand by Joe on 2026-12-08).
+  # So the current term ends 2027-01-04, and the new term runs 2027-01-04 to
+  # 2033-01-03 (first-Monday rule), with the next election 2032-11-02 (NRS
+  # 2.030(5) and NRS 293.12755).
   - id: 517deb62-c7b7-4589-ae2f-5d83e849c049
     office: supreme-court
     seat: Seat B
@@ -696,7 +860,13 @@ holders:
     took_office_on: 2009-01-05
     terms:
       - began_on: 2021-01-04
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2033-01-03
+    next_election: 2032-11-02
+    next_election_kind: contested
     sources:
+      - https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
       - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges
       - https://www.washoecounty.gov/voters/electeds/index.php
       - https://elections.clarkcountynv.gov/electionresultsTV/results.aspx
@@ -752,11 +922,12 @@ holders:
   # 74.65% None of these candidates 147,558 25.35% Total 582,178"; Washoe's
   # "FINAL OFFICIAL RESULTS": "SUPREME COURT JUSTICE SEAT D (Vote for 1) ...
   # Herndon, Douglas NP ... 123,402 77.64% None of these candidates ...
-  # 35,532 22.36%" (page 12). The statewide canvass is unread (see above),
-  # so the current term has no ends_on and no new term or next election is
-  # listed. Computed for when it is read: the current term ends 2027-01-04,
-  # and the new term runs 2027-01-04 to 2033-01-03 (first-Monday rule), with
-  # the next election 2032-11-02 (NRS 2.030(5) and NRS 293.12755).
+  # 35,532 22.36%" (page 12). Statewide: "Justice of the Supreme Court, Seat
+  # D: Douglas Herndon (NP) 75.97% 657,584; None 24.03% 208,052" (abstract
+  # of the 2026-11-24 canvass, see the top; read by hand by Joe on
+  # 2026-12-08). So the current term ends 2027-01-04, and the new term runs
+  # 2027-01-04 to 2033-01-03 (first-Monday rule), with the next election
+  # 2032-11-02 (NRS 2.030(5) and NRS 293.12755).
   - id: 628f5dd0-3be4-4708-9b55-7a0ac1dfd3db
     office: supreme-court
     seat: Seat D
@@ -764,7 +935,13 @@ holders:
     took_office_on: 2021-01-04
     terms:
       - began_on: 2021-01-04
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2033-01-03
+    next_election: 2032-11-02
+    next_election_kind: contested
     sources:
+      - https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
       - https://www.clarkcountynv.gov/government/departments/elections/all_elected_officials/justices-of-the-nv-supreme-court-and-judges
       - https://www.washoecounty.gov/voters/electeds/index.php
       - https://elections.clarkcountynv.gov/electionresultsTV/results.aspx

@@ -7,7 +7,9 @@
 # at alaleg.gov/constitution is still to be read). The 2026 results come from
 # the State Canvassing Board's certified canvass, a scanned PDF read page by
 # page in a rendered page on 2026-12-04; every page's footer reads "Certified
-# by the State Canvassing Board November 23, 2026".
+# by the State Canvassing Board November 23, 2026". Every 2026 total quoted
+# below (Pages 1, 3, 5, 7, 9 and 15 of 206) was re-confirmed from page images
+# of the copy Joe downloaded on 2026-12-08.
 #
 # Who runs elections: the elected Secretary of State, the state's "Chief
 # Election Official" (https://www.sos.alabama.gov/sos-office).
@@ -24,7 +26,13 @@
 # for the term of four years ... from the first Monday after the second
 # Tuesday in January next succeeding their election". Applied to the
 # calendar that gives 2023-01-16, 2027-01-18 and 2031-01-20; each of those
-# dates below is computed from that rule.
+# dates below is computed from that rule. The Secretary of State's 2026
+# administrative calendar confirms the 2027 date: "Inauguration Day for
+# certain non-federal offices is on the first Monday after the second
+# Tuesday in January after the election. (§§ 36-3-1, 36-3-2, 36-3-3)
+# Monday, January 18, 2027"
+# (https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf,
+# read by hand by Joe on 2026-12-08).
 #
 # Left out because it is appointed: the Superintendent of Education. Sec. 112
 # lists the office in the executive department, but Sec. 114's list of
@@ -371,20 +379,32 @@ offices:
         url: https://psc.alabama.gov/file-a-complaint/
 
 holders:
-  # Every term date below is computed from Sec. 116 (see the top). The
-  # current holders' parties and the dates they first took office are not on
-  # their own pages unless quoted (hand check). The winners are from the
-  # certified canvass, certified 2026-11-23, with the party label it prints.
+  # Every term date below is computed from Sec. 116 and confirmed by the
+  # Secretary of State's 2026 administrative calendar (both quoted at the
+  # top). The current holders' parties are the labels printed on the 2022
+  # certified canvass, "Statewide Offices - General Election Results November
+  # 08, 2022"
+  # (https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf,
+  # read by hand by Joe on 2026-12-08), quoted under each. The days they
+  # first took office are not on their own pages unless quoted (hand check):
+  # each depends on the person's first year in office, which no page read
+  # gives. The winners are from the certified canvass, certified 2026-11-23,
+  # with the party label it prints.
 
   # "Governor Kay Ivey, who became the 54th Governor of Alabama in 2017".
   - id: 1fcc4f8d-90c5-4e7c-aa4c-3b58a3a87ba5
     office: governor
     name: Kay Ivey
+    # 2022 canvass: "Governor ... Yolanda Rochelle Flowers (D) Kay Ivey (R)
+    # James "Jimmy" Blake (L) Write-In Total 412,961 946,932 45,958 9,432".
+    party: Republican
     terms:
       - began_on: 2023-01-16
         ends_on: 2027-01-18
     sources:
       - https://governor.alabama.gov/
+      - https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # Page 1: "Governor ... Total: Doug Jones (D) 806,868; Tommy Tuberville (R)
   # 872,910; Write-In 5,924".
@@ -398,17 +418,23 @@ holders:
         ends_on: 2031-01-20
     sources:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # "Lieutenant Governor Will Ainsworth, ... is a small business owner and
   # farmer from Marshall County."
   - id: cb01dcb8-b382-48af-a781-d4019eb3dfa6
     office: lieutenant-governor
     name: Will Ainsworth
+    # 2022 canvass: "Lieutenant Governor ... Will Ainsworth (R) Ruth
+    # Page-Nelson (L) Write-In 957,534 178,660 8,103".
+    party: Republican
     terms:
       - began_on: 2023-01-16
         ends_on: 2027-01-18
     sources:
       - https://ltgov.alabama.gov/
+      - https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # Page 1: "Lieutenant Governor ... Total: Phillip Ensler (D) 765,811; John
   # Wahl (R) 911,656; Write-In 1,782".
@@ -422,18 +448,24 @@ holders:
         ends_on: 2031-01-20
     sources:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # "Steve Marshall was sworn in as the forty-eighth Attorney General of the
   # State of Alabama on February 10, 2017."
   - id: 3636b6ed-56b0-44bb-97b8-dee266b6d9c8
     office: attorney-general
     name: Steve Marshall
+    # 2022 canvass: "Attorney General ... Wendell Major (D) Steve Marshall
+    # (R) Write-In 450,543 955,425 1,220".
+    party: Republican
     took_office_on: 2017-02-10
     terms:
       - began_on: 2023-01-16
         ends_on: 2027-01-18
     sources:
       - https://www.alabamaag.gov/
+      - https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # Page 3: "Attorney General ... Total: Jeff McLaughlin (D) 754,062; Katherine
   # Robertson (R) 920,773; Write-In 1,321".
@@ -447,17 +479,23 @@ holders:
         ends_on: 2031-01-20
     sources:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # "Wes Allen, Alabama's Secretary of State, is releasing the unofficial
   # number of straight ticket voting totals".
   - id: f8daba65-dcf6-43b4-8c38-8b02b5b59db7
     office: secretary-of-state
     name: Wes Allen
+    # 2022 canvass: "Secretary Of State ... Pamela J. Laffitte (D) Wes Allen
+    # (R) Jason "Matt" Shelby (L) Write-In 436,862 925,267 41,611 663".
+    party: Republican
     terms:
       - began_on: 2023-01-16
         ends_on: 2027-01-18
     sources:
       - https://www.sos.alabama.gov/
+      - https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # Page 7: "Secretary Of State ... Total: Wayne Rogers (D) 757,116; Caroleene
   # Dobson (R) 909,796; Write-In 1,259".
@@ -471,6 +509,7 @@ holders:
         ends_on: 2031-01-20
     sources:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # "Meet Treasurer Young Boozer". Re-elected, so his row lists both terms.
   # Page 7: "State Treasurer ... Total: Rosilyn Houston (D) 750,398;
@@ -487,6 +526,7 @@ holders:
     sources:
       - https://treasury.alabama.gov/
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # auditor.alabama.gov: "I am honored to have the privilege to serve the
   # people of the great State of Alabama as your 41st State Auditor."
@@ -504,16 +544,22 @@ holders:
     sources:
       - https://auditor.alabama.gov/
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # agi.alabama.gov: "Meet Commissioner Rick Pate."
   - id: ef911c16-ec9f-4224-8ff2-aa288e13a1b1
     office: agriculture-commissioner
     name: Rick Pate
+    # 2022 canvass: "Commissioner Of Agriculture And Industries ... Rick Pate
+    # (R) Jason Clark (L) Write-In 946,155 168,529 8,265".
+    party: Republican
     terms:
       - began_on: 2023-01-16
         ends_on: 2027-01-18
     sources:
       - https://agi.alabama.gov/
+      - https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # Certified canvass, page 9 of 206: "Commissioner Of Agriculture And
   # Industries ... Total: Ron Sparks (D) 765,111; Corey Hill (R) 902,106;
@@ -528,6 +574,7 @@ holders:
         ends_on: 2031-01-20
     sources:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+      - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # ---------------- Supreme Court (pass 2) ----------------
   # Term dates below are computed from Code 12-2-1 ("for the term of six years
@@ -723,8 +770,9 @@ holders:
   # (R) Write-In ... 1,547,036 37,399". 2026: "Associate Justice Of The
   # Supreme Court, Place 7 | Brad Mendheim (R) 999,029 | Write-In 42,239"
   # (Page 5 of 206; footer "Certified by the State Canvassing Board November
-  # 23, 2026", read from page images: hand check). Name as on the court
-  # roster; the ballot prints "Brad Mendheim".
+  # 23, 2026", re-confirmed from page images of the copy Joe downloaded on
+  # 2026-12-08). Name as on the court roster; the ballot prints "Brad
+  # Mendheim".
   - id: 78c7de2b-22a0-42d9-b924-e48b04bd46d8
     office: supreme-court
     seat: Place 7
@@ -751,8 +799,8 @@ holders:
   # Monday 2009-01-19, a holiday). Re-elected, so the row lists both terms.
   # 2026: "Associate Justice Of The Supreme Court, Place 8 | Ashleigh Meyer
   # Dunham (D) 754,567 | Greg Shaw (R) 909,902 | Write-In 1,234" (Page 5 of
-  # 206; certified 2026-11-23, hand check). The 2020 canvass labeled this
-  # seat Place 1.
+  # 206; certified 2026-11-23, re-confirmed from page images of the copy Joe
+  # downloaded on 2026-12-08). The 2020 canvass labeled this seat Place 1.
   - id: 5cab5e8e-8613-4e78-aea1-d475bb66bfbb
     office: supreme-court
     seat: Place 8
@@ -861,7 +909,8 @@ holders:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/CertificationofResults-RepublicanParty-PrimaryRunoff.pdf
 
   # Certified 2026 canvass, Page 15 of 206 (footer "Certified by the State
-  # Canvassing Board November 23, 2026", read from page images: hand check):
+  # Canvassing Board November 23, 2026", re-confirmed from page images of the
+  # copy Joe downloaded on 2026-12-08):
   # "Public Service Commission, Place 1 | James O. Gordon (D) 745,561 | Matt
   # Gentry (R) 915,188 | Write-In 1,194". Elected after 2026-06-01, so a
   # six-year term, "terms of six years that begin on the first Monday after

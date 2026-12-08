@@ -3,9 +3,13 @@
 # Terms and start dates come from the Secretary of State's 2026 primary
 # election guide, section 1, which has a table of every office with "Term of
 # Office" and "Term Begins" (read 2026-12-04). Its host's robots.txt answers
-# HTTP 403, which the research brief does not count as "no restrictions", so
-# the guide is on research/manual-checks.md for a person to re-read in a
-# browser.
+# HTTP 403, so the table was confirmed by hand by Joe on 2026-12-08:
+# "Governor, Lt. Governor 4 years Jan. 4, 2027"; "Secretary of State,
+# Controller, Treasurer 4 years Jan. 4, 2027"; "Attorney General 4 years
+# Jan. 4, 2027"; "Insurance Commissioner 4 years Jan. 4, 2027"; "Member,
+# State Board of Equalization 4 years Jan. 4, 2027"; "State Senator 4 years
+# Dec. 7, 2026"; "Member of the State Assembly 2 years Dec. 7, 2026";
+# "Superintendent of Public Instruction 4 years Jan. 4, 2027".
 #
 # Who runs elections: the elected Secretary of State.
 # Governor and Lieutenant Governor are elected separately.
@@ -20,10 +24,15 @@
 # 2026 results are not certified yet: "The official certified results of the
 # election will be posted by December 11, 2026, at sos.ca.gov/elections."
 # (https://voterguide.sos.ca.gov/voter-info/election-results.htm) No
-# holder-elect is listed until then.
+# holder-elect is listed until then. The Secretary of State's results pages
+# (https://electionresults.sos.ca.gov/), as of 2026-12-03 5:07 p.m. and read
+# by hand by Joe on 2026-12-08, still say "Unofficial Election Results ...
+# Results will be certified by December 11, 2026": certification is pending
+# on 2026-12-11, and holders-elect are added after it.
 #
-# Term limits (same guide): executive officers "May not serve in the same
-# office for more than two terms".
+# Term limits (same guide, confirmed by hand by Joe on 2026-12-08):
+# executive officers "May not serve in the same office for more than two
+# terms".
 #
 # None of the familiar titles is appointed. The State Board of Equalization,
 # elected by district, is added with the other elected boards.
@@ -289,8 +298,18 @@ offices:
   # Cantil-Sakauye "concludes her current term of office on January 2, 2023"
   # (the Monday after January 1)
   # (https://www.gov.ca.gov/2022/08/10/governor-newsom-announces-historic-supreme-court-nominations/).
-  # Only dates a page states are used below; no term end is computed from
-  # the unread rule.
+  # No term end is computed from the unread rule: each is stated in the
+  # Secretary of State's 2026 election guide, section 5, table "Justices of
+  # the California Supreme Court - Elections and Terms of Office" (Position,
+  # Incumbent, Up for Election, Term Ends, Oath Date), read by hand by Joe on
+  # 2026-12-08 at
+  # http://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf
+  # (cited below in its https form, on the same host as section 1). Its rows
+  # are quoted under each justice. It settles the 2035 day as 2035-01-08
+  # ("CJ Patricia Guerrero Nov. 7, 2034 Jan. 8, 2035"; "AJ Vacant N/A Jan.
+  # 8, 2035 N/A"), so "the Monday after January 1" does not count January 1
+  # itself. Intro: "If this election coincides with the expiration of their
+  # term, the election will be for a full term of twelve years."
   #
   # 2026: "County elections officials must complete final official results
   # by December 3, 2026. The Secretary of State will certify results on
@@ -316,12 +335,14 @@ offices:
       - https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2022-10/The_Supreme_Court_of_California_Booklet.pdf
       - https://courts.ca.gov/about/state-branch-resources/commission-judicial-appointments
       - https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf
     actions:
       - label: Read California Supreme Court opinions
         url: https://supreme.courts.ca.gov/opinions
 
 holders:
-  # Every current term ends 2027-01-04, when the next begins (guide). The
+  # Every current term ends 2027-01-04, when the next begins (guide,
+  # confirmed by hand by Joe on 2026-12-08; quoted at the top). The
   # dates these holders took office and began their terms are not on an
   # official page read yet (hand checks). Party preferences for Cohen, Ma and
   # Lara: the Secretary of State's "November 8, 2022, General Election
@@ -395,12 +416,13 @@ holders:
   # 2026-12-05); the vacant seat has no row. Start months come from the
   # court's list of every justice
   # (https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices).
-  # took_office_on is given only where a page states the exact first day.
-  # No term end is given: each is in the Secretary of State's 2026 election
-  # guide, "Section 5: Supreme and Appellate Courts", whose host
-  # (elections.cdn.sos.ca.gov) answers robots.txt with HTTP 403 (hand check).
-  # For the same reason no next_election is given: no page read states a
-  # date for any justice. No party: the ballot is nonpartisan (see the
+  # took_office_on is given only where a page states the exact first day;
+  # where a row lacked one, it is now the "Oath Date" in the Secretary of
+  # State's 2026 election guide, section 5 (read by hand by Joe on
+  # 2026-12-08; see the office). Term ends and next elections are that
+  # table's "Term Ends" and "Up for Election" dates; a current term's start
+  # is left out where no page states it. Groban and Evans get no term end
+  # yet (see their rows). No party: the ballot is nonpartisan (see the
   # office).
   # Ids: Open States lists no justice in data/ca (executive or retired;
   # checked 2026-12-05; "Carol-Liu-..." and "Noreen-Evans-..." in retired/
@@ -416,9 +438,11 @@ holders:
   # Chief Justice term began 2023-01-02, the day Cantil-Sakauye's term ended
   # ("concludes her current term of office on January 2, 2023", Governor's
   # release of 2022-08-10); she was retained "in the November 2022 general
-  # election". The term ends in January 2035, but the day is left out:
-  # 2035-01-01 is itself a Monday, so the "Monday after January 1" pattern
-  # could give 2035-01-01 or 2035-01-08 (constitution unread; hand check).
+  # election". Section 5 (read by hand by Joe on 2026-12-08): "CJ Patricia
+  # Guerrero Nov. 7, 2034 Jan. 8, 2035 Jan. 2, 2023", so the term ends
+  # 2035-01-08 and her next retention vote is 2034-11-07. The table's oath
+  # date is her Chief Justice oath; took_office_on stays her first day on
+  # the court.
   # (Joe approved this call on 2026-12-05: "in office since" counts from a justice's first day on the court.)
   - id: 8a8d721c-a7c8-458f-bf82-1490d84acad2
     office: supreme-court
@@ -427,72 +451,105 @@ holders:
     took_office_on: 2022-03-28
     terms:
       - began_on: 2023-01-02
+        ends_on: 2035-01-08
+    next_election: 2034-11-07
+    next_election_kind: retention
     sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf
       - https://supreme.courts.ca.gov/about-court/justices-court/chief-justice-patricia-guerrero
       - https://www.gov.ca.gov/2022/03/28/governor-newsom-swears-in-justice-patricia-guerrero-to-california-supreme-court-the-first-latina-to-serve-on-states-highest-court/
       - https://www.gov.ca.gov/2022/08/10/governor-newsom-announces-historic-supreme-court-nominations/
 
   # "Associate Justice of the California Supreme Court (Appointed December
   # 2005; confirmed January 4, 2006.)" (her court page); "Carol A. Corrigan
-  # January 2006–Present" (court's list). took_office_on is left out:
-  # 2006-01-04 is her confirmation date, and no page gives a separate first
-  # day. Not on the 2026 ballot; whether her term ends in 2031 or 2035 is in
-  # SOS Section 5 (hand check).
+  # January 2006–Present" (court's list). Section 5 (read by hand by Joe on
+  # 2026-12-08): "AJ Carol A. Corrigan Nov. 5, 2030 Jan. 6, 2031 Jan. 4,
+  # 2006". So took_office_on is that oath date (also her confirmation date),
+  # the current term ends 2031-01-06 and her next retention vote is
+  # 2030-11-05. The current term's start is on no page read, so it is left
+  # out.
   - id: 2bd61b9e-e370-48c3-a6ca-8144cd77c873
     office: supreme-court
     name: Carol A. Corrigan
+    took_office_on: 2006-01-04
+    terms:
+      - ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: retention
     sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf
       - https://supreme.courts.ca.gov/about-court/justices-court/associate-justice-carol-corrigan
       - https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices
 
   # "Nominated by Governor Jerry Brown, Justice Liu was sworn into office in
   # 2011 and retained by the electorate in 2014 and 2022" (his court page).
-  # took_office_on is left out: the court's list says "Goodwin H. Liu August
-  # 2011–Present" and its 2022 booklet "114. Goodwin Liu September
-  # 2011–Present". His 2022 retention was likely for a full term from
-  # 2023-01-02 to January 2035 (the booklet: a second vote comes when a term
-  # "will expire"), but no page states it, and the 2035 day has the same
-  # question as Guerrero's, so the term is left out (hand check: SOS
-  # Section 5).
+  # The court's list says "Goodwin H. Liu August 2011–Present" and its 2022
+  # booklet "114. Goodwin Liu September 2011–Present". Section 5 (read by
+  # hand by Joe on 2026-12-08): "AJ Goodwin H. Liu Nov. 7, 2034 Jan. 8, 2035
+  # Sep. 1, 2011". So took_office_on is that oath date (it agrees with the
+  # booklet's month), the current term ends 2035-01-08 and his next
+  # retention vote is 2034-11-07. The term's start (likely 2023-01-02, after
+  # his 2022 retention) is on no page read, so it is left out.
   - id: d5a48a1c-7abc-4aac-8b8b-49b3eae4180e
     office: supreme-court
     name: Goodwin H. Liu
+    took_office_on: 2011-09-01
+    terms:
+      - ends_on: 2035-01-08
+    next_election: 2034-11-07
+    next_election_kind: retention
     sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf
       - https://supreme.courts.ca.gov/about-court/justices-court/associate-justice-goodwin-h-liu
       - https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices
       - https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2022-10/The_Supreme_Court_of_California_Booklet.pdf
 
-  # "Leondra R. Kruger January 2015–Present" (court's list): month only, so
-  # no took_office_on. Not on the 2026 ballot; whether her term ends in 2031
-  # or 2035 is in SOS Section 5 (hand check).
+  # "Leondra R. Kruger January 2015–Present" (court's list). Section 5 (read
+  # by hand by Joe on 2026-12-08): "AJ Leondra R. Kruger Nov. 5, 2030 Jan. 6,
+  # 2031 Jan. 5, 2015". So took_office_on is that oath date, the current
+  # term ends 2031-01-06 and her next retention vote is 2030-11-05. The
+  # current term's start is on no page read, so it is left out.
   - id: 13c844c3-e65e-4193-b8ef-1544ac22217d
     office: supreme-court
     name: Leondra R. Kruger
+    took_office_on: 2015-01-05
+    terms:
+      - ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: retention
     sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf
       - https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices
       - https://supreme.courts.ca.gov/about-court/justices-court
 
   # "Justice Groban began serving on the California Supreme Court in January
-  # 2019." (his court page): month only, so no took_office_on.
+  # 2019." (his court page). Section 5 (read by hand by Joe on 2026-12-08):
+  # "AJ Joshua Groban Nov. 3, 2026 Jan. 4, 2027 Jan. 3, 2019", so
+  # took_office_on is that oath date.
   # 2026: on the 2026-11-03 retention ballot. The statewide result is
   # pending: "The Secretary of State will certify results on December 11,
-  # 2026." (SOS general election page), and the statewide count
-  # (electionresults.sos.ca.gov) is behind a bot challenge. The only
-  # official count read is partial, Sacramento County's final results, not
-  # statewide: "Associate Justice of the Supreme Court (Groban) ... YES
-  # 72.24% 313,767 NO 27.76% 120,580" (page headed "OFFICIAL RESULTS",
-  # "FINAL", "Last Updated Wednesday, December 2, 2026 at 1:19:38 PM").
-  # The current term has no ends_on, so he stays listed past 2027-01-04
-  # while certification is pending. Follow-up: once the Secretary of State
-  # certifies, end the current term 2027-01-04 and add the 2027-01-04 term
-  # with its end (2039-01-03 if a full 12-year term; computed from the
-  # "Monday after January 1" pattern) and next_election, from SOS Section 5
-  # or the Statement of Vote.
+  # 2026." (SOS general election page); the results pages still read
+  # "Unofficial" (see the top). The only official count read is partial,
+  # Sacramento County's final results, not statewide: "Associate Justice of
+  # the Supreme Court (Groban) ... YES 72.24% 313,767 NO 27.76% 120,580"
+  # (page headed "OFFICIAL RESULTS", "FINAL", "Last Updated Wednesday,
+  # December 2, 2026 at 1:19:38 PM").
+  # Section 5 shows he ran for a full 12-year term: his term ends 2027-01-04,
+  # right after the 2026 election ("If this election coincides with the
+  # expiration of their term, the election will be for a full term of twelve
+  # years"). To be added after certification (Joe is waiting for
+  # 2026-12-11): end the current term 2027-01-04 and, if retained, add the
+  # term 2027-01-04 to 2039-01-03 (computed from the "Monday after January
+  # 1" pattern; 2039-01-01 is a Saturday), with a next_election only if an
+  # official page states one. Until then the current term has no ends_on,
+  # so he stays listed past 2027-01-04.
   # (Joe approved this call on 2026-12-05: no ends_on while certification is pending.)
   - id: a2511433-31cb-46b7-9d2e-06e84daff62d
     office: supreme-court
     name: Joshua P. Groban
+    took_office_on: 2019-01-03
     sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf
       - https://supreme.courts.ca.gov/about-court/justices-court/associate-justice-joshua-p-groban
       - https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices
       - https://results.saccounty.gov/results/public/sacramento-county-ca/elections/69
@@ -504,22 +561,33 @@ holders:
   # Kelli Evans to serve as an Associate Justice of the California Supreme
   # Court to fill the vacancy created by Justice Guerrero's elevation to
   # Chief Justice." (Governor's release of 2022-08-10.)
+  # Section 5 (read by hand by Joe on 2026-12-08): "AJ Kelli M. Evans Nov.
+  # 3, 2026 Jan. 4, 2027 Nov. 10, 2022". took_office_on is still left out:
+  # that oath date is before the seat fell vacant (Guerrero became Chief
+  # Justice on 2023-01-02, above), and the court's list starts her in
+  # January 2023, so it is not her first day serving (doubt for a
+  # reviewer).
   # 2026: on the 2026-11-03 retention ballot. The statewide result is
-  # pending (Secretary of State certifies 2026-12-11; statewide count behind
-  # a bot challenge). Partial official count, Sacramento County's final
-  # results, not statewide: "Associate Justice of the Supreme Court (Evans)
-  # ... YES 72.91% 316,945 NO 27.09% 117,790" ("OFFICIAL RESULTS",
-  # "FINAL"). The current term has no ends_on, so she stays listed past
-  # 2027-01-04 while certification is pending. Follow-up: once the Secretary
-  # of State certifies, end the current term 2027-01-04 and add the
-  # 2027-01-04 term with its end (full 12-year or the rest of a
-  # predecessor's term: not on any page read) and next_election, from SOS
-  # Section 5 or the Statement of Vote.
+  # pending (Secretary of State certifies 2026-12-11; the results pages
+  # still read "Unofficial", see the top). Partial official count,
+  # Sacramento County's final results, not statewide: "Associate Justice of
+  # the Supreme Court (Evans) ... YES 72.91% 316,945 NO 27.09% 117,790"
+  # ("OFFICIAL RESULTS", "FINAL").
+  # Section 5 shows she ran for a full 12-year term, not the rest of a
+  # predecessor's: her term ends 2027-01-04, right after the 2026 election,
+  # and "If this election coincides with the expiration of their term, the
+  # election will be for a full term of twelve years". To be added after
+  # certification (Joe is waiting for 2026-12-11): end the current term
+  # 2027-01-04 and, if retained, add the term 2027-01-04 to 2039-01-03
+  # (computed as for Groban), with a next_election only if an official page
+  # states one. Until then the current term has no ends_on, so she stays
+  # listed past 2027-01-04.
   # (Joe approved this call on 2026-12-05: no ends_on while certification is pending.)
   - id: 8b8e5532-2cff-405b-853e-e314e124e50a
     office: supreme-court
     name: Kelli M. Evans
     sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf
       - https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices
       - https://www.gov.ca.gov/2022/08/10/governor-newsom-announces-historic-supreme-court-nominations/
       - https://results.saccounty.gov/results/public/sacramento-county-ca/elections/69
@@ -529,7 +597,9 @@ holders:
   # seat following the October 2025 retirement of Justice Martin Jenkins, 42
   # Court of Appeal justices served as pro tempore justices"
   # (https://supreme.courts.ca.gov/news-and-events/year-review-california-supreme-court-2025-2026);
-  # "Martin J. Jenkins December 2020–October 2025" (court's list).
+  # "Martin J. Jenkins December 2020–October 2025" (court's list). Section 5
+  # (read by hand by Joe on 2026-12-08): "AJ Vacant N/A Jan. 8, 2035 N/A",
+  # so the seat's term ends 2035-01-08.
   # Nominee, not yet confirmed: "Governor Gavin Newsom today announced his
   # nomination of Darrell Steinberg for Associate Justice of the California
   # Supreme Court." ... "The Governor's nomination is subject to review by
@@ -654,7 +724,7 @@ photo_terms:
 openstates_overrides:
   # California, 2026-12-07: the 2027-28 Legislature took office at noon (Senate FAQ: "The Legislature
   # convenes on the first Monday in December of even-numbered years." https://www.senate.ca.gov/citizens-guide/faqs;
-  # SoS 2026 primary guide: "Member of the State Assembly | 2 years | Dec. 7, 2026 | 80", read 2026-12-04 at
+  # SoS 2026 primary guide: "Member of the State Assembly | 2 years | Dec. 7, 2026 | 80", read 2026-12-04 (confirmed by hand by Joe on 2026-12-08) at
   # https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf).
   # No changed seat had a 2025-26 special election (https://www.sos.ca.gov/elections/prior-elections/special-elections),
   # so every since is 2026-12-07, computed from that rule. Open States had no data/ca person change since 2026-11-05.

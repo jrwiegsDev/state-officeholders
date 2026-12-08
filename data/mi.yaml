@@ -28,15 +28,21 @@
 # and announce the board's determination not later than the twentieth day
 # after the election" (MCL 168.842(1)): 2026-11-23, computed from that rule.
 #
-# No 2026 result is listed. www.michigan.gov (Governor, Lieutenant Governor,
-# Secretary of State, Attorney General, Board of State Canvassers, Bureau of
-# Elections) answers even robots.txt with HTTP 403 Akamai "Access Denied",
-# and the results site, mielections.us, did not answer, so no official 2026
-# result or certificate was read (hand check). The House and Senate journals
-# from 2026-11-04 to 2026-12-03 hold no canvass. All four executive offices
-# were open in 2026 (term limit, below), so every office changes holder at
-# noon on 2027-01-01; each stays with Open States, whose incumbents end on
-# that day, until the winners are read on an official page.
+# 2026 results: the Secretary of State's official results, headed "2026
+# Michigan Election Results Date: 11/3/2026 Type: STATE GENERAL, OFFICIAL
+# Updated: 11/23/2026 11:15:22 AM Counties: 83/83"
+# (https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026,
+# with its county-level file
+# https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707),
+# read by hand by Joe on 2026-12-08, since www.michigan.gov answers even
+# robots.txt with HTTP 403 Akamai "Access Denied", mvic.sos.state.mi.us
+# refused and mielections.us did not answer. The Board of State Canvassers
+# certified the election on 2026-11-23 (release cited with the Supreme Court
+# holders). All four executive offices were open in 2026 (term limit,
+# below), so every one changes holder at noon on 2027-01-01. Open States
+# lists only the outgoing holders, so all four are curated: each outgoing
+# holder's row, with their Open States id, ends 2027-01-01 and the winner's
+# starts that day.
 #
 # Governor and Lieutenant Governor: a joint ticket in the general election
 # only. "In the general election one vote shall be cast jointly for the
@@ -105,15 +111,10 @@ offices:
   # Open States lists Governor Gretchen Whitmer, 2019-01-01 to 2027-01-01
   # (checked 2026-12-04), matching the Manual ("sworn in as the 49th governor
   # of Michigan on January 1, 2019, and re-elected to serve a second term
-  # beginning on January 1, 2023") and MCL 168.63. So holders come from Open
-  # States. She was not on the 2026 ballot (Art. V, Sec. 30).
-  #
-  # The 2026 winner is pending a hand check: no official result was read (see
-  # the top). Open States has no successor, so once the Board of State
-  # Canvassers' determination is read, this office should turn `curated`,
-  # with Whitmer's row (id 9b425a88-36ae-439c-b2f9-8da167b9ff27, from her
-  # Open States file) ending 2027-01-01 and the winner's term running
-  # 2027-01-01 to 2031-01-01 (MCL 168.63).
+  # beginning on January 1, 2023") and MCL 168.63. She was not on the 2026
+  # ballot (Art. V, Sec. 30). Open States has no successor, so holders are
+  # curated: Whitmer's row ends 2027-01-01 and Jocelyn Benson's, the 2026
+  # winner's, runs 2027-01-01 to 2031-01-01 (MCL 168.63; see the holders).
   #
   # No action link: the Governor's site, www.michigan.gov/whitmer, refused
   # (hand check).
@@ -124,11 +125,12 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.legislature.mi.gov/documents/publications/MIConstitution.pdf
       - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-63
       - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-52
+      - https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
       - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0367-P0375.pdf
       - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0359-P0360.pdf
 
@@ -143,13 +145,11 @@ offices:
   # Open States lists Lieutenant Governor Garlin Gilchrist II, 2019-01-01 to
   # 2027-01-01 (checked 2026-12-04), matching the Manual ("sworn in as
   # Michigan's 64th lieutenant governor on January 1, 2019, and re-elected to
-  # serve a second term beginning on January 1, 2023"). So holders come from
-  # Open States. He could not run again for this office (Art. V, Sec. 30).
-  #
-  # The 2026 winner is pending a hand check, as for the Governor. Once read,
-  # this office should turn `curated`, with Gilchrist's row (id
-  # e077b72e-8c9e-4506-a4b5-1fd83d6f6226, from his Open States file) ending
-  # 2027-01-01.
+  # serve a second term beginning on January 1, 2023"). He could not run
+  # again for this office (Art. V, Sec. 30); he won the Secretary of State
+  # race instead. Open States has no successor, so holders are curated:
+  # Gilchrist's row ends 2027-01-01 and Winnie Brinks's, Benson's running
+  # mate, runs 2027-01-01 to 2031-01-01 (MCL 168.63; see the holders).
   #
   # No action link: www.michigan.gov/ltgov refused (hand check).
   - slug: lieutenant-governor
@@ -159,12 +159,13 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.legislature.mi.gov/documents/publications/MIConstitution.pdf
       - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-72
       - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-63
       - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0359-P0360.pdf
+      - https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
 
   # "The secretary of state is the top driver and vehicle licensing official
   # and chief election officer for the state's ten million residents."
@@ -178,14 +179,12 @@ offices:
   # Open States lists Secretary of State Jocelyn Benson, ending 2027-01-01,
   # with no start date (checked 2026-12-04). The Manual: "sworn in as
   # Michigan's 43rd secretary of state on January 1, 2019, and re-elected to
-  # serve a second term beginning on January 1, 2023." The term end is
-  # right, so holders come from Open States; its missing start date is all
-  # it lacks. She could not run again for this office (Art. V, Sec. 30).
-  #
-  # The 2026 winner is pending a hand check, as for the Governor. Once read,
-  # this office should turn `curated`, with Benson's row (id
-  # bcdc22e9-cca9-47d9-96a4-757fef25f866, from her Open States file),
-  # took_office_on 2019-01-01, ending 2027-01-01.
+  # serve a second term beginning on January 1, 2023." She could not run
+  # again for this office (Art. V, Sec. 30); she won the Governor's race
+  # instead. Open States has no successor, so holders are curated: Benson's
+  # row, took_office_on 2019-01-01 from the Manual, ends 2027-01-01 and
+  # Garlin Gilchrist II's, the 2026 winner's, runs 2027-01-01 to 2031-01-01
+  # (MCL 168.79; see the holders).
   #
   # No action link: the voter lookup (mvic.sos.state.mi.us) and online
   # services (www.expresssos.com, which redirects to www.michigan.gov/sos)
@@ -197,12 +196,13 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-79
       - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-21
       - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-72
       - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0411-P0412.pdf
+      - https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
 
   # "The attorney general is a constitutional officer, the chief law
   # enforcement officer of the state" (Manual p. 378). Art. V, Sec. 21
@@ -213,13 +213,10 @@ offices:
   # Open States lists Attorney General Dana Nessel, 2019-01-01 to 2027-01-01
   # (checked 2026-12-04). The Manual says only "Dana Nessel was sworn in as
   # the 54th attorney general of Michigan in 2019"; 2019-01-01 agrees with
-  # MCL 168.79 (computed; hand check). So holders come from Open States. She
-  # could not run again (Art. V, Sec. 30).
-  #
-  # The 2026 winner is pending a hand check, as for the Governor. Once read,
-  # this office should turn `curated`, with Nessel's row (id
-  # d45a5608-2735-4ef3-883b-0ebdabed89e0, from her Open States file) ending
-  # 2027-01-01.
+  # MCL 168.79 (computed; hand check). She could not run again (Art. V,
+  # Sec. 30). Open States has no successor, so holders are curated: Nessel's
+  # row ends 2027-01-01 and Eli Savit's, the 2026 winner's, runs 2027-01-01
+  # to 2031-01-01 (MCL 168.79; see the holders).
   #
   # No action link: www.michigan.gov/ag and www.ag.state.mi.us refused (hand
   # check: consumer complaint page).
@@ -230,12 +227,13 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.legislature.mi.gov/documents/publications/MIConstitution.pdf
       - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-77
       - https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-79
       - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0378-P0378.pdf
+      - https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
 
   # "The senate shall consist of 38 members to be elected from single member
   # districts at the same election as the governor for four-year terms
@@ -264,6 +262,10 @@ offices:
   # The Manual 2025-2026's "Vacant State Senator" (p. 183) and the Senate's
   # "Interim District 35" page
   # (https://senate.michigan.gov/senators/interim-district-35/) are stale.
+  # He also won the 2026 general for the 2027 term: "35th District State
+  # Senator ... Greene, Chedrick (D) 68,308; Tunney, Jason (R) 52,804;
+  # Atwood, Laurie (UST) 1,825" (Secretary of State's official results, see
+  # the top; read by hand by Joe on 2026-12-08).
   #
   # Open States writes all 38 districts as plain numbers, 1 to 38, so no
   # district_names are needed.
@@ -429,6 +431,168 @@ offices:
         url: https://www.courts.michigan.gov/case-search/
 
 holders:
+  # Executive offices (2026 hand check). Winners and totals are from the
+  # Secretary of State's official results (see the top), read by hand by Joe
+  # on 2026-12-08. Every term date is MCL 168.63 / 168.79's "12 noon on
+  # January 1 next following the election": the outgoing holders' terms
+  # 2023-01-01 to 2027-01-01, the winners' 2027-01-01 to 2031-01-01. Next
+  # election 2030-11-05, computed (see the top); each winner is elected to
+  # the office for the first time, so may run again (Art. V, Sec. 30).
+  # Outgoing holders keep their Open States ids, and a person moving to
+  # another office keeps one id (Benson, Gilchrist). The results print
+  # "DEMOCRATIC" beside each winner, written Democrat here.
+
+  # Outgoing. "sworn in as the 49th governor of Michigan on January 1, 2019,
+  # and re-elected to serve a second term beginning on January 1, 2023"
+  # (Manual pp. 359-360). Party "Democratic" in her Open States file
+  # (data/mi/executive), whose id this is.
+  - id: 9b425a88-36ae-439c-b2f9-8da167b9ff27
+    office: governor
+    name: Gretchen Whitmer
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0359-P0360.pdf
+      - https://github.com/openstates/people/blob/main/data/mi/executive/Gretchen-Whitmer-9b425a88-36ae-439c-b2f9-8da167b9ff27.yml
+
+  # Elected 2026: "Governor and Lieutenant Governor: DEMOCRATIC Benson,
+  # Jocelyn 2,615,251 (54.57%); REPUBLICAN James, John 2,094,566 (43.71%);
+  # LIBERTARIAN Hudson, Anthony 44,497; U.S. TAXPAYERS Brandenburg, Donna
+  # 20,140; GREEN Campbell, Douglas 17,624" (official results, see the top).
+  # Same id as her Secretary of State row: an id is the person.
+  - id: bcdc22e9-cca9-47d9-96a4-757fef25f866
+    office: governor
+    name: Jocelyn Benson
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
+      - https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+
+  # Outgoing. "sworn in as Michigan's 64th lieutenant governor on January 1,
+  # 2019, and re-elected to serve a second term beginning on January 1,
+  # 2023" (Manual pp. 359-360). Name as in his Open States file, whose id
+  # this is. Party: the 2026 results print "DEMOCRATIC Gilchrist, Garlin"
+  # for Secretary of State.
+  - id: e077b72e-8c9e-4506-a4b5-1fd83d6f6226
+    office: lieutenant-governor
+    name: Garlin Gilchrist II
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0359-P0360.pdf
+      - https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
+
+  # Elected 2026 as Benson's running mate: one joint vote elects both (Art.
+  # V, Sec. 21, quoted at the top). The state results do not print running
+  # mates, so the name is from Kalamazoo County's official results:
+  # "Governor and Lieutenant Governor ... Jocelyn Benson & Winnie Brinks
+  # Democratic Party 62.67% 78,979; John James & Jay DeBoyer Republican Party
+  # 35.72% 45,015"
+  # (https://app.enhancedvoting.com/results/public/kalamazoo-county-mi/elections/2026-General-Election;
+  # read by hand by Joe on 2026-12-08), with a second, unofficial source:
+  # "Jocelyn Benson Democrat ... Running mate: Winnie Brinks Won"
+  # (https://multistate.us/elections/governor-race/michigan-2026). Joe
+  # approved these for Brinks (2026-12-08). Id from her Open States file
+  # (data/mi/legislature, State Senate District 29; she is Senate Majority
+  # Leader, and her Senate term ends 2027-01-01, MCL 168.173).
+  - id: de38477b-6f3e-44cd-96d0-bd81ff831948
+    office: lieutenant-governor
+    name: Winnie Brinks
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://app.enhancedvoting.com/results/public/kalamazoo-county-mi/elections/2026-General-Election
+      - https://multistate.us/elections/governor-race/michigan-2026
+      - https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
+      - https://www.legislature.mi.gov/documents/publications/MIConstitution.pdf
+
+  # Outgoing. "sworn in as Michigan's 43rd secretary of state on January 1,
+  # 2019, and re-elected to serve a second term beginning on January 1,
+  # 2023" (Manual pp. 411-412); Open States gives no start date. Id from her
+  # Open States file. Party: the 2026 results print "DEMOCRATIC Benson,
+  # Jocelyn" for Governor.
+  - id: bcdc22e9-cca9-47d9-96a4-757fef25f866
+    office: secretary-of-state
+    name: Jocelyn Benson
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0411-P0412.pdf
+      - https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
+
+  # Elected 2026: "Secretary of State: DEMOCRATIC Gilchrist, Garlin
+  # 2,551,745; REPUBLICAN Forlini, Anthony G. 2,064,510; LIB Sloan 77,436;
+  # UST Aughney 28,282; GRN Borregard 21,545" (official results, see the
+  # top). Same id as his Lieutenant Governor row: an id is the person.
+  - id: e077b72e-8c9e-4506-a4b5-1fd83d6f6226
+    office: secretary-of-state
+    name: Garlin Gilchrist II
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
+      - https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+
+  # Outgoing. "Dana Nessel was sworn in as the 54th attorney general of
+  # Michigan in 2019" (Manual p. 378); took_office_on 2019-01-01 as in her
+  # Open States file and MCL 168.79 (computed). Party "Democratic" in that
+  # file, whose id this is.
+  - id: d45a5608-2735-4ef3-883b-0ebdabed89e0
+    office: attorney-general
+    name: Dana Nessel
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/2025-MM-P0378-P0378.pdf
+      - https://github.com/openstates/people/blob/main/data/mi/executive/Dana-Nessel-d45a5608-2735-4ef3-883b-0ebdabed89e0.yml
+
+  # Elected 2026: "Attorney General: DEMOCRATIC Savit, Eli 2,472,186;
+  # REPUBLICAN Lloyd, Doug 2,103,265; LIB Dye 58,683; UST Ludtke 32,129;
+  # GRN Polonowski 25,157; NL Dern 14,096" (official results, see the top).
+  # Not in Open States (data/mi executive, legislature and retired checked
+  # 2026-12-08), so the id was minted 2026-12-08.
+  - id: 6fb55daa-71db-49ca-914b-906d8f19546d
+    office: attorney-general
+    name: Eli Savit
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
+      - https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+
   # Supreme Court (pass 2). All seven justices, from the court's Justices
   # page, https://www.courts.michigan.gov/courts/supreme-court/justices/
   # (read 2026-12-05): "Chief Justice Megan K. Cavanagh", "Justice Brian K.
@@ -451,7 +615,8 @@ holders:
   # term ends (MCL 168.399: a term begins "on the first day of January next
   # following the election"), on "the first Tuesday after the first Monday
   # in November" (MCL 168.641(1)(c)). Terms ending 2029-01-01 give
-  # 2028-11-07; 2031-01-01 gives 2030-11-05; 2033-01-01 gives 2032-11-02.
+  # 2028-11-07; 2031-01-01 gives 2030-11-05; 2033-01-01 gives 2032-11-02;
+  # 2035-01-01 gives 2034-11-07.
   # All contested: Michigan has no retention votes.
   #
   # The 2026 race (Cavanagh's and Hood's seats, "Vote for 2"): the Board of
@@ -460,16 +625,16 @@ holders:
   # Michigan's 2026 General Election results" (Secretary of State release,
   # "sent this bulletin at 11/23/2026 05:43 PM EST",
   # https://content.govdelivery.com/accounts/MISOS/bulletins/433dc77). The
-  # release names no winner and points to mi.gov/electionresults; mi.gov and
-  # www.michigan.gov answer robots.txt with HTTP 403, and mielections.us did
-  # not respond, so no official page tools can read names the statewide
-  # winners (hand check). Following the California precedent (data/ca.yaml,
-  # Groban and Evans), Cavanagh's and Hood's current terms carry no ends_on
-  # and no second term or next_election is listed, so both stay listed past
-  # 2027-01-01 until the winners are read. Their current terms end at noon
-  # 2027-01-01 (Manual p. 440), and the term won in 2026 runs 2027-01-01 to
-  # 2035-01-01 (computed, MCL 168.399; Art. XI, Sec. 2). No holder-elect is
-  # listed and no winner is named from news.
+  # release names no winner. Both incumbents were re-elected: "Justice of
+  # Supreme Court, 8 year terms (2) positions ... Cavanagh, Megan Kathleen
+  # 2,242,991; Hood, Noah P. 1,938,217; Warren, Michael 900,560;
+  # Morse-Bills, Casandra 829,030; White, Jody 347,898; Howe, Thomas W.
+  # 306,324", with no party affiliation (Secretary of State's official
+  # results, https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026;
+  # read by hand by Joe on 2026-12-08, see the top). So each current term
+  # ends at noon 2027-01-01 (Manual p. 440) and the new term runs 2027-01-01
+  # to 2035-01-01 (computed, MCL 168.399; Art. XI, Sec. 2), with the next
+  # election 2034-11-07 (computed, see above).
   #
   # Detroit's official results are city results only, not the statewide
   # result: "Justice of Supreme Court - (Incumbent) (Vote for 2) ... Megan
@@ -499,15 +664,21 @@ holders:
   # "Before joining the Michigan Supreme Court in January of 2019" (bio),
   # elected 2018, and terms begin at noon January 1 (Art. XI, Sec. 2). "CHIEF
   # JUSTICE MEGAN KATHLEEN CAVANAGH Term expires January 1, 2027" (Manual p.
-  # 442). On the 2026 ballot as the incumbent; no ends_on, no second term and
-  # no next_election while the statewide winners are unread (see above).
+  # 442). Re-elected 2026 for 2027-01-01 to 2035-01-01, next election
+  # 2034-11-07 (see above).
   - id: ad8010eb-acce-4059-a068-15a48dcfc33c
     office: supreme-court
     name: Megan K. Cavanagh
     took_office_on: 2019-01-01
     terms:
       - began_on: 2019-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2035-01-01
+    next_election: 2034-11-07
+    next_election_kind: contested
     sources:
+      - https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
       - https://www.courts.michigan.gov/courts/supreme-court/justices/justice-megan-k.-cavanagh/
       - https://www.courts.michigan.gov/news-releases/2025/march/statement-from-chief-justice-elect-megan-k.-cavanagh
       - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf
@@ -630,15 +801,21 @@ holders:
   # appointment at "12 noon of the first day of January". Clement's seat's
   # full term ended the same day, so 2026 elected a full term for it. On the
   # 2026 ballot as the incumbent (MCL 168.404(1): an appointee "shall be
-  # considered an incumbent"); no ends_on, no second term and no
-  # next_election while the statewide winners are unread (see above).
+  # considered an incumbent"). Re-elected 2026 for 2027-01-01 to 2035-01-01,
+  # next election 2034-11-07 (see above).
   - id: 23f8132e-1943-4a40-a202-52abb8825ac0
     office: supreme-court
     name: Noah P. Hood
     took_office_on: 2025-05-27
     terms:
       - began_on: 2025-05-27
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2035-01-01
+    next_election: 2034-11-07
+    next_election_kind: contested
     sources:
+      - https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
       - https://www.courts.michigan.gov/courts/supreme-court/justices/justice-noah-p.-hood/
       - https://www.legislature.mi.gov/documents/2025-2026/michiganmanual/Chapter%205.pdf
       - https://www.courts.michigan.gov/news-releases/2025/february/statement-from-michigan-supreme-court-chief-justice-elizabeth-t.-clement
