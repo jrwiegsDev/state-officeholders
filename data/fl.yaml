@@ -36,14 +36,22 @@
 # 2027-01-05 and 2031-01-07; each of those dates below is computed from that
 # rule.
 #
-# 2026 results: not read. Every Department of State host (dos.fl.gov,
-# results.elections.myflorida.com, floridaelectionwatch.gov) refused, so the
-# Elections Canvassing Commission's certificate is a hand check. Byron
-# Donalds and Bryan Avila are named "Governor-elect" and "Lieutenant
-# Governor-elect" only in the Senate Journal of 2026-11-17, and "Daily
-# journals are provisional" (https://www.flsenate.gov/Session/Journals). No
-# Cabinet winner is named on any official page read. So no holder-elect is
-# listed here: the winners wait on a hand check of the certified canvass.
+# 2026 results: read by hand by Joe on 2026-12-08 on the Department of
+# State's results page, https://floridaelectionwatch.gov/StateOffices (the
+# host refuses tools): "Governor and Lieutenant Governor ... Byron Donalds
+# and Bryan Avila REP 4,135,955 50%; David Jolly and Gwen Graham DEM
+# 4,030,579 48.73% ... Total 8,271,627"; "Attorney General James Uthmeier
+# REP 4,181,567 50.92%"; "Chief Financial Officer Blaise Ingoglia REP
+# 4,155,220 50.93%"; "Commissioner of Agriculture Wilton Simpson REP
+# 4,164,233 51.06%". The Division of Elections' candidate listing
+# (https://dos.elections.myflorida.com/candidates/CanList.asp, also read by
+# hand by Joe on 2026-12-08) marks each of them "Elected" with "(REP)". The
+# Senate Journal of 2026-11-17 names Donalds and Avila "Governor-elect" and
+# "Lieutenant Governor-elect" (provisional: "Daily journals are
+# provisional", https://www.flsenate.gov/Session/Journals). Joe decided on
+# 2026-12-08 to list the winners from these pages now. The Elections
+# Canvassing Commission's certificate (Fla. Stat. 102.111) is still a hand
+# check: neither page read says the results are certified.
 #
 # Left out because they are appointed:
 # - Secretary of State. Fla. Stat. 20.10(1): "The Secretary of State shall be
@@ -71,7 +79,8 @@ state: FL
 offices:
   # Art. IV, Sec. 1(a): "The supreme executive power shall be vested in a
   # governor". Open States lists Governor Ron DeSantis, term ending
-  # 2027-01-05 (checked 2026-12-04), so holders come from Open States.
+  # 2027-01-05, with no one after (checked 2026-12-04). Curated so the
+  # Governor-elect can be listed (2026 results at the top).
   - slug: governor
     title: Governor
     category: statewide
@@ -79,7 +88,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
       - https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0100/Sections/0100.061.html
@@ -92,7 +101,8 @@ offices:
   # Art. IV, Sec. 2: "There shall be a lieutenant governor, who shall perform
   # such duties pertaining to the office of governor as shall be assigned by
   # the governor". Open States lists Lieutenant Governor Jay Collins, term
-  # ending 2027-01-05 (checked 2026-12-04), so holders come from Open States.
+  # ending 2027-01-05, with no one after (checked 2026-12-04). Curated so the
+  # Lieutenant Governor-elect can be listed (2026 results at the top).
   - slug: lieutenant-governor
     title: Lieutenant Governor
     category: statewide
@@ -100,7 +110,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
       - https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0014/Sections/0014.055.html
@@ -110,9 +120,11 @@ offices:
     # contact page for the Lieutenant Governor's office is now a hand check.
 
   # Art. IV, Sec. 4(b): "The attorney general shall be the chief state legal
-  # officer." Open States lists Attorney General James Uthmeier (checked
-  # 2026-12-04), so holders come from Open States. No action link: the
-  # Attorney General's site refused (hand check).
+  # officer." Open States lists Attorney General James Uthmeier with a term
+  # ending 2029-01-02 (checked 2026-12-04), a date Art. IV, Sec. 5(a) does not
+  # give (the term ends 2027-01-05). Curated so his 2027 term can be listed
+  # (2026 results at the top). No action link: the Attorney General's site
+  # refused (hand check).
   - slug: attorney-general
     title: Attorney General
     category: statewide
@@ -120,7 +132,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
       - https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0100/Sections/0100.061.html
@@ -275,7 +287,9 @@ offices:
   # https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf)
   # and Carlos G. Muñiz on 2026-01-13 (Senate Journal,
   # https://www.flsenate.gov/usercontent/session/archive/journals/2026/2026-sj-bound-vI.pdf).
-  # The day Couriel's turn began is a hand check (court site closed).
+  # The court's justices page (read by hand by Joe on 2026-12-08, see the
+  # holders) heads his entry "Chief Justice John D. Couriel" but does not
+  # state the day his turn began, so that day is still a hand check.
   #
   # Mandatory retirement: "No justice or judge shall serve after attaining
   # the age of seventy-five years except upon temporary assignment." (Art. V,
@@ -301,10 +315,132 @@ offices:
 
 holders:
   # The current term of the Governor, Lieutenant Governor and Cabinet began
-  # 2023-01-03 and ends 2027-01-05, computed from Art. IV, Sec. 5(a) (see the
-  # top). No holder-elect is listed: the 2026 winners wait on a hand check of
-  # the certified canvass, and no Cabinet winner is named on any page read.
-  # Neither holder's next election is listed: no 2026 result was read.
+  # 2023-01-03 and ends 2027-01-05; the terms won on 2026-11-03 run
+  # 2027-01-05 to 2031-01-07. All four dates are computed from Art. IV, Sec.
+  # 5(a) (see the top). Winners, totals and party labels are from the 2026
+  # results quoted at the top (read by hand by Joe on 2026-12-08); the
+  # Elections Canvassing Commission's certificate is still a hand check. No
+  # next election is listed: the constitution's term limit for these offices
+  # was not quoted on any page read here.
+  # A re-elected holder keeps one row with a term entry for each term.
+  # Ids are Open States' where it lists the person, in any folder (an id is
+  # the person). No took_office_on is taken from Open States: where no
+  # official page read gives the first day, it is left out.
+
+  # Outgoing. Open States: Ron DeSantis, Republican, governor 2019-01-08 to
+  # 2023-01-03 and 2023-01-03 to 2027-01-05
+  # (https://github.com/openstates/people/blob/main/data/fl/executive/Ron-DeSantis-284392c5-5708-4014-9ea1-9552536c5a3e.yml,
+  # clone at commit dc7154a). He was not a 2026 candidate (candidate
+  # listing), so his row ends 2027-01-05. The term dates match Art. IV, Sec.
+  # 5(a). His first day, 2019-01-08 in Open States, is left out: the
+  # Governor's site, where it would be stated, is closed to tools (hand
+  # check).
+  - id: 284392c5-5708-4014-9ea1-9552536c5a3e
+    office: governor
+    name: Ron DeSantis
+    party: Republican
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-05
+    sources:
+      - https://github.com/openstates/people/blob/main/data/fl/executive/Ron-DeSantis-284392c5-5708-4014-9ea1-9552536c5a3e.yml
+      - https://dos.elections.myflorida.com/candidates/CanList.asp
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+
+  # Governor-elect. "Byron Donalds and Bryan Avila REP 4,135,955 50%"
+  # (https://floridaelectionwatch.gov/StateOffices) and "Donalds, Byron (REP)
+  # / Avila, Bryan Elected Won Won" under Governor
+  # (https://dos.elections.myflorida.com/candidates/CanList.asp), both read by
+  # hand by Joe on 2026-12-08. "Governor-elect" in the Senate Journal of
+  # 2026-11-17. took_office_on and the term, 2027-01-05 to 2031-01-07, are
+  # computed from Art. IV, Sec. 5(a). Open States id from its retired folder:
+  # Byron Donalds, Republican, former representative (District 80), role
+  # ended 2020-12-31.
+  - id: 7dfce09a-bb6d-4567-b7e9-1e607b359417
+    office: governor
+    name: Byron Donalds
+    party: Republican
+    took_office_on: 2027-01-05
+    terms:
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
+    sources:
+      - https://floridaelectionwatch.gov/StateOffices
+      - https://dos.elections.myflorida.com/candidates/CanList.asp
+      - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+
+  # Outgoing. Open States: Jay Collins, Republican, lieutenant governor from
+  # 2025-08-12 to 2027-01-05
+  # (https://github.com/openstates/people/blob/main/data/fl/executive/Jay-Collins-34dac893-eae3-495e-9237-9689a1114895.yml,
+  # clone at commit dc7154a). "Collins, Jay (REP) Defeated Eliminated" in the
+  # 2026 primary for Governor (candidate listing, read by hand by Joe on
+  # 2026-12-08), so his row ends 2027-01-05. He was appointed to finish the
+  # term (as Ingoglia was, below), so the term begins on his own first day,
+  # which is left out: 2025-08-12 is from Open States and the Governor's site,
+  # read 2026-12-04 before its host closed (hand check).
+  - id: 34dac893-eae3-495e-9237-9689a1114895
+    office: lieutenant-governor
+    name: Jay Collins
+    party: Republican
+    terms:
+      - ends_on: 2027-01-05
+    sources:
+      - https://github.com/openstates/people/blob/main/data/fl/executive/Jay-Collins-34dac893-eae3-495e-9237-9689a1114895.yml
+      - https://dos.elections.myflorida.com/candidates/CanList.asp
+      - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+
+  # Lieutenant Governor-elect, on Donalds's joint ticket (Art. IV, Sec. 5(a),
+  # quoted at the top): "Byron Donalds and Bryan Avila REP" (results) and
+  # "Donalds, Byron (REP) / Avila, Bryan Elected" (candidate listing), both
+  # read by hand by Joe on 2026-12-08; the party label is the ticket's.
+  # "Lieutenant Governor-elect" in the Senate Journal of 2026-11-17. Name as
+  # the results write it (Open States: "Bryan Ávila"). took_office_on and the
+  # term, 2027-01-05 to 2031-01-07, are computed from Art. IV, Sec. 5(a).
+  # Open States id from its retired folder: Bryan Ávila, Republican, former
+  # senator (District 39), role ended 2026-08-25, matching the Senate list's
+  # "Resigned 8/25/2026" (see the state-senate office).
+  - id: a4a5f92e-62cf-401b-9fc6-9d9a63498d5c
+    office: lieutenant-governor
+    name: Bryan Avila
+    party: Republican
+    took_office_on: 2027-01-05
+    terms:
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
+    sources:
+      - https://floridaelectionwatch.gov/StateOffices
+      - https://dos.elections.myflorida.com/candidates/CanList.asp
+      - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
+      - https://www.flsenate.gov/Senators
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
+
+  # Re-elected 2026: "Attorney General James Uthmeier REP 4,181,567 50.92%;
+  # Jose Javier Rodriguez DEM 4,030,552 49.08%"
+  # (https://floridaelectionwatch.gov/StateOffices) and "Uthmeier, James
+  # (REP) *Incumbent Elected Unopposed Won"
+  # (https://dos.elections.myflorida.com/candidates/CanList.asp), both read by
+  # hand by Joe on 2026-12-08. "Attorney General James Uthmeier" (Senate
+  # Journal, 2026-11-17). He was appointed to finish the term that ends
+  # 2027-01-05, so the first term begins on his own first day, which is left
+  # out: Open States gives 2025-02-17, and the Attorney General's site
+  # refused (hand check). The term 2027-01-05 to 2031-01-07 is computed from
+  # Art. IV, Sec. 5(a). Open States id from its executive folder.
+  - id: 669df589-03af-4b3a-9588-d95ab977e171
+    office: attorney-general
+    name: James Uthmeier
+    party: Republican
+    terms:
+      - ends_on: 2027-01-05
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
+    sources:
+      - https://floridaelectionwatch.gov/StateOffices
+      - https://dos.elections.myflorida.com/candidates/CanList.asp
+      - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
+      - https://github.com/openstates/people/blob/main/data/fl/executive/James-Uthmeier-669df589-03af-4b3a-9588-d95ab977e171.yml
+      - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
 
   # "Today, in a ceremony held inside the Florida Cabinet Meeting Room, Blaise
   # Ingoglia was officially sworn in by Governor Ron DeSantis as Florida's
@@ -315,6 +451,13 @@ holders:
   # on his own first day. The term's end is computed from Art. IV, Sec. 5(a):
   # "beginning on the first Tuesday after the first Monday in January of the
   # succeeding year".
+  # Re-elected 2026: "Chief Financial Officer Blaise Ingoglia REP 4,155,220
+  # 50.93%; Annette Taddeo DEM 4,003,874 49.07%"
+  # (https://floridaelectionwatch.gov/StateOffices) and "Ingoglia, Blaise
+  # (REP) *Incumbent Elected Won Won"
+  # (https://dos.elections.myflorida.com/candidates/CanList.asp), both read by
+  # hand by Joe on 2026-12-08. His new term, 2027-01-05 to 2031-01-07, is
+  # computed from Art. IV, Sec. 5(a).
   - id: ab1a279b-2b48-4c1b-988e-09f469142391
     office: chief-financial-officer
     name: Blaise Ingoglia
@@ -323,7 +466,11 @@ holders:
     terms:
       - began_on: 2025-07-21
         ends_on: 2027-01-05
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
     sources:
+      - https://floridaelectionwatch.gov/StateOffices
+      - https://dos.elections.myflorida.com/candidates/CanList.asp
       - https://myfloridacfo.com/news/newsletter/past-issues/news-details/2025/07/21/florida-s-leading-voices-applaud-governor-ron-desantis--appointment-of-cfo-blaise-ingoglia
       - https://myfloridacfo.com/about/meet-the-cfo
       - https://www.flsenate.gov/Senators/2024-2026/S11
@@ -337,9 +484,16 @@ holders:
   # read 2026-12-05). Party from his former Senate page: "Senator
   # Wilton Simpson / President / Party: Republican". The day he took office
   # is not on any page read (fdacs.gov disallowed), so it is left out.
-  # the term start and the term end computed from Art. IV, Sec. 5(a): "a term
-  # of four years beginning on the first Tuesday after the first Monday in
-  # January of the succeeding year".
+  # The term start and the term end are computed from Art. IV, Sec. 5(a): "a
+  # term of four years beginning on the first Tuesday after the first Monday
+  # in January of the succeeding year".
+  # Re-elected 2026: "Commissioner of Agriculture Wilton Simpson REP
+  # 4,164,233 51.06%; Joey Mendoza Atkins DEM 3,990,551 48.93%; Kyle "KC"
+  # Gibson WRI 830" (https://floridaelectionwatch.gov/StateOffices) and
+  # "Simpson, Wilton (REP) *Incumbent Elected Won Won"
+  # (https://dos.elections.myflorida.com/candidates/CanList.asp), both read by
+  # hand by Joe on 2026-12-08. His new term, 2027-01-05 to 2031-01-07, is
+  # computed from the same rule.
   - id: a3a79bb4-b7ac-4edf-bd12-7ff37b2117b0
     office: agriculture-commissioner
     name: Wilton Simpson
@@ -347,173 +501,216 @@ holders:
     terms:
       - began_on: 2023-01-03
         ends_on: 2027-01-05
+      - began_on: 2027-01-05
+        ends_on: 2031-01-07
     sources:
+      - https://floridaelectionwatch.gov/StateOffices
+      - https://dos.elections.myflorida.com/candidates/CanList.asp
       - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
       - https://www.flsenate.gov/Senators/2020-2022/S10
       - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
 
-  # Supreme Court. How the dates below were built: each justice's
-  # appointment date was from the Governor's release on www.flgov.com
-  # (except Labarga's, not read). Those releases were read on 2026-12-05
-  # before the 2026-12-05 robots.txt rule closed that host, so every
-  # appointment date, and every term, took_office_on and next_election that
-  # was computed from one, is now a hand check and is left out below; the
-  # computed values are kept in each comment for when the date is
-  # confirmed. An appointment date is the day it was announced, not a first day
-  # in office, so it stays in the comment and took_office_on is left out
-  # unless a page gives the first day. The end of a first appointed term is
-  # computed from Art. V, Sec. 11(a) (January after "the next general
-  # election occurring at least one year after the date of appointment");
-  # each later six-year term from Art. V, Sec. 10(a) (retention "in the
-  # general election next preceding the expiration" and a new term "on the
-  # first Tuesday after the first Monday in January following the general
-  # election") (https://www.leg.state.fl.us/statutes/index.cfm?submenu=3).
+  # Supreme Court. The court's justices page,
+  # https://supremecourt.flcourts.gov/the-court/about-the-court/justices
+  # (read by hand by Joe on 2026-12-08, since the host refuses tools), lists
+  # seven sitting justices: Couriel, Labarga, Muñiz, Grosshans, Francis,
+  # Barrios (formerly Sasso, see her row) and Tanenbaum. For each it gives
+  # the appointment year and, for five of them, the year of the next
+  # retention vote; it gives Tanenbaum's appointment date, and no justice's
+  # first day, so no took_office_on is listed. How the dates below are built:
+  # the end of a first appointed term is computed from Art. V, Sec. 11(a)
+  # (January after "the next general election occurring at least one year
+  # after the date of appointment"); each later six-year term from Art. V,
+  # Sec. 10(a) (retention "in the general election next preceding the
+  # expiration" and a new term "on the first Tuesday after the first Monday
+  # in January following the general election")
+  # (https://www.leg.state.fl.us/statutes/index.cfm?submenu=3). Florida
+  # holds general elections only in even years, so the appointment year
+  # fixes the first term's end, and the court's stated retention year fixes
+  # the current term. The exact appointment dates in the Governor's releases
+  # on www.flgov.com (read 2026-12-05, before that host closed) are kept in
+  # the comments as leads; they are no longer needed for any date below.
   # Calendar: first Tuesday after the first Monday of January 2021 =
   # 2021-01-05, 2023 = 2023-01-03, 2025 = 2025-01-07, 2027 = 2027-01-05,
   # 2029 = 2029-01-02, 2031 = 2031-01-07, 2033 = 2033-01-04; of November
   # (Art. VI, Sec. 5(a)) 2022-11-08, 2024-11-05, 2028-11-07, 2030-11-05.
   # That each justice was retained at each past vote is inferred from their
-  # still serving (Senate Journals of 2026-01-13 and 2026-11-17); the past
-  # results are on Department of State hosts that refuse tools (hand check).
+  # still serving (the court's page, and Senate Journals of 2026-01-13 and
+  # 2026-11-17); the past results are on Department of State hosts that
+  # refuse tools (hand check).
   # No party: the ballot names none (Fla. Stat. 105.041(3)).
 
-  # https://www.flgov.com/eog/news/press/2020/governor-ron-desantis-appoints-john-d-couriel-florida-supreme-court
-  # was read on 2026-12-05 before the 2026-12-05 robots.txt rule closed its
-  # host; his appointment date (2020-05-26 per that release), and so his
-  # term and next retention vote, are now a hand check. "Senator Grall
-  # recognized Supreme Court Chief Justice John D. Couriel" (Senate Journal,
-  # 2026-11-17). Chief Justice by the court's choice, not a seat (see the
-  # office). Once the date is confirmed, term computed: the first general
-  # election at least a year after appointment was 2022-11-08 (Art. V, Sec.
-  # 11(a)); retained then (inferred), so a six-year term 2023-01-03 to
-  # 2029-01-02 (Art. V, Sec. 10(a)). Next retention vote computed:
-  # 2028-11-07, "the general election next preceding the expiration" (Art.
-  # V, Sec. 10(a)).
+  # Court's page: "John D. Couriel is the 90th Justice of the Supreme Court.
+  # Appointed in 2020, he faces a merit-retention vote in 2028." "Senator
+  # Grall recognized Supreme Court Chief Justice John D. Couriel" (Senate
+  # Journal, 2026-11-17). Chief Justice by the court's choice, not a seat
+  # (see the office). Term computed: appointed in 2020, so the first general
+  # election at least a year later was 2022-11-08 and the first term ended
+  # 2023-01-03 (Art. V, Sec. 11(a)); retained then (inferred), so the
+  # six-year term 2023-01-03 to 2029-01-02 (Art. V, Sec. 10(a)), which
+  # matches the court's 2028 retention vote. Next retention vote 2028-11-07,
+  # "the general election next preceding the expiration" (Art. V, Sec.
+  # 10(a)). Lead: the Governor's release
+  # (https://www.flgov.com/eog/news/press/2020/governor-ron-desantis-appoints-john-d-couriel-florida-supreme-court,
+  # read 2026-12-05 before its host closed) dated the appointment 2020-05-26.
   - id: 492959dc-3a4b-423a-906b-4d96b08fc09a
     office: supreme-court
     name: John D. Couriel
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2029-01-02
+    next_election: 2028-11-07
+    next_election_kind: retention
     sources:
+      - https://supremecourt.flcourts.gov/the-court/about-the-court/justices
       - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
       - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
 
-  # https://www.flgov.com/eog/news/press/2019/governor-ron-desantis-appoints-carlos-muniz-florida-supreme-court
-  # was read on 2026-12-05 before the 2026-12-05 robots.txt rule closed its
-  # host; his appointment date (2019-01-22 per that release), and so his
-  # current term's start, are now a hand check. Name as in the Senate
-  # Journal ("Chief Justice Carlos G. Muñiz", 2026-01-13) and on the
-  # Miami-Dade ballot list. Once the date is confirmed, current term
-  # computed: first general election at least a year after appointment was
-  # 2020-11-03 (Art. V, Sec. 11(a)); retained then (inferred), so the term
-  # began 2021-01-05 (Art. V, Sec. 10(a)) and would end 2027-01-05.
-  # 2026: on the 2026-11-03 retention ballot: "Justice of the Supreme Court
-  # (6-Year Term-Retention): Retention of one (1) Justice -- Muñiz, Carlos
-  # G." (Miami-Dade County's official ballot contents, "As of August 27,
-  # 2026 – Subject to Change"). The statewide result and the Elections
-  # Canvassing Commission's certificate (Fla. Stat. 102.111) are on
-  # Department of State hosts that refuse tools, so the result is
-  # unconfirmed; news is not used. He still sat on 2026-11-17 (Senate
-  # Journal). So the current term has no ends_on and no next_election is
-  # listed, and he stays listed past 2027-01-05 while the result is
-  # unconfirmed. Follow-up: once an official page confirms retention (and
-  # the appointment date above), add the current term 2021-01-05 to
-  # 2027-01-05, end
-  # the current term 2027-01-05 and add the term 2027-01-05 to 2033-01-04
-  # with next_election 2032-11-02 (retention), all computed from Art. V,
-  # Sec. 10(a). If not retained, the seat falls vacant on 2027-01-05 ("upon
-  # the expiration of the term being served", Art. V, Sec. 10(a)).
-  # (Joe approved this call for California on 2026-12-05: no ends_on while
-  # certification is pending.)
+  # Court's page: "Carlos G. Muñiz is the 89th Justice of the Supreme Court.
+  # Appointed in 2019, he has a merit-retention vote in 2032." Name as there,
+  # in the Senate Journal ("Chief Justice Carlos G. Muñiz", 2026-01-13) and
+  # on the Miami-Dade ballot list. Retained 2026-11-03: "Shall Justice
+  # Carlos G. Muñiz be retained in Office? Yes 4,300,931 57.68% No 3,155,466
+  # 42.32%" (https://floridaelectionwatch.gov/JudicialOffices, read by hand
+  # by Joe on 2026-12-08); the Elections Canvassing Commission's certificate
+  # (Fla. Stat. 102.111) is still a hand check. Terms computed: a term ending
+  # 2027-01-05 (the 2026 vote) cannot be his first appointed term, which ended
+  # in 2021 or 2023 for a 2019 appointment (Art. V, Sec. 11(a)), so it is the
+  # six-year term 2021-01-05 to 2027-01-05 (retained in 2020, inferred); the
+  # new term runs 2027-01-05 to 2033-01-04 (Art. V, Sec. 10(a)), matching
+  # the court's 2032 retention vote. Next retention vote 2032-11-02, the
+  # general election next preceding the expiration (Art. V, Sec. 10(a); Art.
+  # VI, Sec. 5(a)). Lead: the Governor's release
+  # (https://www.flgov.com/eog/news/press/2019/governor-ron-desantis-appoints-carlos-muniz-florida-supreme-court,
+  # read 2026-12-05 before its host closed) dated the appointment 2019-01-22.
   - id: d200e5e9-a15b-45db-9be4-2379bbd74b81
     office: supreme-court
     name: Carlos G. Muñiz
+    terms:
+      - began_on: 2021-01-05
+        ends_on: 2027-01-05
+      - began_on: 2027-01-05
+        ends_on: 2033-01-04
+    next_election: 2032-11-02
+    next_election_kind: retention
     sources:
+      - https://supremecourt.flcourts.gov/the-court/about-the-court/justices
+      - https://floridaelectionwatch.gov/JudicialOffices
       - https://www.miamidade.gov/elections/library/qualifying-handbook/2026-ballot-contents.pdf
       - https://www.flsenate.gov/usercontent/session/archive/journals/2026/2026-sj-bound-vI.pdf
       - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
       - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
 
-  # https://www.flgov.com/eog/news/press/2020/governor-ron-desantis-appoints-judge-jamie-grosshans-florida-supreme-court
-  # was read on 2026-12-05 before the 2026-12-05 robots.txt rule closed its
-  # host; her appointment date (2020-09-14 per that release), and so her
-  # term and next retention vote, are now a hand check. "Justice Jamie
-  # R.Grosshans" (Senate Journal, 2026-11-17). Once the date is confirmed,
-  # term computed: first general election at least a year
-  # after appointment was 2022-11-08 (Art. V, Sec. 11(a)); retained then
-  # (inferred), so 2023-01-03 to 2029-01-02 (Art. V, Sec. 10(a)). Next
-  # retention vote computed: 2028-11-07.
+  # Court's page: "Jamie R. Grosshans is the 91st Justice of the Supreme
+  # Court. Appointed in 2020, she faces a merit-retention vote in 2028."
+  # "Justice Jamie R.Grosshans" (Senate Journal, 2026-11-17). Term computed:
+  # appointed in 2020, so the first general election at least a year later
+  # was 2022-11-08 (Art. V, Sec. 11(a)); retained then (inferred), so
+  # 2023-01-03 to 2029-01-02 (Art. V, Sec. 10(a)), matching the court's 2028
+  # retention vote. Next retention vote 2028-11-07. Lead: the Governor's
+  # release
+  # (https://www.flgov.com/eog/news/press/2020/governor-ron-desantis-appoints-judge-jamie-grosshans-florida-supreme-court,
+  # read 2026-12-05 before its host closed) dated the appointment 2020-09-14.
   - id: fba72f10-0081-4bd3-834b-beb222d596ff
     office: supreme-court
     name: Jamie R. Grosshans
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2029-01-02
+    next_election: 2028-11-07
+    next_election_kind: retention
     sources:
+      - https://supremecourt.flcourts.gov/the-court/about-the-court/justices
       - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
       - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
 
   # "MUÑIZ, C.J., and CANADY, LABARGA, COURIEL, GROSSHANS, FRANCIS, and
   # SASSO, JJ., concur." (the Court's opinion certifying the need for judges,
   # printed in the Journal of the Senate, January 13, 2026, p. 145). That is
-  # the only official mention read. He was appointed before 2019 by an
-  # earlier Governor, so his appointment date, term and next retention vote
-  # are on the court's own pages, which disallow tools: no dates and no
-  # next_election here (hand check). Mandatory retirement at 75 (Art. V,
-  # Sec. 8); no departure date computed. That he still sits is also a hand
-  # check: no 2026 appointment other than Tanenbaum's was found.
-  # (Joe approved this call on 2026-12-05: list him as sitting until a hand
-  # check says otherwise.)
+  # Court's page, which confirms he still sits: "Jorge Labarga is the 84th
+  # Justice of the Supreme Court. He was appointed to the Supreme Court in
+  # 2009." It gives no appointment day and no next retention vote, and a 2009
+  # appointment year alone does not fix his retention years (the first
+  # general election at least a year later was 2010 or 2012, Art. V, Sec.
+  # 11(a)), so no term dates and no next_election here (hand check).
+  # Mandatory retirement at 75 (Art. V, Sec. 8); no departure date computed.
   - id: 023360f0-2c2e-42e7-a766-6897e71c333c
     office: supreme-court
     name: Jorge Labarga
     sources:
+      - https://supremecourt.flcourts.gov/the-court/about-the-court/justices
       - https://www.flsenate.gov/usercontent/session/archive/journals/2026/2026-sj-bound-vI.pdf
 
-  # https://www.flgov.com/eog/news/press/2022/governor-ron-desantis-appoints-judge-renatha-francis-serve-florida-supreme-court
-  # was read on 2026-12-05 before the 2026-12-05 robots.txt rule closed its
-  # host; her appointment date (2022-08-05 per that release) and first day
-  # on the court (2022-09-01, which was took_office_on), and so her term and
-  # next retention vote, are now a hand check. She sat on 2026-01-13 (Senate
-  # Journal, "FRANCIS ... JJ., concur", quoted above). Once the dates are
-  # confirmed, term computed: first general
-  # election at least a year after appointment was 2024-11-05 (Art. V, Sec.
-  # 11(a)); retained then (inferred), so 2025-01-07 to 2031-01-07 (Art. V,
-  # Sec. 10(a)). Next retention vote computed: 2030-11-05.
+  # Court's page: "Renatha S. Francis is the 92nd Justice of the Supreme
+  # Court. Appointed in 2022, she faces a merit-retention vote in 2030." She
+  # sat on 2026-01-13 (Senate Journal, "FRANCIS ... JJ., concur", quoted
+  # above). Term computed: appointed in 2022, so the first general election
+  # at least a year later was 2024-11-05 (Art. V, Sec. 11(a)); retained then
+  # (inferred), so 2025-01-07 to 2031-01-07 (Art. V, Sec. 10(a)), matching
+  # the court's 2030 retention vote. Next retention vote 2030-11-05. Her
+  # first day is not on the court's page, so no took_office_on. Lead: the
+  # Governor's release
+  # (https://www.flgov.com/eog/news/press/2022/governor-ron-desantis-appoints-judge-renatha-francis-serve-florida-supreme-court,
+  # read 2026-12-05 before its host closed) dated the appointment 2022-08-05
+  # and her first day 2022-09-01 (hand check).
   - id: fad87760-c54e-4715-944e-513603a501bd
     office: supreme-court
     name: Renatha Francis
+    terms:
+      - began_on: 2025-01-07
+        ends_on: 2031-01-07
+    next_election: 2030-11-05
+    next_election_kind: retention
     sources:
+      - https://supremecourt.flcourts.gov/the-court/about-the-court/justices
       - https://www.flsenate.gov/usercontent/session/archive/journals/2026/2026-sj-bound-vI.pdf
       - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
 
-  # https://www.flgov.com/eog/news/press/2023/governor-ron-desantis-appoints-judge-meredith-sasso-florida-supreme-court
-  # was read on 2026-12-05 before the 2026-12-05 robots.txt rule closed its
-  # host; her appointment date (2023-05-23 per that release), and so her
-  # term and next retention vote, are now a hand check. "Justice Meredith
-  # L. Sasso" (Senate Journal, 2026-01-13). Once the date is confirmed, term
-  # computed: first general
-  # election at least a year after appointment was 2024-11-05 (Art. V, Sec.
-  # 11(a)); retained then (inferred), so 2025-01-07 to 2031-01-07 (Art. V,
-  # Sec. 10(a)). Next retention vote computed: 2030-11-05.
+  # Court's page: "Justice Meredith L. Barrios / Meredith Barrios is the 93rd
+  # Justice of the Supreme Court. Appointed in 2023, she faces a
+  # merit-retention vote in 2030." The same person as "Justice Meredith L.
+  # Sasso" (Senate Journal, 2026-01-13): the 93rd justice, appointed in 2023
+  # (the Governor's 2023 release, linked below, appoints "judge meredith
+  # sasso" by its address), and the court's page lists no Sasso. Named as
+  # the court now names her; the id is unchanged. Term computed: the court's
+  # 2030 retention vote means the term ends 2031-01-07, a six-year term from
+  # 2025-01-07 (Art. V, Sec. 10(a));
+  # her first appointed term ended 2025-01-07 after the 2024-11-05 election
+  # (Art. V, Sec. 11(a); retained then, inferred). Next retention vote
+  # 2030-11-05. Lead: the Governor's release
+  # (https://www.flgov.com/eog/news/press/2023/governor-ron-desantis-appoints-judge-meredith-sasso-florida-supreme-court,
+  # read 2026-12-05 before its host closed) dated the appointment 2023-05-23.
   - id: 5276469e-e9aa-41d0-b0df-0467699a65d2
     office: supreme-court
-    name: Meredith L. Sasso
+    name: Meredith L. Barrios
+    terms:
+      - began_on: 2025-01-07
+        ends_on: 2031-01-07
+    next_election: 2030-11-05
+    next_election_kind: retention
     sources:
+      - https://supremecourt.flcourts.gov/the-court/about-the-court/justices
       - https://www.flsenate.gov/usercontent/session/archive/journals/2026/2026-sj-bound-vI.pdf
       - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3
 
-  # https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-announces-appointment-judge-adam-tanenbaum-supreme-court
-  # was read on 2026-12-05 before the 2026-12-05 robots.txt rule closed its
-  # host; his appointment date (2026-01-14 per that release, to fill a
-  # vacancy), and so his term end and first retention vote, are now a hand
-  # check. No first day was read, so no took_office_on and no began_on. The
-  # release did not name the justice he replaced (leads say Charles Canady;
-  # hand check). "Justice Adam Tanenbaum" (Senate Journal, 2026-11-17). Once
-  # the date is confirmed, term end computed: 2026-11-03
-  # was under a year after appointment, so the first general election at
-  # least a year later is 2028-11-07, and the term ends "on the first
-  # Tuesday after the first Monday in January of the year following" it,
-  # 2029-01-02 (Art. V, Sec. 11(a)). Next election computed: 2028-11-07, his
-  # first retention vote.
+  # Court's page: "On January 14, 2026, Governor Ron DeSantis appointed
+  # Justice Adam Tanenbaum to be the 94 justice of the Supreme Court of
+  # Florida." "Justice Adam Tanenbaum" (Senate Journal, 2026-11-17). No
+  # first day is stated, so no took_office_on and no began_on. Neither page
+  # names the justice he replaced (leads say Charles Canady; hand check).
+  # Term end computed: 2026-11-03 was under a year after the appointment, so
+  # the first general election at least a year later is 2028-11-07, and the
+  # term ends "on the first Tuesday after the first Monday in January of the
+  # year following" it, 2029-01-02 (Art. V, Sec. 11(a)). Next election
+  # 2028-11-07, his first retention vote.
   - id: 57c2a0df-9aca-4d71-93fd-d3c24ceb30e9
     office: supreme-court
     name: Adam Tanenbaum
+    terms:
+      - ends_on: 2029-01-02
+    next_election: 2028-11-07
+    next_election_kind: retention
     sources:
+      - https://supremecourt.flcourts.gov/the-court/about-the-court/justices
       - https://www.flsenate.gov/Session/Journals/2026O/11-17-2026/595_journal-111726.pdf
       - https://www.leg.state.fl.us/statutes/index.cfm?submenu=3

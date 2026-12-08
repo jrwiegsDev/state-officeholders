@@ -26,17 +26,19 @@
 # boards of elections. The SOS also chairs the five-member Ohio Ballot Board,
 # which approves statewide ballot language" (SOS Greenbook, p. 1).
 #
-# The 2026 results are not certified on any page read, so no winner is listed.
-# The Secretary of State's results site, "Ohio Decides - Election Night
-# Reporting" (https://liveresults.ohiosos.gov/), says: "Results are unofficial
-# until the Secretary of State certifies the results of the election. The
-# official canvass is completed approximately three weeks after the conclusion
-# of the election". Its XML feed
-# (https://liveresults.ohiosos.gov/Api/v1/download?filename=VSSC1622XmlFileBlob)
-# still carries the election-night count: `GeneratedDate="2026-11-13T09:43:04Z"
-# ... Status="UnofficialComplete"`. The Secretary of State's own official
-# canvass, if published, is on the closed www.ohiosos.gov (hand check). For the
-# six executive offices the formal declaration comes later still: in the
+# 2026 winners are listed from the Secretary of State's official canvass, a
+# spreadsheet headed "November 3, 2026 General Official Canvass"
+# (https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx,
+# linked from https://data.ohiosos.gov/; read by hand by Joe on 2026-12-08,
+# since the Secretary of State's hosts refuse tools). Its statewide "Total"
+# rows are quoted at each office below. The results site, "Ohio Decides -
+# Election Night Reporting" (https://liveresults.ohiosos.gov/), says:
+# "Results are unofficial until the Secretary of State certifies the results
+# of the election. The official canvass is completed approximately three
+# weeks after the conclusion of the election". Joe's call (2026-12-08): list
+# the winners from that canvass now, without waiting for the January
+# declaration below. For the six executive offices the formal declaration
+# and the certificates of election come in January: in the
 # "First week of January after the election", "The Senate President canvasses
 # the abstracts of the votes and declares the results of elections for
 # Governor, Lieutenant Governor, Secretary of State, Auditor of State,
@@ -44,8 +46,10 @@
 # winning candidates their certificates of election and the Governor issues
 # them commissions." (R.C. 3505.34, as cited by the LSC brief, pp. 2-3). "If a
 # statewide election is decided by a margin of 0.25% or less, the Secretary of
-# State must order an automatic recount." (same brief, p. 2). Every executive
-# seat was open in 2026: no 2023-2027 holder ran for his own office.
+# State must order an automatic recount." (same brief, p. 2). No 2026
+# statewide margin in the canvass is that close (the narrowest, Auditor of
+# State, is about 1.04 points), so no recount applies. Every executive seat
+# was open in 2026: no 2023-2027 holder ran for his own office.
 #
 # Governor and Lieutenant Governor: a joint ticket, in the primary as well as
 # the general. "The executive branch of Ohio's state government includes six
@@ -122,16 +126,16 @@ offices:
   #
   # Open States lists Governor Mike DeWine, 2019-01-14 to 2027-01-11
   # (checked 2026-12-04), which agrees with the current term's computed end
-  # (see the top). So holders come from Open States. DeWine was not on the
-  # 2026 ballot; the seat was open.
+  # (see the top). DeWine was not on the 2026 ballot; the seat was open.
   #
-  # No winner is listed for 2026: the result waits on the Secretary of
-  # State's certified canvass and the Senate President's declaration in the
-  # first week of January (R.C. 3505.34, per LSC; see the top). Open States
-  # has no successor, so once the winner is declared on a readable official
-  # page this office should turn `curated`, with DeWine's row (id
-  # 37478cd9-ed21-43f7-b2cc-578df43ad32d, from his Open States file) ending
-  # 2027-01-11 and the winner's term 2027-01-11 to 2031-01-13.
+  # Curated since the 2026 winner is listed: Open States has no successor.
+  # Official canvass (see the top), "Governor and Lieutenant Governor"
+  # "Total" row: "Amy Acton and David Pepper (D) 2,460,474; Vivek Ramaswamy
+  # and Robert A. McColley (R) 2,065,047; Don Kissick and James L. Mills (L)
+  # 154,560", plus write-ins (Grady/Neutzling 242, Hill/Manley 1,198,
+  # Turner/Turner 77). The Senate President declares the result and the
+  # Secretary of State issues the certificate of election in January (R.C.
+  # 3505.34).
   #
   # No action link: governor.ohio.gov answers every path with an HTTP 404
   # CloudFront error page (hand check for https://governor.ohio.gov/contact).
@@ -142,7 +146,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
       - https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-gov-greenbook-as-enacted-136th-general-assembly.pdf
@@ -159,16 +163,14 @@ offices:
   #
   # Open States lists Lieutenant Governor Jim Tressel, appointed mid-term,
   # 2025-02-14 to 2027-01-11 (checked 2026-12-04); the end agrees with the
-  # current term's computed end. So holders come from Open States. Franklin
-  # roster: "LIEUTANANT GOVERNOR Office next on ballot 2026 (R) Jim Tressel";
-  # Cuyahoga list: "Ohio | Lieutenant Governor | Lieutenant Governor | Jim |
-  # Tressel | 46397 | Republican". He was not on the 2026 ballot.
+  # current term's computed end. Franklin roster: "LIEUTANANT GOVERNOR
+  # Office next on ballot 2026 (R) Jim Tressel"; Cuyahoga list: "Ohio |
+  # Lieutenant Governor | Lieutenant Governor | Jim | Tressel | 46397 |
+  # Republican". He was not on the 2026 ballot.
   #
-  # No winner is listed for 2026: it runs with the Governor and waits on the
-  # same certified canvass and Senate President's declaration (R.C. 3505.34).
-  # When declared, curate this office with Tressel's row (id
-  # 6aef5093-5720-48fd-9997-e4f5451014b4, from his Open States file) ending
-  # 2027-01-11.
+  # Curated since the 2026 winner is listed: David Pepper, elected on the
+  # Acton-Pepper ticket (official canvass; see the Governor). The Senate
+  # President declares the result in January (R.C. 3505.34).
   #
   # No action link: the Lieutenant Governor's page is on governor.ohio.gov
   # (hand check).
@@ -179,7 +181,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
       - https://vote.franklincountyohio.gov/getmedia/1f02bc0e-e7d0-4c2b-a160-121c77de01c5/2026-Primary-Certified-Candidates-10
@@ -197,9 +199,10 @@ offices:
   # (checked 2026-12-04), but Yost resigned and Andy Wilson has served since
   # 2026-06-08 (see Holders).
   #
-  # No winner is listed for 2026: the result waits on the Secretary of
-  # State's certified canvass and the Senate President's declaration
-  # (R.C. 3505.34). Wilson was not a candidate.
+  # 2026: official canvass (see the top), "Attorney General" "Total" row:
+  # "John J. Kulewicz (D) 2,339,658; Keith Faber (R) 2,285,707". Wilson was
+  # not a candidate. The Senate President declares the result in January
+  # (R.C. 3505.34).
   - slug: attorney-general
     title: Attorney General
     category: statewide
@@ -231,16 +234,14 @@ offices:
   #
   # Open States lists Secretary of State Frank LaRose with no start date and
   # an end of 2027-01-11 (checked 2026-12-04), which agrees with the current
-  # term's computed end. So holders come from Open States. Franklin roster:
-  # "SECRETARY OF STATE Office next on ballot 2026 (R) Frank LaRose". He ran
-  # for Auditor of State in 2026, not for this office; the seat was open.
+  # term's computed end. Franklin roster: "SECRETARY OF STATE Office next on
+  # ballot 2026 (R) Frank LaRose". He ran for Auditor of State in 2026, not
+  # for this office; the seat was open.
   #
-  # No winner is listed for 2026: the result waits on the certified canvass
-  # and the Senate President's declaration (R.C. 3505.34). When declared,
-  # curate this office with LaRose's row (id
-  # eaeed96a-2f5c-43f2-aef4-fa3432d33451, from his executive file; Open
-  # States also has a retired record for him as a former senator,
-  # 56038e50-...) ending 2027-01-11.
+  # Curated since the 2026 winner is listed. Official canvass (see the top),
+  # "Secretary of State" "Total" row: "Allison Russo (D) 2,340,984; Robert
+  # Sprague (R) 2,155,980; Tom Pruss (L) 137,206". The Senate President
+  # declares the result in January (R.C. 3505.34).
   - slug: secretary-of-state
     title: Secretary of State
     category: statewide
@@ -248,7 +249,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf
       - https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-sos-greenbook-as-enacted-136th-general-assembly.pdf
@@ -269,9 +270,10 @@ offices:
   #
   # Curated: Open States has no Auditor of State (checked 2026-12-04).
   #
-  # No winner is listed for 2026: the result waits on the Secretary of
-  # State's certified canvass and the Senate President's declaration
-  # (R.C. 3505.34). The seat was open; Keith Faber ran for Attorney General.
+  # 2026: the seat was open; Keith Faber ran for Attorney General. Official
+  # canvass (see the top), "Auditor of State" "Total" row: "Frank LaRose (R)
+  # 2,339,850; Annette Blackwell (D) 2,291,590". The Senate President
+  # declares the result in January (R.C. 3505.34).
   #
   # No action link: www.ohioauditor.gov disallows all tools in robots.txt
   # (hand check for its fraud-reporting page).
@@ -298,10 +300,10 @@ offices:
   #
   # Curated: Open States has no Treasurer of State (checked 2026-12-04).
   #
-  # No winner is listed for 2026: the result waits on the Secretary of
-  # State's certified canvass and the Senate President's declaration
-  # (R.C. 3505.34). The seat was open; Robert Sprague ran for Secretary of
-  # State.
+  # 2026: the seat was open; Robert Sprague ran for Secretary of State.
+  # Official canvass (see the top), "Treasurer of State" "Total" row: "Seth
+  # Walsh (D) 2,336,832; Jay Edwards (R) 2,261,509". The Senate President
+  # declares the result in January (R.C. 3505.34).
   - slug: treasurer
     title: Treasurer of State
     category: statewide
@@ -339,6 +341,11 @@ offices:
   # terms of four years." (Art. II, Sec. 2). Open States writes the districts
   # as plain numbers, 1 to 33 (checked 2026-12-04; it listed no current
   # member for District 13 that day), so no district_names are needed.
+  # District 13 is vacant: the Ohio Legislature's Senate directory
+  # (https://www.legislature.ohio.gov/members/senate-directory) reads
+  # "Vacant District 13 | R" (read by hand by Joe on 2026-12-08, since the
+  # host refuses tools), which agrees with Open States (checked 2026-12-04),
+  # so no override is needed.
   - slug: state-senate
     title: State Senator
     category: legislature
@@ -363,6 +370,9 @@ offices:
   # 2). Open States writes the districts as plain numbers, 1 to 99 (checked
   # 2026-12-04; it listed no current member for District 89 that day), so no
   # district_names are needed.
+  # District 89: a possible appointee, "Caleb Stidham", is unconfirmed: Joe
+  # saw the name on 2026-12-08, but https://ohiohouse.gov/members/caleb-stidham
+  # would not load (hand check), so nothing is changed.
   - slug: state-house
     title: State Representative
     category: legislature
@@ -492,12 +502,91 @@ holders:
   # Term dates are computed (see the top): current terms run 2023-01-09 to
   # 2027-01-11, from the Cuyahoga list's "Term Ending" 2027-01-10 and the
   # second-Monday pattern of the Treasurer's stated 2019-01-14 start; the
-  # constitution's own rule (Art. III, Sec. 2) could not be read. No 2026
-  # winner is listed: none is certified on a readable official page, and the
-  # Senate President declares these offices only in the first week of January
-  # (R.C. 3505.34). None of these holders ran for his own office in 2026, so
+  # constitution's own rule (Art. III, Sec. 2) could not be read. The 2026
+  # winners serve 2027-01-11 to 2031-01-13 (computed, see the top) and are
+  # listed from the Secretary of State's official canvass (Joe's call,
+  # 2026-12-08; see the top); the Senate President's declaration and the
+  # certificates of election come in the first week of January (R.C.
+  # 3505.34). Each outgoing holder's row ends 2027-01-11, the day the new
+  # term begins. Party: the canvass prints "(D)" or "(R)" beside each
+  # winner. Next election for each winner: 2030-11-05 (computed, see the
+  # top). None of the outgoing holders ran for his own office in 2026, so
   # none has a next election here. Ids are Open States' where it lists the
-  # person, in any folder (an id is the person).
+  # person, in any folder (an id is the person); Amy Acton, David Pepper,
+  # John J. Kulewicz and Seth Walsh have no Open States record in data/oh
+  # (checked 2026-12-08), so their ids are new.
+
+  # Open States lists "Mike DeWine", Republican, governor "2019-01-14" to
+  # "2027-01-11" (checked 2026-12-04); the id is from that file. Cuyahoga
+  # list: "Ohio | Governor | Governor | Mike | DeWine | 46397 (=
+  # 2027-01-10) | Republican". took_office_on is left out: no readable
+  # official page gives it (governor.ohio.gov answers with a CloudFront 404;
+  # hand check). His current term, 2023-01-09 to 2027-01-11, is computed
+  # (see the top). He was not on the 2026 ballot.
+  - id: 37478cd9-ed21-43f7-b2cc-578df43ad32d
+    office: governor
+    name: Mike DeWine
+    party: Republican
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://boe.cuyahogacounty.gov/docs/default-source/boe/candidates-page/master-elected-officials-list.xlsx?sfvrsn=b324beb0_59
+      - https://vote.franklincountyohio.gov/candidates/elected-officials
+
+  # Governor-elect. Official canvass, "Governor and Lieutenant Governor"
+  # "Total" row: "Amy Acton and David Pepper (D) 2,460,474; Vivek Ramaswamy
+  # and Robert A. McColley (R) 2,065,047" (read by hand by Joe on
+  # 2026-12-08; see the top). Term 2027-01-11 to 2031-01-13 (computed, see
+  # the top).
+  - id: 590c3d03-8b57-4d37-b100-e15e40d06ea1
+    office: governor
+    name: Amy Acton
+    party: Democrat
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+      - https://data.ohiosos.gov/
+
+  # Open States lists "Jim Tressel", Republican, lt_governor "2025-02-14" to
+  # "2027-01-11" (checked 2026-12-04); the id is from that file. He was
+  # appointed mid-term, and no readable official page gives his first day
+  # (hand check), so took_office_on and his term's began_on are left out;
+  # the term's end, 2027-01-11, is computed (see the top). Franklin roster:
+  # "LIEUTANANT GOVERNOR Office next on ballot 2026 (R) Jim Tressel";
+  # Cuyahoga list: "Republican". He was not on the 2026 ballot.
+  - id: 6aef5093-5720-48fd-9997-e4f5451014b4
+    office: lieutenant-governor
+    name: Jim Tressel
+    party: Republican
+    terms:
+      - ends_on: 2027-01-11
+    sources:
+      - https://vote.franklincountyohio.gov/candidates/elected-officials
+      - https://boe.cuyahogacounty.gov/docs/default-source/boe/candidates-page/master-elected-officials-list.xlsx?sfvrsn=b324beb0_59
+
+  # Lieutenant Governor-elect, on the Acton-Pepper ticket: "Amy Acton and
+  # David Pepper (D) 2,460,474" (official canvass, read by hand by Joe on
+  # 2026-12-08; see the Governor). Term 2027-01-11 to 2031-01-13 (computed,
+  # see the top).
+  - id: f9dd2168-49f1-46fc-8dee-5d1f2094261d
+    office: lieutenant-governor
+    name: David Pepper
+    party: Democrat
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+      - https://data.ohiosos.gov/
 
   # "Andy Wilson began serving as Ohio's 52nd attorney general today ...
   # Wilson was sworn in over the weekend at the Clark County Common Pleas
@@ -525,6 +614,64 @@ holders:
       - https://www.ohioattorneygeneral.gov/Media/News-Releases/May-2026/Statement-from-AG-Yost-on-Appointment-of-Andy-Wils
       - https://vote.franklincountyohio.gov/candidates/elected-officials
 
+  # Attorney General-elect. Official canvass, "Attorney General" "Total"
+  # row: "John J. Kulewicz (D) 2,339,658; Keith Faber (R) 2,285,707" (read
+  # by hand by Joe on 2026-12-08; see the top). Name as the canvass writes
+  # it. Term 2027-01-11 to 2031-01-13 (computed, see the top).
+  - id: bacaa669-059d-457b-9d60-316e203e91e5
+    office: attorney-general
+    name: John J. Kulewicz
+    party: Democrat
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+      - https://data.ohiosos.gov/
+
+  # Open States lists "Frank LaRose", Republican, secretary of state with no
+  # start date and an end of "2027-01-11" (checked 2026-12-04); the id is
+  # from that executive file (Open States also has a retired record for him
+  # as a former senator, 56038e50-..., not used). Franklin roster:
+  # "SECRETARY OF STATE Office next on ballot 2026 (R) Frank LaRose".
+  # took_office_on is left out: no readable official page gives it
+  # (www.ohiosos.gov refuses tools; hand check). His current term,
+  # 2023-01-09 to 2027-01-11, is computed (see the top). He moves to Auditor
+  # of State on 2027-01-11 (his row there, same id).
+  - id: eaeed96a-2f5c-43f2-aef4-fa3432d33451
+    office: secretary-of-state
+    name: Frank LaRose
+    party: Republican
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://vote.franklincountyohio.gov/candidates/elected-officials
+
+  # Secretary of State-elect. Official canvass, "Secretary of State" "Total"
+  # row: "Allison Russo (D) 2,340,984; Robert Sprague (R) 2,155,980; Tom
+  # Pruss (L) 137,206" (read by hand by Joe on 2026-12-08; see the top).
+  # Term 2027-01-11 to 2031-01-13 (computed, see the top). Open States id
+  # from data/oh/legislature ("C-Allison-Russo", name "Allison Russo",
+  # Democratic, state representative for District 7 since 2023-01-01 and
+  # District 24 2019-2023).
+  - id: c58b6767-730d-4486-a08e-462ea3af3bfe
+    office: secretary-of-state
+    name: Allison Russo
+    party: Democrat
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+      - https://data.ohiosos.gov/
+
   # Franklin roster: "AUDITOR OF STATE Office next on ballot 2026 (R) Keith
   # Faber". took_office_on is left out: no readable official page gives it
   # (www.ohioauditor.gov disallows tools; hand check). His current term,
@@ -545,6 +692,26 @@ holders:
     sources:
       - https://vote.franklincountyohio.gov/candidates/elected-officials
       - https://liveresults.ohiosos.gov/Api/v1/Contest/GetContestDetailsObject?contestName=Attorney%20General&contestObjectId=_55A742EA548509A3E0633390EE0AE290
+
+  # Auditor of State-elect: Frank LaRose, the outgoing Secretary of State
+  # (same id as his Secretary of State row). Official canvass, "Auditor of
+  # State" "Total" row: "Frank LaRose (R) 2,339,850; Annette Blackwell (D)
+  # 2,291,590" (read by hand by Joe on 2026-12-08; see the top). Term
+  # 2027-01-11 to 2031-01-13 (computed, see the top); took_office_on is his
+  # first day in this office.
+  - id: eaeed96a-2f5c-43f2-aef4-fa3432d33451
+    office: auditor
+    name: Frank LaRose
+    party: Republican
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+      - https://data.ohiosos.gov/
 
   # "Robert Sprague currently serves as Ohio's 49th Treasurer of State. ...
   # These principles have been at the forefront of his work since taking
@@ -577,6 +744,24 @@ holders:
       - https://lsc.ohio.gov/assets/organizations/legislative-service-commission/monthly-agency-reports/agency-reports/files/mar-130-treasurerofstatseannualreport2019.pdf
       - https://vote.franklincountyohio.gov/candidates/elected-officials
 
+  # Treasurer of State-elect. Official canvass, "Treasurer of State" "Total"
+  # row: "Seth Walsh (D) 2,336,832; Jay Edwards (R) 2,261,509" (read by hand
+  # by Joe on 2026-12-08; see the top). Term 2027-01-11 to 2031-01-13
+  # (computed, see the top).
+  - id: e9ecec9c-1a78-410f-a90b-80e906477a27
+    office: treasurer
+    name: Seth Walsh
+    party: Democrat
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+      - https://data.ohiosos.gov/
+
   # Supreme Court (pass 2). All seven from the court's Justices page,
   # https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/
   # (read 2026-12-06): "Chief Justice Sharon L. Kennedy", "Justice Patrick
@@ -605,21 +790,15 @@ holders:
   # Tuesday after the first Monday in November (computed; Const. Art. XVII,
   # Sec. 1 not read). All are contested: Ohio has no retention votes.
   #
-  # 2026 races (Joe's call, 2026-12-06, option (a), following the Georgia and
-  # California precedents): no holder-elect rows and no new terms. The
-  # Secretary of State canvasses and declares statewide results "Within 10
-  # days after receiving the abstracts from the boards", due by 2026-12-04
-  # (LSC Members Brief "Post-Election Day Activities", p. 2, citing R.C.
-  # 3505.35,
-  # https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/post-election-day-activities.pdf),
-  # but the declaration is on www.ohiosos.gov (robots.txt HTTP 403), and
-  # liveresults.ohiosos.gov now redirects there (HTTP 302 on 2026-12-06), so
-  # no certified statewide result was read. The only certified count read is
-  # Franklin County's, one county of 88 (certified 2026-11-20). So Hawkins
-  # keeps his current row and Brunner her current term, both with no ends_on
-  # and no next_election (the 2026-11-03 race is past and its result is not
-  # certified on a readable page). A hand check due before 2027-01-01 reads
-  # the certified result, and a small PR then adds the values below.
+  # 2026 races: the Secretary of State canvasses and declares statewide
+  # results "Within 10 days after receiving the abstracts from the boards",
+  # due by 2026-12-04 (LSC Members Brief "Post-Election Day Activities", p.
+  # 2, citing R.C. 3505.35,
+  # https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/post-election-day-activities.pdf).
+  # Joe read the Secretary of State's official canvass by hand on 2026-12-08
+  # (see the top; the host refuses tools): Brunner re-elected and Zayas
+  # elected over Hawkins. The earlier hold (Joe's call of 2026-12-06,
+  # option (a): no new terms until a certified result is read) is settled.
   #
   # Ids: Open States lists none of the seven. data/oh/executive has only
   # Dave Yost, Frank LaRose, Jim Tressel and Mike DeWine (the Governor, a
@@ -704,19 +883,12 @@ holders:
   # O'Donnell Republican ... 1-2-2027" (Franklin 2026 general candidate
   # list,
   # https://vote.franklincountyohio.gov/getmedia/e0a4ca45-6893-45c1-8190-87696f8804b4/2026-General-Candidate-List-5).
-  # Statewide count, pass 1's reading of the Secretary of State's unofficial
-  # feed (Status="UnofficialComplete", read 2026-12-04, not re-readable now):
-  # Brunner (D) 2,324,212 (51.37%), O'Donnell (R) 2,200,021 (48.63%).
-  # Franklin County's certified count: "(1-2-27) Dem Jennifer Brunner
-  # 364,103 71.37% ... Rep Colleen O'Donnell 146,063 28.63%"
-  # (https://vote.franklincountyohio.gov/getmedia/ffc90b30-02a8-47b3-99de-e020a0ff1220/Franklin-Only-Official-Group-Detail).
-  # Not certified statewide on a readable page (see above), so her current
-  # term has no ends_on and she has no next_election while the result is
-  # pending. Ready for the follow-up PR once the Secretary of State's
-  # declaration is read: end the current term 2027-01-02 (the next term is
-  # "Full Term Commencing 1-2-2027"), add the term 2027-01-02 to 2033-01-02
-  # (computed, six years), next_election 2032-11-02 (computed),
-  # next_election_kind contested; took_office_on stays 2021-01-02.
+  # Re-elected: official canvass, "Justice of the Supreme Court, Term
+  # Commencing 01/02/2027" "Total" row: "Jennifer Brunner (D) 2,379,053;
+  # Colleen O'Donnell (R) 2,228,289" (read by hand by Joe on 2026-12-08; see
+  # the top). So the current term ends 2027-01-02, and the new term runs
+  # 2027-01-02 to 2033-01-02 (computed, six years, see above), with the next
+  # election on 2032-11-02 (computed). took_office_on stays 2021-01-02.
   - id: 54666f6f-7d26-4283-982e-6226136b6265
     office: supreme-court
     name: Jennifer Brunner
@@ -724,7 +896,13 @@ holders:
     took_office_on: 2021-01-02
     terms:
       - began_on: 2021-01-02
+        ends_on: 2027-01-02
+      - began_on: 2027-01-02
+        ends_on: 2033-01-02
+    next_election: 2032-11-02
+    next_election_kind: contested
     sources:
+      - https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
       - https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/jennifer-brunner/
       - https://vote.franklincountyohio.gov/getmedia/5a24ba93-6eaa-4cfe-ad8c-77c5aed0e496/2026-Election-Schedule-with-Candidate-Requirements-6
       - https://vote.franklincountyohio.gov/candidates/elected-officials
@@ -773,20 +951,11 @@ holders:
   # "Justice (F.T.C. 1-1-2027) – Daniel R. Hawkins" (Franklin 2026
   # schedule), against "Marilyn Zayas Democratic JUSTICE OF THE SUPREME
   # COURT Full Term Commencing 1-1-2027" (Franklin 2026 general candidate
-  # list). Statewide count, pass 1's reading of the Secretary of State's
-  # unofficial feed (read 2026-12-04, not re-readable now): Zayas (D)
-  # 2,307,346 (51.01%), Hawkins (R) 2,215,728 (48.99%). Franklin County's
-  # certified count: "(1-1-27) Rep Daniel R. Hawkins 149,097 29.27% ... Dem
-  # Marilyn Zayas 360,359 70.73%". Not certified statewide on a readable
-  # page (see above), so his term has no ends_on and no next_election while
-  # the result is pending. Ready for the follow-up PR if the declaration
-  # confirms Zayas: end Hawkins's term 2027-01-01 (the day after the stated
-  # "UTE 12/31/2026"), and add a new row with a minted id: office
-  # supreme-court, name Marilyn Zayas, party Democrat, took_office_on
-  # 2027-01-01, term 2027-01-01 to 2033-01-01 (computed, six years),
-  # next_election 2032-11-02 (computed), next_election_kind contested,
-  # sources the Franklin 2026 general candidate list and the Secretary of
-  # State's certified result. Open States has no Zayas (checked 2026-12-06).
+  # list). He lost: official canvass, "Justice of the Supreme Court, Term
+  # Commencing 01/01/2027" "Total" row: "Marilyn Zayas (D) 2,362,069; Daniel
+  # R. Hawkins (R) 2,244,252" (read by hand by Joe on 2026-12-08; see the
+  # top). So his term ends 2027-01-01, the day after the stated "UTE
+  # 12/31/2026" (ends_on is exclusive), and he has no next election.
   - id: 01303a9d-eecd-4dbf-90fe-8cf9a73e951b
     office: supreme-court
     name: Daniel R. Hawkins
@@ -794,9 +963,35 @@ holders:
     took_office_on: 2024-12-10
     terms:
       - began_on: 2024-12-10
+        ends_on: 2027-01-01
     sources:
       - https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/daniel-hawkins/
       - https://vote.franklincountyohio.gov/getmedia/56ef63fe-ed53-4a3a-9e62-771e85c21f9e/2024-General-Election-Candidates
+      - https://vote.franklincountyohio.gov/getmedia/5a24ba93-6eaa-4cfe-ad8c-77c5aed0e496/2026-Election-Schedule-with-Candidate-Requirements-6
+      - https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+
+  # Justice-elect for the seat Hawkins holds ("Justice (F.T.C. 1-1-2027) –
+  # Daniel R. Hawkins", Franklin 2026 schedule): "Marilyn Zayas Democratic
+  # JUSTICE OF THE SUPREME COURT Full Term Commencing 1-1-2027" (Franklin
+  # 2026 general candidate list). Official canvass, "Justice of the Supreme
+  # Court, Term Commencing 01/01/2027" "Total" row: "Marilyn Zayas (D)
+  # 2,362,069; Daniel R. Hawkins (R) 2,244,252" (read by hand by Joe on
+  # 2026-12-08; see the top). Term 2027-01-01 to 2033-01-01 (computed, six
+  # years, see above); next election 2032-11-02 (computed). Open States has
+  # no Zayas (checked 2026-12-06), so the id is new.
+  - id: bfa8bb54-f012-4aa0-9860-2f2e38021586
+    office: supreme-court
+    name: Marilyn Zayas
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+      - https://vote.franklincountyohio.gov/getmedia/e0a4ca45-6893-45c1-8190-87696f8804b4/2026-General-Candidate-List-5
       - https://vote.franklincountyohio.gov/getmedia/5a24ba93-6eaa-4cfe-ad8c-77c5aed0e496/2026-Election-Schedule-with-Candidate-Requirements-6
 
   # "Justice Megan E. Shanahan January 1, 2025 - Present ... Ohioans elected

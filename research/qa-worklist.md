@@ -129,15 +129,15 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Also: <https://ltgov.alabama.gov/>, <https://www.sos.alabama.gov/>, <https://agi.alabama.gov/>
   - Look for: **Needed by 2027-01-18** (outgoing terms end 2027-01-18). Party for Ivey, Ainsworth, Allen and Pate (likely from the 2022 certified results), and the day each of the six first took office.
   - We have now: No party and no took_office_on for Ivey (data/al.yaml:377-384), Ainsworth (400-408), Allen (449-457), Pate (506-513); Boozer and Sorrell have party R from the 2026 canvass but no took_office_on (473-479, 489-496)
-  - Found:
+  - Found: (Joe, 2026-12-08) Parties: Ivey, Ainsworth, Allen and Pate all "(R)" on the 2022 certified canvass (https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf). First days: not found; still open in manual-checks.md. (The SOS 2026 administrative calendar confirms the inauguration-day rule, "Monday, January 18, 2027".)
 
 #### www.alabamaag.gov (1 item)
 
-- [ ] **AL, Attorney General Steve Marshall's party** (added 2026-12-04)
+- [x] **AL, Attorney General Steve Marshall's party** (added 2026-12-04)
   - Open: <https://www.alabamaag.gov/> [not a refusal: the office's pages omit his party]
   - Look for: **Needed by 2027-01-18** (Marshall's term ends 2027-01-18). Steve Marshall's party, from an official page or the 2022 certified general election results.
   - We have now: Marshall listed with no party (data/al.yaml:424-433)
-  - Found:
+  - Found: (Joe, 2026-12-08) Republican: "Attorney General ... Wendell Major (D) Steve Marshall (R)" (2022 certified canvass, https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf).
 
 ### AR (6 items)
 
@@ -191,18 +191,18 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### azsos.gov (2 items)
 
-- [ ] **AZ, Signed 2026 Official Canvass: certification and statewide totals for six offices** (added 2026-12-04, 2026-12-05)
+- [x] **AZ, Signed 2026 Official Canvass: certification and statewide totals for six offices** (added 2026-12-04, 2026-12-05)
   - Open: <https://azsos.gov/elections/election-information/2026-election-info> [robots.txt closed to tools: a person can still open it]
   - Look for: **Needed by 2027-01-04** (holders-elect take office 2027-01-04). Find the signed state canvass of the 2026-11-03 general; confirm it certifies Hobbs/Giles, Fontes, Mayes, Mansour, Leyba Ruiz and Matlock and the statewide totals. Also: In the signed 2026 state canvass, confirm Pratte and Hill elected Corporation Commissioners and John R. Lopez IV retained; also find Lopez's certificate of retention (Art. VI, Sec. 38(D)).
   - We have now: Certification taken from Pima's canvass plus the Clean Elections canvass date; statewide totals from the closed results site as hand checks (data/az.yaml:54-67, :404-406, :454-456)
-  - Found:
+  - Found: (Joe, 2026-12-08) Signed canvass (https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf, p. 18) certified by Fontes "this 23rd day of November, 2026", affirmed by Hobbs and Mayes; every statewide total in data/az.yaml matches, including Corporation Commissioner and Lopez retained 1,180,798 / 811,829. Lopez's certificate of retention: not read; still open in manual-checks.md.
 
-- [ ] **AZ, Party of Commissioners Myers, Walden, René Lopez and Márquez Peterson** (added 2026-12-05)
+- [x] **AZ, Party of Commissioners Myers, Walden, René Lopez and Márquez Peterson** (added 2026-12-05)
   - Open: <https://azsos.gov/> [robots.txt closed to tools: a person can still open it]
   - Also: <https://results.arizona.vote/>
   - Look for: From the 2022 and 2024 official canvass or results, read the party printed for Nick Myers (2022) and Rachel Walden, René Lopez and Lea Márquez Peterson (2024).
   - We have now: Party left out for these four (data/az.yaml:595-599)
-  - Found:
+  - Found: (Joe, 2026-12-08) All Republican. Myers: Clean Elections 2022 candidate data (CSV). Walden, René Lopez and Márquez Peterson: signed 2024 canvass p. 14, certified 2024-11-25 (https://apps.azsos.gov/election/2024/ge/canvass/20241105_GeneralCanvass_Signed.pdf).
 
 #### www.azleg.gov (2 items)
 
@@ -211,21 +211,21 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Also: <https://www.azleg.gov/viewDocument/?docName=http://www.azleg.gov/const/19/1.htm>
   - Look for: **Needed by 2027-01-04** (other AZ executive terms begin 2027-01-04). Open Art. XIX from the Constitution index (printable form const/19/<n>.htm) and find the Mine Inspector's term and the day it begins, so Matlock can be listed and Presmyk's appointed term given an end.
   - We have now: Term dates unknown; Matlock left out until the start day is known; Presmyk has no term (data/az.yaml:201-206, :566-580)
-  - Found:
+  - Found: (Joe, 2026-12-08) Read https://www.azleg.gov/const/19/0.htm: the inspector "shall be elected at general elections, and shall serve for four years", with no start day. Still open in manual-checks.md.
 
 - [ ] **AZ, Day Corporation Commission terms begin (seats elected 2022 and 2026)** (added 2026-12-05)
   - Open: <https://www.azleg.gov/ars/40/00102.htm>
   - Look for: Find the statute or swearing-in release giving the day the 2022 seats' terms began (January 2023) and the 2026 seats' begin (January 2027), e.g. A.R.S. Title 38 or the azcc.gov January 2023 news.
   - We have now: Month only; no term dates; Pratte and Hill wait on this day (data/az.yaml:601-613, :630-636, :643-647)
-  - Found:
+  - Found: (Joe, 2026-12-08) A.R.S. 40-102 is silent on the day (as are 38-211, 38-232 and 38-295). Only a newspaper gives one: Kevin Thompson sworn in "in Phoenix on Jan. 3, 2023" (azcentral photo caption), not an official source. Still open in manual-checks.md.
 
 #### www.azcleanelections.gov (1 item)
 
-- [ ] **AZ, Tom Horne's party from Clean Elections historical candidate data** (added 2026-12-04)
+- [x] **AZ, Tom Horne's party from Clean Elections historical candidate data** (added 2026-12-04)
   - Open: <https://www.azcleanelections.gov/arizona-elections/historical-candidate-data> [data loads from a robots-disallowed path: a person can still open it]
   - Look for: **Needed by 2027-01-04** (Horne's term ends 2027-01-04). Look up the 2022 Superintendent race and read Tom Horne's party (and other 2022 winners' parties, e.g. Corporation Commissioner Nick Myers).
   - We have now: Horne has no party (data/az.yaml:538-545)
-  - Found:
+  - Found: (Joe, 2026-12-08) "Thomas Horne ... 2022, Superintendent of Public Instruction, Republican" (CSV export); also "Nick Myers ... 2022, Corporation Commissioner, Republican".
 
 #### www.azed.gov (1 item)
 
@@ -233,24 +233,24 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://www.azed.gov/> [robots.txt closed to tools: a person can still open it]
   - Look for: **Needed by 2027-01-04** (Horne's term ends 2027-01-04). Confirm Tom Horne is Superintendent, his party and the day he took office; copy the Department's duties text and pick a resident action link.
   - We have now: Name only, sourced to azed.gov read before its robots answer was known; no party, no took_office_on, no action link (data/az.yaml:533-545, :184-188)
-  - Found:
+  - Found: (Joe, 2026-12-08) Holds office: "SUPERINTENDENT TOM HORNE ... Term Expires 01-04-2027 ... Predecessor Kathy Hoffman" (https://azsbe.az.gov/about/leadership/superintendent-tom-horne); party Republican (Clean Elections CSV); first day 2023-01-02 computed from Art. V, Sec. 1(A). Still open: the Department's duties text and an action link (manual-checks.md).
 
 ### CA (6 items)
 
 #### elections.cdn.sos.ca.gov (2 items)
 
-- [ ] **CA, 2026 election guide table of terms and start dates (main term source)** (added 2026-12-04)
+- [x] **CA, 2026 election guide table of terms and start dates (main term source)** (added 2026-12-04)
   - Open: <https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf> [robots.txt closed to tools: a person can still open it]
   - Look for: **Needed by 2026-12-07** (legislators' terms began 2026-12-07). Confirm the table's Term of Office and Term Begins for each office: executives 4 years from Jan. 4, 2027; State Senator 4 years and Assembly 2 years from Dec. 7, 2026; executive two-term limit.
   - We have now: Term lengths, start days and term limit read from this guide only (data/ca.yaml:3, :35, :76, :94, :163, :183, :207-208, :25)
-  - Found:
+  - Found: (Joe, 2026-12-08) Confirmed: executives and SPI "4 years Jan. 4, 2027"; "State Senator 4 years Dec. 7, 2026"; "Member of the State Assembly 2 years Dec. 7, 2026"; executives "May not serve in the same office for more than two terms".
 
-- [ ] **CA, Supreme Court term ends (Corrigan, Kruger, Liu) and terms sought in 2026** (added 2026-12-05)
+- [x] **CA, Supreme Court term ends (Corrigan, Kruger, Liu) and terms sought in 2026** (added 2026-12-05)
   - Open: <http://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf> [robots.txt closed to tools: a person can still open it]
   - Also: <https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/primary-election-june-2-2026/2026-california-election-guide>
   - Look for: **Needed by 2027-01-04** (Groban's and Evans's new terms begin 2027-01-04). Read each justice's current term end (Corrigan and Kruger: 2031 or 2035?), whether Groban's and Evans's 2026 votes were for full terms to 2039, and the vacant Jenkins seat's term end.
   - We have now: No term ends or next elections for any justice (data/ca.yaml:385-391, :422-427, :452-454, :472-477, :500-504)
-  - Found:
+  - Found: (Joe, 2026-12-08) Guide section 5: Corrigan and Kruger end Jan. 6, 2031; Liu, Guerrero and the vacant seat Jan. 8, 2035; Groban and Evans Jan. 4, 2027, up in 2026 for full 12-year terms ("If this election coincides with the expiration of their term, the election will be for a full term of twelve years").
 
 #### electionresults.sos.ca.gov (1 item)
 
@@ -259,7 +259,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Also: <https://electionresults.sos.ca.gov/>
   - Look for: **Needed by 2026-12-11** (SOS certifies results by 2026-12-11). Read the latest statewide count for each executive race (and, after 2026-12-11, the certified Statement of Vote) to name the holders-elect. Also: Read the latest statewide YES/NO count for Groban and Evans, then the certified Statement of Vote.
   - We have now: No holder-elect listed; results pending certification (data/ca.yaml:20-23)
-  - Found:
+  - Found: (Joe, 2026-12-08) Unofficial count "as of December 3, 2026, 5:07 p.m." (results pages say "Results will be certified by December 11, 2026"): leaders Becerra (Governor) 65.7%, Ma (Lt. Governor) 65.6%, Weber (SOS) 66.6%, Cohen (Controller) 65.6%, Kounalakis (Treasurer) 65.7%, Bonta (AG) 65.5%, Jane Kim (Insurance) 54.3%, Barrera (SPI) 59.0%; Evans 72.3% Yes, Groban 71.3% Yes. Waiting for the 2026-12-11 certification (Joe, 2026-12-08).
 
 #### leginfo.legislature.ca.gov (1 item)
 
@@ -267,15 +267,15 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=VI> [robots.txt closed to tools: a person can still open it]
   - Look for: **Needed by 2027-01-04** (new justice terms begin 2027-01-04). Read Art. VI, Sec. 16's term start ("the Monday after January 1"), appointee and nomination rules, Sec. 2's court size and Art. II, Sec. 6, and settle whether a term ending in 2035 ends 2035-01-01 or 2035-01-08.
   - We have now: Court size and 12-year term from the court's pages, nonpartisan from county results and SOS (data/ca.yaml:247-276); start rule only from a Governor's release pattern; 2035 day left out (:287-293, :405-408)
-  - Found:
+  - Found: (Joe, 2026-12-08) 2035 question settled: Jan. 8, 2035 (guide section 5, "CJ Patricia Guerrero Nov. 7, 2034 Jan. 8, 2035"). The constitution text itself is still unread; still open in manual-checks.md.
 
 #### voterguide.sos.ca.gov (1 item)
 
-- [ ] **CA, 2026 Voter Guide: Supreme Court retention section (which justices, what term)** (added 2026-12-05)
+- [x] **CA, 2026 Voter Guide: Supreme Court retention section (which justices, what term)** (added 2026-12-05)
   - Open: <https://voterguide.sos.ca.gov/> [robots.txt closed to tools: a person can still open it]
   - Look for: **Needed by 2027-01-04** (Groban's and Evans's new terms begin 2027-01-04). In the retention section, confirm Groban and Evans were the justices on the ballot and the term each sought (full 12-year or unexpired).
   - We have now: Groban and Evans on the ballot (Sacramento results); term sought unknown (data/ca.yaml:462-477, :494-504)
-  - Found:
+  - Found: (Joe, 2026-12-08) Answered from the election guide's section 5 (https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf): Groban and Evans were on the ballot, each for a full 12-year term.
 
 #### www.sos.ca.gov (1 item)
 
@@ -293,23 +293,23 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://results.elections.myflorida.com/> [robots.txt answers HTTP 403: a person can still open it]
   - Look for: **Needed by 2027-01-05** (current terms end; 2026 winners take office). Same as line 73: certified 2026 general results with party for Governor/LG, AG, CFO and Agriculture Commissioner (an alternative site to lines 73 and 75).
   - We have now: No holders-elect (data/fl.yaml:39-46)
-  - Found:
+  - Found: (Joe, 2026-12-08) Same results read on https://floridaelectionwatch.gov/StateOffices instead (see the dos.fl.gov item); the certificate is still open.
 
-- [ ] **FL, Certified 2026 retention result for Justice Carlos G. Muñiz** (added 2026-12-05)
+- [x] **FL, Certified 2026 retention result for Justice Carlos G. Muñiz** (added 2026-12-05)
   - Open: <https://results.elections.myflorida.com/> [robots.txt closed to tools (Cloudflare challenge): a person can still open it]
   - Also: <https://dos.fl.gov/elections/>
   - Look for: **Needed by 2027-01-05** (Muñiz's current term ends 2027-01-05). Statewide YES/NO totals for retaining Muñiz on 2026-11-03 and the Elections Canvassing Commission certificate.
   - We have now: On the 2026 retention ballot (Miami-Dade ballot contents); result unconfirmed, so no ends_on (data/fl.yaml:408-425)
-  - Found:
+  - Found: (Joe, 2026-12-08) Retained: "Yes 4,300,931 57.68% No 3,155,466 42.32%" (https://floridaelectionwatch.gov/JudicialOffices). The Elections Canvassing Commission's certificate is not on that page; still open in manual-checks.md.
 
 #### dos.elections.myflorida.com (1 item)
 
-- [ ] **FL, Party of 2026 statewide candidates, DeSantis and Uthmeier; primary results** (added 2026-12-04)
+- [x] **FL, Party of 2026 statewide candidates, DeSantis and Uthmeier; primary results** (added 2026-12-04)
   - Open: <https://dos.elections.myflorida.com/candidates/> [robots.txt closed to tools (Cloudflare challenge): a person can still open it]
   - Look for: **Needed by 2027-01-05** (2026 winners take office). Each 2026 statewide candidate's party on the Division of Elections candidate pages, the 2026 primary results showing who was nominated, and the party shown for Ron DeSantis and James Uthmeier.
   - We have now: DeSantis and Uthmeier come from Open States (data/fl.yaml:72-75, 112-114), with no party source in the file; no 2026 candidates listed
   - Second pass: Open States (openstates/people at commit dc7154a (2026-12-04)) gives Republican for Ron DeSantis (data/fl/executive/Ron-DeSantis-284392c5-5708-4014-9ea1-9552536c5a3e.yml) and James Uthmeier (data/fl/executive/James-Uthmeier-669df589-03af-4b3a-9588-d95ab977e171.yml), and data/fl.yaml takes those offices from Open States, so only the 2026 candidates' parties and primary results remain.
-  - Found:
+  - Found: (Joe, 2026-12-08) Candidate listing, https://dos.elections.myflorida.com/candidates/CanList.asp: "Donalds, Byron (REP) / Avila, Bryan Elected", "Uthmeier, James (REP) *Incumbent Elected", Ingoglia and Simpson "(REP) *Incumbent Elected"; primary: "Collins, Jay (REP) Defeated Eliminated".
 
 #### dos.fl.gov (1 item)
 
@@ -317,7 +317,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://dos.fl.gov/elections/> [robots.txt closed to tools (Cloudflare challenge): a person can still open it]
   - Look for: **Needed by 2027-01-05** (current terms end; 2026 winners take office). The Elections Canvassing Commission's certificate (due 2026-11-17) and statewide totals with party for Governor/Lieutenant Governor (expected Donalds/Avila), Attorney General, CFO and Commissioner of Agriculture. Lines 74 and 75 are other sites for the same results; one answer covers all three.
   - We have now: No holders-elect; Donalds and Avila named only in the provisional Senate Journal of 2026-11-17 (data/fl.yaml:39-46, 303-307)
-  - Found:
+  - Found: (Joe, 2026-12-08) Results found on https://floridaelectionwatch.gov/StateOffices: Donalds/Avila REP 4,135,955; Uthmeier REP 4,181,567; Ingoglia REP 4,155,220; Simpson REP 4,164,233; holders-elect listed from it. Still open: the Elections Canvassing Commission's certificate (the page does not say the results are certified); kept open in manual-checks.md.
 
 #### supremecourt.flcourts.gov (1 item)
 
@@ -325,7 +325,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://supremecourt.flcourts.gov/> [robots.txt closed to tools: a person can still open it]
   - Look for: On the justices page: that all seven seats are filled (Couriel, Muñiz, Grosshans, Labarga, Francis, Sasso, Tanenbaum), each justice's first day (oath or investiture), Labarga's appointment date, the day Couriel's term as Chief Justice began, and the court's own description.
   - We have now: Seven justices named from Senate Journals of 2026-01-13 and 2026-11-17, no first days or term dates (data/fl.yaml:392-519); Couriel Chief Justice on 2026-11-17 (data/fl.yaml:272-278)
-  - Found:
+  - Found: (Joe, 2026-12-08) Justices page (https://supremecourt.flcourts.gov/the-court/about-the-court/justices): seven sitting, Couriel (Chief Justice), Labarga, Muñiz, Grosshans, Francis, Barrios and Tanenbaum; Sasso is now listed as "Meredith L. Barrios", 93rd justice, appointed 2023. Not on the page: first days, Labarga's appointment date (only "2009"), the day Couriel became Chief Justice; still open in manual-checks.md.
 
 ### GA (8 items)
 
@@ -557,29 +557,29 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### www.michigan.gov (2 items)
 
-- [ ] **MI, 2026 winners for Governor/Lt. Governor, Secretary of State, Attorney General; Proposals 1-2** (added 2026-12-04)
+- [x] **MI, 2026 winners for Governor/Lt. Governor, Secretary of State, Attorney General; Proposals 1-2** (added 2026-12-04)
   - Open: <https://www.michigan.gov/sos> [robots.txt closed to tools: a person can still open it]
   - Also: <https://mielections.us/>
   - Look for: **Needed by 2027-01-01** (Whitmer, Gilchrist, Benson and Nessel leave office 2027-01-01). The Board of State Canvassers' certificate of determination and official statewide totals with party labels for Governor/Lieutenant Governor, Secretary of State and Attorney General (leads: Benson/Brinks D, Gilchrist D, Savit D), and the Proposal 1 and 2 results.
   - We have now: No 2026 result listed (data/mi.yaml:31-39); certification on 2026-11-23 is already backed by the SoS GovDelivery release (data/mi.yaml:447-452)
-  - Found:
+  - Found: (Joe, 2026-12-08) Official results, "Type: STATE GENERAL, OFFICIAL Updated: 11/23/2026", https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026: Benson (D) 2,615,251; Gilchrist (D) SOS 2,551,745; Savit (D) AG 2,472,186. Running mate Winnie Brinks from Kalamazoo County's official results (https://app.enhancedvoting.com/results/public/kalamazoo-county-mi/elections/2026-General-Election). Proposal 1: No 3,144,902, Yes 1,119,401 (failed); Proposal 2: Yes 3,532,141, No 812,604 (passed).
 
-- [ ] **MI, Certified 2026 Supreme Court winners (two seats) with statewide totals** (added 2026-12-05)
+- [x] **MI, Certified 2026 Supreme Court winners (two seats) with statewide totals** (added 2026-12-05)
   - Open: <https://www.michigan.gov/sos> [robots.txt closed to tools: a person can still open it]
   - Also: <https://mi.gov/electionresults>
   - Look for: **Needed by 2027-01-01** (Cavanagh's and Hood's terms end 2027-01-01). The Board of State Canvassers' statement of determination naming the two justices elected for 2027-01-01 to 2035-01-01, with statewide totals (leads: Cavanagh and Hood).
   - We have now: Certification date backed by the GovDelivery release; no winners; Cavanagh and Hood carried with open terms (data/mi.yaml:447-462)
-  - Found:
+  - Found: (Joe, 2026-12-08) Same official results (https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026): Cavanagh 2,242,991 and Hood 1,938,217 re-elected, over Warren 900,560, Morse-Bills 829,030, White 347,898 and Howe 306,324.
 
 #### senate.michigan.gov (1 item)
 
-- [ ] **MI, Senate District 35: vacant or Chedrick Greene (D) since 2026-05-21** (added 2026-12-04)
+- [x] **MI, Senate District 35: vacant or Chedrick Greene (D) since 2026-05-21** (added 2026-12-04)
   - Open: <https://senate.michigan.gov/>
   - Also: <https://mielections.us/>
   - Look for: **Needed by 2027-01-01** (Current Senate terms end 2027-01-01). Whether a 2026 special election seated Chedrick Greene in Senate District 35 (and when), or whether the seat is vacant.
   - We have now: Senate holders come from Open States, which lists Greene from 2026-05-21; the Manual and Senate site show it vacant (data/mi.yaml:254-259)
   - Second pass: Open States (openstates/people at commit dc7154a (2026-12-04)) still lists Chedrick Greene (data/mi/legislature/Chedrick-Greene-b5b41ca8-2f16-4df4-9808-66b2a13bfecc.yml, upper District 35 from 2026-05-21). The Senate's https://senate.michigan.gov/senators/all-senators/ (read 2026-12-07) draws its list by script, so it gave no answer.
-  - Found:
+  - Found: (Joe, 2026-12-08) Settled earlier by Senate Journal No. 46 of 2026-05-21 (Greene's certificate and oath) in PR #71; see "Settled another way" in manual-checks.md. Greene also won the 2026 general for the 2027 term: "Greene, Chedrick (D) 68,308" (https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026).
 
 ### MN (4 items)
 
@@ -727,19 +727,19 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### www.nvsos.gov (1 item)
 
-- [ ] **NV, SOS copy of the 2026 canvass and certificates of election; SQ 6 and 7 results** (added 2026-12-04, 2026-12-05)
+- [x] **NV, SOS copy of the 2026 canvass and certificates of election; SQ 6 and 7 results** (added 2026-12-04, 2026-12-05)
   - Open: <https://www.nvsos.gov/> [bot challenge: only opens in a browser]
   - Look for: **Needed by 2027-01-04** (new executive terms begin 2027-01-04). Find the Secretary of State's official canvass/abstract and certificates of election for 2026, plus the statewide results of State Questions 6 and 7. Also: Find the Secretary of State's official abstract or certificates of election for 2026 (Seats B and D among them).
   - We have now: nothing (canvass unread, data/nv.yaml:28-31)
-  - Found:
+  - Found: (Joe, 2026-12-08) "State of Nevada 2026 Official General Election Returns", the abstract canvassed by the Supreme Court justices on 2026-11-24, https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000. Ballot Question No. 6: Yes 678,152 (63.57%), No 388,571; No. 7: Yes 667,463 (62.14%), No 406,720. Certificates of election: not read; still open in manual-checks.md.
 
 #### silverstateelection.nv.gov (1 item)
 
-- [ ] **NV, 2026 statewide results and canvass for the six executives; add holders-elect** (added 2026-12-04, 2026-12-05)
+- [x] **NV, 2026 statewide results and canvass for the six executives; add holders-elect** (added 2026-12-04, 2026-12-05)
   - Open: <https://silverstateelection.nv.gov/> [bot challenge: only opens in a browser]
   - Look for: **Needed by 2027-01-04** (new executive terms begin 2027-01-04). Read the statewide results and the 2026-11-24 Supreme Court canvass for Governor, Lt. Governor, Secretary of State, Treasurer, Controller and Attorney General; name each winner. Also: Read the statewide result for Seats B (Pickering) and D (Herndon), both unopposed, and the canvass/Governor's certificates, so both new terms can be added.
   - We have now: No 2026 winner listed; only Clark and Washoe counts read (data/nv.yaml:28-45, :504-511)
-  - Found:
+  - Found: (Joe, 2026-12-08) Same abstract (https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000): Governor Aaron D. Ford (DEM) 568,433; Lt. Governor Sandra Jauregui (DEM) 595,050; SOS Aguilar (DEM) 622,251; Treasurer Tya Mathis-Coleman (DEM) 599,162; Controller Michael MacDougall (DEM) 589,213; AG Nicole Jeanette Cannizzaro (DEM) 613,597. Seats B and D: Pickering 657,703 and Herndon 657,584, both unopposed.
 
 ### NY (2 items)
 
@@ -769,7 +769,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Look for: **Needed by 2027-01-01** (new legislative terms begin 2027-01-01). Whether Senate District 13 and House District 89 are vacant, and since when.
   - We have now: Notes only that Open States listed no member (data/oh.yaml:340-341, 363-365)
   - Second pass: Open States (openstates/people at commit dc7154a (2026-12-04)) ended Nathan Manning (Senate 13) on 2026-08-12 and D.J. Swearingen (House 89) on 2026-10-04, end_reason 'resigned to take a position at the U.S. Department of Justice' (data/oh/retired/Nathan-H-Manning-d3508136-3927-461f-a2f0-a85665845ab1.yml, D-J-Swearingen-cb2ddd04-e5b0-4c96-b217-d02b732eb896.yml), with no successor; whether either seat was filled by appointment is still open.
-  - Found:
+  - Found: (Joe, 2026-12-08) Senate District 13 is vacant: https://www.legislature.ohio.gov/members/senate-directory reads "Vacant District 13 | R" (screenshot); since when is still open. House District 89: a possible appointee, "Caleb Stidham", was seen, but https://ohiohouse.gov/members/caleb-stidham would not load, so it is unconfirmed. Both still open in manual-checks.md.
 
 #### www.ohiosos.gov (1 item)
 
@@ -778,16 +778,16 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Also: <https://data.ohiosos.gov/>
   - Look for: **Needed by 2027-01-11** (2026 winners' terms begin 2027-01-11 (computed)). The SOS official canvass (due 2026-12-04, R.C. 3505.35) with statewide totals for Governor/Lt. Governor, AG, Auditor, SOS and Treasurer; then the Senate President's January declaration (R.C. 3505.34) and certificates of election.
   - We have now: No winner listed; only unofficial feed noted (data/oh.yaml:29-48, 128-134)
-  - Found:
+  - Found: (Joe, 2026-12-08) Official canvass found (https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx): Acton/Pepper (D) 2,460,474, Kulewicz (D) AG 2,339,658, LaRose (R) Auditor 2,339,850, Russo (D) SOS 2,340,984, Walsh (D) Treasurer 2,336,832; holders-elect listed from it. Still open: the Senate President's declaration and the certificates of election, due in the first week of January; kept open in manual-checks.md.
 
 #### liveresults.ohiosos.gov (1 item)
 
-- [ ] **OH, Official canvass of the 2026 Supreme Court races (Zayas v. Hawkins, Brunner v. O'Donnell)** (added 2026-12-06)
+- [x] **OH, Official canvass of the 2026 Supreme Court races (Zayas v. Hawkins, Brunner v. O'Donnell)** (added 2026-12-06)
   - Open: <https://liveresults.ohiosos.gov/> [robots.txt closed to tools: a person can still open it]
   - Also: <https://www.ohiosos.gov/>
   - Look for: **Needed by 2027-01-01** (Hawkins's term ends 2026-12-31). The SOS official canvass and declaration with statewide totals for the terms commencing 01/01/2027 (Zayas vs. Hawkins) and 01/02/2027 (Brunner vs. O'Donnell), any recount, and certificates of election.
   - We have now: Unofficial statewide counts and Franklin's certified count; no new rows yet (data/oh.yaml:707-719, 776-789)
-  - Found:
+  - Found: (Joe, 2026-12-08) Secretary of State's "November 3, 2026 General Official Canvass", https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx: term commencing 01/01/2027 "Marilyn Zayas (D) 2,362,069; Daniel R. Hawkins (R) 2,244,252"; 01/02/2027 "Jennifer Brunner (D) 2,379,053; Colleen O'Donnell (R) 2,228,289". No margin within automatic-recount range.
 
 ### OK (5 items)
 
@@ -1183,14 +1183,14 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Look for: **Needed by 2027-01-18** (2026 winners take office 2027-01-18). Re-confirm the statewide executive totals (pages 1-9 of 206) against the data, and read the State Board of Education results (pages 31-34 of 206).
   - We have now: Statewide totals read rendered: Governor data/al.yaml:387-388, Lt. Gov 411-412, AG 436-437, SOS 460-461, Treasurer 474-475, Auditor 491-492, Agriculture 516-518; no Board of Education office or figures
   - Second pass: moved from Tier 1: re-confirms totals whose winners are already sourced; the Board of Education is not an office in the data.
-  - Found:
+  - Found: (Joe, 2026-12-08) Statewide figures re-confirmed from page images (Pages 1, 3, 5, 7, 9 of 206); all match data/al.yaml. Board of Education pages 31-34: not read; still open in manual-checks.md.
 
-- [ ] **AL, Re-confirm 2026 Supreme Court Places 7, 8 and PSC Places 1, 2 totals and footer** (added 2026-12-05)
+- [x] **AL, Re-confirm 2026 Supreme Court Places 7, 8 and PSC Places 1, 2 totals and footer** (added 2026-12-05)
   - Open: <https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf> [scanned PDF]
   - Look for: **Needed by 2027-01-18** (winners' terms begin 2027-01-18). On Pages 5 and 15 of 206 (PDF pages 9 and 19), confirm the Supreme Court Place 7 and 8 and PSC Place 1 and 2 totals and the footer "Certified by the State Canvassing Board November 23, 2026".
   - We have now: Totals read from page images: Mendheim data/al.yaml:721-724, Shaw 750-752, Gentry 861-864, Zeigler 887-889
   - Second pass: moved from Tier 1: re-confirms totals and the certification footer already read from page images.
-  - Found:
+  - Found: (Joe, 2026-12-08) Re-confirmed from page images (Pages 5 and 15 of 206): totals match data/al.yaml, footer "Certified by the State Canvassing Board November 23, 2026".
 
 - [ ] **AL, GOP certification of 2026 primary winners; June 16 PSC Place 2 runoff totals** (added 2026-12-05)
   - Open: <https://www.sos.alabama.gov/sites/default/files/election-2026/CertificationofResults-RepublicanParty-PrimaryRunoff.pdf> [scanned PDF]
@@ -1253,28 +1253,28 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### app.enhancedvoting.com (3 items)
 
-- [ ] **AZ, Statewide 2026 totals for the six statewide races, each winner 15/15 counties** (added 2026-12-05)
+- [x] **AZ, Statewide 2026 totals for the six statewide races, each winner 15/15 counties** (added 2026-12-05)
   - Open: <https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection> [robots.txt closed to tools: a person can still open it]
   - Also: <https://azsos.gov/elections/election-information/2026-election-info>, <https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection?cg=Judicial>
   - Look for: **Needed by 2027-01-04** (holders-elect take office 2027-01-04). Confirm the statewide totals and percentages quoted in the row for Governor/Lt. Governor, Secretary of State, Attorney General, Treasurer, Superintendent and Mine Inspector, and that each winner won statewide (15 of 15). Also: Confirm the statewide totals (Pratte 1,276,108; Hill 1,224,900; Thompson 1,091,206; Heap 1,020,919; Cease 70,804) and the 15/15 roll-up showing Pratte and Hill elected. Also: Confirm YES 1,180,798 (59.26%) and NO 811,829 (40.74%) statewide, all 15 counties reporting.
   - We have now: Totals quoted from the closed results site as hand checks (data/az.yaml:404-406, :454-456, :477-480, :516-518, :549-551, :576-579)
   - Second pass: moved from Tier 1: vote totals whose winners are already sourced; item 'Signed 2026 Official Canvass' stays in Tier 1 for the certification.
-  - Found:
+  - Found: (Joe, 2026-12-08) Every total quoted (six races, Corporation Commissioner, Lopez retention) matches the signed 2026 canvass (https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf), certified 2026-11-23.
 
-- [ ] **AZ, Lt. Governor-elect John Giles's party as printed on official statewide results** (added 2026-12-05)
+- [x] **AZ, Lt. Governor-elect John Giles's party as printed on official statewide results** (added 2026-12-05)
   - Open: <https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection> [robots.txt closed to tools: a person can still open it]
   - Look for: The party label printed beside John Giles (Lieutenant Governor-elect) on the official statewide results, expected "(PND)" or Independent.
   - We have now: Independent, sourced to the Clean Elections guide only (data/az.yaml:437)
   - Second pass: moved from Tier 1: Giles's party is already sourced to the Clean Elections guide; this only confirms it.
-  - Found:
+  - Found: (Joe, 2026-12-08) The signed 2026 canvass (https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf) prints "(PND)" beside him; written Independent.
 
-- [ ] **AZ, That the state canvass was held and adopted on 2026-11-23** (added 2026-12-05)
+- [x] **AZ, That the state canvass was held and adopted on 2026-11-23** (added 2026-12-05)
   - Open: <https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection> [robots.txt closed to tools: a person can still open it]
   - Also: <https://azsos.gov/elections/election-information/2026-election-info>
   - Look for: **Needed by 2027-01-04** (holders-elect take office 2027-01-04). Confirm the state canvass was held and adopted on 2026-11-23 (results header or the signed canvass).
   - We have now: Only the Clean Elections timeline date (data/az.yaml:28-30, :54-67)
   - Second pass: moved from Tier 1: the same certification fact as 'Signed 2026 Official Canvass' (azsos.gov), which stays in Tier 1.
-  - Found:
+  - Found: (Joe, 2026-12-08) Yes: the signed canvass's certification (p. 18) is dated "this 23rd day of November, 2026" (https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf).
 
 #### www.azleg.gov (2 items)
 
@@ -1504,12 +1504,12 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### floridaelectionwatch.gov (1 item)
 
-- [ ] **FL, Same 2026 statewide results, from the election-night site** (added 2026-12-04)
+- [x] **FL, Same 2026 statewide results, from the election-night site** (added 2026-12-04)
   - Open: <https://floridaelectionwatch.gov/> [robots.txt closed to tools (Cloudflare challenge): a person can still open it]
   - Look for: **Needed by 2027-01-05** (current terms end; 2026 winners take office). Same as line 73; the election-night site may show only unofficial totals, so prefer the certified results on lines 73 or 74.
   - We have now: No holders-elect (data/fl.yaml:39-46)
   - Second pass: moved from Tier 1: the election-night site shows unofficial totals; the certified results items (dos.fl.gov, results.elections.myflorida.com) stay in Tier 1.
-  - Found:
+  - Found: (Joe, 2026-12-08) https://floridaelectionwatch.gov/StateOffices: Donalds/Avila REP 4,135,955; Uthmeier REP 4,181,567; Ingoglia REP 4,155,220; Simpson REP 4,164,233 (no "certified" wording).
 
 #### www.fdacs.gov (1 item)
 
@@ -2106,13 +2106,13 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### mielections.us (1 item)
 
-- [ ] **MI, Same 2026 Supreme Court results on the Bureau of Elections' results site** (added 2026-12-05)
+- [x] **MI, Same 2026 Supreme Court results on the Bureau of Elections' results site** (added 2026-12-05)
   - Open: <https://mielections.us/> [site did not answer]
   - Also: <https://www.mielections.us/>
   - Look for: **Needed by 2027-01-01** (Cavanagh's and Hood's terms end 2027-01-01). The statewide 2026 Supreme Court result (two winners, totals); the same site should also show the executive results in row 146.
   - We have now: No winners (data/mi.yaml:447-462)
   - Second pass: moved from Tier 1: another place for the Supreme Court result in the michigan.gov item, which stays in Tier 1.
-  - Found:
+  - Found: (Joe, 2026-12-08) Read on the Secretary of State's official results page instead (https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026); see the michigan.gov item.
 
 ### MN (2 items)
 
@@ -2406,13 +2406,13 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### nvcourts.gov (2 items)
 
-- [ ] **NV, Supreme Court's record of the 2026-11-24 canvass; Seats B and D statewide results** (added 2026-12-04)
+- [x] **NV, Supreme Court's record of the 2026-11-24 canvass; Seats B and D statewide results** (added 2026-12-04)
   - Open: <https://nvcourts.gov/> [bot challenge: only opens in a browser]
   - Also: <https://www.nvcourts.gov/>
   - Look for: **Needed by 2027-01-04** (Seats B and D current terms end 2027-01-04). Find the court's minutes, order or release on the 2026-11-24 canvass and the statewide results for Seats B (Pickering) and D (Herndon).
   - We have now: County results only; no ends_on or new term for Pickering and Herndon (data/nv.yaml:621-630, :677-691, :748-759)
   - Second pass: moved from Tier 1: the same canvass and Seats B and D results as the silverstateelection.nv.gov and nvsos.gov items, which stay in Tier 1.
-  - Found:
+  - Found: (Joe, 2026-12-08) The Secretary of State's abstract (https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000) records it: "as canvassed by the Justices of the Supreme Court on Tuesday, November 24, 2026"; Seat B Pickering 657,703, Seat D Herndon 657,584.
 
 - [ ] **NV, First days of Justices Lee and Stiglich; current and 2027 chief justice** (added 2026-12-05)
   - Open: <https://nvcourts.gov/supreme/court_information/justices/justice_patricia_lee> [bot challenge: only opens in a browser]
@@ -2498,12 +2498,12 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### www.ohiosos.gov (1 item)
 
-- [ ] **OH, Same Supreme Court canvass on the SOS main site, and the certification release** (added 2026-12-06)
+- [x] **OH, Same Supreme Court canvass on the SOS main site, and the certification release** (added 2026-12-06)
   - Open: <https://www.ohiosos.gov/> [robots.txt closed to tools: a person can still open it]
   - Look for: **Needed by 2027-01-01** (Hawkins's term ends 2026-12-31). The official results under "Election Results and Data" for the two 2026 Supreme Court races, and the SOS certification release.
   - We have now: Same as line 462 (data/oh.yaml:608-622)
   - Second pass: moved from Tier 1: the same Supreme Court canvass as the liveresults.ohiosos.gov item, which stays in Tier 1.
-  - Found:
+  - Found: (Joe, 2026-12-08) Same official canvass as the liveresults.ohiosos.gov item, read at https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx (linked from https://data.ohiosos.gov/): Zayas and Brunner elected.
 
 #### tos.ohio.gov (1 item)
 
