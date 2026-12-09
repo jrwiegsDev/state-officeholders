@@ -98,6 +98,10 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on the Title 67 Chapter 8 table of contents, https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH8/, and the Article IV table of contents, https://legislature.idaho.gov/statutesrules/idconst/ArtIV/, read 2026-12-09): Idaho Code 67-802, "Office of governor — Duties of governor." (https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH8/SECT67-802/, read 2026-12-09): "The supreme executive power of the state is vested by section 5, article IV, of the constitution of the state of Idaho, in the governor, who is expressly charged with the duty of seeing that the laws are faithfully executed." ... "To supervise the official conduct of all executive and ministerial officers." ... "To make the appointments and supply the vacancies provided by law."; Art. IV, Sec. 5 (https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect5/, read 2026-12-09): "The supreme executive power of the state is vested in the governor, who shall see that the laws are faithfully executed."; Art. IV, Sec. 10 (https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect10/, read 2026-12-09): "Every bill passed by the legislature shall, before it becomes a law, be presented to the governor. If he approve, he shall sign it, and thereupon it shall become a law; but if he do not approve, he shall return it with his objections to the house in which it originated".
+      - https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH8/SECT67-802/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect5/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect10/
       - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
       - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect2/
       - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-607/
@@ -122,6 +126,9 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on the Title 67 Chapter 8 table of contents, https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH8/, and the Article IV table of contents, https://legislature.idaho.gov/statutesrules/idconst/ArtIV/, read 2026-12-09): Idaho Code 67-809, "Duties of lieutenant governor" (https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH8/SECT67-809/, read 2026-12-09): "The lieutenant governor shall perform on a day to day basis such duties in and for the government of this state as the governor may from time to time direct." and "The lieutenant governor shall also exercise the powers and privileges of the office of governor and presidency of the senate as provided by sections 12 and 13, article IV of the constitution of the state of Idaho."; Art. IV, Sec. 12 (https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect12/, read 2026-12-09): "In case of the failure to qualify, the impeachment, or conviction of treason, felony, or other infamous crime of the governor, or his death, removal from office, resignation, absence from the state, or inability to discharge the powers and duties of his office, the powers, duties and emoluments of the office for the residue of the term, or until the disability shall cease, shall devolve upon the lieutenant governor."
+      - https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH8/SECT67-809/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect12/
       - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
       - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-608/
       - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect13/
@@ -143,6 +150,10 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on the Title 67 Chapter 9 table of contents, https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH9/, and the Article IV and Article IX tables of contents, https://legislature.idaho.gov/statutesrules/idconst/ArtIV/ and https://legislature.idaho.gov/statutesrules/idconst/ArtIX/, read 2026-12-09): Idaho Code 67-903, "Duties of secretary of state." (https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH9/SECT67-903/, read 2026-12-09): "To keep a register of and file and attest the official acts of the governor, including all executive orders issued by him pursuant to the provisions of section 67-802, Idaho Code." ... "To affix the great seal, with his attestation, to commissions, pardons, and other public instruments to which the official signature of the governor is required." ... "To record in proper books all conveyances made to the state, and all articles of incorporation of domestic corporations filed in his office."; Art. IV, Sec. 18 (https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect18/, read 2026-12-09): "The governor, secretary of state, and attorney-general shall constitute a board of examiners, with power to examine all claims against the state, except salaries or compensation of officers fixed by law, and perform such other duties as may be prescribed by law"; Art. IX, Sec. 7 (https://legislature.idaho.gov/statutesrules/idconst/ArtIX/Sect7/, read 2026-12-09): "The governor, superintendent of public instruction, secretary of state, attorney general and state controller shall constitute the state board of land commissioners, who shall have the direction, control and disposition of the public lands of the state, under such regulations as may be prescribed by law."
+      - https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH9/SECT67-903/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect18/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIX/Sect7/
       - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
       - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-609/
       - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH2/SECT34-201/
@@ -169,6 +180,9 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on the Title 67 Chapter 10 table of contents, https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH10/, and the Article IX table of contents, https://legislature.idaho.gov/statutesrules/idconst/ArtIX/, read 2026-12-09): Idaho Code 67-1001, "Duties of controller." (https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH10/SECT67-1001/, read 2026-12-09): "It is the duty of the state controller:" ... "To superintend the fiscal concerns of the state, with its accounting, informational, payroll, and related data processing services." ... "To draw warrants on the treasurer for the payment of moneys directed by law to be paid out of the treasury; but no warrant must be drawn unless authorized by law." ... "To act ex officio as member of the state board of canvassers and state board of land commissioners, secretary of the state board of examiners, and participant in other organizations in the performance of such duties as prescribed by law for such officer."; Art. IX, Sec. 7 (https://legislature.idaho.gov/statutesrules/idconst/ArtIX/Sect7/, read 2026-12-09): "The governor, superintendent of public instruction, secretary of state, attorney general and state controller shall constitute the state board of land commissioners, who shall have the direction, control and disposition of the public lands of the state, under such regulations as may be prescribed by law."
+      - https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH10/SECT67-1001/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIX/Sect7/
       - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
       - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-610/
       - https://www.sco.idaho.gov/LivePages/duties-of-the-state-controller.aspx
@@ -192,6 +206,8 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: Idaho Code 67-1201, "Duties of treasurer." (section number confirmed on the Title 67 Chapter 12 table of contents, https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH12/, read 2026-12-09) (https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH12/SECT67-1201/, read 2026-12-09): "It is the duty of the treasurer:" ... "To receive and keep all moneys belonging to the state not required to be received and kept by some other person." ... "To pay amounts drawn by the state controller by generally available commercial payment methods, including but not limited to warrants, electronic payment and wire transfer, out of the accounting entity upon which they are drawn." ... "To invest idle moneys in the state treasury in permitted investments, and to pay the interest received on all such investments, unless otherwise specifically required by law, into the general fund in the state operating fund."
+      - https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH12/SECT67-1201/
       - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
       - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-611/
       - https://sto.idaho.gov/aboutus
@@ -214,6 +230,11 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on the Title 67 Chapter 14 table of contents, https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH14/, and the Article IV and Article IX tables of contents, https://legislature.idaho.gov/statutesrules/idconst/ArtIV/ and https://legislature.idaho.gov/statutesrules/idconst/ArtIX/, read 2026-12-09): Idaho Code 67-1401, "Duties of attorney general." (https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH14/SECT67-1401/, read 2026-12-09): "Except as otherwise provided in this chapter, it is the duty of the attorney general:" ... "To perform all legal services for the state and to represent the state and all departments, agencies, offices, officers, boards, commissions, institutions and other state entities in all courts and before all administrative tribunals or bodies of any nature." ... "To advise all departments, agencies, offices, officers, boards, commissions, institutions and other state entities in all matters involving questions of law."; the office's own "The Role of Attorney General" page (https://www.ag.idaho.gov/about/, read 2026-12-09): "The Office of the Attorney General provides legal representation to the State of Idaho." and "By law, the office does not provide legal representation to individual citizens."; Art. IV, Sec. 18 (https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect18/, read 2026-12-09): "The governor, secretary of state, and attorney-general shall constitute a board of examiners, with power to examine all claims against the state, except salaries or compensation of officers fixed by law, and perform such other duties as may be prescribed by law"; Art. IX, Sec. 7 (https://legislature.idaho.gov/statutesrules/idconst/ArtIX/Sect7/, read 2026-12-09): "The governor, superintendent of public instruction, secretary of state, attorney general and state controller shall constitute the state board of land commissioners, who shall have the direction, control and disposition of the public lands of the state, under such regulations as may be prescribed by law."
+      - https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH14/SECT67-1401/
+      - https://www.ag.idaho.gov/about/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect18/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIX/Sect7/
       - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect1/
       - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-612/
       - https://www.ag.idaho.gov/consumer-protection/
@@ -272,6 +293,11 @@ offices:
     term_years: 2
     holders_from: openstates
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on the Article III, IV and V tables of contents, https://legislature.idaho.gov/statutesrules/idconst/ArtIII/, https://legislature.idaho.gov/statutesrules/idconst/ArtIV/ and https://legislature.idaho.gov/statutesrules/idconst/ArtV/, read 2026-12-09): Art. III, Sec. 1 (https://legislature.idaho.gov/statutesrules/idconst/ArtIII/Sect1/, read 2026-12-09): "The legislative power of the state shall be vested in a senate and house of representatives."; Art. III, Sec. 9 (https://legislature.idaho.gov/statutesrules/idconst/ArtIII/Sect9/, read 2026-12-09): "Each house when assembled shall choose its own officers; judge of the election, qualifications and returns of its own members, determine its own rules of proceeding, and sit upon its own adjournments"; Art. V, Sec. 3 (https://legislature.idaho.gov/statutesrules/idconst/ArtV/Sect3/, read 2026-12-09): "The court for the trial of impeachments shall be the senate."; Art. IV, Sec. 6 (https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect6/, read 2026-12-09): "The governor shall nominate and, by and with the consent of the senate, appoint all officers whose offices are established by this constitution, or which may be created by law, and whose appointment or election is not otherwise provided for."
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIII/Sect1/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIII/Sect9/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtV/Sect3/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIV/Sect6/
       - https://legislature.idaho.gov/senate/
       - https://legislature.idaho.gov/statutesrules/idconst/ArtIII/Sect2/
       - https://legislature.idaho.gov/statutesrules/idconst/ArtIII/Sect3/
