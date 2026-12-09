@@ -73,8 +73,12 @@
 # Treasurer, Auditor of Public Accounts, Secretary of State, Commissioner of
 # Agriculture, Labor and Statistics, and Attorney General shall be ineligible
 # to reelection for the succeeding four years after the expiration of any
-# second consecutive term" (Sec. 93). None was found for the Lieutenant
-# Governor.
+# second consecutive term" (Sec. 93). "The Lieutenant Governor shall be
+# ineligible to the office of Lieutenant Governor for the succeeding four (4)
+# years after the expiration of any second consecutive term for which he shall
+# have been elected." (Sec. 82,
+# https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=90,
+# read 2026-12-09; corrected from "None was found", Joe, 2026-12-09).
 #
 # Left out because they are appointed:
 # - Commissioner of Education: "The commissioner of education shall be the
@@ -118,6 +122,10 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (one-page PDFs; section numbers confirmed on the constitution's table of contents, https://apps.legislature.ky.gov/law/constitution, read 2026-12-09): Sec. 75 (https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=83, read 2026-12-09): "He shall be Commander-in-Chief of the army and navy of this Commonwealth, and of the militia thereof, except when they shall be called into the service of the United States"; Sec. 77 (https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=85, read 2026-12-09): "The Governor shall have power to: (a) Remit fines and forfeitures; and (b) Commute sentences and grant reprieves and pardons"; Sec. 76 (https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=84, read 2026-12-09): "He shall have the power, except as otherwise provided in this Constitution, to fill vacancies by granting commissions".
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=83
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=85
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=84
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=77
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=78
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=79
@@ -150,6 +158,8 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: KRS 11.400, "Duties of Lieutenant Governor." (section number confirmed on Chapter 11's table of contents, https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37070, read 2026-12-09) (https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=50650, read 2026-12-09): "In addition to the duties prescribed for the office by the Constitution of the Commonwealth of Kentucky, the duties of the Lieutenant Governor shall be as follows: (a) To serve as vice chairman of the State Property and Buildings Commission as prescribed by KRS 56.450;" ... "(2) Nothing in this section shall prohibit the Governor and Lieutenant Governor from agreeing upon additional duties within the executive branch of the state government to be performed by the Lieutenant Governor."
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=50650
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=78
       - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=50325
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=80
@@ -207,6 +217,10 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on Chapter 15's table of contents, https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37097, read 2026-12-09): KRS 15.243 (https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53817, read 2026-12-09): "In addition to the other duties and powers of the Attorney General, he or she shall enforce all of the state's election laws by civil or criminal processes."; KRS 15.200 (https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51426, read 2026-12-09): "the Attorney General may intervene, participate in, or direct any investigation or criminal action, or portions thereof, within the Commonwealth of Kentucky necessary to enforce the laws of the Commonwealth." and "The Attorney General may subpoena witnesses, secure testimony under oath for use in civil or criminal trials, investigations or hearings affecting the Commonwealth, its departments or political subdivisions."; KRS 15.010 (https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56561, read 2026-12-09): "The Attorney General is the head of the Department of Law." and "The Department of Law shall include the following major organizational units:" (criminal investigations, criminal litigation, civil litigation including the "Office of Consumer Protection", and others).
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53817
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51426
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56561
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=99
       - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51423
 
@@ -252,6 +266,10 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on Chapter 41's table of contents, https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37222, read 2026-12-09): KRS 41.120 (https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51344, read 2026-12-09): "All claims against the state shall be paid by the Treasurer on the warrants of the Finance and Administration Cabinet."; KRS 41.160 (https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51346, read 2026-12-09): "No money shall be paid out of the Treasury except by the check of the Treasurer upon a state depository, or through the provisions of KRS 45A.655."; KRS 41.280 (https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51354, read 2026-12-09): "The Treasurer shall maintain the necessary records to exhibit accurately the Treasury's cash balance;" and "The Treasurer shall make a clear, distinct, and intelligible report of all money received and disbursed during each fiscal year".
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51344
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51346
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51354
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=99
       - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57523
       - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=48098
@@ -278,6 +296,9 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on Chapter 246's table of contents, https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=38413, read 2026-12-09): KRS 246.070, "Functions of Commissioner." (https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=11518, read 2026-12-09): "The Commissioner shall promote and encourage, as far as practicable, the organization of agricultural organizations and associations. He shall ascertain in detail the quality and quantity of land under cultivation; the kinds, amounts and value of the annual field crops"; KRS 246.030, "Organization of department." (https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56012, read 2026-12-09): "The department shall consist of: (1) The Office of the Commissioner; (2) The Office of Agricultural Marketing" ... "(3) The Office for Consumer and Environmental Protection" ... "(4) The Office of State Veterinarian".
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=11518
+      - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56012
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=99
       - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=11510
       - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=11508
@@ -513,9 +534,9 @@ holders:
   # took the oath" (read by OCR from a scanned oath). Those state
   # took_office_on and the term's start, matching Sec. 73; the end is
   # computed from Sec. 73. Party left out: no official page read states it
-  # (hand check, as for the Governor). No term limit was found for this
-  # office, so the next election, 2027-11-02, is computed from Sec. 95;
-  # whether she has filed is not in the notes. Open States id from its
+  # (hand check, as for the Governor). Term-limited (Sec. 82, quoted at the
+  # top; elected 2019 and 2023), so no next election (corrected from "No term
+  # limit was found", Joe, 2026-12-09). Open States id from its
   # executive folder (lt_governor, from 2019-12-10).
   - id: 9b07a848-b96c-4424-826a-5194b65e43d9
     office: lieutenant-governor
@@ -524,8 +545,6 @@ holders:
     terms:
       - began_on: 2023-12-12
         ends_on: 2027-12-07
-    next_election: 2027-11-02
-    next_election_kind: contested
     sources:
       - https://web.sos.ky.gov/execjournal/jrnl.aspx
       - https://web.sos.ky.gov/execjournalimages/2023-OATH-289459.pdf
