@@ -109,6 +109,8 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: georgia.gov's Governor's Office page (https://georgia.gov/organization/governors-office, read 2026-12-09): "The governor is the chief executive of the state and oversees the executive branch. He or she is the chief law enforcement officer and the commander-in-chief of the state’s military forces." and "The governor shall “take care that the laws are faithfully executed and shall be the conservator of the peace” in the state." and "He or she has the power to veto legislation, although the Georgia General Assembly can override the governor's veto with a two-thirds majority in each chamber."
+      - https://georgia.gov/organization/governors-office
       - https://georgia.gov/three-branches-georgias-state-government
       - https://georgia.gov/elected-officials
       - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
@@ -133,6 +135,8 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: georgia.gov's Lieutenant Governor's Office page (https://georgia.gov/organization/lieutenant-governors-office, read 2026-12-09): "As the second highest elected official in the state and the President of the Senate, the Lieutenant Governor presides over debate in the Senate chamber and works with advocates to introduce legislation. In the event that the Governor is incapacitated, the Lieutenant Governor exercises those executive powers until either the Governor's recovery or the expiration of the gubernatorial term."
+      - https://georgia.gov/organization/lieutenant-governors-office
       - https://georgia.gov/three-branches-georgias-state-government
       - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
       - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
@@ -188,6 +192,8 @@ offices:
     holders_from: openstates
     sources:
       - https://law.georgia.gov/about-us/duties
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text, listed after the office's duties page (Joe, 2026-12-09): the Attorney General's Organization of the Office page (https://law.georgia.gov/about-us/organization-office, read 2026-12-09): "The Attorney General's Office is organized into the Executive Office, five legal divisions, four specialty units and an operations division." and "The Criminal Justice Division represents the State of Georgia in the Georgia Supreme Court in all capital felony appeals, including those in which the death penalty has been imposed." and "The Consumer Protection Division is the primary consumer protection organization for the State of Georgia." The duties page below was already cited and is the main duty source.
+      - https://law.georgia.gov/about-us/organization-office
       - https://georgia.gov/three-branches-georgias-state-government
       - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
       - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
@@ -296,6 +302,8 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: the Department of Labor's About Us page (https://dol.georgia.gov/organization/department-labor, read 2026-12-09): "As a result, the Georgia General Assembly enacted the Employment Security Law of 1937, officially creating a Georgia Department of Labor. The agency was placed under control of an elected commissioner." and "The Department of Labor is charged with the following areas of responsibility: To refer workers in need of additional skills into the proper job training program. To administer the state's unemployment insurance program. To gather, maintain, and report labor market information. To administer laws relating to child labor."
+      - https://dol.georgia.gov/organization/department-labor
       - https://georgia.gov/three-branches-georgias-state-government
       - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
       - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection

@@ -249,6 +249,9 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on Chapter 12's section listing, https://www.legis.iowa.gov/law/iowaCode/sections?codeChapter=12&year=2026, read 2026-12-09; the 2026 "Code & Acts Sections Amended" listing, https://www.legis.iowa.gov/law/statutory/acts/amended, read 2026-12-09, lists no 2026 change to either): Iowa Code 12.1, "Office — accounts — reports." (https://www.legis.iowa.gov/docs/code/12.1.pdf, read 2026-12-09): "shall keep an accurate account of the receipts and disbursements at the treasury in books kept for that purpose" and "2. The treasurer is responsible for reporting on the bonding activities of all political subdivisions, instrumentalities, and agencies of the state and shall make recommendations to the general assembly and the governor on modification in the bonding authority."; Iowa Code 12.8, "Investment or deposit of surplus — appropriation — investment income — lending securities." (https://www.legis.iowa.gov/docs/code/12.8.pdf, read 2026-12-09): "1. The treasurer of state shall invest or deposit, subject to chapters 12F, 12H, 12J, and 12K and as provided by law, any of the public funds not currently needed for operating expenses and shall do so upon receipt of monthly notice from the director of the department of administrative services of the amount not so needed."
+      - https://www.legis.iowa.gov/docs/code/12.1.pdf
+      - https://www.legis.iowa.gov/docs/code/12.8.pdf
       - https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf
       - https://www.legis.iowa.gov/docs/code/39.9.pdf
       - https://www.iowatreasurer.gov/the-treasurers-office
@@ -303,6 +306,8 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: Iowa Code 13.2, "Duties." (section number confirmed on Chapter 13's section listing, https://www.legis.iowa.gov/law/iowaCode/sections?codeChapter=13&year=2026, read 2026-12-09; the 2026 "Code & Acts Sections Amended" listing, https://www.legis.iowa.gov/law/statutory/acts/amended, read 2026-12-09, lists no 2026 change to it) (https://www.legis.iowa.gov/docs/code/13.2.pdf, read 2026-12-09): "1. a. It shall be the duty of the attorney general, except as otherwise provided by law to: Prosecute and defend all causes in the appellate courts in which the state is a party or interested." ... "e. Give an opinion in writing, when requested, upon all questions of law submitted by the general assembly or by either house thereof, or by any state officer, elective or appointive." ... "g. Supervise county attorneys in all matters pertaining to the duties of their offices".
+      - https://www.legis.iowa.gov/docs/code/13.2.pdf
       - https://www.legis.iowa.gov/docs/publications/ICNST/1022948.pdf
       - https://www.legis.iowa.gov/docs/code/13.1.pdf
       - https://www.legis.iowa.gov/docs/code/39.8.pdf
