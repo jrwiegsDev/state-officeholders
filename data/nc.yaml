@@ -167,6 +167,8 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: Article III of the NC Constitution, one article per page (https://www.ncleg.gov/Laws/Constitution/Article3, read 2026-12-09; Sec. 6 is headed "Duties of the Lieutenant Governor." on that page): "The Lieutenant Governor shall be President of the Senate, but shall have no vote unless the Senate is equally divided. He shall perform such additional duties as the General Assembly or the Governor may assign to him." (Sec. 6); "During the absence of the Governor from the State, or during the physical or mental incapacity of the Governor to perform the duties of his office, the Lieutenant Governor shall be Acting Governor." (Sec. 3(2)). No G.S. duties section was found (only Chapter 147 was searched): its table of contents (https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter147, read 2026-12-09) lists for the office only "Office space and expenses for Governor-elect and Lieutenant Governor-elect; and other Council of State members-elect." (G.S. 147-31.1) and "Compensation and expenses of Lieutenant Governor." (G.S. 147-33).
+      - https://www.ncleg.gov/Laws/Constitution/Article3
       - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
       - https://ltgov.nc.gov/about-lt-governors-office
     actions:
@@ -196,6 +198,8 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: G.S. 114-2, "Duties." (section number confirmed on Chapter 114's table of contents, https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter114, read 2026-12-09) (https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_114/GS_114-2.html, read 2026-12-09): "Pursuant to Section 7(2) of Article III of the North Carolina Constitution, it shall be the duty of the Attorney General: (1) To defend all actions in the appellate division in which the State shall be interested, or a party" and "(2) To represent all State departments, agencies, institutions, commissions, bureaus or other organized activities of the State which receive support in whole or in part from the State."
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_114/GS_114-2.html
       - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
       - https://ncdoj.gov/about-ncdoj/duties-and-responsibilities/
     actions:
@@ -226,6 +230,8 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: G.S. 147-36, "Duties of Secretary of State." (section number confirmed on Chapter 147's table of contents, https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter147, read 2026-12-09) (https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_147/GS_147-36.html, read 2026-12-09): "It is the duty of the Secretary of State:" ... "(7) To issue charters and all necessary certificates for the incorporation, domestication, suspension, reinstatement, cancellation and dissolution of corporations as may be required by the corporation laws of the State" ... "(12) To administer the Securities Law of the State, regulating the issuance and sale of securities, as is now or may be directed."
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_147/GS_147-36.html
       - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
       - https://www.sosnc.gov/about
 
@@ -247,6 +253,12 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on the chapters' tables of contents, https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter147 and https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter159, read 2026-12-09): G.S. 147-68 (https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_147/GS_147-68.html, read 2026-12-09): "It is the duty of the Treasurer to receive all moneys which shall from time to time be paid into the treasury of this State; and to pay all warrants legally drawn on the Treasurer."; G.S. 159-3 (https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_159/GS_159-3.html, read 2026-12-09): "The State Treasurer is chairman ex officio of the Local Government Commission." and "The Local Government Commission shall operate as a division of the Department of the State Treasurer."
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_147/GS_147-68.html
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_159/GS_159-3.html
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text: the Treasurer's Financial Operations Division page (https://www.nctreasurer.gov/divisions/financial-operations, read 2026-12-09): "The Financial Operations Division (FOD) is charged with properly accounting for and reporting on all funds that are deposited, invested, and disbursed through the Department of State Treasurer. FOD performs the State Treasurer's role of serving as the State's Banker and ensures that efficient banking services are provided to all State agencies and institutions."; and its State and Local Government Finance Division page (https://www.nctreasurer.gov/divisions/state-and-local-government-finance, read 2026-12-09): "The State and Local Government Finance Division of the Department of State Treasurer serves as staff to the Local Government Commission, the North Carolina Capital Facilities Finance Agency and the Debt Affordability Advisory Committee. The division supports the state of North Carolina and over 1,100 units of local government through the sale and delivery of all State and local debt, monitoring debt repayment, counseling and assisting local governments issuing debt, and monitoring and analyzing the fiscal health and accounting practices of all local governments."
+      - https://www.nctreasurer.gov/divisions/financial-operations
+      - https://www.nctreasurer.gov/divisions/state-and-local-government-finance
       - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
       - https://www.nctreasurer.gov/
     actions:
@@ -303,6 +315,8 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: G.S. 115C-21, "Powers and duties generally." (section number confirmed on Chapter 115C's table of contents, https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter115C, read 2026-12-09) (https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-21.html, read 2026-12-09): "(5) To have under his or her direction and control, all matters relating to the direct supervision and administration of the public school system." and "(8) To administer, through the Department of Public Instruction, all needed rules and regulations established by the State Board of Education."
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-21.html
       - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
       - https://www.dpi.nc.gov/about-dpi
       - https://er.ncsbe.gov/enr/20241105/data/results_0.txt
@@ -327,6 +341,9 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on Chapter 106's table of contents, https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter106, read 2026-12-09): G.S. 106-22, "Joint duties of Commissioner and Board." (https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_106/GS_106-22.html, read 2026-12-09): "The Commissioner of Agriculture, by and with the consent and advice of the Board of Agriculture shall:" ... "(16) State Agricultural Policies. - Establish State government policies relating to agriculture."; G.S. 106-2 (https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_106/GS_106-2.html, read 2026-12-09): "The Department of Agriculture and Consumer Services is created and established and shall be under the control of the Commissioner of Agriculture, with the consent and advice of a board to be established and named "The Board of Agriculture.""
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_106/GS_106-22.html
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_106/GS_106-2.html
       - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
       - https://www.ncagr.gov/about-ncdacs/commissioner-agriculture/role-commissioner
     actions:
@@ -351,6 +368,8 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text (G.S. 58-2-40 is cited below): G.S. 58-2-125, "Authority over all insurance companies; no exemptions from license." (section number confirmed on Chapter 58's table of contents, https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter58, read 2026-12-09) (https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-2-125.html, read 2026-12-09): "Every insurance company must be licensed and supervised by the Commissioner, and must pay all licenses, taxes, and fees as prescribed in the insurance laws of the State for the class of company, association, or order to which it belongs."
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-2-125.html
       - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
       - https://www.ncdoi.gov/about-doi
       # Duty sources added 2026-12-05 for DoPolitics: G.S. 58-2-40 (powers and duties of the Commissioner).
@@ -377,6 +396,11 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on Chapter 95's table of contents, https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter95, read 2026-12-09): G.S. 95-4, "Authority, powers and duties of Commissioner." (https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_95/GS_95-4.html, read 2026-12-09): "The Commissioner of Labor shall be the executive and administrative head of the Department of Labor." and "(4) To secure the enforcement of all laws relating to the inspection of factories, mercantile establishments, mills, workshops, public eating places, and commercial institutions in the State."; G.S. 95-133 (https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_95/GS_95-133.html, read 2026-12-09): "There is hereby created and established in the North Carolina Department of Labor a division to be known as the Occupational Safety and Health Division. The Commissioner shall appoint a Director to administer this division who shall be subject to the direction and supervision of the Commissioner."
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_95/GS_95-4.html
+      - https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_95/GS_95-133.html
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: the Department of Labor's Occupational Safety and Health Division page (https://www.labor.nc.gov/about-ncdol/divisions/occupational-safety-and-health-division, read 2026-12-09): "The Occupational Safety and Health Division comprises six bureaus of the N.C. Department of Labor: Agricultural Safety and Health; East Compliance; West Compliance; Consultative Services; Education, Training and Technical Assistance; and Planning, Statistics and Information Management." and "The East and West Compliance Bureaus conduct inspections of North Carolina businesses to ensure compliance with applicable workplace safety and health standards."
+      - https://www.labor.nc.gov/about-ncdol/divisions/occupational-safety-and-health-division
       - https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html
       - https://www.labor.nc.gov/about-ncdol/divisions/standards-and-inspections-division
     actions:
