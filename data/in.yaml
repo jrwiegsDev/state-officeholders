@@ -157,6 +157,9 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text: the two agencies the Lieutenant Governor's agencies page lists ("Indiana State Department of Agriculture" and "Office of Community & Rural Affairs", https://www.in.gov/lg/lt-governor-agencies/, read 2026-12-09). The Department of Agriculture's "About" page (https://www.in.gov/isda/about/about-isda/, read 2026-12-09): "ISDA reports to the Lt. Governor, who also serves as Indiana's Secretary of Agriculture and Rural Development. Major responsibilities include advocacy for Indiana agriculture at the local, state and federal level, managing soil conservation programs, promoting economic development and agricultural innovation, serving as a regulatory ombudsman for agricultural businesses, and licensing grain firms throughout the state."; the Office of Community and Rural Affairs' "About" page (https://www.in.gov/ocra/about/, read 2026-12-09): "The OCRA's Executive Director is appointed by the Lt. Governor, who also serves as the Secretary of Rural Development." and "A privilege of our agency is to award grants to fund public gathering places, fix water/sewer infrastructures, restore historic structures, build community facilities and revitalize commercial districts."
+      - https://www.in.gov/isda/about/about-isda/
+      - https://www.in.gov/ocra/about/
       - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
       - https://iga.in.gov/laws/2026/ic/titles/3
       - https://www.in.gov/lg/about-the-office/biography/
@@ -452,6 +455,9 @@ offices:
     term_years: 10
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text: Indiana Rule of Appellate Procedure 4, "Supreme Court Jurisdiction", "Effective July 1, 2026" (https://rules.incourts.gov/Content/appellate/rule4/current.htm, read 2026-12-09; the courts' home page links "Appellate Rules" to this rules site, https://www.in.gov/courts/, read 2026-12-09): "The Supreme Court shall have mandatory and exclusive jurisdiction over the following cases:" (death-sentence appeals, judgments declaring a statute unconstitutional, waiver of parental consent to abortion, mandate of funds), "The Supreme Court shall have jurisdiction over cases in which it grants Transfer under Rule 56 or 57 or Review under Rule 63." and "The Supreme Court shall have exclusive jurisdiction over the following matters:" (the practice of law; "The discipline, removal and retirement of justices and judges of the State of Indiana"; "Supervision of the exercise of jurisdiction by other courts of the State of Indiana, including the issuance of writs of mandate and prohibition"); the Office of Judicial Administration's "About" page (https://www.in.gov/courts/oja/about/, read 2026-12-09): "The Office of Judicial Administration is responsible for the efficient administration of all agencies that operate under the direction of the Chief Justice and the Supreme Court. That includes 200 personnel; fiscal management; communication; technology; legal services; intergovernmental relations; services for the trial courts; and support for court boards, commissions, and committees."
+      - https://rules.incourts.gov/Content/appellate/rule4/current.htm
+      - https://www.in.gov/courts/oja/about/
       - https://www.in.gov/courts/supreme/about/
       - https://www.in.gov/courts/supreme/justices/
       - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf

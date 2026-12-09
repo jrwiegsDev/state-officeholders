@@ -189,6 +189,8 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text (Joe left out N.D.C.C. ch. 54-08, whose 54-08-01 only points to the constitution, 2026-12-09): the Blue Book 2025-2027 page 292 as a one-page PDF with a text layer, the download link of the page cited below, whose viewer page carries its text only inside script data (https://digitalhorizonsonline.org/digital/api/collection/ndbb/id/26088/download, read 2026-12-09): "The Lieutenant Governor serves as President of the Senate and in the event of a tie, may cast the deciding vote." and "The Lieutenant Governor chairs the Capitol Grounds Planning Committee, State Investment Board, State Board of Equalization, Early Childhood Council, North Dakota Trade Office, Northern Plains Unmanned Systems Authority, North Dakota Military Commission, and the Opioid Settlement Advisory Committee; serves as an ex-officio member of the EmPower Commission; and assumes other board and committee duties as prescribed by the Governor."
+      - https://digitalhorizonsonline.org/digital/api/collection/ndbb/id/26088/download
       - https://ndlegis.gov/constit/a05.pdf
       - https://digitalhorizonsonline.org/digital/collection/ndbb/id/26088
     actions:
