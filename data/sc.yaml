@@ -171,7 +171,7 @@ offices:
   # four years, coterminous with that of the Governor." (Art. VI, Sec. 7). The
   # office "regulates charitable organizations, professional fundraisers,
   # nonprofit raffles, business opportunities, and employment agencies"
-  # (https://sos.sc.gov/about-us/mission-statement). Not the chief election
+  # (https://sos.sc.gov/about-us). Not the chief election
   # official (the State Election Commission is; see the top).
   - slug: secretary-of-state
     title: Secretary of State
@@ -182,6 +182,10 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: the office's About Us page (https://sos.sc.gov/about-us, read 2026-12-09): "The Office of the Secretary of State is mandated by the South Carolina Code of Laws to serve as the state filing office for business corporations, nonprofit corporations, limited partnerships, limited liability partnerships and limited liability companies, as well as for all Uniform Commercial Code Article 9 secured transaction filings." and "In addition to business filings, the Secretary of State’s Office examines and files state trademarks, maintains the state notary public database, and issues commissions for elected officials and those appointed by the Governor."
+      - https://sos.sc.gov/about-us
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: S.C. Code Title 1, Chapter 5, "Secretary of State" (chapter number confirmed on the Title 1 index, https://www.scstatehouse.gov/code/title1, read 2026-12-09) (https://www.scstatehouse.gov/code/t01c005, read 2026-12-09): "The Secretary of State shall, during the absence of the Governor from Columbia, be placed in charge of the records and papers in the executive chamber." (1-5-30); "The office of Secretary of State is designated as the state office whose responsibility it is to monitor positions on the state boards and commissions specified in this subsection and any elected or appointed state boards and commissions established after the effective date of this section." (1-5-40(A)); "The Secretary must keep in a public record available for inspection an up-to-date compilation of the membership of the boards and commissions listed in subsection (A)" (1-5-40(B)).
+      - https://www.scstatehouse.gov/code/t01c005
       - https://www.scstatehouse.gov/scconstitution/A06.pdf
       - https://sos.sc.gov/about-us/mission-statement
       - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
@@ -231,6 +235,8 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: S.C. Code Title 11, Chapter 5, "State Treasurer" (chapter number confirmed on the Title 11 index, https://www.scstatehouse.gov/code/title11, read 2026-12-09) (https://www.scstatehouse.gov/code/t11c005, read 2026-12-09): "The Treasurer shall raise an account in the Treasury books in every instance for the several appropriations made by the General Assembly" (11-5-100); "The State Treasurer shall publish, quarterly, by electronic means and in a manner that allows for public review, a statement showing the amount of money on hand and in what financial institution it is deposited and the respective funds to which it belongs." (11-5-120).
+      - https://www.scstatehouse.gov/code/t11c005
       - https://www.scstatehouse.gov/scconstitution/A06.pdf
       - https://treasurer.sc.gov/about-us/our-responsibilities/
       - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
@@ -255,6 +261,8 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: S.C. Code Title 11, Chapter 3, "Comptroller General" (chapter number confirmed on the Title 11 index, https://www.scstatehouse.gov/code/title11, read 2026-12-09) (https://www.scstatehouse.gov/code/t11c003, read 2026-12-09): "The Comptroller General shall keep a book in which all appropriations by the General Assembly shall be entered, with all payments made under them" (11-3-50); "The Comptroller General shall keep a set of books exhibiting the separate transactions of the State Treasury." (11-3-100); "All payments by the State Treasurer, except for interest on the public debt and the pay of officers, members and attaches of the General Assembly, shall be made on warrants drawn by the Comptroller General, and the vouchers for the same must be filed in his office." (11-3-130).
+      - https://www.scstatehouse.gov/code/t11c003
       - https://www.scstatehouse.gov/scconstitution/A06.pdf
       - https://cg.sc.gov/about
       - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
@@ -278,6 +286,10 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: S.C. Code Title 59, Chapter 3, "State Superintendent of Education" (chapter number confirmed on the Title 59 index, https://www.scstatehouse.gov/code/title59, read 2026-12-09) (https://www.scstatehouse.gov/code/t59c003, read 2026-12-09). Section 59-3-30, "General duties": "The State Superintendent of Education shall:"; "(1) Serve as secretary and administrative officer to the State Board of Education."; "(2) Have general supervision over and management of all public school funds provided by the State and Federal Governments."; "(3) Organize, staff and administer a State Department of Education"; "(6) Administer, through the State Department of Education, all policies and procedures adopted by the State Board of Education." The same page also prints an appointed-superintendent version of 59-3-10 that never took effect: "The referendum to amend Section 7, Article VI failed on November 6, 2018."
+      - https://www.scstatehouse.gov/code/t59c003
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: the Department of Education's About page, describing the department the Superintendent heads (https://ed.sc.gov/about/, read 2026-12-09): "The mission of the South Carolina Department of Education is to serve students, support teachers, empower parents, and engage in the community so that every student graduates prepared to reach their full potential." and "The Superintendent's Division supplies both internal supports to agency staff and external support to districts and others so that all stakeholders can promote students reaching the Profile of the South Carolina Graduate."
+      - https://ed.sc.gov/about/
       - https://www.scstatehouse.gov/scconstitution/A06.pdf
       - https://www.scstatehouse.gov/scconstitution/A11.pdf
       - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596
@@ -304,6 +316,8 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: S.C. Code Title 46, Chapter 3, "Department and Commissioner of Agriculture" (chapter number confirmed on the Title 46 index, https://www.scstatehouse.gov/code/title46, read 2026-12-09) (https://www.scstatehouse.gov/code/t46c003, read 2026-12-09): "The Department of Agriculture shall execute the laws of this State pertaining to agriculture except such laws as are specifically designated for execution by others." (46-3-10); "The chief officer of the Department of Agriculture shall be denominated the Commissioner of Agriculture." (46-3-30); "(1) Be charged with all work looking to the promotion of agriculture and cattle raising" (46-3-80, "Duties of Commissioner").
+      - https://www.scstatehouse.gov/code/t46c003
       - https://www.scstatehouse.gov/scconstitution/A06.pdf
       - https://agriculture.sc.gov/inside-scda/
       - https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596

@@ -188,10 +188,12 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      - https://www.in.gov/sos/about-sos/about-the-office/
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text, listed after the office's own page so one division does not lead (Joe, 2026-12-09): the Secretary of State's Securities Division "About the Division" page (https://securities.sos.in.gov/about-the-division/, read 2026-12-09): the Division "is responsible for regulating the securities industry in Indiana. The primary mission of the Division is investor protection." and "the Division is responsible for administering and enforcing the provisions of the following laws" (collection agencies, commodities, continuing care retirement communities, franchises, loan brokers, motor clubs and takeover offers).
+      - https://securities.sos.in.gov/about-the-division/
       - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
       - https://iga.in.gov/laws/2026/ic/titles/4
       - https://iga.in.gov/laws/2026/ic/titles/3
-      - https://www.in.gov/sos/about-sos/about-the-office/
     actions:
       # Loaded 2026-12-04 ("Check Your Registration Record", "FIND MY POLLING
       # LOCATION").
@@ -219,6 +221,10 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text: the IN.gov FAQ (https://faqs.in.gov/hc/en-us/articles/16944033443860-What-Are-the-Responsibilities-of-the-State-Comptroller, read 2026-12-09): "The State Comptroller is the chief financial officer of the State of Indiana and has four primary duties: accounting for all the state's funds; overseeing and disbursing county, city, town and school tax distributions; paying the state's bills; and paying the state's employees. The State Comptroller is also the Administrator of the state of Indiana Deferred Compensation Plan."; the office's departments page (https://www.in.gov/comptroller/departments/, read 2026-12-09): "The Accounting and Reporting Department is responsible for creating and maintaining the state's general ledger and centralized accounting system." and "The Accounts Payable Department makes all payments for funds distributed by the State of Indiana."; the State Board of Finance page (https://www.in.gov/comptroller/state-board-of-finance/, read 2026-12-09): "Effective July 1, 2021, the state budget director, state comptroller, and state treasurer constitute the State Board of Finance. The board supervises the fiscal affairs of the state and has advisory supervision of all funds coming into the state treasury."
+      - https://faqs.in.gov/hc/en-us/articles/16944033443860-What-Are-the-Responsibilities-of-the-State-Comptroller
+      - https://www.in.gov/comptroller/departments/
+      - https://www.in.gov/comptroller/state-board-of-finance/
       - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
       - https://iga.in.gov/laws/2026/ic/titles/4
       - https://iga.in.gov/laws/2026/ic/titles/3
