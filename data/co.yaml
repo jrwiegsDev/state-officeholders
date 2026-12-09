@@ -127,6 +127,9 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources reordered and added 2026-12-09 for DoPolitics, which writes the description from these pages in the order listed; the statutes go first so their duties fit in DoPolitics' 40,000-character limit. Joe rejected the earlier draft: the constitution says little beyond succession, and the office's own site (ltgovernor.colorado.gov) and its commission's (ccia.colorado.gov) answer robots.txt with HTTP 403.
+      # The statutes give the office its working duties (Title 24, https://olls.info/crs/crs2026-title-24.pdf, read 2026-12-09; an 18 MB PDF): "The Colorado commission of Indian affairs is established in the office of tribal and American Indian and Alaska Native affairs in the office of the lieutenant governor." (C.R.S. 24-44-102); "The lieutenant governor shall serve as chairperson of the commission" (24-44-104(2)(b)); "The governor's commission on community service ... is created in the office of the lieutenant governor." (24-20-501); and the Lieutenant Governor may also be appointed "to concurrently serve as the head of a principal department" (24-1-108(2)).
+      - https://olls.info/crs/crs2026-title-24.pdf
       - https://olls.info/crs/crs2026-title-00.pdf
       - https://olls.info/crs/crs2026-title-01.pdf
       - https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
@@ -247,8 +250,11 @@ offices:
     term_years: 2
     holders_from: openstates
     sources:
-      - https://content.leg.colorado.gov/agencies/house-of-representatives
+      # Duty sources reordered and added 2026-12-09 for DoPolitics, which writes the description from these pages in the order listed; Joe rejected the earlier draft as generic. The constitution sets the House's own powers: "All bills for raising revenue shall originate in the house of representatives" (Art. V, Sec. 31) and "The house of representatives shall have the sole power of impeachment." (Art. XIII, Sec. 1).
       - https://olls.info/crs/crs2026-title-00.pdf
+      - https://content.leg.colorado.gov/agencies/house-of-representatives
+      # The General Assembly's guide (https://content.leg.colorado.gov/sites/default/files/how_a_bill_becomes_a_law_accessible.pdf, read 2026-12-09): "A bill starts in either the House of Representatives or the Senate." It walks through committee hearings, second and third readings, conference committees and the Governor's signature or veto.
+      - https://content.leg.colorado.gov/sites/default/files/how_a_bill_becomes_a_law_accessible.pdf
       - https://leg.colorado.gov/
 
   # Pass 2: commissions and courts, from research/incoming/p2-batch02-co.md
