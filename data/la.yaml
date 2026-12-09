@@ -263,6 +263,10 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on the Revised Statutes table of contents, https://legis.la.gov/Legis/Laws_Toc.aspx?folder=75&level=Parent, Title 49 opened there in a rendered page, read 2026-12-09): R.S. 49:307, "Duties in general" (https://legis.la.gov/Legis/Law.aspx?d=103699, read 2026-12-09): "The state treasurer shall: (1) receive and safely keep all the monies of this state, not expressly required by law to be received and kept by some other person; (2) disburse the public money upon warrants drawn upon him according to law, and not otherwise; (3) keep a true, just, and comprehensive account of all public money received and disbursed".
+      - https://legis.la.gov/Legis/Law.aspx?d=103699
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: the Treasury's Divisions page (https://www.treasury.la.gov/divisions, read 2026-12-09): "This includes providing an account of all receipts and controlling fund disbursements out of the state treasury." (Fiscal Control); "The Investments Division manages over $5 billion in investments in over 30 portfolios."; "The State Bond Commission receives applications from parishes, municipalities, special taxing districts, and other political subdivisions of the State, requesting authority to incur debt or levy taxes."
+      - https://www.treasury.la.gov/divisions
       - https://legis.la.gov/Legis/Law.aspx?d=206445
       - https://legis.la.gov/Legis/Law.aspx?d=206439
       - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=17
@@ -293,6 +297,12 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on the Revised Statutes table of contents, https://legis.la.gov/Legis/Laws_Toc.aspx?folder=75&level=Parent, Titles 3 and 36 opened there in a rendered page, read 2026-12-09): R.S. 3:2, "Creation, powers, and duties of Department of Agriculture and Forestry and the commissioner of agriculture and forestry" (https://legis.la.gov/Legis/Law.aspx?d=85898, read 2026-12-09): "The commissioner of agriculture shall head the department and shall exercise all functions of the state relating to the promotion, protection, and advancement of agriculture and forestry, except research and educational functions expressly allocated by the constitution or by law to other state agencies." and "B. The Department of Agriculture and Forestry, through the office of forestry, shall develop a timber management plan"; R.S. 3:3, "Powers and duties of commissioner of agriculture" (https://legis.la.gov/Legis/Law.aspx?d=86136, read 2026-12-09): "The commissioner shall direct the department, and except as otherwise provided by law shall adopt all necessary rules and regulations for the purpose of implementing the laws relating to agriculture and forestry."; R.S. 36:621 (https://legis.la.gov/Legis/Law.aspx?d=92813, read 2026-12-09): "The Department of Agriculture and Forestry shall be composed of the executive office of the commissioner, the office of forestry, the office of management and finance, the office of agricultural and environmental sciences, the office of agro-consumer services, the office of animal health and food safety, the office of soil and water conservation, and such other offices as shall be created by law."
+      - https://legis.la.gov/Legis/Law.aspx?d=85898
+      - https://legis.la.gov/Legis/Law.aspx?d=86136
+      - https://legis.la.gov/Legis/Law.aspx?d=92813
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: the department's Our Organization page (https://www.ldaf.la.gov/about/organization, read 2026-12-09): "The Louisiana Department of Agriculture and Forestry (LDAF) is responsible for administering many of the programs and enforcing the regulations that impact every aspect of the state’s agriculture and forestry."
+      - https://www.ldaf.la.gov/about/organization
       - https://legis.la.gov/Legis/Law.aspx?d=206426
       - https://legis.la.gov/Legis/Law.aspx?d=206439
       - https://www.ldaf.la.gov/about
@@ -372,6 +382,11 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (section numbers confirmed on the Constitution's table of contents, https://legis.la.gov/Legis/Laws_Toc.aspx?folder=72&level=Parent, Articles 3 and 10 opened there in a rendered page, read 2026-12-09): Art. III, Sec. 16, "Appropriations" (https://legis.la.gov/Legis/Law.aspx?d=206412, read 2026-12-09): "(B) Origin in House of Representatives. All bills for raising revenue or appropriating money shall originate in the House of Representatives, but the Senate may propose or concur in amendments, as in other bills."; Art. X, Sec. 24, "Impeachment" (https://legis.la.gov/Legis/Law.aspx?d=206316, read 2026-12-09): "Impeachment shall be by the House of Representatives and trial by the Senate, with senators under oath or affirmation for the trial."; Art. III, Sec. 1 (https://legis.la.gov/Legis/Law.aspx?d=206405, read 2026-12-09): "The legislative power of the state is vested in a legislature, consisting of a Senate and a House of Representatives."; Art. III, Sec. 7 (https://legis.la.gov/Legis/Law.aspx?d=206422, read 2026-12-09): "Each house shall be the judge of the qualifications and elections of its members; shall determine its rules of procedure, not inconsistent with the provisions of this constitution; may punish its members for disorderly conduct or contempt; and may expel a member with concurrence of two-thirds of its elected members." and "The presiding officers shall be the president of the Senate and the speaker of the House of Representatives."
+      - https://legis.la.gov/Legis/Law.aspx?d=206412
+      - https://legis.la.gov/Legis/Law.aspx?d=206316
+      - https://legis.la.gov/Legis/Law.aspx?d=206405
+      - https://legis.la.gov/Legis/Law.aspx?d=206422
       - https://legis.la.gov/Legis/Law.aspx?d=84104
       - https://legis.la.gov/Legis/Law.aspx?d=206418
       - https://legis.la.gov/Legis/Law.aspx?d=206419
