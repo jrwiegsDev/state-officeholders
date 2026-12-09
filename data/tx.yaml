@@ -141,6 +141,10 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only the candidates guide. The constitution on tcss.legis.texas.gov (read 2026-12-09): "The Legislative power of this State shall be vested in a Senate and House of Representatives" and "The Senate shall consist of thirty-one members." (Art. 3, Secs. 1-2, https://tcss.legis.texas.gov/resources/CN/htm/CN.3.htm); "An appointment of the Governor made during a session of the Senate shall be with the advice and consent of two-thirds of the Senate present." (Art. 4, Sec. 12(b), https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm); impeachment of the Governor and other officers "shall be tried by the Senate" (Art. 15, Sec. 2, https://tcss.legis.texas.gov/resources/CN/htm/CN.15.htm).
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.3.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.15.htm
       - https://www.sos.texas.gov/elections/candidates-guide-2026
 
   - slug: state-house
