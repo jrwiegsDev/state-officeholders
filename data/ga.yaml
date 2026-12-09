@@ -470,6 +470,8 @@ offices:
     term_years: 6
     holders_from: curated
     sources:
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text: the court's own history page (https://www.gasupreme.gov/court-information/history/, read 2026-12-09): "The Georgia Constitution of 1983 provides that the Supreme Court shall be a court of review and shall exercise exclusive appellate jurisdiction in certain cases." It lists them, starting with "all cases involving the construction of a treaty or of the Georgia Constitution or of the Constitution of the United States and all cases in which the constitutionality of a law, ordinance, or constitutional provision has been drawn into question".
+      - https://www.gasupreme.gov/court-information/history/
       - https://georgiacourts.gov/georgia-supreme-court/
       - https://www.gasupreme.gov/court-information/biographies/
       - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926

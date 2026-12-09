@@ -270,6 +270,8 @@ offices:
     sources:
       - https://www.nysenate.gov/legislation/laws/CNS/A5S1
       - https://www.nysenate.gov/legislation/laws/CNS/A5S4
+      # Duty source added 2026-12-09 for DoPolitics, which can't read nysenate.gov and had only the home page: the office's own page (https://ag.ny.gov/about/about-office, read 2026-12-09): "As head of the Department of Law, the Attorney General is both the People's Lawyer and the state's chief legal officer." "As the state's chief legal counsel, the Attorney General advises the executive branch of state government, and defends actions and proceedings on behalf of the state."
+      - https://ag.ny.gov/about/about-office
       - https://ag.ny.gov/
       - https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00000700000Citywide%20Attorney%20General%20Citywide%20Recap.csv
     actions:

@@ -316,6 +316,9 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (one-page PDFs, read 2026-12-09): "The legislative power shall be vested in a House of Representatives and a Senate" (Sec. 29, rsn=33); "All impeachments shall be tried by the Senate. ... No person shall be convicted without the concurrence of two-thirds of the Senators present." (Sec. 67, rsn=73).
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=33
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=73
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=34
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=35
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=39
@@ -338,6 +341,10 @@ offices:
     term_years: 2
     holders_from: openstates
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (each section is a one-page PDF, read 2026-12-09): "The legislative power shall be vested in a House of Representatives and a Senate" (Sec. 29, rsn=33); "All bills for raising revenue shall originate in the House of Representatives" (Sec. 47, rsn=51); "The House of Representatives shall have the sole power of impeachment." (Sec. 66, rsn=72).
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=33
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=51
+      - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=72
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=35
       - https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=34
       - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=144

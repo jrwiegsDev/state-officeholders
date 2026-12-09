@@ -453,8 +453,10 @@ offices:
     term_years: 2
     holders_from: openstates
     sources:
-      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+      # Duty source added 2026-12-09 for DoPolitics, which had only listing and home pages: the Senate's copy of Const. Art. V (https://oksenate.gov/sites/default/files/2019-12/oc5.pdf, read 2026-12-09; dated 2019-12, as for the Senate above): Sec. 1 vests the legislative authority in a Senate and a House of Representatives, and "All bills for raising revenue shall originate in the House of Representatives." (Sec. 33(A)).
+      - https://oksenate.gov/sites/default/files/2019-12/oc5.pdf
       - https://www.okhouse.gov/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://www.okhouse.gov/posts/news-20261116_2
 
   # Pass 2: elected commissions and courts of last resort (research notes of

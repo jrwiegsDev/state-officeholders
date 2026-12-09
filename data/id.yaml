@@ -301,6 +301,9 @@ offices:
     term_years: 2
     holders_from: openstates
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text (read 2026-12-09): "The legislative power of the state shall be vested in a senate and house of representatives." (Art. III, Sec. 1, https://legislature.idaho.gov/statutesrules/idconst/ArtIII/Sect1/); "Bills may originate in either house, but may be amended or rejected in the other, except that bills for raising revenue shall originate in the house of representatives." (Art. III, Sec. 14, https://legislature.idaho.gov/statutesrules/idconst/ArtIII/Sect14/).
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIII/Sect1/
+      - https://legislature.idaho.gov/statutesrules/idconst/ArtIII/Sect14/
       - https://legislature.idaho.gov/house/
       - https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-614A/
       - https://results.voteidaho.gov/results/public/id/elections/nov2026
