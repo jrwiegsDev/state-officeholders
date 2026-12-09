@@ -53,10 +53,17 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
-      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
-      # Duty sources added 2026-12-05 for DoPolitics: the Department of Finance's enacted-budget chapter (Art. V vests the supreme executive power in the Governor) and the Governor's clemency page (power to grant pardons and commutations).
-      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/0010/0500.pdf
+      # Duty sources reordered and added 2026-12-09 for DoPolitics, which writes the description from these pages in the order listed (powers first, election evidence last). Joe rejected the earlier draft as almost all clemency.
+      # The constitution's legislative article, as the Assembly Chief Clerk publishes it for the 2017-18 session (https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/ARTICLE_IV_Session_2017-18.pdf, read 2026-12-09; the current text on leginfo.legislature.ca.gov is closed, robots.txt HTTP 403). It sets the Governor's legislative powers: "Each bill passed by the Legislature shall be presented to the Governor. It becomes a statute if it is signed by the Governor. The Governor may veto it" (Art. IV, Sec. 10(a)); "Within the first 10 days of each calendar year, the Governor shall submit to the Legislature, with an explanatory message, a budget for the ensuing fiscal year" (Sec. 12(a)).
+      - https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/ARTICLE_IV_Session_2017-18.pdf
+      # The State Capitol Museum (https://capitolmuseum.ca.gov/engage/about-the-government/branches-of-government/, read 2026-12-09): "Under the leadership of the Governor, the executive branch is responsible for administering and enforcing the laws of California." "The Governor is the Commander-in-Chief of the militia of the state and is the sole official of communication between California, the federal government, and other states." Its robots.txt asks Crawl-delay: 10.
+      - https://capitolmuseum.ca.gov/engage/about-the-government/branches-of-government/
+      # The Governor's appointments page (https://www.gov.ca.gov/join-the-administration/government-appointments/, read 2026-12-09): "In California, the Governor has the authority to appoint: ... administration officials, and board and commission members."
+      - https://www.gov.ca.gov/join-the-administration/government-appointments/
+      # Duty sources added 2026-12-05 for DoPolitics: the Department of Finance's enacted-budget chapter (Art. V vests the supreme executive power in the Governor) and the Governor's clemency page (power to grant pardons and commutations). Clemency is kept, listed after the broader powers (agreed with DoPolitics 2026-12-09).
       - https://www.gov.ca.gov/clemency/
+      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/0010/0500.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
     actions:
       # "Use this form to send a message to the Governor." (read 2026-12-04)
       - label: Contact the Governor's office
@@ -217,7 +224,8 @@ offices:
   # "Member of the State Assembly | 2 years | Dec. 7, 2026 | 80". New members
   # took office 2026-12-07. The Senate's 40 seats, half elected every two
   # years, are inferred from the 20 even-numbered seats up in 2026; the
-  # constitution's statement of it is a hand check.
+  # constitution's current text is a hand check (Art. IV, Sec. 2(a)(1) as
+  # published for 2017-18 states it; quoted under sources).
   - slug: state-senate
     title: State Senator
     category: legislature
@@ -228,9 +236,12 @@ offices:
     term_years: 4
     holders_from: openstates
     sources:
+      # Duty sources replaced 2026-12-09 for DoPolitics, which writes the description from these pages in the order listed; Joe rejected the earlier draft (from the budget chapter alone) as bare and generic. The budget chapter (0110.pdf, added 2026-12-05) is dropped: it was cited only as a duty source.
+      # The constitution's legislative article, as the Assembly Chief Clerk publishes it for the 2017-18 session (https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/ARTICLE_IV_Session_2017-18.pdf, read 2026-12-09; leginfo.legislature.ca.gov is closed, robots.txt HTTP 403): "The legislative power of this State is vested in the California Legislature which consists of the Senate and Assembly, but the people reserve to themselves the powers of initiative and referendum." (Art. IV, Sec. 1); "The Senate has a membership of 40 Senators elected for 4-year terms, 20 to begin every 2 years." (Sec. 2(a)(1)); "Impeachments shall be tried by the Senate. A person may not be convicted unless, by rollcall vote entered in the journal, two thirds of the membership of the Senate concurs." (Sec. 18(a)). It also sets the budget bill and veto override (Secs. 10, 12).
+      - https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/ARTICLE_IV_Session_2017-18.pdf
+      # The State Capitol Museum (https://capitolmuseum.ca.gov/engage/about-the-government/branches-of-government/, read 2026-12-09): "The legislative branch of California's government is composed of the State Assembly, the State Senate, and several other departments. Together they are the principle law-making powers in the state." Its robots.txt asks Crawl-delay: 10.
+      - https://capitolmuseum.ca.gov/engage/about-the-government/branches-of-government/
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
-      # Duty sources added 2026-12-05 for DoPolitics: the Department of Finance's enacted-budget chapter (the Legislature enacts laws; 40 senators with 4-year terms).
-      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/0010/0110.pdf
 
   - slug: state-house
     title: Member of the State Assembly
@@ -242,9 +253,12 @@ offices:
     term_years: 2
     holders_from: openstates
     sources:
+      # Duty sources replaced 2026-12-09 for DoPolitics, which writes the description from these pages in the order listed; Joe rejected the earlier draft (from the budget chapter alone) as bare and generic. The budget chapter (0120.pdf, added 2026-12-05) is dropped: it was cited only as a duty source.
+      # The constitution's legislative article, as the Assembly Chief Clerk publishes it for the 2017-18 session (https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/ARTICLE_IV_Session_2017-18.pdf, read 2026-12-09; leginfo.legislature.ca.gov is closed, robots.txt HTTP 403): "The legislative power of this State is vested in the California Legislature which consists of the Senate and Assembly, but the people reserve to themselves the powers of initiative and referendum." (Art. IV, Sec. 1); "The Assembly has a membership of 80 members elected for 2-year terms." (Sec. 2(a)(2)); "The Assembly has the sole power of impeachment." (Sec. 18(a)). It also sets the budget bill and veto override (Secs. 10, 12).
+      - https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/ARTICLE_IV_Session_2017-18.pdf
+      # The State Capitol Museum (https://capitolmuseum.ca.gov/engage/about-the-government/branches-of-government/, read 2026-12-09): "The legislative branch of California's government is composed of the State Assembly, the State Senate, and several other departments. Together they are the principle law-making powers in the state." Its robots.txt asks Crawl-delay: 10.
+      - https://capitolmuseum.ca.gov/engage/about-the-government/branches-of-government/
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
-      # Duty sources added 2026-12-05 for DoPolitics: the Department of Finance's enacted-budget chapter (the Legislature enacts laws; 80 members with 2-year terms).
-      - https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/0010/0120.pdf
 
   # Pass 2. California elects no commission. The Public Utilities Commission
   # is appointed, so it is not an office here: "The Governor appoints the

@@ -92,9 +92,11 @@ offices:
     holders_from: curated
     sources:
       - https://lrb.ilga.gov/Commission/lrb/con5.htm
-      - https://illinoiscomptroller.gov/
+      # Duty source added 2026-12-09 for DoPolitics, which had only short text for this office (on 2026-12-09 DoPolitics read lrb.ilga.gov but got HTTP 500 from every illinoiscomptroller.gov page, so this page helps only once that host answers it): the Comptroller's own page (https://illinoiscomptroller.gov/about/what-is-a-comptroller, read 2026-12-09): "The Comptroller is the chief fiscal control officer for Illinois government, charged by the Constitution with maintaining the state's central fiscal accounts and ordering payments into and out of the appropriate funds." "The Illinois Constitution empowers the Comptroller to record transactions, pre-audit expenditures and contracts, issue financial reports, and provide leadership on the fiscal affairs of the state."
+      - https://illinoiscomptroller.gov/about/what-is-a-comptroller
       # Duty source added 2026-12-07 for DoPolitics, to which illinoiscomptroller.gov answered HTTP 500: https://www.illinois.gov/government/executive-branch.html ("The Comptroller is designated by law as the state's chief fiscal control officer and is responsible for the legal, efficient, and effective operations of state government."), read 2026-12-07.
       - https://www.illinois.gov/government/executive-branch.html
+      - https://illinoiscomptroller.gov/
     actions:
       # "This application allows taxpayers to learn whether they can claim an
       # uncashed check worth more than $5, issued within the last ten years."

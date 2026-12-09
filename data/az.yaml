@@ -144,7 +144,11 @@ offices:
     term_years: 4
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-09 for DoPolitics, which had only short text for this office. The statute (https://www.azleg.gov/ars/41/00121.htm, read 2026-12-09; plain HTML, robots.txt Crawl-delay: 120): "A. The secretary of state shall: 1. Receive bills and resolutions from the legislature ... 2. Keep a register of and attest the official acts of the governor. 3. Act as custodian of the great seal of this state." (A.R.S. 41-121).
+      - https://www.azleg.gov/ars/41/00121.htm
       - https://www.azleg.gov/const/5/1.htm
+      # Duty source added 2026-12-09 for DoPolitics, which sees azleg.gov constitution pages only as a script shell and had only short text for this office: the Citizens Clean Elections Commission (https://www.azcleanelections.gov/how-government-works/secretary-of-state, read 2026-12-09): "The Secretary of State is the Chief Filing Officer for Arizona. Since Arizona does not elect a Lieutenant Governor, The Secretary is next in line in succession if the Governor leaves office due to death, resignation, or impeachment." "The Secretary of State is Chief Election Officer in the state and is tasked with certifying voting devices, election results, candidates, and ballot measures."
+      - https://www.azcleanelections.gov/how-government-works/secretary-of-state
       - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
 
   # Clean Elections: "The Attorney General is elected to a four-year term but
