@@ -189,6 +189,9 @@ offices:
     term_years: 6
     holders_from: curated
     sources:
+      # Duty sources added 2026-12-11 for DoPolitics, whose draft had no page on the court's work (Joe rejected it; Joe chose these two pages 2026-12-11): the court's About the Court page (https://www.txcourts.gov/cca/about-the-court/, read 2026-12-11): "The appeals of all cases in which the death penalty has been assessed come directly to the Court of Criminal Appeals from the trial courts. The appeals of all other criminal cases go to one of fourteen Courts of Appeals in Texas, and their decisions may be reviewed by the Court of Criminal Appeals. The Court also has sole authority to grant the writ of habeas corpus to a person who has been convicted of a felony"; its Judicial & Court Personnel Training Fund page (https://www.txcourts.gov/cca/judicial-court-personnel-training-fund/, read 2026-12-11): "The Texas Court of Criminal Appeals, pursuant to Chapter 56 of the Texas Government Code and the General Appropriations Act, administers grants for the purpose of providing continuing legal education courses, programs, and technical assistance projects to judges, court personnel, prosecuting attorneys and their personnel, and criminal defense attorneys who regularly represent indigent defendants in criminal matters." and "The Court also administers a grant for the purpose of providing innocence training programs related to defendants' claims of factual innocence following conviction to law enforcement officers, law students, and other participants."
+      - https://www.txcourts.gov/cca/about-the-court/
+      - https://www.txcourts.gov/cca/judicial-court-personnel-training-fund/
       - https://www.txcourts.gov/cca/
       - https://www.sos.texas.gov/elections/candidates-guide-2026
 
