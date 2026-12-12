@@ -75,7 +75,11 @@ uv run python -m tools.source_check --dry-run   # print the findings, touch no i
 
 ## Status
 
-Started in December 2026. All 50 states have their statewide executive offices and both chambers of each legislature (pass 1). Pass 2, elected commissions and courts of last resort, is nearly done: every state but Texas is in. Photo terms are in for California, Connecticut, Michigan, New Jersey, New York, North Carolina, North Dakota, South Dakota, Utah and Washington. Minnesota's sites are still to be checked; in the other states, the official photo sites reserve their rights, say nothing, or are closed to tools. Elected boards follow in pass 3, and the offices still waiting on a hand check are listed in [research/manual-checks.md](research/manual-checks.md).
+Started in December 2026. All 50 states have their statewide executive offices and both chambers of each legislature (pass 1), and their elected commissions and courts of last resort (pass 2); Texas's 2026 winners follow once its state canvass is posted. Elected boards (pass 3) have been researched in every state: 14 states elect some, and Colorado's two are in so far. 66 legislature seats in nine states are corrected where Open States lags. Photo terms are in for California, Connecticut, Michigan, New Jersey, New York, North Carolina, North Dakota, South Dakota, Utah and Washington; in the other states, the official photo sites reserve their rights, say nothing, or are closed to tools. The facts still waiting on a hand check are listed in [research/manual-checks.md](research/manual-checks.md).
+
+## What's next
+
+Known issues and planned work are tracked as GitHub Issues: [known issues](https://github.com/jrwiegsDev/state-officeholders/issues?q=is%3Aopen+label%3Aknown-issue) and the [v2.0 milestone](https://github.com/jrwiegsDev/state-officeholders/milestone/1). Next up: [elected boards in Kansas, Massachusetts, Michigan and Hawaii](https://github.com/jrwiegsDev/state-officeholders/issues/79), then [the boards elected from their own maps](https://github.com/jrwiegsDev/state-officeholders/issues/80), and [a comparison of the data with Open States and Wikidata](https://github.com/jrwiegsDev/state-officeholders/issues/82).
 
 ## License
 
