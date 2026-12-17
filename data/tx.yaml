@@ -469,3 +469,457 @@ holders:
       - https://electionresults.sos.state.tx.us/results.html
       - https://tcss.legis.texas.gov/resources/AG/htm/AG.11.htm
       - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # ---------------- Commissions and courts (pass 2) ----------------
+  #
+  # Added 2026-12-17 from research read 2026-12-06: the people serving today.
+  # Joe chose on 2026-12-17 to list them now rather than wait for the state
+  # canvass, since the three offices showed no one. Membership was read again
+  # that day on each body's own page: https://www.rrc.texas.gov/about-us/commissioners/,
+  # https://www.txcourts.gov/supreme/about-the-court/justices/ and
+  # https://www.txcourts.gov/cca/about-the-court/judges/.
+  #
+  # Party: "R" beside each name in the Secretary of State's "Statewide Elected
+  # Officials" table, except where a row says otherwise. That table is stale
+  # for terms (it shows "2024" for people re-elected in 2024), so term dates
+  # come from the bodies' own pages. Terms begin on January 1 after the
+  # election (Gov't Code 601.003(a), quoted at the Attorney General) and last
+  # six years (Const. Art. V, Secs. 2(c) and 4(a); Art. XVI, Sec. 30(b)); a
+  # term that "expires December 31, 2028" is written as ends_on 2029-01-01, the
+  # first day after. A date marked computed rests on those rules. Next
+  # elections are computed from them and Election Code 41.002. Ids are new
+  # except Wayne Christian's: Open States has no justice, judge or other
+  # commissioner.
+  #
+  # Seven of these terms end 2027-01-01 after the 2026 election: Wright,
+  # Blacklock, Kyle Hawkins, Busby, Richardson, Yeary and Newell. Their
+  # successors are added once the state canvass is read (hand check); until
+  # then each has no next_election here.
+
+  # "December 17, 2012 to Present | CHRISTI CRADDICK (succeeded Buddy Garcia)"
+  # (the Commission's list). Chairman, chosen by the commissioners: "August 18,
+  # 2026 ... unanimously elected Commissioner Christi Craddick to serve as
+  # Chairman". Term and next election computed: the seat's cycle is 2012, 2018,
+  # 2024, 2030 ("one Railroad Commissioner shall be elected every two years",
+  # Art. XVI, Sec. 30(b), https://tcss.legis.texas.gov/resources/CN/htm/CN.16.htm); her 2024 result was not read (hand check). Joe
+  # approved the computed cycles on 2026-12-07.
+  - id: f323b56d-b0eb-4037-91dc-b0fe26f1f247
+    office: railroad-commission
+    name: Christi Craddick
+    party: Republican
+    took_office_on: 2012-12-17
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.rrc.texas.gov/about-us/commissioners/commissioner-list/
+      - https://www.rrc.texas.gov/news/commissioner-christi-craddick-elected-rrc-chairman/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "January 3, 2017 to Present | WAYNE CHRISTIAN (succeeded David Porter)" (the
+  # Commission's list). "elected as our 50th Texas Railroad Commissioner in
+  # November 2016" (his page). Term and next election computed from the cycle
+  # 2016, 2022, 2028; his 2022 result was not read (hand check). Id from Open
+  # States' data/tx/retired (Wayne-Christian-...yml), a Texas House record; his
+  # page says he served in the House. Joe approved the reuse on 2026-12-07, with
+  # a hand check.
+  - id: ce52b5c2-1cf9-4422-af70-f74d8848ac36
+    office: railroad-commission
+    name: Wayne Christian
+    party: Republican
+    took_office_on: 2017-01-03
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.rrc.texas.gov/about-us/commissioners/commissioner-list/
+      - https://www.rrc.texas.gov/about-us/commissioners/wayne-christian/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "January 4, 2021 to Present | JIM WRIGHT (succeeded Ryan Sitton)" (the
+  # Commission's list); began_on is that first day. His is the seat elected in
+  # 2026 ("Railroad Commissioner (statewide) Jim Wright | 6 years", candidate
+  # guide), and he was not on the general ballot: "as my tenure comes to an
+  # end" (release of 2026-08-18). The end is computed.
+  - id: d44d1881-0e30-4db4-86c9-51e988a1be1f
+    office: railroad-commission
+    name: Jim Wright
+    party: Republican
+    took_office_on: 2021-01-04
+    terms:
+      - began_on: 2021-01-04
+        ends_on: 2027-01-01
+    sources:
+      - https://www.rrc.texas.gov/about-us/commissioners/commissioner-list/
+      - https://www.rrc.texas.gov/about-us/commissioners/jim-wright/
+      - https://www.rrc.texas.gov/news/commissioner-christi-craddick-elected-rrc-chairman/
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # First day on the court: "James D. Blacklock (January 2, 2018, to January 5,
+  # 2025)", Place 2. Chief Justice since: "January 6, 2025 to present ... by
+  # appointment of Governor Abbott". Term end: appointed "for terms set to
+  # expire on December 31, 2026" (Governor's release). Name as the court's
+  # justices page writes it. On the 2026 ballot (candidate guide).
+  - id: 09dfc829-dc8c-4999-a085-6d5e152ca177
+    office: supreme-court
+    seat: Chief Justice
+    name: Jimmy Blacklock
+    party: Republican
+    took_office_on: 2018-01-02
+    terms:
+      - began_on: 2025-01-06
+        ends_on: 2027-01-01
+    sources:
+      - https://www.txcourts.gov/supreme/about-the-court/court-history/justices-since-1945/chief-justices/
+      - https://www.txcourts.gov/supreme/about-the-court/court-history/justices-since-1945/justices-place-2/
+      - https://gov.texas.gov/news/post/governor-abbott-appoints-blacklock-as-chief-justice-sullivan-as-justice-of-the-supreme-court-of-texas
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+
+  # Elected 2026 to the rest of the Place 2 term and already serving: "Justice
+  # Chari L. Kelly was elected to the Supreme Court of Texas in November 2026."
+  # (her court page, "Place 2", read 2026-12-17). She replaced James P.
+  # Sullivan, appointed 2025-01-06: the court's orders name "Justice Sullivan"
+  # on 2026-12-04 and "(Justice Kelly not participating)" on 2026-12-11. No
+  # official page read gives her first day, so took_office_on and began_on are
+  # left out (hand check; lead: sworn in Tuesday 2026-12-08, Fox 7 Austin). The
+  # Place 2 history page still lists Sullivan "to present" and lags.
+  # Term end and next election computed: the seat's six-year term began
+  # 2025-01-01 (Blacklock "Elected to retain the seat in November 2018 and
+  # again in November 2024"), and the 2026 race was for the "unexpired term"
+  # (candidate guide). Party: the results page prints "DEMOCRATIC | CHARI
+  # KELLY".
+  - id: a031111f-3028-4e4f-a2ce-a0b89336b655
+    office: supreme-court
+    seat: Place 2
+    name: Chari L. Kelly
+    party: Democrat
+    terms:
+      - ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.txcourts.gov/supreme/about-the-court/justices/justice-chari-l-kelly/
+      - https://www.txcourts.gov/supreme/orders-opinions/2026/december/december-11-2026/
+      - https://www.txcourts.gov/supreme/orders-opinions/2026/december/december-4-2026/
+      - https://www.txcourts.gov/supreme/about-the-court/court-history/justices-since-1945/justices-place-2/
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+      - https://electionresults.sos.state.tx.us/results.html
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "Debra H. Lehrmann (June 21, 2010, to present): ... Elected in November 2010
+  # and re-elected in 2016 and 2022. Her current term ends December 31, 2028."
+  # (court history). Start computed.
+  - id: 8ab4dd64-f143-4e10-9e4b-f48331b590fd
+    office: supreme-court
+    seat: Place 3
+    name: Debra Lehrmann
+    party: Republican
+    took_office_on: 2010-06-21
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.txcourts.gov/supreme/about-the-court/court-history/justices-since-1945/justices-place-3/
+      - https://www.txcourts.gov/supreme/about-the-court/justices/justice-debra-lehrmann/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "John Devine (January 1, 2013, to present) Elected in November 2012 and
+  # re-elected in 2018 and 2024. His current term ends December 31, 2030."
+  # (court history). His own page says the term "expires on December 31, 2031",
+  # which does not fit a six-year term from 2025-01-01, so the history page is
+  # used (hand check). Start computed.
+  - id: 0f118157-dfa8-470a-99c6-4b919588ff21
+    office: supreme-court
+    seat: Place 4
+    name: John Devine
+    party: Republican
+    took_office_on: 2013-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.txcourts.gov/supreme/about-the-court/court-history/justices-since-1945/justices-place-4/
+      - https://www.txcourts.gov/supreme/about-the-court/justices/justice-john-phillip-devine/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "Rebeca Aizpuru Huddle (October 30, 2020, to present) Appointed by Gov.
+  # Abbott to replace Justice Green in 2020. Elected in 2022. Her current term
+  # ends December 31, 2028." (court history). Start computed.
+  - id: 4353c31b-98d8-40f0-a6db-e693c93599d1
+    office: supreme-court
+    seat: Place 5
+    name: Rebeca Aizpuru Huddle
+    party: Republican
+    took_office_on: 2020-10-30
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.txcourts.gov/supreme/about-the-court/court-history/justices-since-1945/justices-place-5/
+      - https://www.txcourts.gov/supreme/about-the-court/justices/justice-rebeca-aizpuru-huddle/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "Jane Bland (September 11, 2019, to present): ... Elected in 2020 and again
+  # in 2024. Her current term ends December 31, 2030." (court history). Start
+  # computed.
+  - id: 48e77353-a260-4bbb-859c-d1c5ab8f6018
+    office: supreme-court
+    seat: Place 6
+    name: Jane Bland
+    party: Republican
+    took_office_on: 2019-09-11
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.txcourts.gov/supreme/about-the-court/court-history/justices-since-1945/justices-place-6/
+      - https://www.txcourts.gov/supreme/about-the-court/justices/justice-jane-bland/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "October 24, 2025 ... Governor Greg Abbott appointed Kyle Hawkins as
+  # Justice, Place 7, ... for a term set to expire on December 31, 2026." His
+  # first day was not read (hand check), so took_office_on and began_on are left
+  # out. The Secretary of State's table still lists his predecessor, so party is
+  # from the results page: "REPUBLICAN | KYLE HAWKINS (I)". He was on the 2026
+  # ballot against Kristen Hawkins, a different person.
+  - id: 55688d8d-631b-42ad-b132-2882c7a7cf63
+    office: supreme-court
+    seat: Place 7
+    name: Kyle D. Hawkins
+    party: Republican
+    terms:
+      - ends_on: 2027-01-01
+    sources:
+      - https://gov.texas.gov/news/post/governor-abbott-appoints-hawkins-as-justice-of-the-supreme-court-of-texas
+      - https://www.txcourts.gov/supreme/about-the-court/justices/justice-kyle-d-hawkins/
+      - https://electionresults.sos.state.tx.us/results.html
+
+  # "J. Brett Busby (March 20, 2019, to present) ... Elected in November 2020.
+  # His current term ends December 31, 2026." (court history). Start computed.
+  # Name as the court's justices page writes it. On the 2026 ballot (candidate
+  # guide).
+  - id: ea7f9806-11c9-4df7-b796-a03dad4718d1
+    office: supreme-court
+    seat: Place 8
+    name: Brett Busby
+    party: Republican
+    took_office_on: 2019-03-20
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.txcourts.gov/supreme/about-the-court/court-history/justices-since-1945/justices-place-8/
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "Evan A. Young (November 10, 2021 to present) Appointed by Gov. Abbott to
+  # fill Justice Guzman's unexpired term in 2021. Elected in 2022. His current
+  # term expires December 31, 2028." (court history). Start computed.
+  - id: 81a9ebc8-5300-431e-81a9-9275664ee244
+    office: supreme-court
+    seat: Place 9
+    name: Evan A. Young
+    party: Republican
+    took_office_on: 2021-11-10
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.txcourts.gov/supreme/about-the-court/court-history/justices-since-1945/justices-place-9/
+      - https://www.txcourts.gov/supreme/about-the-court/justices/justice-evan-a-young/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # Court of Criminal Appeals. The judges' pages give the place and the
+  # election year but no term end, so every term below is computed from that
+  # year; where a page gives no year, the row says what was used.
+
+  # His court page gives no election year ("Presiding Judge David J. Schenck
+  # Place 1"). 2024 is inferred: the Secretary of State's table shows "2024" for
+  # him, as it does for Parker and Finley, whose pages say "elected ... in 2024".
+  # Joe approved this on 2026-12-07, with a hand check.
+  - id: a9edba1d-59dd-4241-b48f-e812ceb91f88
+    office: court-of-criminal-appeals
+    seat: Presiding Judge
+    name: David J. Schenck
+    party: Republican
+    took_office_on: 2025-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.txcourts.gov/cca/about-the-court/judges/presiding-judge-david-j-schenck/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "Place 2 Mary Lou Keel was elected to the Court in 2016." Current term from
+  # the Secretary of State's table, "2028" (hand check: her 2022 result).
+  - id: cb2e7b64-51f6-4fcb-8aab-1055f5d7b587
+    office: court-of-criminal-appeals
+    seat: Place 2
+    name: Mary Lou Keel
+    party: Republican
+    took_office_on: 2017-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.txcourts.gov/cca/about-the-court/judges/judge-mary-lou-keel/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "elected to the Texas Court of Criminal Appeals in 2014, and he began his
+  # term on January 1, 2015. He was reelected in 2020." His seat was on the 2026
+  # ballot ("Bert Richardson, Place 3", candidate guide); he was not a nominee.
+  - id: a93b603a-fd31-431a-8032-02dd63a2d228
+    office: court-of-criminal-appeals
+    seat: Place 3
+    name: Bert Richardson
+    party: Republican
+    took_office_on: 2015-01-01
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.txcourts.gov/cca/about-the-court/judges/judge-bert-richardson/
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "Judge Kevin Patrick Yeary was elected to the Texas Court of Criminal
+  # Appeals in 2014." Term end from the Secretary of State's table, "2026". Name
+  # as the court's judges page heads it. On the 2026 ballot.
+  - id: 294291d0-fb8c-4e8a-90f4-a901b222208c
+    office: court-of-criminal-appeals
+    seat: Place 4
+    name: Kevin Yeary
+    party: Republican
+    took_office_on: 2015-01-01
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.txcourts.gov/cca/about-the-court/judges/judge-kevin-yeary/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://electionresults.sos.state.tx.us/results.html
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "Place 5 Judge Scott Walker was elected to the Texas Court of Criminal
+  # Appeals in November of 2016." Current term from the Secretary of State's
+  # table, "2028" (hand check: his 2022 result).
+  - id: 901d16bb-7519-4793-88f1-0363440f717d
+    office: court-of-criminal-appeals
+    seat: Place 5
+    name: Scott Walker
+    party: Republican
+    took_office_on: 2017-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.txcourts.gov/cca/about-the-court/judges/judge-scott-walker/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "Place 6 Jesse McClure was appointed to the Court in 2020." The day was not
+  # read (hand check), so took_office_on is left out. Current term from the
+  # Secretary of State's table, "2028" (hand check: his 2022 result).
+  - id: d20446bd-5c0b-46b5-972e-5070eaa8cc14
+    office: court-of-criminal-appeals
+    seat: Place 6
+    name: Jesse F. McClure, III
+    party: Republican
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2029-01-01
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.txcourts.gov/cca/about-the-court/judges/judge-jesse-f-mcclure-iii/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "Place 7 Judge Gina G. Parker was elected to the Texas Court of Criminal
+  # Appeals in 2024."
+  - id: 38211ef0-3778-466f-9a68-f4159cc479f1
+    office: court-of-criminal-appeals
+    seat: Place 7
+    name: Gina G. Parker
+    party: Republican
+    took_office_on: 2025-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.txcourts.gov/cca/about-the-court/judges/judge-gina-g-parker/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "Place 8 Judge Lee Finley was elected to the Texas Court of Criminal Appeals
+  # in 2024." The Secretary of State's table misspells him "Lee Findley".
+  - id: 7ada3377-b8eb-402a-a7d2-5ac8b050e5f8
+    office: court-of-criminal-appeals
+    seat: Place 8
+    name: Lee Finley
+    party: Republican
+    took_office_on: 2025-01-01
+    terms:
+      - began_on: 2025-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.txcourts.gov/cca/about-the-court/judges/judge-lee-finley/
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # "Judge David Newell was elected to the Texas Court of Criminal Appeals on
+  # November 4, 2014." Term end from the Secretary of State's table, "2026". His
+  # seat was on the 2026 ballot ("David Newell, Place 9", candidate guide); he
+  # was not a nominee.
+  - id: 5e8f6009-eab1-4690-ac7a-c5ab1493e887
+    office: court-of-criminal-appeals
+    seat: Place 9
+    name: David Newell
+    party: Republican
+    took_office_on: 2015-01-01
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.txcourts.gov/cca/about-the-court/judges/judge-david-newell/
+      - https://www.sos.texas.gov/elections/candidates-guide-2026
+      - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
