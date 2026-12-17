@@ -254,12 +254,12 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### electionresults.sos.ca.gov (1 item)
 
-- [ ] **CA, Latest official count for every 2026 statewide race, then certified results** (added 2026-12-04, 2026-12-05)
+- [x] **CA, Latest official count for every 2026 statewide race, then certified results** (added 2026-12-04, 2026-12-05)
   - Open: <https://electionresults.sos.ca.gov/returns/governor> [bot challenge: only opens in a browser]
   - Also: <https://electionresults.sos.ca.gov/>
   - Look for: **Needed by 2026-12-11** (SOS certifies results by 2026-12-11). Read the latest statewide count for each executive race (and, after 2026-12-11, the certified Statement of Vote) to name the holders-elect. Also: Read the latest statewide YES/NO count for Groban and Evans, then the certified Statement of Vote.
   - We have now: No holder-elect listed; results pending certification (data/ca.yaml:20-23)
-  - Found: (Joe, 2026-12-08) Unofficial count "as of December 3, 2026, 5:07 p.m." (results pages say "Results will be certified by December 11, 2026"): leaders Becerra (Governor) 65.7%, Ma (Lt. Governor) 65.6%, Weber (SOS) 66.6%, Cohen (Controller) 65.6%, Kounalakis (Treasurer) 65.7%, Bonta (AG) 65.5%, Jane Kim (Insurance) 54.3%, Barrera (SPI) 59.0%; Evans 72.3% Yes, Groban 71.3% Yes. Waiting for the 2026-12-11 certification (Joe, 2026-12-08).
+  - Found: (Joe, 2026-12-17) Certified 2026-12-11: Becerra, Fiona Ma, Weber, Cohen, Kounalakis, Bonta, Jane Kim and Barrera won; Groban and Evans retained (Statement of Vote summary pages). (Joe, 2026-12-08) Unofficial count "as of December 3, 2026, 5:07 p.m." (results pages say "Results will be certified by December 11, 2026"): leaders Becerra (Governor) 65.7%, Ma (Lt. Governor) 65.6%, Weber (SOS) 66.6%, Cohen (Controller) 65.6%, Kounalakis (Treasurer) 65.7%, Bonta (AG) 65.5%, Jane Kim (Insurance) 54.3%, Barrera (SPI) 59.0%; Evans 72.3% Yes, Groban 71.3% Yes. Waiting for the 2026-12-11 certification (Joe, 2026-12-08).
 
 #### leginfo.legislature.ca.gov (1 item)
 
@@ -1328,11 +1328,11 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### results.saccounty.gov (1 item)
 
-- [ ] **CA, Sacramento County's final figures for the two retention contests** (added 2026-12-05)
+- [x] **CA, Sacramento County's final figures for the two retention contests** (added 2026-12-05)
   - Open: <https://results.saccounty.gov/results/public/sacramento-county-ca/elections/69> [drawn by script: only opens in a browser]
   - Look for: Confirm Sacramento's final figures: Groban YES 313,767 / NO 120,580, Evans YES 316,945 / NO 117,790.
   - We have now: Figures quoted from this page, read in a rendered page (data/ca.yaml:468-471, :497-499)
-  - Found:
+  - Found: (Joe, 2026-12-17) No longer needed: the certified statewide totals are in (Evans Yes 72.3%, Groban Yes 71.3%).
 
 ### CO (5 items)
 

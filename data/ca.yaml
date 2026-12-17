@@ -21,14 +21,21 @@
 # nonpartisan office." (Secretary of State, 2026-03-26:
 # https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-certifies-candidate-list-june-2-2026-primary-election)
 #
-# 2026 results are not certified yet: "The official certified results of the
-# election will be posted by December 11, 2026, at sos.ca.gov/elections."
-# (https://voterguide.sos.ca.gov/voter-info/election-results.htm) No
-# holder-elect is listed until then. The Secretary of State's results pages
-# (https://electionresults.sos.ca.gov/), as of 2026-12-03 5:07 p.m. and read
-# by hand by Joe on 2026-12-08, still say "Unofficial Election Results ...
-# Results will be certified by December 11, 2026": certification is pending
-# on 2026-12-11, and holders-elect are added after it.
+# 2026 results: certified on 2026-12-11. The Secretary of State's release of
+# that day, PR26-148 (read 2026-12-17): "California Secretary of State
+# Shirley N. Weber, Ph.D. has certified the results of the California
+# November 3, 2026, General Election"
+# (https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election).
+# The signed certificate: "I, Shirley N. Weber, Ph.D., Secretary of State of
+# the State of California, hereby certify: That the following is a full,
+# true, and correct statement of the result of the official canvass of the
+# returns of the November 3, 2026, General Election. ... this 11th day of
+# December 2026." (https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf).
+# The winners' votes are from the "NOVEMBER 3, 2026, GENERAL ELECTION
+# STATEMENT OF VOTE SUMMARY PAGES" (https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf).
+# Both PDFs sit on a host whose robots.txt answers HTTP 403, so Joe saved them
+# by hand on 2026-12-17; both are linked from
+# https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/general-election-november-3-2026/statement-vote.
 #
 # Term limits (same guide, confirmed by hand by Joe on 2026-12-08):
 # executive officers "May not serve in the same office for more than two
@@ -41,9 +48,13 @@
 state: CA
 
 offices:
-  # Guide: "Governor, Lt. Governor | 4 years | Jan. 4, 2027". Open States
-  # lists the current Governor, Lieutenant Governor, Secretary of State and
-  # Attorney General (checked 2026-12-04).
+  # Guide: "Governor, Lt. Governor | 4 years | Jan. 4, 2027".
+  #
+  # Curated from 2026-12-17: Open States ends its Governor, Lieutenant
+  # Governor, Secretary of State and Attorney General on 2027-01-04 and lists
+  # no one after them (https://github.com/openstates/people/tree/main/data/ca/executive,
+  # checked 2026-12-17), so both the current and the next terms are listed
+  # below.
   - slug: governor
     title: Governor
     category: statewide
@@ -51,7 +62,7 @@ offices:
     ballot: top-two
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       # Duty sources reordered and added 2026-12-09 for DoPolitics, which writes the description from these pages in the order listed (powers first, election evidence last). Joe rejected the earlier draft as almost all clemency.
       # The constitution's legislative article, as the Assembly Chief Clerk publishes it for the 2017-18 session (https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/ARTICLE_IV_Session_2017-18.pdf, read 2026-12-09; the current text on leginfo.legislature.ca.gov is closed, robots.txt HTTP 403). It sets the Governor's legislative powers: "Each bill passed by the Legislature shall be presented to the Governor. It becomes a statute if it is signed by the Governor. The Governor may veto it" (Art. IV, Sec. 10(a)); "Within the first 10 days of each calendar year, the Governor shall submit to the Legislature, with an explanatory message, a budget for the ensuing fiscal year" (Sec. 12(a)).
@@ -78,7 +89,7 @@ offices:
     ballot: top-two
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
       - https://ltg.ca.gov/
@@ -97,7 +108,7 @@ offices:
     ballot: top-two
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
       # Duty sources added 2026-12-05 for DoPolitics: the Department of Finance's enacted-budget chapter (chief elections officer; business filings); no sos.ca.gov page is added.
@@ -115,7 +126,7 @@ offices:
     ballot: top-two
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
       - https://oag.ca.gov/
@@ -356,13 +367,144 @@ offices:
 
 holders:
   # Every current term ends 2027-01-04, when the next begins (guide,
-  # confirmed by hand by Joe on 2026-12-08; quoted at the top). The
-  # dates these holders took office and began their terms are not on an
-  # official page read yet (hand checks). Party preferences for Cohen, Ma and
-  # Lara: the Secretary of State's "November 8, 2022, General Election
-  # STATEMENT OF VOTE SUMMARY PAGES" (https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf), read by hand by Joe on 2026-12-08
-  # (quoted under each). "DEM" is written "Democrat", as for every other
-  # curated holder.
+  # confirmed by hand by Joe on 2026-12-08; quoted at the top). The next
+  # terms end 2031-01-06, computed from the guide's four years and its
+  # first-Monday start; the same guide's section 5 prints "Jan. 6, 2031" as a
+  # term end. The next election, 2030-11-05, is computed from the four-year
+  # cycle. A holder who won the office in both 2022 and 2026 has no
+  # next_election: executive officers "May not serve in the same office for
+  # more than two terms" (guide). The day each current term began is left out
+  # where no official page read gives it; took_office_on is given where one
+  # does. Parties of the current holders: the Secretary of State's "November 8,
+  # 2022, General Election STATEMENT OF VOTE SUMMARY PAGES"
+  # (https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf),
+  # read by hand by Joe on 2026-12-08 (quoted under each). Parties and votes
+  # of the 2026 winners: the certified 2026 summary pages (see the top).
+  # "DEM" is written "Democrat", as for every other curated holder.
+
+  # First day: "In his first act as California's 40th Governor" (release of
+  # 2019-01-07, read 2026-12-17). 2022: "Gavin Newsom*, DEM 6,470,104 59.2%".
+  # Term-limited, and not on the 2026 ballot. Id from his Open States file.
+  - id: 19e0dbe3-0e2d-4dec-b5dd-c34618cdc2c3
+    office: governor
+    name: Gavin Newsom
+    party: Democrat
+    took_office_on: 2019-01-07
+    terms:
+      - ends_on: 2027-01-04
+    # "Download a high-res portrait of the Governor here." on
+    # https://www.gov.ca.gov/about/ (read 2026-12-06); the link and the page's
+    # <img src> are this file. No caption or credit (alt="").
+    photo:
+      url: https://www.gov.ca.gov/wp-content/uploads/2026/03/OFFICIAL-PORTRAIT.jpg
+      page: https://www.gov.ca.gov/about/
+    sources:
+      - https://www.gov.ca.gov/about/
+      - https://www.gov.ca.gov/2019/01/07/first-acts-as-governor/
+      - https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+  # Elected 2026: "Governor ... Xavier Becerra, DEM 8,746,867 65.7%; Steve
+  # Hilton, REP 4,574,419 34.3%". Not in Open States (all of its people files
+  # searched by name, 2026-12-17), so the id was minted 2026-12-17.
+  - id: f7725bc3-4990-4fc8-9a69-ffe389a83d59
+    office: governor
+    name: Xavier Becerra
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf
+      - https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+  # "Ambassador Eleni Kounalakis was sworn in as the 50th Lieutenant Governor
+  # of California by Governor Gavin Newsom on January 7th, 2019." (her office's
+  # page, read 2026-12-17). 2022: "Eleni Kounalakis*, DEM 6,418,119 59.7%".
+  # Elected Treasurer in 2026 (below). Id from her Open States file.
+  - id: 113aeeca-7bac-4407-8ec3-bceab97680e5
+    office: lieutenant-governor
+    name: Eleni Kounalakis
+    party: Democrat
+    took_office_on: 2019-01-07
+    terms:
+      - ends_on: 2027-01-04
+    sources:
+      - https://ltg.ca.gov/about/
+      - https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+  # Elected 2026: "Lieutenant Governor ... Fiona Ma, DEM 8,612,045 65.6%;
+  # Gloria Romero, REP 4,521,665 34.4%". Named as the certified results print
+  # her. She is the current Treasurer (below), so the id is the same.
+  - id: 917e9318-dce2-4a5e-ba5e-0e464bc5ff55
+    office: lieutenant-governor
+    name: Fiona Ma
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf
+      - https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+  # "nominated to serve as California Secretary of State by Governor Gavin
+  # Newsom on December 22, 2020 and sworn into office on January 29, 2021.
+  # Voters elected her for a full term on November 8, 2022." (her office's
+  # page, read 2026-12-17). Re-elected 2026: "Shirley N. Weber*, DEM 8,735,096
+  # 66.6%; Donald P. (Don) Wagner, REP 4,381,371 33.4%". Her second elected
+  # term, so no next election. Id from her Open States file.
+  - id: c8e67d27-47c2-4565-8e29-79bc78ae9495
+    office: secretary-of-state
+    name: Shirley N. Weber
+    party: Democrat
+    took_office_on: 2021-01-29
+    terms:
+      - ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    sources:
+      - https://www.sos.ca.gov/administration/about/
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf
+      - https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+  # "Bonta was sworn in on April 23, 2021" (his office's page, read
+  # 2026-12-17). 2022: "Rob Bonta, DEM 6,339,441 59.1%". Re-elected 2026: "Rob
+  # Bonta*, DEM 8,584,431 65.5%; Michael E. Gates, REP 4,518,548 34.5%". His
+  # second elected term, so no next election. Id from his Open States file.
+  - id: 1529b892-b3da-4958-bb3a-5bf04d7b5e0c
+    office: attorney-general
+    name: Rob Bonta
+    party: Democrat
+    took_office_on: 2021-04-23
+    terms:
+      - ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    # "Download high-resolution photo." on https://oag.ca.gov/about (read
+    # 2026-12-06); the link and the page's <img src> (alt "Attorney General
+    # Rob Bonta") are this file. No credit.
+    photo:
+      url: https://oag.ca.gov/sites/default/files/media/ag-bonta-official-2.jpg
+      page: https://oag.ca.gov/about
+    sources:
+      - https://oag.ca.gov/about
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf
+      - https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
 
   # "Malia M. Cohen State Controller and Chair, Franchise Tax Board. State
   # Controller Malia M. Cohen was elected in November 2022"
@@ -372,17 +514,25 @@ holders:
     name: Malia M. Cohen
     # "Controller ... Malia M. Cohen, DEM 5,936,856 55.3%" (2022 Statement of Vote).
     party: Democrat
+    # Re-elected 2026: "Malia M. Cohen*, DEM 8,557,753 65.6%; Herb W Morgan,
+    # REP 4,490,611 34.4%". Her second term, so no next election.
     terms:
       - ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
     sources:
       - https://www.ftb.ca.gov/about-ftb/bios/Controller.html
       - https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf
 
-  # treasurer.ca.gov writes her name "Treasurer Fiona Ma, CPA".
+  # treasurer.ca.gov writes her name "Treasurer Fiona Ma, CPA". Written here
+  # as the certified 2022 and 2026 results print it, "Fiona Ma", since she is
+  # also the Lieutenant Governor-elect (above) and one person has one name.
   - id: 917e9318-dce2-4a5e-ba5e-0e464bc5ff55
     office: treasurer
-    name: Fiona Ma, CPA
+    name: Fiona Ma
     # "Treasurer ... Fiona Ma*, DEM 6,287,076 58.8%" (2022 Statement of Vote).
     party: Democrat
     terms:
@@ -390,6 +540,25 @@ holders:
     sources:
       - https://www.treasurer.ca.gov/
       - https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+  # Elected 2026: "Treasurer ... Eleni Kounalakis, DEM 8,572,389 65.7%;
+  # Jennifer Hawks, REP 4,468,346 34.3%". She is the current Lieutenant
+  # Governor (above), so the id is the same.
+  - id: 113aeeca-7bac-4407-8ec3-bceab97680e5
+    office: treasurer
+    name: Eleni Kounalakis
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf
+      - https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
 
   # "Ricardo Lara is California's 8th Insurance Commissioner since voters
@@ -414,6 +583,25 @@ holders:
       - https://elections.cdn.sos.ca.gov/sov/2022-general/sov/06-summary.pdf
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
 
+  # Elected 2026: "Insurance Commissioner ... Jane Kim, DEM 6,202,510 54.3%;
+  # Ben Allen, DEM 5,210,187 45.7%". Not in Open States (searched by name,
+  # 2026-12-17), so the id was minted 2026-12-17.
+  - id: 47e667ab-6137-4695-ae56-b4f64b1ef833
+    office: insurance-commissioner
+    name: Jane Kim
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf
+      - https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
   # cde.ca.gov: "State Superintendent Tony Thurmond".
   - id: 9d883430-8c56-438f-bd8a-7c6eb5c34092
     office: superintendent-of-public-instruction
@@ -422,6 +610,25 @@ holders:
       - ends_on: 2027-01-04
     sources:
       - https://www.cde.ca.gov/
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
+
+  # Elected 2026: "Superintendent of Public Instruction ... Richard Barrera, NP
+  # 6,637,513 59.0%; Sonja Shaw, NP 4,605,847 41.0%". No party: the office is
+  # nonpartisan (see the top). Not in Open States (searched by name,
+  # 2026-12-17), so the id was minted 2026-12-17.
+  - id: f9e1d1d5-b14c-473f-8096-48291fe32494
+    office: superintendent-of-public-instruction
+    name: Richard Barrera
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf
+      - https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf
 
   # Supreme Court (pass 2): six sitting justices and one vacant seat. The
@@ -435,8 +642,7 @@ holders:
   # State's 2026 election guide, section 5 (read by hand by Joe on
   # 2026-12-08; see the office). Term ends and next elections are that
   # table's "Term Ends" and "Up for Election" dates; a current term's start
-  # is left out where no page states it. Groban and Evans get no term end
-  # yet (see their rows). No party: the ballot is nonpartisan (see the
+  # is left out where no page states it. No party: the ballot is nonpartisan (see the
   # office).
   # Ids: Open States lists no justice in data/ca (executive or retired;
   # checked 2026-12-05; "Carol-Liu-..." and "Noreen-Evans-..." in retired/
@@ -540,34 +746,29 @@ holders:
   # 2019." (his court page). Section 5 (read by hand by Joe on 2026-12-08):
   # "AJ Joshua Groban Nov. 3, 2026 Jan. 4, 2027 Jan. 3, 2019", so
   # took_office_on is that oath date.
-  # 2026: on the 2026-11-03 retention ballot. The statewide result is
-  # pending: "The Secretary of State will certify results on December 11,
-  # 2026." (SOS general election page); the results pages still read
-  # "Unofficial" (see the top). The only official count read is partial,
-  # Sacramento County's final results, not statewide: "Associate Justice of
-  # the Supreme Court (Groban) ... YES 72.24% 313,767 NO 27.76% 120,580"
-  # (page headed "OFFICIAL RESULTS", "FINAL", "Last Updated Wednesday,
-  # December 2, 2026 at 1:19:38 PM").
+  # 2026: retained, certified 2026-12-11: "Supreme Court Associate Justice
+  # ... Joshua Groban Yes 7,375,642 71.3% No 2,969,651 28.7%" (certified
+  # summary pages, p. 12; see the top).
   # Section 5 shows he ran for a full 12-year term: his term ends 2027-01-04,
   # right after the 2026 election ("If this election coincides with the
   # expiration of their term, the election will be for a full term of twelve
-  # years"). To be added after certification (Joe is waiting for
-  # 2026-12-11): end the current term 2027-01-04 and, if retained, add the
-  # term 2027-01-04 to 2039-01-03 (computed from the "Monday after January
-  # 1" pattern; 2039-01-01 is a Saturday), with a next_election only if an
-  # official page states one. Until then the current term has no ends_on,
-  # so he stays listed past 2027-01-04.
-  # (Joe approved this call on 2026-12-05: no ends_on while certification is pending.)
+  # years"). The new term, 2027-01-04 to 2039-01-03, is computed from those
+  # twelve years and the "Monday after January 1" pattern (2039-01-01 is a
+  # Saturday). No next_election: no official page states one.
   - id: a2511433-31cb-46b7-9d2e-06e84daff62d
     office: supreme-court
     name: Joshua P. Groban
     took_office_on: 2019-01-03
+    terms:
+      - ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2039-01-03
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf
       - https://supreme.courts.ca.gov/about-court/justices-court/associate-justice-joshua-p-groban
       - https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices
-      - https://results.saccounty.gov/results/public/sacramento-county-ca/elections/69
-      - https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf
 
   # "Kelli M. Evans January 2023-Present" (court's list): month only, so no
   # took_office_on. Appointed to the seat Guerrero left: "The Governor also
@@ -581,31 +782,28 @@ holders:
   # Justice on 2023-01-02, above), and the court's list starts her in
   # January 2023, so it is not her first day serving (doubt for a
   # reviewer).
-  # 2026: on the 2026-11-03 retention ballot. The statewide result is
-  # pending (Secretary of State certifies 2026-12-11; the results pages
-  # still read "Unofficial", see the top). Partial official count,
-  # Sacramento County's final results, not statewide: "Associate Justice of
-  # the Supreme Court (Evans) ... YES 72.91% 316,945 NO 27.09% 117,790"
-  # ("OFFICIAL RESULTS", "FINAL").
+  # 2026: retained, certified 2026-12-11: "Supreme Court Associate Justice
+  # ... Kelli M. Evans Yes 7,472,442 72.3% No 2,865,441 27.7%" (certified
+  # summary pages, p. 12; see the top).
   # Section 5 shows she ran for a full 12-year term, not the rest of a
   # predecessor's: her term ends 2027-01-04, right after the 2026 election,
   # and "If this election coincides with the expiration of their term, the
-  # election will be for a full term of twelve years". To be added after
-  # certification (Joe is waiting for 2026-12-11): end the current term
-  # 2027-01-04 and, if retained, add the term 2027-01-04 to 2039-01-03
-  # (computed as for Groban), with a next_election only if an official page
-  # states one. Until then the current term has no ends_on, so she stays
-  # listed past 2027-01-04.
-  # (Joe approved this call on 2026-12-05: no ends_on while certification is pending.)
+  # election will be for a full term of twelve years". The new term,
+  # 2027-01-04 to 2039-01-03, is computed as for Groban. No next_election: no
+  # official page states one.
   - id: 8b8e5532-2cff-405b-853e-e314e124e50a
     office: supreme-court
     name: Kelli M. Evans
+    terms:
+      - ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2039-01-03
     sources:
       - https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf
       - https://supreme.courts.ca.gov/about-court/justices-court/past-present-justices
       - https://www.gov.ca.gov/2022/08/10/governor-newsom-announces-historic-supreme-court-nominations/
-      - https://results.saccounty.gov/results/public/sacramento-county-ca/elections/69
-      - https://www.sos.ca.gov/elections/upcoming-elections/general-election-november-3-2026
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.pdf
+      - https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf
 
   # Vacant seat, no row: "With the high court having a temporarily vacant
   # seat following the October 2025 retirement of Justice Martin Jenkins, 42
@@ -627,32 +825,41 @@ holders:
   # Darrell-Steinberg-9a11af5e-84e1-445b-b1db-5f9a431e9dc2.yml and
   # Darrell-Steinberg-b16c60c3-a356-48c5-88b9-29adaa61cabf.yml (pick one).
 
-# Photos: official portraits of people whose office's holders come from
-# Open States, keyed by office and Open States person id; each image file's
-# host is listed in photo_terms below for the office. Facts and ids from
-# research/incoming/photos-pilot-followup.md, read 2026-12-06.
-photos:
-  # "Download a high-res portrait of the Governor here." on
-  # https://www.gov.ca.gov/about/ (read 2026-12-06); the link and the page's
-  # <img src> are this file (the srcset also lists 980x1469 and 480x720
-  # copies). No caption or credit (alt="").
+# Official contacts for the four offices whose holders came from Open States
+# until 2026-12-17. A curated office gets no contact updates from Open States,
+# and a new holder would have none, so each office's own main number and site
+# are given here, for whoever holds it. All read 2026-12-17.
+contacts:
+  # "1021 O Street, Suite 9000 Sacramento, CA 95814 Phone (916) 445-2841".
   - office: governor
-    person: ocd-person/19e0dbe3-0e2d-4dec-b5dd-c34618cdc2c3
-    url: https://www.gov.ca.gov/wp-content/uploads/2026/03/OFFICIAL-PORTRAIT.jpg
-    page: https://www.gov.ca.gov/about/
-  # "Download high-resolution photo." on https://oag.ca.gov/about (read
-  # 2026-12-06); the link and the page's <img src> (alt "Attorney General Rob
-  # Bonta") are this file, written relative in the source. No credit.
+    phone: (916) 445-2841
+    website: https://www.gov.ca.gov/
+    sources:
+      - https://www.gov.ca.gov/contact/
+  # "1021 O Street, Suite 8730 Sacramento, CA 95814 Phone: (916) 445-8994".
+  - office: lieutenant-governor
+    phone: (916) 445-8994
+    website: https://ltg.ca.gov/
+    sources:
+      - https://ltg.ca.gov/contact/
+  # "1500 11th Street Sacramento, California 95814 Office: (916) 653-6814".
+  - office: secretary-of-state
+    phone: (916) 653-6814
+    website: https://www.sos.ca.gov/
+    sources:
+      - https://www.sos.ca.gov/administration/about/
+  # "For questions regarding the Department of Justice contact Public Inquiry
+  # Unit Voice: (916) 210-6276".
   - office: attorney-general
-    person: ocd-person/1529b892-b3da-4958-bb3a-5bf04d7b5e0c
-    url: https://oag.ca.gov/sites/default/files/media/ag-bonta-official-2.jpg
-    page: https://oag.ca.gov/about
+    phone: (916) 210-6276
+    website: https://oag.ca.gov/
+    sources:
+      - https://oag.ca.gov/contact
 
 # Photo terms (DP-9): the official sites whose own terms let a public
 # website show their officeholder photos. A holder's photo counts only when
 # its image file sits on a host listed here for the holder's office. With
-# covers_all_photos false, only the photo entries on holder rows and in
-# `photos` above count.
+# covers_all_photos false, only the photo entries on holder rows count.
 # Facts from research/incoming/photos-pilot-followup.md (which supersedes
 # photos-ca.md where they differ), all read 2026-12-06. Joe approved every
 # entry on 2026-12-06.
@@ -663,12 +870,8 @@ photo_terms:
   # web site not owned or created by the State, you must seek permission
   # directly from the owning (or holding) sources." So covers_all_photos is
   # false. "as permitted by law" is read as a hedge, not a noncommercial
-  # limit; nothing forbids altering; credit is not mentioned.
-  # The governor's holders come from Open States, so Newsom's portrait
-  # (https://www.gov.ca.gov/wp-content/uploads/2026/03/OFFICIAL-PORTRAIT.jpg,
-  # "Download a high-res portrait of the Governor here." on
-  # https://www.gov.ca.gov/about/) is listed in `photos` above (Joe,
-  # 2026-12-06).
+  # limit; nothing forbids altering; credit is not mentioned. Newsom's
+  # portrait is on his holder row (Joe, 2026-12-06).
   - hosts:
       - www.gov.ca.gov
     offices:
@@ -685,8 +888,8 @@ photo_terms:
   # web site not owned or created by the State, you must seek permission
   # directly from the owning (or holding) sources." So covers_all_photos is
   # false. The office offers no official portrait (the about page shows a
-  # bill-signing photo; https://ltg.ca.gov/about/, read 2026-12-06), and its
-  # holders come from Open States, so no photo is recorded.
+  # bill-signing photo; https://ltg.ca.gov/about/, read 2026-12-06), so no
+  # photo is recorded.
   - hosts:
       - ltg.ca.gov
     offices:
@@ -703,10 +906,7 @@ photo_terms:
   # website not owned or created by the Department, you must seek permission
   # directly from the owning (or holding) sources." So covers_all_photos is
   # false. The first sentence of the grant has no subject on the page.
-  # The attorney general's holders come from Open States, so Bonta's
-  # portrait (https://oag.ca.gov/sites/default/files/media/ag-bonta-official-2.jpg,
-  # "Download high-resolution photo." on https://oag.ca.gov/about) is listed
-  # in `photos` above (Joe, 2026-12-06).
+  # Bonta's portrait is on his holder row (Joe, 2026-12-06).
   - hosts:
       - oag.ca.gov
     offices:
@@ -742,7 +942,7 @@ openstates_overrides:
   # https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf).
   # No changed seat had a 2025-26 special election (https://www.sos.ca.gov/elections/prior-elections/special-elections),
   # so every since is 2026-12-07, computed from that rule. Open States had no data/ca person change since 2026-11-05.
-  # Sworn in per the chamber rosters; state certification is due 2026-12-11 (hand check). Contacts are the
+  # Sworn in per the chamber rosters; certified 2026-12-11 (see the top). Contacts are the
   # Capitol office only: member websites (asmdc.org, asmrc.org, sdNN.senate.ca.gov) are caucus sites and left out.
   - office: state-house
     district: "3"
@@ -1088,6 +1288,8 @@ openstates_overrides:
         quote: "MEMBERS OF THE ASSEMBLY 1021 O STREET SUITE AND PHONE LISTING (Tentative; December 7, 2026) ... 5240 319-2074"
         read_on: 2026-12-07
   # AD32: no official page gives the reason; Stan Ellis's term (2025 special) ended 2026-12-07, so vacant from then at the latest (hand check).
+  # David Couch won the seat ("David Couch, REP 129,916 100.0%", certified 2026 summary pages, p. 10), and Open States lists him from 2026-12-07,
+  # but the Assembly's page still read "Member Vacant District: 32 Party: Vacant" on 2026-12-17, so the seat stays vacant here until it names him.
   - office: state-house
     district: "32"
     kind: vacant
