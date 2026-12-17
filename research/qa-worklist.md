@@ -745,20 +745,20 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### nyenr.elections.ny.gov (1 item)
 
-- [ ] **NY, Latest official statewide 2026 count for the four statewide offices** (added 2026-12-04)
+- [x] **NY, Latest official statewide 2026 count for the four statewide offices** (added 2026-12-04)
   - Open: <https://nyenr.elections.ny.gov/> [bot challenge: only opens in a browser]
   - Look for: **Needed by 2027-01-01** (new terms begin 2027-01-01). Read the statewide count for Governor/Lt. Governor, Comptroller and Attorney General to fill the holders-elect.
   - We have now: NYC-only counts; no holder-elect (data/ny.yaml:145-154, :259-261, :347-349)
-  - Found:
+  - Found: (Joe, 2026-12-17) Certified 2026-12-09: Hochul/Adams 3,795,641, DiNapoli 4,021,252 and James 3,774,469 votes won.
 
 #### www.elections.ny.gov (1 item)
 
-- [ ] **NY, State Board of Canvassers' certification of the 2026 statewide results** (added 2026-12-04)
+- [x] **NY, State Board of Canvassers' certification of the 2026 statewide results** (added 2026-12-04)
   - Open: <https://www.elections.ny.gov/> [bot challenge: only opens in a browser]
   - Also: <https://elections.ny.gov/>
   - Look for: **Needed by 2026-12-15** (Election Law 9-216(2) deadline). Find the certification: date, statewide totals per party line for Governor/Lt. Governor, Comptroller and Attorney General, and the persons determined elected.
   - We have now: No 2026 winner or new term; NYC-only certified counts in comments (data/ny.yaml:21-35, :149-154)
-  - Found:
+  - Found: (Joe, 2026-12-17) Certified 2026-12-09: Hochul/Adams 3,795,641, DiNapoli 4,021,252 and James 3,774,469 votes won.
 
 ### OH (3 items)
 
