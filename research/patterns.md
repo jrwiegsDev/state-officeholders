@@ -569,7 +569,10 @@ What researching each state has taught so far: where facts are found, how sites 
 - **Georgia's general-election feed has every legislative contest, some with Spanish suffixes.** The 2026 general's `/data` (1.3 MB) has all 236 legislative contests with "(I)" incumbents; Gwinnett's carry "State Senate - District 5/ Senador Estatal del Distrito 5", so match the English title by prefix. (GA, 2026-12-07)
 - **Court News Ohio dates a legislator's move to the bench.** courtnewsohio.gov (open robots.txt) reported "Sen. Nathan Manning Appointed to Court of Appeals" (July 31, 2026) with his court start, a "no later than" date for the Senate vacancy while the Senate's pages are closed. (OH, 2026-12-07)
 - **Kansas official vote totals follow one URL pattern across years.** `https://sos.ks.gov/elections/<yy>elec/<yyyy>-General-Election-Official-Vote-Totals.pdf` answered for 2024 and 2026, with a text layer, "Kansas Senate N" / "Kansas House of Representatives N" headings and "D-"/"R-" prefixes, so legislative winners can be checked district by district while the Legislature's site is closed. (KS, 2026-12-07)
-
+- **The Texas Supreme Court's per-seat history pages give exact service dates and term ends.** `txcourts.gov/supreme/about-the-court/court-history/justices-since-1945/justices-place-N/` (and `/chief-justices/`) list every holder since 1945, such as "(June 21, 2010, to present)" and "Her current term ends December 31, 2028." They can lag an appointment by a year. (TX)
+- **A court's order lists date a change of justice.** The Texas Supreme Court's orders name "Justice Sullivan" on 2026-12-04 and "(Justice Kelly not participating)" on 2026-12-11, though no page announced her oath. (TX)
+- **The Texas candidate guide names each seat's incumbent and flags unexpired terms,** such as "James Sullivan, Place 2 (unexpired term)". (TX)
+- **The Railroad Commission's "List of Commissioners, past through present" gives each first day.** (TX)
 
 ### Photo terms
 
@@ -1016,7 +1019,7 @@ What the photo-rights pass (2026-12-06) found about where a state says whether i
 - **Mississippi's House roster PDF is stale and scanned; the Senate's is current.** h_roster.pdf Last-Modified 2026-07-20, no text layer; s_roster.pdf "Updated November 17, 2026". (MS, 2026-12-07)
 - **Ohio's LSC publishes no member roster.** www.lsc.ohio.gov links its guidebook, Members Briefs and Ohio Facts, but no list of sitting members, so it cannot stand in for the closed chamber rosters. (OH, 2026-12-07)
 - **The Kansas Register showed no legislative appointments in the one issue checked** (2025-07-10, Issue 28: its Executive Branch folder held only Attorney General opinions). Vacancy appointments don't seem to be published there; one issue is thin evidence. (KS, 2026-12-07)
-
+- **Crawl limits behind a `#` are not in force.** txcourts.gov's robots.txt has `# Crawl-delay: 720` and `# Visit-time: 1200-0100`, both commented out. (TX)
 
 ## Edge cases the data has to capture
 
@@ -1612,3 +1615,6 @@ What the photo-rights pass (2026-12-06) found about where a state says whether i
 - **A legislator who takes a state job vacates the seat without a resignation on record.** Missouri's SD18 is vacant "no later than" the day O'Laughlin's state appointment took effect (Art. III, Sec. 12); the override says so in its comment. (MO, 2026-12-07)
 - **A House seat with only write-ins on the ballot.** Tennessee House 93 had no candidate in 2026, and the interim appointee was not among the write-ins, so the seat changed on election day with the winner unconfirmed. (TN, 2026-12-07)
 - **Open States can end a re-elected member at the term's end.** It carried Utah's Nelson Abbott with `end_date: 2027-01-01` while other members have none; a re-elected member with an end_date needs a new role, or an override, once the new term starts. (UT, 2026-12-07)
+- **The winner of an unexpired term can take the seat before January.** Chari L. Kelly won the rest of Texas Supreme Court Place 2 on 2026-11-03 and was serving by 2026-12-11, while full-term winners wait for January 1. Read the body's own member page again on the day a PR is made. (TX)
+- **Opponents with the same surname.** Texas Supreme Court Place 7 in 2026 was Kyle Hawkins, the incumbent, against Kristen Hawkins. Never match a person on last name and seat alone. (TX)
+- **A commission chair chosen by the commissioners, changing mid-term.** Texas Railroad Commission: Wright from 2025-06-17, Craddick from 2026-08-18. A note, not a seat. (TX)
