@@ -196,26 +196,25 @@ offices:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
 
 holders:
-  # The 2026 counts below are from the Secretary of State's plain-HTML
-  # results page, https://electionresults.sos.state.tx.us/results.html
-  # ("2026 NOVEMBER GENERAL ELECTION (Updated 11/04/2026 04:59 PM)"), read
-  # 2026-12-04 and again 2026-12-05. (Its election-night site on
-  # goelect.txelections.civixapps.com, read 2026-12-04, is no longer cited:
-  # the 2026-12-05 robots.txt rule closed that host.)
-  # The Secretary of State: "All election night results are unofficial."
-  # Write-ins are left out. No winner is listed until certified, so each
-  # office shows no one once its term ends.
+  # 2026 results: the Secretary of State's "Official Canvass Report 2026
+  # NOVEMBER GENERAL ELECTION November 03, 2026", printed "12/02/2026 09:21 AM"
+  # (the statewide offices are on its pages 7 to 10). Joe saved it by hand on
+  # 2026-12-17 from https://goelect.txelections.civixapps.com/ivis-enr-ui/races,
+  # which the Secretary of State's research page calls "Live election-night
+  # returns and official canvassed results."
+  # (https://www.sos.texas.gov/elections/research-election-data); tools may not
+  # read it (robots.txt `User-agent: Claude-Web` / `Disallow: /`). The state
+  # canvass had to be held by 2026-12-07 (Advisory 2026-28). The report prints
+  # no date for the canvass itself.
+  #
+  # The winners below for every office but Governor and Lieutenant Governor rest
+  # on it. Their terms begin 2027-01-01 (Gov't Code 601.003(a), quoted at the
+  # Attorney General). Ends and next elections are computed from each office's
+  # term length and the November election rule: 2030-11-05 for four-year terms,
+  # 2032-11-02 for six-year terms. "DEM" is written "Democrat". The report
+  # prints names in capitals, so the mixed-case spellings are a hand check.
 
-  # Attorney General. The 2026 result is not yet certified. Latest official
-  # count, unofficial, Nov 4 2026: "ATTORNEY GENERAL Polling Locations
-  # Reporting: 100% ... REPUBLICAN MAYES MIDDLETON 4,502,442 DEMOCRATIC
-  # NATHAN JOHNSON 5,133,629 LIBERTARIAN TOM OXFORD 165,550"
-  # (https://electionresults.sos.state.tx.us/results.html, read 2026-12-05). The
-  # Governor canvasses this office (Election Code 67.010(a)); Advisory 2026-28:
-  # the state canvass "must be held no earlier than ... (Saturday, November
-  # 21, 2026) and no later than ... (Monday, December 7, 2026)". No canvass
-  # notice or result was posted on 2026-12-04, so certification is expected
-  # by 2026-12-07.
+  # Attorney General.
 
   # journals.house.texas.gov is not cited: it is under house.texas.gov, whose
   # robots.txt has `User-agent: Claude-Web` / `Disallow: /`, so it is closed
@@ -243,16 +242,33 @@ holders:
       # statutes.capitol.texas.gov serves an empty app page to plain fetches; the same text reads on tcss.legis.texas.gov (checked 2026-12-05).
       - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
 
-  # Governor. The 2026 result is not yet certified. Latest official count,
-  # unofficial, Nov 4 2026: Greg Abbott (incumbent, Republican) 4,524,527,
-  # Gina Hinojosa (Democratic) 5,230,789, Pat Dixon (Libertarian) 148,078
-  # (https://electionresults.sos.state.tx.us/results.html, read 2026-12-05). The
-  # Legislature canvasses this office (Election Code 67.011(a)), and the
-  # Speaker "shall, during the first week of the session of the Legislature,
-  # open and publish them in the presence of both Houses" (Const. Art. IV,
-  # Sec. 3). The 90th Legislature convenes 2027-01-12 (computed from Gov't
-  # Code 301.001, quoted below), so certification is expected in the week
-  # from 2027-01-12, not before.
+  # Elected 2026: "ATTORNEY GENERAL ... NATHAN JOHNSON DEM 5,154,152 52.40 %";
+  # "MAYES MIDDLETON REP 4,516,516 45.91 %" (canvass report). Id from Open
+  # States' data/tx/legislature (Nathan-Johnson-...yml), Senate District 16; no
+  # official page read says they are the same person (hand check; lead: KUT,
+  # 2026-11-04). His Senate seat was not on the 2026 ballot.
+  - id: dee454b1-6da0-4b1b-a232-033e7de8551f
+    office: attorney-general
+    name: Nathan Johnson
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
+
+  # Governor. No successor is listed yet. The canvass report counts this office
+  # too: "GREG ABBOTT (I) REP 4,540,462 45.65 %", "GINA HINOJOSA DEM 5,253,023
+  # 52.81 %", but the Legislature, not the Governor, canvasses it (Election Code
+  # 67.011(a)), and the Speaker "shall, during the first week of the session of
+  # the Legislature, open and publish them in the presence of both Houses"
+  # (Const. Art. IV, Sec. 3). The 90th Legislature convenes 2027-01-12 (computed
+  # from Gov't Code 301.001, quoted below), so the winner is added in that week.
 
   # Texas State Library: "Abbott was elected governor in the 2014 election.
   # He assumed office on January 20, 2015."
@@ -286,14 +302,10 @@ holders:
       - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
       - https://tcss.legis.texas.gov/resources/GV/htm/GV.301.htm
 
-  # Lieutenant Governor. The 2026 result is not yet certified. Latest official
-  # count, unofficial, Nov 4 2026: Dan Patrick (incumbent, Republican)
-  # 4,484,652, Vikki Goodwin (Democratic) 5,083,581, Anthony Cristo
-  # (Libertarian) 170,444, Kevin McCormick (Green) 88,033
-  # (https://electionresults.sos.state.tx.us/results.html, read 2026-12-05).
-  # Canvassed by the Legislature with the
-  # Governor (Election Code 67.011(a)), so certification is expected in the
-  # week from 2027-01-12, not before.
+  # Lieutenant Governor. No successor is listed yet, as for the Governor: the
+  # Legislature canvasses both (Election Code 67.011(a)) from 2027-01-12. The
+  # canvass report's count: "VIKKI GOODWIN DEM 5,105,148 51.74 %", "DAN PATRICK
+  # (I) REP 4,500,447 45.61 %".
 
   # Texas Senate News, January 20, 2015: "ABBOTT AND PATRICK TAKE OFFICE ...
   # Lt. Governor Dan Patrick and Governor Greg Abbott were both sworn in"
@@ -335,24 +347,10 @@ holders:
   # as for Paxton above. Vacancies, Const. Art. IV, Sec. 12(a): "All vacancies
   # in State or district offices, except members of the Legislature, shall be
   # filled unless otherwise provided by law by appointment of the Governor."
-  # The 2026 results for all three, from the results page above (Polling
-  # Locations Reporting: 100%), are unofficial and not certified. The
-  # Governor canvasses these offices (Election Code 67.010(a), quoted in
-  # research/incoming/turnover-il-tx.md, not re-read). Advisory 2026-28: "The
-  # state canvass for the November 3, 2026 General Election must be held no
-  # earlier than the 18th day after election day (Saturday, November 21,
-  # 2026) and no later than the 33rd day after election day (Monday,
-  # December 7, 2026)." As of 2026-12-05 16:09 CST sos.texas.gov showed no
-  # canvass notice or result, so no holder-elect is listed. Re-check after
-  # 2026-12-07 (research/manual-checks.md).
+  # The 2026 winners of all three are from the canvass report (see the top of
+  # the holders).
 
-  # Comptroller of Public Accounts. The 2026 result is not yet certified.
-  # Latest official count, unofficial, Nov 4 2026: "COMPTROLLER OF PUBLIC
-  # ACCOUNTS ... REPUBLICAN DON HUFFINES 4,511,185 DEMOCRATIC SARAH ECKHARDT
-  # 5,014,496 LIBERTARIAN V. ALONZO ECHAVARRIA-GARZA 185,187 GREEN SHEHLA
-  # FAIZI 63,817" (https://electionresults.sos.state.tx.us/results.html).
-  # The page does not mark Huffines "(I)", though he holds the office by
-  # appointment.
+  # Comptroller of Public Accounts.
 
   # "July 2, 2026 | Austin, Texas ... Governor Greg Abbott today appointed
   # Don Huffines as Comptroller of Public Accounts of Texas. ... Huffines will
@@ -372,9 +370,8 @@ holders:
   # Secretary of State's officeholder table is stale: it still reads
   # "Comptroller of Public Accounts | Honorable Glenn Hegar | 2026 | R | E"
   # (https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected),
-  # so it is not used for his party. Party from the results page label,
-  # "REPUBLICAN DON HUFFINES"; no office page states it, and the count is
-  # still unofficial, so re-confirm it from the state canvass. Id from Open
+  # so it is not used for his party. Party from the canvass report, "DON
+  # HUFFINES REP"; no office page states it. Id from Open
   # States' data/tx/retired (Don-Huffines-...yml), his Texas Senate record
   # (District 16, ended 2019-01-07), which the Governor's release confirms
   # ("served in the Texas Senate representing District 16 from 2015 to
@@ -391,16 +388,31 @@ holders:
       - https://comptroller.texas.gov/about/media-center/news/20260801-don-huffines-sworn-in-as-texas-comptroller-refuses-salary-calls-for-property-tax-relief-1785512488796
       - https://comptroller.texas.gov/about/bio.php
       - https://gov.texas.gov/news/post/governor-abbott-appoints-don-huffines-as-comptroller-of-public-accounts
-      - https://electionresults.sos.state.tx.us/results.html
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
       - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
       - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
 
-  # Commissioner of the General Land Office. The 2026 result is not yet
-  # certified. Latest official count, unofficial, Nov 4 2026: "COMMISSIONER
-  # OF THE GENERAL LAND OFFICE ... REPUBLICAN DAWN BUCKINGHAM (I) 4,576,883
-  # DEMOCRATIC BENJAMIN FLORES 5,014,714 LIBERTARIAN NEILL SNIDER 155,408"
-  # (https://electionresults.sos.state.tx.us/results.html). The "(I)" marks
-  # the incumbent, not a party.
+  # Elected 2026: "SARAH ECKHARDT DEM 5,034,423 51.32 %"; "DON HUFFINES REP
+  # 4,525,984 46.14 %" (canvass report). Id from Open States' data/tx/legislature
+  # (Sarah-Eckhardt-...yml), Senate District 14; no official page read says they
+  # are the same person (hand check; lead: Texas Tribune, 2026-11-04). Her Senate
+  # seat was not on the 2026 ballot.
+  - id: 20cda9bf-a1e6-4427-8115-e5655ddd8eb0
+    office: comptroller
+    name: Sarah Eckhardt
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
+
+  # Commissioner of the General Land Office.
 
   # "Jan 10, 2023 ... Today, Dr. Dawn Buckingham was sworn in as the 29th
   # Commissioner of the Texas General Land Office (GLO), making history as
@@ -433,14 +445,27 @@ holders:
       - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
       - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
 
-  # Commissioner of Agriculture. Sid Miller is not on the 2026 general
-  # ballot: the Republican nominee is Nate Sheets. The 2026 result is not yet
-  # certified. Latest official count, unofficial, Nov 4 2026: "COMMISSIONER
-  # OF AGRICULTURE ... REPUBLICAN NATE SHEETS 4,538,736 DEMOCRATIC CLAYTON
-  # TUCKER 4,991,896 LIBERTARIAN AUSTIN R. KELLY 199,024"
-  # (https://electionresults.sos.state.tx.us/results.html). How Miller lost
-  # the nomination is a hand check: the primary results host
-  # (goelect.txelections.civixapps.com) is closed by its AI-agent rule.
+  # Elected 2026: "BENJAMIN FLORES DEM 5,034,502 51.46 %"; "DAWN BUCKINGHAM (I)
+  # REP 4,592,241 46.94 %" (canvass report). Not in Open States' data/tx, so the
+  # id is new.
+  - id: b8e4cf65-cba8-476d-922e-2f1ff776ab98
+    office: land-commissioner
+    name: Benjamin Flores
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.4.htm
+
+  # Commissioner of Agriculture. Sid Miller was not on the 2026 general ballot:
+  # the Republican nominee was Nate Sheets. How Miller lost the nomination is a
+  # hand check (primary results are on the closed results host).
 
   # "Sid Miller Takes Oath of Office as Texas Commissioner of Agriculture
   # (1/7/2015) AUSTIN – Sid Miller today took the oath of office as Texas'
@@ -470,6 +495,24 @@ holders:
       - https://tcss.legis.texas.gov/resources/AG/htm/AG.11.htm
       - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
 
+  # Elected 2026: "CLAYTON TUCKER DEM 5,011,606 51.32 %"; "NATE SHEETS REP
+  # 4,553,965 46.64 %" (canvass report). Not in Open States' data/tx, so the id is
+  # new.
+  - id: 1dc601c6-9c4e-4c86-a9f2-90463c546dc9
+    office: agriculture-commissioner
+    name: Clayton Tucker
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+      - https://tcss.legis.texas.gov/resources/AG/htm/AG.11.htm
+
   # ---------------- Commissions and courts (pass 2) ----------------
   #
   # Added 2026-12-17 from research read 2026-12-06: the people serving today.
@@ -492,9 +535,8 @@ holders:
   # commissioner.
   #
   # Seven of these terms end 2027-01-01 after the 2026 election: Wright,
-  # Blacklock, Kyle Hawkins, Busby, Richardson, Yeary and Newell. Their
-  # successors are added once the state canvass is read (hand check); until
-  # then each has no next_election here.
+  # Blacklock, Kyle Hawkins, Busby, Richardson, Yeary and Newell. Each is
+  # followed by the winner from the canvass report (see the top of the holders).
 
   # "December 17, 2012 to Present | CHRISTI CRADDICK (succeeded Buddy Garcia)"
   # (the Commission's list). Chairman, chosen by the commissioners: "August 18,
@@ -563,6 +605,26 @@ holders:
       - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
       - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
 
+  # Elected 2026 to Wright's seat: "JON ROSENTHAL DEM 5,123,516 52.54 %"; "BO
+  # FRENCH REP 4,439,986 45.53 %" (canvass report). Six years: Art. XVI, Sec.
+  # 30(b). Id from Open States' data/tx/legislature (Jon-Rosenthal-...yml), House
+  # District 135 (Joe approved the reuse on 2026-12-07, with a hand check). He did
+  # not run for that seat in 2026.
+  - id: ab211984-06a9-447c-9ded-564d200bee60
+    office: railroad-commission
+    name: Jon Rosenthal
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.16.htm
+
   # First day on the court: "James D. Blacklock (January 2, 2018, to January 5,
   # 2025)", Place 2. Chief Justice since: "January 6, 2025 to present ... by
   # appointment of Governor Abbott". Term end: appointed "for terms set to
@@ -584,6 +646,24 @@ holders:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
       - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
 
+  # Elected 2026: "MAGGIE ELLIS DEM 5,124,011 52.47 %"; "JIMMY BLACKLOCK (I) REP
+  # 4,640,847 47.53 %" (canvass report).
+  - id: 847514ff-48a4-4a5d-9e03-81287ee3f7ca
+    office: supreme-court
+    seat: Chief Justice
+    name: Maggie Ellis
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.5.htm
+
   # Elected 2026 to the rest of the Place 2 term and already serving: "Justice
   # Chari L. Kelly was elected to the Supreme Court of Texas in November 2026."
   # (her court page, "Place 2", read 2026-12-17). She replaced James P.
@@ -595,8 +675,9 @@ holders:
   # Term end and next election computed: the seat's six-year term began
   # 2025-01-01 (Blacklock "Elected to retain the seat in November 2018 and
   # again in November 2024"), and the 2026 race was for the "unexpired term"
-  # (candidate guide). Party: the results page prints "DEMOCRATIC | CHARI
-  # KELLY".
+  # (candidate guide). Canvass: "JUSTICE, SUPREME COURT, PLACE 2 - UNEXPIRED
+  # TERM", "CHARI KELLY DEM 5,089,682 52.27 %"; "JAMES P. SULLIVAN (I) REP
+  # 4,647,016 47.73 %".
   - id: a031111f-3028-4e4f-a2ce-a0b89336b655
     office: supreme-court
     seat: Place 2
@@ -612,7 +693,7 @@ holders:
       - https://www.txcourts.gov/supreme/orders-opinions/2026/december/december-4-2026/
       - https://www.txcourts.gov/supreme/about-the-court/court-history/justices-since-1945/justices-place-2/
       - https://www.sos.texas.gov/elections/candidates-guide-2026
-      - https://electionresults.sos.state.tx.us/results.html
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
       - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
 
   # "Debra H. Lehrmann (June 21, 2010, to present): ... Elected in November 2010
@@ -715,6 +796,24 @@ holders:
       - https://www.txcourts.gov/supreme/about-the-court/justices/justice-kyle-d-hawkins/
       - https://electionresults.sos.state.tx.us/results.html
 
+  # Elected 2026: "KRISTEN HAWKINS DEM 5,133,753 52.80 %"; "KYLE HAWKINS (I) REP
+  # 4,588,389 47.20 %" (canvass report). Two different people.
+  - id: d0f81b08-bad0-478e-bb77-4ae29b62d815
+    office: supreme-court
+    seat: Place 7
+    name: Kristen Hawkins
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.5.htm
+
   # "J. Brett Busby (March 20, 2019, to present) ... Elected in November 2020.
   # His current term ends December 31, 2026." (court history). Start computed.
   # Name as the court's justices page writes it. On the 2026 ballot (candidate
@@ -733,6 +832,24 @@ holders:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
       - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
       - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # Elected 2026: "GISELA D. TRIANA DEM 5,054,849 52.04 %"; "BRETT BUSBY (I) REP
+  # 4,659,472 47.96 %" (canvass report).
+  - id: 4e1dfe0f-e853-455d-99ab-a4be126681d4
+    office: supreme-court
+    seat: Place 8
+    name: Gisela D. Triana
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.5.htm
 
   # "Evan A. Young (November 10, 2021 to present) Appointed by Gov. Abbott to
   # fill Justice Guzman's unexpired term in 2021. Elected in 2022. His current
@@ -814,6 +931,24 @@ holders:
       - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
       - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
 
+  # Elected 2026: "OKEY ANYIAM DEM 4,859,828 50.05 %"; "THOMAS SMITH REP 4,617,674
+  # 47.56 %" (canvass report).
+  - id: 3c023ae0-9792-499b-9ac0-a0e52428a53a
+    office: court-of-criminal-appeals
+    seat: Place 3
+    name: Okey Anyiam
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.5.htm
+
   # "Judge Kevin Patrick Yeary was elected to the Texas Court of Criminal
   # Appeals in 2014." Term end from the Secretary of State's table, "2026". Name
   # as the court's judges page heads it. On the 2026 ballot.
@@ -831,6 +966,24 @@ holders:
       - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
       - https://electionresults.sos.state.tx.us/results.html
       - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # Elected 2026: "AUDRA RILEY DEM 5,017,540 51.76 %"; "KEVIN PATRICK YEARY (I) REP
+  # 4,675,428 48.24 %" (canvass report).
+  - id: 5a90c480-b620-47d5-9eff-c4690500ff17
+    office: court-of-criminal-appeals
+    seat: Place 4
+    name: Audra Riley
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.5.htm
 
   # "Place 5 Judge Scott Walker was elected to the Texas Court of Criminal
   # Appeals in November of 2016." Current term from the Secretary of State's
@@ -923,3 +1076,86 @@ holders:
       - https://www.sos.texas.gov/elections/candidates-guide-2026
       - https://www.sos.texas.gov/elections/election-officials-and-officeholders/elections-voter-elected
       - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+
+  # Elected 2026: "HOLLY TAYLOR DEM 5,064,407 52.30 %"; "JOHN MESSINGER REP
+  # 4,618,409 47.70 %" (canvass report).
+  - id: bca7fbc5-3d40-4307-b892-5b6cb0b7d385
+    office: court-of-criminal-appeals
+    seat: Place 9
+    name: Holly Taylor
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+      - https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+      - https://tcss.legis.texas.gov/resources/CN/htm/CN.5.htm
+
+openstates_overrides:
+  # Three legislators begin statewide offices on 2027-01-01 (see their rows
+  # above): Senators Nathan Johnson (District 16, Attorney General) and Sarah
+  # Eckhardt (District 14, Comptroller), and Representative Jon Rosenthal (House
+  # District 135, Railroad Commissioner). No one may hold two paid civil offices
+  # at once (Const. Art. XVI, Sec. 40(a)), so each seat is vacant from the day
+  # the new term begins. since is computed from that day, not from a read oath or
+  # resignation (hand check). Joe approved these three on 2026-12-17.
+  #
+  # Neither Senate seat was on the 2026 ballot (the canvass report has no contest
+  # for District 14 or 16), so no until: "When vacancies occur in either House,
+  # the Governor ... shall issue writs of election to fill such vacancies" (Art.
+  # III, Sec. 13(a), https://tcss.legis.texas.gov/resources/CN/htm/CN.3.htm). A
+  # special election is a hand check.
+  - office: state-senate
+    district: "14"
+    kind: vacant
+    since: 2027-01-01
+    sources:
+      - url: https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+        quote: "SARAH ECKHARDT DEM 5,034,423 51.32 %"
+        read_on: 2026-12-17
+      - url: https://tcss.legis.texas.gov/resources/CN/htm/CN.16.htm
+        quote: "No person shall hold or exercise at the same time, more than one civil office of emolument"
+        read_on: 2026-12-17
+      - url: https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+        quote: "The regular term of an elective state, district, county, or precinct office begins on January 1 of the year following the general election for state and county officers."
+        read_on: 2026-12-17
+  - office: state-senate
+    district: "16"
+    kind: vacant
+    since: 2027-01-01
+    sources:
+      - url: https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+        quote: "NATHAN JOHNSON DEM 5,154,152 52.40 %"
+        read_on: 2026-12-17
+      - url: https://tcss.legis.texas.gov/resources/CN/htm/CN.16.htm
+        quote: "No person shall hold or exercise at the same time, more than one civil office of emolument"
+        read_on: 2026-12-17
+      - url: https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+        quote: "The regular term of an elective state, district, county, or precinct office begins on January 1 of the year following the general election for state and county officers."
+        read_on: 2026-12-17
+  # until is the day the members elected in 2026 take office: the regular session
+  # convenes "on the second Tuesday in January of each odd-numbered year" (Gov't
+  # Code 301.001), 2027-01-12. The winner: "STATE REPRESENTATIVE DISTRICT 135 ODUS
+  # E. EVBAGHARU DEM 37,778 67.36 %" (canvass report).
+  - office: state-house
+    district: "135"
+    kind: vacant
+    since: 2027-01-01
+    until: 2027-01-12
+    sources:
+      - url: https://goelect.txelections.civixapps.com/ivis-enr-ui/races
+        quote: "JON ROSENTHAL DEM 5,123,516 52.54 %"
+        read_on: 2026-12-17
+      - url: https://tcss.legis.texas.gov/resources/CN/htm/CN.16.htm
+        quote: "No person shall hold or exercise at the same time, more than one civil office of emolument"
+        read_on: 2026-12-17
+      - url: https://tcss.legis.texas.gov/resources/GV/htm/GV.601.htm
+        quote: "The regular term of an elective state, district, county, or precinct office begins on January 1 of the year following the general election for state and county officers."
+        read_on: 2026-12-17
+      - url: https://tcss.legis.texas.gov/resources/GV/htm/GV.301.htm
+        quote: "The legislature shall convene at the seat of government in regular session at 12 noon on the second Tuesday in January of each odd-numbered year."
+        read_on: 2026-12-17
