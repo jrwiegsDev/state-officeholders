@@ -18,20 +18,21 @@
 # after each general election" (Election Law 9-216(2)), so on or before
 # 2026-12-15.
 #
-# The 2026 results are NOT certified on any page that could be read. Every
-# State Board of Elections host (www.elections.ny.gov, elections.ny.gov,
-# nyenr.elections.ny.gov, publicreporting.elections.ny.gov) answered even
-# robots.txt with HTTP 403 and a Cloudflare "Just a moment..." challenge, so
-# nothing on them was fetched; the statewide count and the State Board of
-# Canvassers' certification are hand checks. The New York City Board of
-# Elections posts its own certified canvass ("Statement and Return Report
-# for Certification ... General Election 2026 - 11/03/2026", certified "on
-# Tuesday, December 1, 2026"; https://www.vote.nyc/page/election-results-summary),
-# but it covers 5 of 62 counties, so it names the candidates and their party
-# lines, not the statewide winners. So no 2026 winner and no new term is
-# listed; the NYC counts are in comments, and the winners are added once
-# the State Board of Canvassers' certification is read. In the vote.nyc
-# addresses below, the spaces in the file names are written %20.
+# 2026 results: certified. The State Board of Elections' workbook "2026 GE
+# Accessible Results CERTIFIED 12092026.xlsx", headed "General Election -
+# November 3, 2026", gives every county's votes, "Total Votes by Party" and
+# "Total Votes by Candidate" (https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx,
+# linked from https://elections.ny.gov/election-results). Its date,
+# 2026-12-09, is from the file's name. Joe saved it by hand on 2026-12-17:
+# every State Board host (www.elections.ny.gov, elections.ny.gov,
+# nyenr.elections.ny.gov, publicreporting.elections.ny.gov) answers even
+# robots.txt with HTTP 403 and a Cloudflare challenge. The file prints no
+# meeting minutes or signature of the State Board of Canvassers. The 2026
+# winners and their terms below rest on it. The New York City Board's own
+# certified canvass (2026-12-01,
+# https://www.vote.nyc/page/election-results-summary) is cited for the party
+# lines. In the vote.nyc addresses below, the spaces in the file names are
+# written %20.
 #
 # Governor and Lieutenant Governor: a joint ticket. "They shall be chosen
 # jointly, by the casting by each voter of a single vote applicable to both
@@ -132,26 +133,11 @@ offices:
   # The Governor "shall take care that the laws are faithfully executed"
   # (Art. IV, Sec. 3). Terms and ballot as at the top.
   #
-  # Governor, Lieutenant Governor and Attorney General come from Open States,
-  # which lists Kathy Hochul (governor), 2021-08-24 to 2027-01-01, Antonio
-  # Delgado (lt_governor), 2022-05-25 to 2027-01-01, and Letitia James
-  # (attorney general), 2019-01-01 to 2027-01-01, all "Democratic" (checked
-  # 2026-12-04). Those starts agree with the official pages read ("At a
-  # procedural ceremony at midnight on Tuesday, August 24, 2021, Kathy Hochul
-  # was sworn in"; Delgado "will be sworn in as Lieutenant Governor on
-  # Wednesday, May 25" (2022-05-23 release); James "Since taking office in
-  # 2019"), and the ends match the next term's start, 2027-01-01, computed
-  # from Art. XIII, Sec. 4.
-  # No 2026 winner is certified, so no successor is due yet; once the State
-  # Board of Canvassers certifies, any office whose new term Open States
-  # lacks before 2027-01-01 must be curated with both holders.
-  #
-  # 2026 results, NYC only (5 of 62 counties, not a statewide result):
-  # "Kathy C. Hochul / Adrienne E. Adams (Democratic) 1,375,913; Bruce A.
-  # Blakeman / Todd Hood (Republican) 452,161; (Conservative) 29,209; Kathy
-  # C. Hochul / Adrienne E. Adams (Working Families) 221,580; Bruce A.
-  # Blakeman / Todd Hood (Vote Affordable) 10,061 ... certify this statement
-  # to be correct ... on Tuesday, December 1, 2026."
+  # Curated from 2026-12-17: Open States ends its Governor, Lieutenant Governor
+  # and Attorney General on 2027-01-01 and lists no one after them
+  # (https://github.com/openstates/people/tree/main/data/ny/executive,
+  # checked 2026-12-17), so both the current and the next terms are listed
+  # below.
   - slug: governor
     title: Governor
     category: statewide
@@ -159,7 +145,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.nysenate.gov/legislation/laws/CNS/A4S1
       - https://www.nysenate.gov/legislation/laws/CNS/A4S3
@@ -185,13 +171,12 @@ offices:
   # remainder of the term." (Art. IV, Sec. 5). A vacancy is filled by the
   # Governor's appointment: "if the office be elective, the governor shall
   # appoint a person to execute the duties thereof" (Public Officers Law
-  # 43), as with Delgado in 2022. From Open States (see the Governor).
+  # 43), as with Delgado in 2022.
   #
   # Delgado was not on the 2026 ballot: Hochul's 2026 running mate on every
   # line was Adrienne E. Adams ("Kathy C. Hochul / Adrienne E. Adams
   # (Democratic)"), and Blakeman's was Todd Hood ("Bruce A. Blakeman / Todd
-  # Hood (Republican)"). So the office changes hands on 2027-01-01 whichever
-  # ticket won; the successor is added once the State Board certifies.
+  # Hood (Republican)"). So the office changes hands on 2027-01-01.
   - slug: lieutenant-governor
     title: Lieutenant Governor
     category: statewide
@@ -199,7 +184,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.nysenate.gov/legislation/laws/CNS/A4S1
       - https://www.nysenate.gov/legislation/laws/CNS/A4S5
@@ -254,11 +239,7 @@ offices:
   # election as the governor and hold office for the same term" (Art. V,
   # Sec. 1). The Attorney General heads the Department of Law (Art. V, Sec.
   # 4). "Letitia is the chief lawyer and law enforcement officer of the state
-  # of New York." (https://ag.ny.gov/). From Open States (see the Governor).
-  #
-  # 2026 results, NYC only: "Letitia A. James (Democratic) 1,332,648;
-  # Saritha Komatireddy (Republican) 461,204; Saritha Komatireddy
-  # (Conservative) 36,731; Letitia A. James (Working Families) 233,917".
+  # of New York." (https://ag.ny.gov/).
   - slug: attorney-general
     title: Attorney General
     category: statewide
@@ -266,7 +247,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.nysenate.gov/legislation/laws/CNS/A5S1
       - https://www.nysenate.gov/legislation/laws/CNS/A5S4
@@ -346,9 +327,76 @@ offices:
       - https://nyassembly.gov/write/upload/req/legislative_process.pdf
 
 holders:
-  # The current term, 2023-01-01 to 2027-01-01, is computed from Art. XIII,
-  # Sec. 4 and the four-year term (see the top). No 2026 winner or new term
-  # is listed, since no statewide result is certified on a readable page.
+  # The terms, 2023-01-01 to 2027-01-01 and 2027-01-01 to 2031-01-01, and the
+  # next election, 2030-11-05, are computed (see the top). Votes are the
+  # certified statewide totals (see the top). Party is the main party line; the
+  # winners also ran on the Working Families line.
+
+  # "At a procedural ceremony at midnight on Tuesday, August 24, 2021, Kathy
+  # Hochul was sworn in as the 57th Governor of the State of New York." Second
+  # oath: "January 1, 2023 ... Earlier today, Governor Kathy Hochul took the
+  # oath of office" (both read 2026-12-04). Re-elected 2026: "Kathy C. Hochul/
+  # Adrienne E. Adams" 3,795,641 (DEM 3,403,171, WOR 392,470); "Bruce A.
+  # Blakeman/ Todd Hood" 2,499,721. Id from her Open States file.
+  - id: ccdd914d-9853-4fd2-9a80-ce6c962cdd18
+    office: governor
+    name: Kathy Hochul
+    party: Democrat
+    took_office_on: 2021-08-24
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.governor.ny.gov/news/photos-kathy-hochul-sworn-57th-governor-new-york-state
+      - https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-takes-oath-office-and-delivers-inaugural
+      - https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+      - https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00000500000Citywide%20Governor%20Lieutenant%20Governor%20Citywide%20Recap.csv
+      - https://www.nysenate.gov/legislation/laws/CNS/A4S1
+      - https://www.nysenate.gov/legislation/laws/CNS/A13S4
+
+  # "appointed by Governor Kathy Hochul in May 2022" (his page, read
+  # 2026-12-17). took_office_on is from the advance notice of 2022-05-23: he
+  # "will be sworn in as Lieutenant Governor on Wednesday, May 25". Elected in
+  # 2022: "Kathy C. Hochul / Antonio Delgado (Democratic)" (NYC canvass). Not on
+  # the 2026 ballot. Id from his Open States file.
+  - id: 6a95f6b7-1eb0-439b-af25-c9b26d19de9e
+    office: lieutenant-governor
+    name: Antonio Delgado
+    party: Democrat
+    took_office_on: 2022-05-25
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+    sources:
+      - https://www.governor.ny.gov/lt-governor-antonio-delgado
+      - https://www.governor.ny.gov/news/governor-hochul-announces-swearing-antonio-delgado-lieutenant-governor-may-25
+      - https://www.vote.nyc/sites/default/files/pdf/election_results/2022/20221108General%20Election/00000200000Citywide%20Governor%20Lieutenant%20Governor%20Citywide%20Recap.csv
+      - https://www.nysenate.gov/legislation/laws/CNS/A4S1
+      - https://www.nysenate.gov/legislation/laws/CNS/A13S4
+
+  # Elected 2026 on Hochul's ticket, one joint vote: "Kathy C. Hochul/ Adrienne
+  # E. Adams" 3,795,641 (see the Governor). Named as the certified results print
+  # her. Not in Open States (searched by name, 2026-12-17), so the id was minted
+  # 2026-12-17.
+  - id: 0b6a82c0-3fb1-4c7f-a299-39e65cd9ec29
+    office: lieutenant-governor
+    name: Adrienne E. Adams
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+      - https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00000500000Citywide%20Governor%20Lieutenant%20Governor%20Citywide%20Recap.csv
+      - https://www.nysenate.gov/legislation/laws/CNS/A4S1
+      - https://www.nysenate.gov/legislation/laws/CNS/A13S4
 
   # "Tom was elected State Comptroller on February 7, 2007, by a bipartisan
   # majority of the State Legislature. He was elected Comptroller by New
@@ -358,13 +406,8 @@ holders:
   # swearing-in day. Elected in 2022, so his current term is 2023-01-01 to
   # 2027-01-01 (computed, see the top).
   #
-  # The biography's "2026" is his own office's statement, not the State
-  # Board of Canvassers' certification, so his 2027-01-01 to 2031-01-01 term
-  # (computed) is added once the State Board certifies, and no next election
-  # is given until then. 2026 results, NYC only: "Thomas P. DiNapoli
-  # (Democratic) 1,370,638; Joseph Hernandez (Republican) 400,230; Joseph
-  # Hernandez (Conservative) 31,952; Thomas P. DiNapoli (Working Families)
-  # 239,719", certified by the NYC board on 2026-12-01.
+  # Re-elected 2026: "Thomas P. DiNapoli" 4,021,252 (DEM 3,551,356, WOR
+  # 469,896); "Joseph Hernandez" 2,167,081.
   #
   # Party: Democratic, his main line on the certified NYC canvass ("Thomas P.
   # DiNapoli (Democratic)"); he also ran on the Working Families line. Name
@@ -378,9 +421,62 @@ holders:
     terms:
       - began_on: 2023-01-01
         ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
     sources:
       - https://www.osc.ny.gov/about/comptroller-biography
       - https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00000600000Citywide%20State%20Comptroller%20Citywide%20Recap.csv
+      - https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+
+  # "Elected in 2018 ... Since taking office in 2019" (her page, read
+  # 2026-12-17); the day, 2019-01-01, is computed as the terms are, and Open
+  # States has it too. Re-elected 2026: "Letitia A. James" 3,774,469 (DEM
+  # 3,346,695, WOR 427,774); "Saritha Komatireddy" 2,451,589. Name as her office
+  # writes it. Id from her Open States file.
+  - id: a620faf8-81e3-490e-8d26-dbf84c707786
+    office: attorney-general
+    name: Letitia James
+    party: Democrat
+    took_office_on: 2019-01-01
+    terms:
+      - began_on: 2023-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://ag.ny.gov/about/meet-letitia-james
+      - https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+      - https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00000700000Citywide%20Attorney%20General%20Citywide%20Recap.csv
+      - https://www.nysenate.gov/legislation/laws/CNS/A5S1
+      - https://www.nysenate.gov/legislation/laws/CNS/A13S4
+
+# Official contacts for the three offices whose holders came from Open States
+# until 2026-12-17. A curated office gets no contact updates from Open States,
+# and a new holder would have none, so each office's own number is given here,
+# for whoever holds it. All read 2026-12-17.
+contacts:
+  # The Governor's contact form page gives "(518) 474-8390".
+  - office: governor
+    phone: (518) 474-8390
+    website: https://www.governor.ny.gov/
+    contact_form: https://www.governor.ny.gov/content/governor-contact-form
+    sources:
+      - https://www.governor.ny.gov/content/governor-contact-form
+  # "Phone: 518-402-2292". No website: the office's page is Delgado's own.
+  - office: lieutenant-governor
+    phone: (518) 402-2292
+    sources:
+      - https://www.governor.ny.gov/lt-governor-antonio-delgado
+  # "General helpline: 1-800-771-7755".
+  - office: attorney-general
+    phone: (800) 771-7755
+    website: https://ag.ny.gov/
+    sources:
+      - https://ag.ny.gov/contact-attorney-general-letitia-james
 
 # Photo terms (DP-9): the official sites whose own terms let a public
 # website show their officeholder photos. With covers_all_photos true, any
@@ -431,9 +527,9 @@ openstates_overrides:
   # New York, Senate District 35: Majority Leader Andrea Stewart-Cousins died; the Governor's statement is dated
   # November 27, 2026 and her Senate page reads "Served from January 1, 2007 - November 27, 2026". since is
   # 2026-11-28, the first day after her last day served (Joe, 2026-12-07; no official page gives the hour). Open
-  # States still lists her. No until: if she was re-elected on 2026-11-03, Public Officers Law § 42(3) has the
-  # Governor proclaim a special election, so the seat may stay vacant past 2027-01-01 (the 2026 winner and any
-  # proclamation are hand checks).
+  # States still lists her. No until: she was re-elected on 2026-11-03 ("Andrea Stewart-Cousins" 67,586, certified
+  # results, sheet "SD 35"; see the top), and Public Officers Law § 42(3) has the Governor proclaim a special election,
+  # so the seat stays vacant past 2027-01-01 until one is held (any proclamation is a hand check).
   - office: state-senate
     district: "35"
     kind: vacant
