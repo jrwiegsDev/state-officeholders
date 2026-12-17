@@ -973,13 +973,13 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### www.sos.texas.gov (1 item)
 
-- [ ] **TX, State canvass of 2026 Comptroller, Land and Agriculture races (totals, date)** (added 2026-12-05)
+- [x] **TX, State canvass of 2026 Comptroller, Land and Agriculture races (totals, date)** (added 2026-12-05)
   - Open: <https://www.sos.texas.gov/elections/research-election-data> [not a refusal: no canvass posted as of 2026-12-05]
   - Also: <https://electionresults.sos.state.tx.us/results.html>
   - Look for: **Needed by 2027-01-01** (current terms end 2027-01-01). The Governor's state canvass (Election Code 67.010, window closed 2026-12-07): official totals and canvass date for Comptroller, Land Commissioner and Agriculture Commissioner, confirming Eckhardt, Flores and Tucker won.
   - We have now: Unofficial counts only (data/tx.yaml:342-346, 391-395, 429-434); no holder-elect listed (data/tx.yaml:338-340)
   - Second pass: re-read https://electionresults.sos.state.tx.us/results.html on 2026-12-07: still '(Updated 11/04/2026 04:59 PM)', no canvass.
-  - Found:
+  - Found: (Joe, 2026-12-17) Official Canvass Report, printed 12/02/2026: Eckhardt 5,034,423, Flores 5,034,502 and Tucker 5,011,606 won. It gives no canvass date.
 
 ### UT (1 item)
 
