@@ -240,7 +240,8 @@ offices:
   # and ending September 30, 2028", H.C. 4), Anthony Bouchard (Mi'kmaq
   # Nation, "appointed ... for the 2026-2028 term", H.C. 5) and Brian Reynolds
   # (Houlton Band of Maliseet Indians, "(two-year term) October 2026 through
-  # October 2028", H.C. 6). How Open States lists the four is not yet checked.
+  # October 2028", H.C. 6). Open States lists all four as lower-house roles
+  # with the tribe's name as the district (district_names below).
   - slug: state-house
     title: State Representative
     category: legislature
@@ -257,16 +258,24 @@ offices:
       - https://legislature.maine.gov/doc/12851
       - https://legislature.maine.gov/statutes/3/title3sec1.html
 
-# Districts Open States writes as names. Its Maine House files (checked
-# 2026-12-04) write two nonvoting tribal seats this way; neither is a
-# district on the map. The 133rd House also seats Penobscot Nation and
-# Mi'kmaq Nation representatives, which Open States does not list yet: add
-# them here, spelled as Open States writes them, once it does.
+# Districts Open States writes as names: its Maine House files write the
+# four nonvoting tribal seats this way, and none is a district on the map.
+# Passamaquoddy Tribe and Houlton Band of Maliseet Indians were checked
+# 2026-12-04. Penobscot Nation (Jim Sappier) and Mi'kmaq Nation (Anthony
+# Bouchard, plain apostrophe) first appeared at openstates/people
+# 6a27b169f6ec; spellings checked 2026-12-22 at 24b0fb6397ec
+# (https://github.com/openstates/people/tree/24b0fb6397ec/data/me/legislature).
 district_names:
   lower:
     - name: Passamaquoddy Tribe
       codes: []
       note: A nonvoting tribal representative, not elected from a district on the map.
     - name: Houlton Band of Maliseet Indians
+      codes: []
+      note: A nonvoting tribal representative, not elected from a district on the map.
+    - name: Penobscot Nation
+      codes: []
+      note: A nonvoting tribal representative, not elected from a district on the map.
+    - name: Mi'kmaq Nation
       codes: []
       note: A nonvoting tribal representative, not elected from a district on the map.
