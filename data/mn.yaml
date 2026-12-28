@@ -27,24 +27,19 @@
 # and two disinterested judges of the district courts. They shall constitute a
 # board of canvassers" (Const. Art. VII, Sec. 8).
 #
-# The 2026 results were NOT read. www.sos.mn.gov and electionresults.sos.mn.gov
-# answered with a Radware CAPTCHA, so neither the State Canvassing Board's
-# report nor the Secretary of State's results were seen (hand check).
-# Certification rests on the Minnesota House's nonpartisan Session Daily
-# (House Public Information Services), "State Canvassing Board certifies
-# election results; one House recount coming", November 19, 2026
-# (https://www.house.mn.gov/sessiondaily/Story/19215): "The State Canvassing
-# Board unanimously certified the 2026 General Election results Thursday,
-# including state offices, judicial offices, one U.S. Senate seat and eight
-# U.S. House of Representatives' races." That date fits "The State Canvassing
-# Board shall meet ... on the 16th day following the state general election"
-# (Minn. Stat. 204C.33, subd. 3), 2026-11-19. Of the five statewide winners,
-# only the Governor's is named on an official page read: "new DFL Gov.-elect
-# Amy Klobuchar" (Session Daily, December 3, 2026,
-# https://www.house.mn.gov/SessionDaily/Story/19216). The other four winners
-# wait on the canvass (hand check), so no successor is listed for them: the
-# Lieutenant Governor, Secretary of State and Attorney General come from Open
-# States until then, and the State Auditor's incumbent row ends 2027-01-04.
+# 2026 results: certified. "The State Canvassing Board certified the official
+# results report for the November 3, 2026 State General Election on November
+# 19, 2026 at 2 p.m. in the Minnesota Judicial Center."
+# (https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/).
+# Votes are from the Secretary of State's results file, one row per candidate
+# and county
+# (https://electionresultsfiles.sos.mn.gov/20261103/allracesbycounty.txt);
+# it has no statewide rows, so each total below is the sum of all 87 counties,
+# and each race's sum equals the sum of the file's county totals. Joe saved
+# both pages by hand on 2026-12-27: www.sos.mn.gov and
+# electionresults.sos.mn.gov answer tools with a Radware CAPTCHA. The House's
+# Session Daily also reports the board's vote (November 19, 2026,
+# https://www.house.mn.gov/sessiondaily/Story/19215).
 #
 # Governor and Lieutenant Governor: a joint ticket. "The governor and
 # lieutenant governor shall be chosen jointly by a single vote applying to
@@ -154,16 +149,11 @@ offices:
   # consists of the governor, lieutenant governor, secretary of state, state
   # auditor, and attorney general." (Minn. Stat. 9.011, subd. 1).
   #
-  # Open States lists Lieutenant Governor Peggy Flanagan (id
-  # d563a09c-876b-4384-a7cc-a15f3d5d064c), 2019-01-07 to 2027-01-04 (checked
-  # 2026-12-04). That matches the LRL ("1/7/2019 | Peggy Flanagan |
-  # Democratic-Farmer-Labor") and her current term, 2023-01-02 to 2027-01-04,
-  # computed from 204D.02, subd. 2. So holders come from Open States.
-  #
-  # 2026 winner pending a hand check: elected jointly with the Governor-elect,
-  # but not named on any official page read (the canvass is behind a CAPTCHA;
-  # see the top). Once read, this office should turn `curated`, with
-  # Flanagan's row ending 2027-01-04 and the winner's row from 2027-01-04.
+  # Curated from 2026-12-28: Open States ends Flanagan's term on 2027-01-04 and
+  # lists no one after her
+  # (https://github.com/openstates/people/tree/main/data/mn/executive, checked
+  # 2026-12-28), so both the current and the next Lieutenant Governor are
+  # listed below.
   #
   # No action link: the Governor's site serves both offices, and its contact
   # page answered with a CAPTCHA (see the Governor).
@@ -174,7 +164,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.revisor.mn.gov/constitution/
       - https://www.revisor.mn.gov/statutes/cite/9.011
@@ -191,18 +181,8 @@ offices:
   # (Minn. Stat. 5.01). Chairs the State Canvassing Board (Art. VII, Sec. 8,
   # quoted at the top).
   #
-  # Open States lists Secretary of State Steve Simon (id
-  # 029aa632-cefd-431d-bba0-e2ed611b2151, its executive record) with a term
-  # ending 2027-01-04 and no start date (checked 2026-12-04). The end matches
-  # his current term, 2023-01-02 to 2027-01-04, computed from 204D.02, subd. 2;
-  # the LRL gives his first day as "2015 January 5". So holders come from Open
-  # States. It also has a retired record for him as a former representative
-  # (622a885e-...).
-  #
-  # 2026 winner pending a hand check: Simon was on the 2026 ballot, but no
-  # official page read names the winner (see the top). Once read, this office
-  # should turn `curated` (a re-elected Simon keeps one row, with the new term
-  # added; a new person gets a row from 2027-01-04).
+  # Curated from 2026-12-28: Open States ends Simon's term on 2027-01-04 and
+  # lists no new one (see the Lieutenant Governor), though he was re-elected.
   - slug: secretary-of-state
     title: Secretary of State
     category: statewide
@@ -210,7 +190,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.revisor.mn.gov/constitution/
       - https://www.revisor.mn.gov/statutes/cite/201.022
@@ -229,16 +209,8 @@ offices:
   # advocates for people and small businesses in utilities matters."
   # (https://www.ag.state.mn.us/Office/).
   #
-  # Open States lists Attorney General Keith Ellison (id
-  # 46deef0f-6af0-4cb8-b4ac-385aa505df50), 2019-01-07 to 2027-01-04 (checked
-  # 2026-12-04). That matches his office's biography ("sworn in as
-  # Minnesota's 30th attorney general on January 7, 2019") and his current
-  # term, 2023-01-02 to 2027-01-04, computed from 204D.02, subd. 2. So holders
-  # come from Open States.
-  #
-  # 2026 winner pending a hand check: Ellison was on the 2026 ballot, but no
-  # official page read names the winner (see the top). Once read, this office
-  # should turn `curated`, as for the Secretary of State.
+  # Curated from 2026-12-28: Open States ends Ellison's term on 2027-01-04 and
+  # lists no new one (see the Lieutenant Governor), though he was re-elected.
   - slug: attorney-general
     title: Attorney General
     category: statewide
@@ -246,7 +218,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.revisor.mn.gov/constitution/
       - https://www.ag.state.mn.us/Office/
@@ -265,9 +237,8 @@ offices:
   # are audited by the Legislative Auditor.
   #
   # Curated: Open States has no Minnesota State Auditor (checked 2026-12-04).
-  # The seat was open in 2026 and the winner is not named on any official
-  # page read, so the incumbent's row ends 2027-01-04 and no successor is
-  # listed yet (see the top).
+  # The seat was open in 2026; both the outgoing and the incoming Auditor are
+  # listed below.
   - slug: auditor
     title: State Auditor
     category: statewide
@@ -495,11 +466,7 @@ holders:
   # from 204D.02, subd. 1 and 204D.03, subd. 2. Ids are Open States' where it
   # lists the person, in any folder (an id is the person).
   #
-  # The Lieutenant Governor, Secretary of State and Attorney General come from
-  # Open States until their 2026 winners are read (see those offices). The
-  # State Auditor is curated because Open States lacks it; its 2026 winner is
-  # not named on any official page read, so the incumbent's row ends
-  # 2027-01-04 and no successor row is listed yet (hand check).
+  # 2026 votes are the certified results (see the top).
 
   # "Tim Walz | 1/7/2019 | 41st | Democratic-Farmer-Labor | Mankato" (LRL).
   # 2022 canvass: "Vote for Governor ... TIM WALZ AND PEGGY FLANAGAN - DFL ...
@@ -518,14 +485,12 @@ holders:
       - https://mn.gov/admin/assets/SR51_22_tcm36-776013.pdf
       - https://www.lrl.mn.gov/archive/sessions/electionresults/2022-11-08-g-man.pdf
 
-  # Open seat. "a forecast expected to be released the following month will
-  # provide updated numbers to guide the DFL-controlled Legislature and new
-  # DFL Gov.-elect Amy Klobuchar" (Session Daily, December 3, 2026). Certified
-  # 2026-11-19 per the House's report of the board's vote (see the top); the
-  # board's report itself was not read (hand check). took_office_on and the
-  # term, 2027-01-04 to 2031-01-06, are computed from 204D.02, subd. 2. Party:
-  # "DFL" in the same Session Daily sentence. Open States has no record of her
-  # in data/mn, so the id is new.
+  # Open seat. "Amy Klobuchar and Ben Schierer" (DFL) 1,570,672; "Lisa Demuth
+  # and Ryan Wilson" (R) 1,206,705; "Steven Young and Jane Kirby" (GP) 51,432.
+  # Session Daily also calls her "new DFL Gov.-elect Amy Klobuchar" (December
+  # 3, 2026). took_office_on and the term, 2027-01-04 to 2031-01-06, are
+  # computed from 204D.02, subd. 2. Open States has no record of her in
+  # data/mn, so the id is new.
   - id: c38893b2-5b08-4fa3-926d-fb547a19f63e
     office: governor
     name: Amy Klobuchar
@@ -537,16 +502,101 @@ holders:
     next_election: 2030-11-05
     next_election_kind: contested
     sources:
+      - https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/
+      - https://electionresultsfiles.sos.mn.gov/20261103/allracesbycounty.txt
       - https://www.house.mn.gov/SessionDaily/Story/19216
-      - https://www.house.mn.gov/sessiondaily/Story/19215
+
+  # "1/7/2019 | Peggy Flanagan | Democratic-Farmer-Labor | Saint Louis Park"
+  # (LRL). Re-elected in 2022 on Walz's ticket (see the Governor). Not on the
+  # 2026 ticket. Id from her Open States file.
+  - id: d563a09c-876b-4384-a7cc-a15f3d5d064c
+    office: lieutenant-governor
+    name: Peggy Flanagan
+    party: Democratic-Farmer-Labor
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+    sources:
+      - https://www.lrl.mn.gov/mngov/ltgov
+      - https://mn.gov/admin/assets/SR51_22_tcm36-776013.pdf
+      - https://www.lrl.mn.gov/archive/sessions/electionresults/2022-11-08-g-man.pdf
+
+  # Elected 2026 on Klobuchar's ticket, one joint vote: "Amy Klobuchar and Ben
+  # Schierer" (DFL) 1,570,672 (see the Governor). Name as the results
+  # print it. Not in Open States' data/mn (searched by name, 2026-12-28), so the id
+  # was minted 2026-12-28.
+  - id: 8a548ae9-5a56-4662-a6aa-bc8a1d717ebf
+    office: lieutenant-governor
+    name: Ben Schierer
+    party: Democratic-Farmer-Labor
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/
+      - https://electionresultsfiles.sos.mn.gov/20261103/allracesbycounty.txt
+
+  # "2015 January 5 | Simon, Steve | Saint Louis Park" (LRL). 2022 canvass:
+  # "Vote for Secretary of State ... KIM CROCKETT (R) STEVE SIMON (DFL) ...
+  # TOTALS 1,119,946 1,345,679 2,095". Re-elected 2026: "Steve Simon" (DFL)
+  # 1,530,090; "Tad Jude" (R) 1,168,719; "George "Chip" Tangen" (LIB) 54,704;
+  # "Seth Kuhl-Stennes" (GP) 41,392. Id from his Open States executive file (a
+  # second, retired file there, 622a885e-..., is his old House seat).
+  - id: 029aa632-cefd-431d-bba0-e2ed611b2151
+    office: secretary-of-state
+    name: Steve Simon
+    party: Democratic-Farmer-Labor
+    took_office_on: 2015-01-05
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.lrl.mn.gov/mngov/secstate
+      - https://mn.gov/admin/assets/SR51_22_tcm36-776013.pdf
+      - https://www.lrl.mn.gov/archive/sessions/electionresults/2022-11-08-g-man.pdf
+      - https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/
+      - https://electionresultsfiles.sos.mn.gov/20261103/allracesbycounty.txt
+
+  # "2019 January 7 | Ellison, Keith | Minneapolis" (LRL); "Keith Ellison was
+  # sworn in as Minnesota's 30th attorney general on January 7, 2019" (his
+  # office). 2022 canvass: "Vote for Attorney General ... JIM SCHULTZ (R) KEITH
+  # ELLISON (DFL) ... TOTALS 1,233,556 1,254,371 2,374". Re-elected 2026:
+  # "Keith Ellison" (DFL) 1,521,927; "Ronald J. Schutz" (R) 1,276,321. Id from
+  # his Open States file.
+  - id: 46deef0f-6af0-4cb8-b4ac-385aa505df50
+    office: attorney-general
+    name: Keith Ellison
+    party: Democratic-Farmer-Labor
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2023-01-02
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.lrl.mn.gov/mngov/attygen
+      - https://www.ag.state.mn.us/Office/AGBio.asp
+      - https://mn.gov/admin/assets/SR51_22_tcm36-776013.pdf
+      - https://www.lrl.mn.gov/archive/sessions/electionresults/2022-11-08-g-man.pdf
+      - https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/
+      - https://electionresultsfiles.sos.mn.gov/20261103/allracesbycounty.txt
 
   # "2019 January 7 | Blaha, Julie | Ramsey" (LRL). "Julie Blaha is
   # Minnesota's 19 th State Auditor." (her office). 2022 canvass: "Vote for
   # State Auditor ... RYAN WILSON (R) JULIE BLAHA (DFL) ... TOTALS ...
   # 1,159,750 1,168,185". State Register masthead: "Auditor: Julie Blaha".
-  # The seat was open in 2026 and the winner is not named on any official page
-  # read, so no successor row. Open States has no record of her in data/mn,
-  # so the id is new.
+  # Not on the 2026 ballot. Open States has no record of her in data/mn, so the
+  # id is new.
   - id: 1918ba8e-6702-4550-829e-402cca9b6545
     office: auditor
     name: Julie Blaha
@@ -560,6 +610,24 @@ holders:
       - https://www.osa.state.mn.us/about/about-osa/
       - https://www.lrl.mn.gov/archive/sessions/electionresults/2022-11-08-g-man.pdf
       - https://mn.gov/admin/assets/SR51_22_tcm36-776013.pdf
+
+  # Open seat. "Zack Filipovich" (DFL) 1,474,891; "Scott Jensen" (R) 1,230,300;
+  # "Jay Reeves" (FI) 79,019. Name as the results print it. Not in Open
+  # States' data/mn (searched by name, 2026-12-28), so the id was minted
+  # 2026-12-28.
+  - id: 7cb3af36-61bd-48b5-a210-7840f371baa2
+    office: auditor
+    name: Zack Filipovich
+    party: Democratic-Farmer-Labor
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/
+      - https://electionresultsfiles.sos.mn.gov/20261103/allracesbycounty.txt
 
   # ---------------- Supreme Court (pass 2) ----------------
   # Seven seats. Main sources, all read 2026-12-05:
@@ -587,14 +655,8 @@ holders:
   # ... Judicial Offices Supreme Court Associate Justice, Seat 1 (Sarah
   # Hennesy) Associate Justice, Seat 4 (Paul Thissen)",
   # https://www.hennepincounty.gov/services/elections/offices-on-the-ballot).
-  # Certification is taken from the House's nonpartisan Session Daily, the
-  # page that counts as certification for this file (see the top): "The State
-  # Canvassing Board unanimously certified the 2026 General Election results
-  # Thursday, including state offices, judicial offices, one U.S. Senate seat
-  # and eight U.S. House of Representatives' races." (November 19, 2026,
-  # https://www.house.mn.gov/sessiondaily/Story/19215). The board's own
-  # report and the vote totals are on www.sos.mn.gov and
-  # electionresults.sos.mn.gov, which serve a CAPTCHA (hand check). Both
+  # Certified 2026-11-19 (see the top). Votes, all 87 counties: "Sarah Hennesy"
+  # 1,640,269, write-in 17,650; "Paul Thissen" 1,621,253, write-in 16,403. Both
   # winners were the sitting justices, so each keeps one row with the new
   # term added.
   #
@@ -621,7 +683,7 @@ holders:
   # (computed, Art. VII, Sec. 7). Re-elected 2026-11-03 as the only
   # candidate: "Associate Justice 1 - Supreme Court Vote for One ... Sarah
   # Hennesy Incumbent ... write-in, if any" (Freeborn ballots), certified
-  # 2026-11-19 (Session Daily, above). New term 2027-01-04 to 2033-01-03,
+  # 2026-11-19 (see the top). New term 2027-01-04 to 2033-01-03,
   # computed (Art. VI, Sec. 7; Art. VII, Sec. 7); next election 2032-11-02,
   # computed (204D.02, subd. 1; 204D.03, subd. 2). The name is written as
   # the guide writes it; the ballot prints "Sarah Hennesy".
@@ -642,7 +704,8 @@ holders:
       - https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf
       - https://www.freeborncountymn.gov/DocumentCenter/View/10675/2026-General-Election-Sample-Ballots
       - https://www.hennepincounty.gov/services/elections/offices-on-the-ballot
-      - https://www.house.mn.gov/sessiondaily/Story/19215
+      - https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/
+      - https://electionresultsfiles.sos.mn.gov/20261103/allracesbycounty.txt
 
   # Seat not labeled. "Biography - Reynaldo A. Aligada, Jr., Associate
   # Justice, 2026-" / "Appointed to the Supreme Court by Governor Tim Walz on
@@ -694,8 +757,8 @@ holders:
   # 1,477,672 8,559". Current term 2021-01-04 to 2027-01-04, computed (Art.
   # VII, Sec. 7). Re-elected 2026-11-03 as the only candidate: "Associate
   # Justice 4 - Supreme Court Vote for One ... Paul Thissen Incumbent ...
-  # write-in, if any" (Freeborn ballots), certified 2026-11-19 (Session
-  # Daily, above). New term 2027-01-04 to 2033-01-03 and next election
+  # write-in, if any" (Freeborn ballots), certified 2026-11-19 (see
+  # the top). New term 2027-01-04 to 2033-01-03 and next election
   # 2032-11-02, computed as for Hennesy. The id is his Open States id (see
   # Ids above). The name is written as the guide writes it; the ballot
   # prints "Paul Thissen".
@@ -716,7 +779,8 @@ holders:
       - https://www.lrl.mn.gov/archive/sessions/electionresults/2020-11-03-g-man.pdf
       - https://www.freeborncountymn.gov/DocumentCenter/View/10675/2026-General-Election-Sample-Ballots
       - https://www.hennepincounty.gov/services/elections/offices-on-the-ballot
-      - https://www.house.mn.gov/sessiondaily/Story/19215
+      - https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/
+      - https://electionresultsfiles.sos.mn.gov/20261103/allracesbycounty.txt
 
   # Associate Justice 5. "Appointed to the Supreme Court by Governor Mark
   # Dayton on September 1, 2016. Elected in 2018 and 2024. Current term
@@ -778,4 +842,49 @@ holders:
     took_office_on: 2024-08-01
     sources:
       - https://mncourts.libguides.com/gaitas
+      - https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf
+
+# Official contacts for the five executive offices, for whoever holds them. A
+# curated office gets no contact updates from Open States, and a new holder
+# would have none. From the Secretary of State's Legislative Manual 2025-2026,
+# pp. 268-272 (LRL copy), read 2026-12-28.
+contacts:
+  # "Phone: (651) 201-3400 ... Website: mn.gov/governor/".
+  - office: governor
+    phone: (651) 201-3400
+    website: https://mn.gov/governor/
+    sources:
+      - https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf
+  # "Phone: (651) 201-3400 ... Website: mn.gov/governor/", shared with the
+  # Governor.
+  - office: lieutenant-governor
+    phone: (651) 201-3400
+    website: https://mn.gov/governor/
+    sources:
+      - https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf
+  # "Phone: (651) 201-1324 Website: www.sos.mn.gov Email:
+  # secretary.state@state.mn.us".
+  - office: secretary-of-state
+    phone: (651) 201-1324
+    email: secretary.state@state.mn.us
+    website: https://www.sos.mn.gov/
+    sources:
+      - https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf
+  # "Phone: (651) 296-3353 or (800) 657-3787 ... Website: www.ag.state.mn.us
+  # Email: attorney.general@state.mn.us"; the office's own contact page gives
+  # the same numbers.
+  - office: attorney-general
+    phone: (651) 296-3353
+    email: attorney.general@state.mn.us
+    website: https://www.ag.state.mn.us/
+    sources:
+      - https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf
+      - https://www.ag.state.mn.us/Office/ContactUs.asp
+  # "Phone: (651) 296-2551 ... Website: www.osa.state.mn.us Email:
+  # state.auditor@osa.state.mn.us".
+  - office: auditor
+    phone: (651) 296-2551
+    email: state.auditor@osa.state.mn.us
+    website: https://www.osa.state.mn.us/
+    sources:
       - https://www.lrl.mn.gov/docs/2025/mandated/251328.pdf
