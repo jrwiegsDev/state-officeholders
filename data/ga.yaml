@@ -48,10 +48,18 @@
 # (https://georgia.gov/three-branches-georgias-state-government). No official
 # sentence read states the other seven executives' term length; four years is
 # shown by the official results, where each office was on the ballot in 2014,
-# 2018, 2022 and 2026 and in none of the years between. No official page read
-# states the day the 2023 terms began or the day the 2027 terms begin (the
-# constitution and code are hand checks), so no term date is given or
-# computed for them. The next regular election, 2030-11-05, is computed from
+# 2018, 2022 and 2026 and in none of the years between. The constitution
+# (January 2023 edition, saved by Joe on 2026-12-22, since the host refuses
+# tools: https://sos.ga.gov/sites/default/files/2023-08/Georgia%20Constitution%20-%20Electronic%20Version%20-%20January%2C%202023.pdf)
+# confirms it: the Governor serves "a term of four years and until a
+# successor shall be chosen and qualified" (Art. V, Sec. I, Para. I), the
+# Lieutenant Governor is elected "for the same term" (Para. III), and the
+# other six "hold their offices for the same term as the Governor" (Sec. III,
+# Para. I). It gives no exact first day: "the Governor-elect shall be
+# installed in office at the next session of the General Assembly" (Sec. I,
+# Para. II), which meets "on the second Monday in January" (Art. III, Sec. IV,
+# Para. I), 2027-01-11. News gives 2027-01-12 for all eight, but no official
+# page read does (hand check), so no term date is given or computed for them. The next regular election, 2030-11-05, is computed from
 # the four-year cycle in the official results (2014-11-04, 2018-11-06,
 # 2022-11-08, 2026-11-03) and the Tuesday after the first Monday in November;
 # the code's election-day rule was not read.
@@ -321,13 +329,15 @@ offices:
   # Representatives - District 1" through "District 180", each "Vote for 1",
   # in both 2024 and 2026. So every district has one seat, is named by a
   # plain number, and every seat is elected every two years with no
-  # staggering. The constitution (Art. III) is a hand check.
+  # staggering. The constitution (edition cited at the top): the Senate has "not
+  # more than 56 Senators" and the House "not fewer than 180 Representatives"
+  # (Art. III, Sec. II, Para. I), elected "for a term of two years".
   #
   # Seating: "After a bill is filed, the next step is waiting for the second
   # Monday in January, when the Georgia State Legislative Session starts."
   # (https://georgia.gov/life-law), so the 2027 session convenes 2027-01-11,
-  # computed from that rule. Whether members' terms begin then is in Art. III
-  # (hand check). No action link: www.legis.ga.gov serves only a "Loading..."
+  # computed from that rule. Outgoing members "serve until the time fixed for
+  # the convening of the next General Assembly" (Art. III, Sec. II). No action link: www.legis.ga.gov serves only a "Loading..."
   # shell to tools (hand check).
   - slug: state-senate
     title: State Senator
@@ -459,12 +469,21 @@ offices:
   # Justice and Presiding Justice are chosen by the court, not separate
   # ballot seats: Chief Justice Peterson ran in 2024 as "Judge - Supreme
   # Court (Peterson)", and no "Chief Justice" contest is on any 2018-2026
-  # ballot read. The selection rule itself (constitution; the court's FAQ
-  # refused) is a hand check.
+  # ballot read. The constitution: "not more than nine Justices who shall
+  # elect from among themselves a Chief Justice ... and a Presiding Justice"
+  # (Art. VI, Sec. VI, Para. I; edition cited under Terms).
   #
-  # Terms: term_years 6 is read from the official results cycle only (seats
-  # on the ballot 2018 then 2024, 2020 then 2026); Art. VI, Sec. VII is a hand
-  # check. No readable page states when a justice's term begins or ends.
+  # Terms: the constitution (January 2023 edition, saved by Joe on 2026-12-22,
+  # since the host refuses tools:
+  # https://sos.ga.gov/sites/default/files/2023-08/Georgia%20Constitution%20-%20Electronic%20Version%20-%20January%2C%202023.pdf).
+  # "All Justices of the Supreme Court and the Judges of the Court of Appeals
+  # shall be elected on a nonpartisan basis for a term of six years. The terms
+  # of all judges thus elected shall begin the next January 1 after their
+  # election." (Art. VI, Sec. VII, Para. I(a)). Vacancies are filled "by
+  # appointment of the Governor" (Para. III), and "An appointee to an elective
+  # office shall serve until a successor is duly selected and qualified and
+  # until January 1 of the year following the next general election which is
+  # more than six months after such person's appointment." (Para. IV).
   #
   # No action link: the docket search (https://www.gasupreme.gov/docket-search/)
   # was not confirmed to load, because the host had just refused (HTTP 403)
@@ -733,10 +752,12 @@ holders:
   # BENJAMIN A. LAND, Justice". Names are written in normal case. No seat
   # labels: contests are named after the sitting justice, and the Chief
   # Justice and Presiding Justice are the court's choice (see the office).
-  # No party: the ballot is nonpartisan. No terms, took_office_on or
-  # next_election: no readable page states a justice's term dates or first
-  # day (eight of nine biography pages answered HTTP 403; hand check), and
-  # staggered dates are never computed from the term length.
+  # No party: the ballot is nonpartisan. No took_office_on or next_election:
+  # no readable page states a justice's first day (eight of nine biography
+  # pages answered HTTP 403; hand check). Term dates are given for the three
+  # elected in 2026, computed from Art. VI, Sec. VII (quoted at the office);
+  # the other six can be added from the same rule and their 2022 or 2024
+  # elections.
   #
   # 2026 (May 19 nonpartisan general election,
   # https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926,
@@ -744,9 +765,9 @@ holders:
   # counties): Bethel re-elected, "Charles "Charlie" Bethel (I) 990862 /
   # Miracle Rankin 947975" (51.11%, a majority, so no runoff); Warren
   # re-elected, "Jen Auer Jordan 781943 / Sarah Hawkins Warren (I) 1140524"
-  # (59.33%); Land elected unopposed, "Ben Land (I) 1718077". No second term
-  # is listed for any of them: the day their new terms begin is not stated
-  # on any page read (hand check).
+  # (59.33%); Land elected unopposed, "Ben Land (I) 1718077". Their new
+  # six-year terms begin 2027-01-01, "the next January 1 after their
+  # election", and end 2033-01-01.
   #
   # Ids: none of the nine is in Open States' data/ga except Charlie Bethel
   # (below); checked 2026-12-05 with gh api (executive, legislature,
@@ -768,7 +789,13 @@ holders:
   - id: 1502198e-3837-4a92-ab79-1fb293239f18
     office: supreme-court
     name: Sarah Hawkins Warren
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
     sources:
+      - https://sos.ga.gov/sites/default/files/2023-08/Georgia%20Constitution%20-%20Electronic%20Version%20-%20January%2C%202023.pdf
       - https://www.gasupreme.gov/court-information/biographies/
       - https://results.sos.ga.gov/results/public/Georgia/elections/2020AugPPP
       - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
@@ -785,7 +812,13 @@ holders:
   - id: 3313c030-fc31-436f-81d7-5dde44a608bb
     office: supreme-court
     name: Charles J. Bethel
+    terms:
+      - began_on: 2021-01-01
+        ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
     sources:
+      - https://sos.ga.gov/sites/default/files/2023-08/Georgia%20Constitution%20-%20Electronic%20Version%20-%20January%2C%202023.pdf
       - https://www.gasupreme.gov/court-information/biographies/
       - https://results.sos.ga.gov/results/public/Georgia/elections/2020AugPPP
       - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
@@ -854,14 +887,21 @@ holders:
   # appoint The Honorable Benjamin A. Land to fill the vacancy on the
   # Supreme Court of Georgia created by the retirement of The Honorable
   # Michael P. Boggs earlier this year." The swearing-in day was not read,
-  # so no took_office_on. Elected unopposed 2026-05-19 as "Ben Land (I)"
-  # (see the top of this section), his first election; whether that was for
-  # a full six-year term or the rest of Boggs's term was not read (hand
-  # check).
+  # so no took_office_on, and his appointed term has no began_on. It ends
+  # 2027-01-01, "January 1 of the year following the next general election"
+  # (Art. VI, Sec. VII, Para. IV, quoted at the office). Elected unopposed
+  # 2026-05-19 as "Ben Land (I)" (see the top of this section), his first
+  # election, for a full term: Para. I(a) gives every elected justice six
+  # years and names no shorter one.
   - id: 2d301135-a64e-4eb3-af1d-dd7fdcfe1ed9
     office: supreme-court
     name: Benjamin A. Land
+    terms:
+      - ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
     sources:
+      - https://sos.ga.gov/sites/default/files/2023-08/Georgia%20Constitution%20-%20Electronic%20Version%20-%20January%2C%202023.pdf
       - https://www.gasupreme.gov/court-information/biographies/
       - https://gov.georgia.gov/press-releases/2025-07-17/gov-kemp-announces-georgia-supreme-court-appointment
       - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926

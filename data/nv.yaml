@@ -325,11 +325,11 @@ offices:
   # begins on 2027-02-01 ("The 84th Session will begin on February 1, 2027",
   # NELIS). Term limit: 12 years (Art. 4, Sec. 4(2)).
   #
-  # District 6 is vacant: Senator Nicole Cannizzaro "resigned from the Senate
-  # on November 20th, 2026" (current Senate page; no reason given). Open
-  # States still lists her in District 6 with no end date (checked
-  # 2026-12-04); its last Nevada legislators update was 2026-11-19, the day
-  # before she resigned. How the seat is filled was not researched.
+  # District 6: Senator Nicole Cannizzaro resigned on 2026-11-20 and Shea M.
+  # Backus holds the seat: "Nevada Senate, 2026–Present (appointed December,
+  # 2026)" (https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/6,
+  # read 2026-12-28). Open States lists Backus from 2026-12-15, so the vacant
+  # override used until then was removed on 2026-12-28.
   #
   # Open States writes all 21 districts as plain numbers, 1 to 21, so no
   # district_names are needed.
@@ -361,14 +361,13 @@ offices:
   # 3(2)). The chamber is the Assembly; the title follows the Legislature's
   # own "Assemblymember".
   #
-  # District 3 is vacant: "Assemblymember Selena Torres-Fossett resigned from
-  # the Assembly on November 16th, 2026" (current Assembly page,
-  # https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current); she was
-  # on the 2026 ballot for District 3 as the incumbent (LCB candidates list).
-  # Open States still lists her, as Selena Torres, in District 3 from
-  # 2018-11-07 with no end date (checked 2026-12-04), though its last Nevada
-  # legislators update, 2026-11-19, came after she resigned. How the seat is
-  # filled was not researched.
+  # District 3: Assemblymember Selena Torres-Fossett resigned on 2026-11-16
+  # and Natalia Jordan holds the seat: "Nevada Assembly, 2027 (first
+  # appointed November 2026)"
+  # (https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/3, read
+  # 2026-12-28). Open States lists Jordan from 2026-12-01, so the vacant
+  # override used until then was removed on 2026-12-28. District 37, which
+  # Backus left for the Senate, is held by Richmond Warnke in both places.
   #
   # Open States writes all 42 districts as plain numbers, 1 to 42, so no
   # district_names are needed.
@@ -1035,26 +1034,3 @@ holders:
       - https://elections.clarkcountynv.gov/electionresultsTV/results.aspx
       - https://www.leg.state.nv.us/Division/Research/Documents/Directory2017.pdf
       - https://www.leg.state.nv.us/Division/Research/Documents/Directory_StateLocalGovt_Ongoing.pdf
-
-openstates_overrides:
-  # Nevada: two resignations Open States missed. Its 2026-11-19 legislators update seated the members elected
-  # 2026-11-03 but still lists Nicole Cannizzaro (SD6) and Selena Torres-Fossett (AD3, file "Selena Torres"). since
-  # is the resignation day the Legislature's "Current" roster prints for each (no resignation letter was read, so
-  # if one took effect at the end of the day the first vacant day is a day later). Both seats are filled by Clark
-  # County appointment (lead, Const. Art. 4, Sec. 12); none yet on 2026-12-07. The other 61 seats match Open States.
-  - office: state-senate
-    district: "6"
-    kind: vacant
-    since: 2026-11-20
-    sources:
-      - url: https://www.leg.state.nv.us/App/Legislator/A/Senate/Current
-        quote: "Vacant No. 6 Clark (Part) Senator Nicole Cannizzaro resigned from the Senate on November 20th, 2026."
-        read_on: 2026-12-07
-  - office: state-house
-    district: "3"
-    kind: vacant
-    since: 2026-11-16
-    sources:
-      - url: https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current
-        quote: "Vacant No. 3 Clark (Part) Assemblymember Selena Torres-Fossett resigned from the Assembly on November 16th, 2026."
-        read_on: 2026-12-07

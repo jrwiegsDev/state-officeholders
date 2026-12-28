@@ -391,18 +391,22 @@ holders:
   # gives. The winners are from the certified canvass, certified 2026-11-23,
   # with the party label it prints.
 
-  # "Governor Kay Ivey, who became the 54th Governor of Alabama in 2017".
+  # "On April 10, 2017, Governor Ivey was sworn in as the 54th Governor of the
+  # state of Alabama in the Old Senate Chamber in the Alabama State Capitol"
+  # (https://governor.alabama.gov/governor/, page saved by Joe on 2026-12-22).
   - id: 1fcc4f8d-90c5-4e7c-aa4c-3b58a3a87ba5
     office: governor
     name: Kay Ivey
     # 2022 canvass: "Governor ... Yolanda Rochelle Flowers (D) Kay Ivey (R)
     # James "Jimmy" Blake (L) Write-In Total 412,961 946,932 45,958 9,432".
     party: Republican
+    took_office_on: 2017-04-10
     terms:
       - began_on: 2023-01-16
         ends_on: 2027-01-18
     sources:
       - https://governor.alabama.gov/
+      - https://governor.alabama.gov/governor/
       - https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf
       - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
@@ -421,18 +425,27 @@ holders:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
   # "Lieutenant Governor Will Ainsworth, ... is a small business owner and
-  # farmer from Marshall County."
+  # farmer from Marshall County." He "declared his candidacy for lieutenant
+  # governor in 2018 and received the most votes of any candidate for
+  # constitutional office on the general election ballot. He was elected to a
+  # second term without major party opposition in 2022"
+  # (https://ltgov.alabama.gov/about/, page saved by Joe on 2026-12-22).
+  # took_office_on, 2019-01-14, is computed from Sec. 116 for the 2018
+  # election; the Governor's page gives the same day for her own term won in
+  # 2018 ("On January 14, 2019, Governor Ivey was officially sworn in").
   - id: cb01dcb8-b382-48af-a781-d4019eb3dfa6
     office: lieutenant-governor
     name: Will Ainsworth
     # 2022 canvass: "Lieutenant Governor ... Will Ainsworth (R) Ruth
     # Page-Nelson (L) Write-In 957,534 178,660 8,103".
     party: Republican
+    took_office_on: 2019-01-14
     terms:
       - began_on: 2023-01-16
         ends_on: 2027-01-18
     sources:
       - https://ltgov.alabama.gov/
+      - https://ltgov.alabama.gov/about/
       - https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf
       - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
@@ -546,18 +559,25 @@ holders:
       - https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
       - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 
-  # agi.alabama.gov: "Meet Commissioner Rick Pate."
+  # agi.alabama.gov: "Meet Commissioner Rick Pate." "Rick Pate was elected
+  # Commissioner of Alabama Department of Agriculture and Industries in 2018
+  # ... He was re-elected in 2022"
+  # (https://agi.alabama.gov/about/meet-the-commissioner/, page saved by Joe
+  # on 2026-12-22). took_office_on, 2019-01-14, is computed from Sec. 116 for
+  # the 2018 election, as for the Lieutenant Governor.
   - id: ef911c16-ec9f-4224-8ff2-aa288e13a1b1
     office: agriculture-commissioner
     name: Rick Pate
     # 2022 canvass: "Commissioner Of Agriculture And Industries ... Rick Pate
     # (R) Jason Clark (L) Write-In 946,155 168,529 8,265".
     party: Republican
+    took_office_on: 2019-01-14
     terms:
       - began_on: 2023-01-16
         ends_on: 2027-01-18
     sources:
       - https://agi.alabama.gov/
+      - https://agi.alabama.gov/about/meet-the-commissioner/
       - https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf
       - https://www.sos.alabama.gov/sites/default/files/election-2026/AdminCalendar%20-2026.pdf
 

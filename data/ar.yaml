@@ -8,7 +8,10 @@
 # and "Limited to two (2) four-year terms Amendment 73, §1". The handbook has
 # party candidates file for "Federal (including Presidential), State, and
 # District Offices" with their party, and lists only judicial offices as
-# nonpartisan. The constitution itself is still to be read (hand check).
+# nonpartisan. Amendment 63, Sec. 1, names the seven and has them "hold their
+# offices for the term of four (4) years, and until their successors are
+# elected and qualified" (Secretary of State's 2025 edition, read 2026-12-22:
+# https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf).
 #
 # Who runs elections: the Secretary of State's Elections Division with the
 # State Board of Election Commissioners.
@@ -17,12 +20,20 @@
 #
 # When terms begin: the current Governor was "Inaugurated on January 10,
 # 2023" and the Lieutenant Governor "sworn in on January 10, 2023" (their own
-# sites), but no official page read gives the rule or the 2027 date. Until
-# one does, no holder-elect is listed: the 2026 results site
-# (https://arkansas.tally-enr.com/, linked from the Secretary of State) shows
-# full counts but no certification, and the date their terms begin is
-# unknown. The results show Cole Jester (Republican) winning Commissioner of
-# State Lands; see research/manual-checks.md.
+# sites), but no official page read gives the 2027 date, so no holder-elect
+# is listed yet. The constitution (edition above) gives no fixed day: for the
+# Governor and four others, the Speaker shall "during the first week of the
+# session, open and publish the votes" (Art. 6, Sec. 3), and the session opens "on the second Monday in
+# January" (Art. 5, Sec. 5), 2027-01-11.
+# The 2026 winners are official: the results file from
+# https://arkansas.tally-enr.com/ (linked from the Secretary of State; saved
+# by Joe on 2026-12-22, since the host refuses tools) carries "IsOfficial":
+# true with 2,768 of 2,768 precincts. All seven are Republicans: Governor
+# Sarah Huckabee Sanders 477,996 (53.82%), Lieutenant Governor Leslie Rutledge
+# 537,118 (63.85%), Attorney General Tim Griffin 684,321 (unopposed),
+# Secretary of State Kim Hammer 491,308 (55.8%), Treasurer John Thurston
+# 681,382 (unopposed), Auditor Dennis Milligan 673,238 (unopposed),
+# Commissioner of State Lands Cole Jester 528,090 (64.04%).
 #
 # None of the familiar statewide titles is appointed.
 #
@@ -243,8 +254,12 @@ offices:
   # any runoff at the November general. Handbook: "March 3, 2026 Preferential
   # Primary (Partisan), Municipal (Partisan) Election; Nonpartisan and Annual
   # School General Election ... November 3, 2026 General and Municipal
-  # Election; Annual School and Nonpartisan General Runoff Election". The
-  # majority rule itself (Amendment 80) was not read (hand check).
+  # Election; Annual School and Nonpartisan General Runoff Election".
+  # Amendment 80, Sec. 18(A): justices "shall be elected on a nonpartisan
+  # basis by a majority of qualified electors voting for such office"; Code
+  # 7-10-102(c)(2) sends the top two to a runoff "on the same date ... as the
+  # November general election" (both in the Secretary of State's 2025
+  # edition, read 2026-12-22, https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf).
   #
   # Vacancies: the Governor appoints, and the appointee cannot run to succeed
   # himself. Court page: "In the event a member of the court fails to serve
@@ -257,8 +272,8 @@ offices:
   # January 1 starts in 2025 (the Governor's release, "will all take office
   # January 1, 2025", and Bronni's bio, "began his service on January 1,
   # 2025"), so only those start days are used; every other start day is
-  # inferred and left out. Amendment 80 is on a host that did not answer
-  # (hand check). No holder has a next_election: no official page gives the
+  # inferred and left out. Amendment 80, Sec. 16(A), says only "They shall
+  # serve eight-year terms", with no start day (hand check). No holder has a next_election: no official page gives the
   # date of any seat's next election.
   #
   # Action link loaded 2026-12-05 (HTTP 200), headed "Opinions, Court Rules
@@ -327,8 +342,8 @@ holders:
   #   Pulaski County's ballots (March 3, November 3), so it was probably won
   #   unopposed. Winner UNKNOWN: the candidate list (candidates.arkansas.gov)
   #   loads its data from a path robots.txt disallows (hand check).
-  # - No Supreme Court runoff: none was on Pulaski's November 3, 2026 ballot,
-  #   and a statewide runoff would be on every county's.
+  # - No Supreme Court runoff: the official statewide results for November 3,
+  #   2026 (see the top) list none.
 
   # Chief Justice (Position 1). "Chief Justice Karen R. Baker, Position 1
   # Year Elected or Appointed to Current Position 2024 ... Associate Justice
