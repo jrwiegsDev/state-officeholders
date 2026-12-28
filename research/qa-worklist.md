@@ -25,9 +25,31 @@ Counts:
 | Appendix: photo terms (optional) | 123 | 123 |
 | Total | 598 | 618 |
 
+**Refreshed 2026-12-21 (Tier 1 only, offline, against the data, manual-checks.md and the research notes):** of the 85 open Tier 1 items, 3 were already settled (ticked, with "Found: (Claude, 2026-12-21, settled in the data ...)": skip them), 17 are partly settled (each has a "Status 2026-12-21" line ending in **Still needed:**, so look only for that part), and 65 are still fully open. Tiers 2 and 3 were not refreshed.
+
+**Reviewed 2026-12-22:** Joe worked through AL to GA. Of the 22 items open there, 4 closed, 7 are partly settled and 11 are unchanged; each has a "Review 2026-12-22" line where something was found. Tier 1 now has 78 open items.
+
+**Reviewed 2026-12-28:** Joe saved files for IA to NJ. 13 items closed; the other 14 reviewed items have a "Review 2026-12-28" line saying what is left. Four of the seven visits below are done (MN, ME, NH, IL); AR, WI and OK are left. Tier 1 now has 65 open items.
+
 Tiers: **Tier 1** changes who holds an office, a party, term dates, a 2026 result or a seat count, or has a deadline. **Tier 2** confirms a value the data already uses, or a term length, ballot type, district or statute rule. **Tier 3** is action links, duty text, member-page and roll-call URL patterns, and other cosmetic facts. Photo terms are optional: a photo shows only with proof, so skipping them makes nothing wrong.
 
 Second pass, 2026-12-07: Tier 1 now keeps only items without which DoPolitics would show a wrong or missing holder, party or term date by 2027-01-18, or which gate a result marked certified. 146 items moved to Tier 2 (vote totals whose winner is already sourced, primary results, first days and oath days that set no term date, chief-justice notes, spellings, rules the data already applies, and second sources for a fact another Tier 1 item asks for); each carries a "Second pass:" line saying why. 10 items were settled (1 by Open States, 9 by a readable official page) and are listed under "Settled in the second pass". Items that stay may also carry a "Second pass:" line with what Open States or a re-read showed. Item text is otherwise unchanged.
+
+## Start here: seven visits, in date order
+
+Written 2026-12-22, when Joe stopped at Georgia. These replace working down the list: they cover 21 of the 42 offices still missing a January successor, plus two Arkansas court seats. Everything else in Tier 1 can wait. Claude found the pages by search and could not open them (the sites refuse tools), so only you can confirm each one.
+
+For each visit: open the page, save the file into `research/incoming/hand-checks/<state>/`, tick the box. No need to read or copy anything out of it; Claude does that.
+
+- [ ] **1. Arkansas** (by 2027-01-01, 2 court seats). Save the March 3, 2026 results: <https://arkansas.tally-enr.com/#election=7f77a178-af02-40ec-92db-c5cc50882c68>. Look for Supreme Court Position 3 (Adams v. Bronni) and note whether Position 6 is listed. If you have time, also <https://arkansas.tally-enr.com/#election=1845> (2024, Womack) and <https://arkansas.tally-enr.com/#election=1843> (2022, Wood).
+- [x] **2. Minnesota** (by 2027-01-04, 4 offices). Save the canvassing report from <https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/>. The signed certificate is document 20263751: <https://officialdocuments.sos.mn.gov/Document/Details/160996>. **Done 2026-12-28: Joe saved the canvassing page and county results.**
+- [ ] **3. Wisconsin** (by 2027-01-04, 5 offices). Save "November 3, 2026 General Election Canvass Statements_Signed.pdf" from <https://elections.wi.gov/election-result/november-3-2026-general-election-results>.
+- [x] **4. Maine** (by 2027-01-06, Governor). Save the November 3, 2026 Governor tabulation from <https://www.maine.gov/sos/cec/elec/results/>. News says it was certified 2026-11-23. **Done 2026-12-28: Joe saved the FINAL tabulation.**
+- [x] **5. New Hampshire** (by 2027-01-06, Governor). From <https://www.sos.nh.gov/>, find the 2026 general election results and save the Governor file. No exact page was found. **Done 2026-12-28: Joe saved the Governor summary.**
+- [x] **6. Illinois** (by 2027-01-11, 6 offices). From <https://www.elections.il.gov/>, find the vote totals page for the 2026 general election and save the statewide offices. No exact page was found. **Done 2026-12-28: Joe saved the official canvass.**
+- [ ] **7. Oklahoma** (by 2027-01-11, 4 offices). Save the official November 3, 2026 general election results from <https://results.okelections.us/> (if it does not open, a search also shows results.okelections.gov).
+
+Claude's part, no visit needed: Indiana's certification (3 offices, re-checked each session through 2026-12-30), and official start dates for Arkansas's and Georgia's executives.
 
 ## Deadlines first
 
@@ -38,17 +60,17 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 - **2026-12-01**: WV, 2026 general results (House, Senate, unexpired 3 and 17) and 2024 executive results (2026 class took office 2026-12-01). Open: <https://results.enr.clarityelections.com/WV/127496/web.345435/#/summary>
 - **2026-12-01**: WV, Names of delegates and senators seated 2026-12-01 (2026 class took office 2026-12-01). Open: <https://www.wvlegislature.gov/House/roster.cfm>
 - **2026-12-07**: CA, 2026 election guide table of terms and start dates (main term source) (legislators' terms began 2026-12-07). Open: <https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-01-general-info.pdf>
-- **2026-12-07**: VA, House District 20: certification of Sonia Ruth Vasquez Luna (State Board certifies 2026-12-07). Open: <https://enr.elections.virginia.gov/results/public/virginia/2026-November-General>
+- **2026-12-07**: VA, House District 20: certification of Sonia Ruth Vasquez Luna (State Board certifies 2026-12-07). Open: <https://enr.elections.virginia.gov/results/public/virginia/2026-November-General> **Settled 2026-12-21 from the data: skip.**
 - **2026-12-11**: CA, Latest official count for every 2026 statewide race, then certified results (SOS certifies results by 2026-12-11). Open: <https://electionresults.sos.ca.gov/returns/governor>
 - **2026-12-15**: NY, State Board of Canvassers' certification of the 2026 statewide results (Election Law 9-216(2) deadline). Open: <https://www.elections.ny.gov/>
 - **2026-12-15**: OK, Both chambers: the 2026 class (took office 2026-11-18) is missing from Open States (curate both chambers if Open States has not listed the 2026 class by mid-December). Open: <https://www.okhouse.gov/>
 - **2026-12-15**: PA, Legislature: rosters with members elected 2026, 2027 session start, roll-call URL pattern (chambers turn curated if Open States lags by about 2026-12-15). Open: <https://www.palegis.us/>
 - **2026-12-15**: TN, House District 84 holder or vacancy; the 2026 legislative class (curate both chambers if Open States lags past mid-December). Open: <https://www.capitol.tn.gov/>
-- **2026-12-15**: VA, District 20: after certification, does Open States list Vasquez Luna? (mid-December Open States check). Open: <https://www.elections.virginia.gov/>
+- **2026-12-15**: VA, District 20: after certification, does Open States list Vasquez Luna? (mid-December Open States check). Open: <https://www.elections.virginia.gov/> **Settled 2026-12-21 from the data: skip.**
 - **2027-01-01**: AR, 2026 Supreme Court results (Positions 3, 6) and 2016-2024 judicial results (Hiland's and Bronni's terms end 2027-01-01). Open: <https://arkansas.tally-enr.com/>
 - **2027-01-01**: AR, 2026 Supreme Court filings for Positions 3 and 6 (Bronni's term ends 2027-01-01). Open: <https://candidates.arkansas.gov/>
 - **2027-01-01**: AR, Amendment 80: when justices' terms begin; majority and runoff rule (winners of Positions 3, 6 start 2027-01-01 (inferred)). Open: <https://ssl-sos-site.ark.org/uploads/education/ArkansasConstitution1874.pdf>
-- **2027-01-01**: IA, Board of Canvassers' 2026-11-24 adoption and signed certificates for five offices (Pate's, Smith's and Wettach's terms begin 2027-01-01). Open: <https://sos.iowa.gov/elections/results/index.html>
+- **2027-01-01**: IA, Board of Canvassers' 2026-11-24 adoption and signed certificates for five offices (Pate's, Smith's and Wettach's terms begin 2027-01-01). Open: <https://sos.iowa.gov/elections/results/index.html> **Settled 2026-12-28: skip.**
 - **2027-01-01**: IA, Minutes of the 2026-11-24 Board of Canvass meeting; 2027-01-11 joint canvass of Governor (certified terms begin 2027-01-01; joint canvass 2027-01-11). Open: <https://state-treasury-ia.municodemeetings.com/bc-bc/page/board-canvass-meeting-17>
 - **2027-01-01**: IN, Certification of 2026 Secretary of State, Comptroller and Treasurer results (Morales, Nieshalla, Elliott terms end 2027-01-01). Open: <https://enr.indianavoters.in.gov/site/index.html>
 - **2027-01-01**: LA, Certified 2026-11-03 results for PSC District 1 and District 5, with promulgation date (Skrmetta's and Campbell's terms end; winners start 2027-01-01). Open: <https://www.sos.la.gov/>
@@ -75,10 +97,10 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 - **2027-01-04**: CA, Supreme Court term ends (Corrigan, Kruger, Liu) and terms sought in 2026 (Groban's and Evans's new terms begin 2027-01-04). Open: <http://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/election-guide/section-05-supreme-appellate-courts.pdf>
 - **2027-01-04**: CA, Const. Art. VI Secs. 16 and 2, Art. II Sec. 6; does a 2035 term end 01-01 or 01-08 (new justice terms begin 2027-01-04). Open: <https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=VI>
 - **2027-01-04**: CA, 2026 Voter Guide: Supreme Court retention section (which justices, what term) (Groban's and Evans's new terms begin 2027-01-04). Open: <https://voterguide.sos.ca.gov/>
-- **2027-01-04**: KY, Supreme Court District 3 2026 result and certification (Lambert); 2026 primary certification (Lambert's current term would end 2027-01-04). Open: <https://elect.ky.gov/>
-- **2027-01-04**: KY, Lambert's 2026 candidate filing and any other 2026 Supreme Court filers (Lambert's current term would end 2027-01-04). Open: <https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=14>
-- **2027-01-04**: MN, 2026 canvass: Lt. Gov., Secretary of State, Attorney General, State Auditor winners (new executive terms begin 2027-01-04). Open: <https://electionresults.sos.mn.gov/20261103>
-- **2027-01-04**: MN, Legislative recounts (House 32A, Senate 4) and Canvassing Board reconvening date (legislators' terms begin 2027-01-04). Open: <https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-recounts/>
+- **2027-01-04**: KY, Supreme Court District 3 2026 result and certification (Lambert); 2026 primary certification (Lambert's current term would end 2027-01-04). Open: <https://elect.ky.gov/> **Settled 2026-12-28: skip.**
+- **2027-01-04**: KY, Lambert's 2026 candidate filing and any other 2026 Supreme Court filers (Lambert's current term would end 2027-01-04). Open: <https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=14> **Settled 2026-12-28: skip.**
+- **2027-01-04**: MN, 2026 canvass: Lt. Gov., Secretary of State, Attorney General, State Auditor winners (new executive terms begin 2027-01-04). Open: <https://electionresults.sos.mn.gov/20261103> **Settled 2026-12-28: skip.**
+- **2027-01-04**: MN, Legislative recounts (House 32A, Senate 4) and Canvassing Board reconvening date (legislators' terms begin 2027-01-04). Open: <https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-recounts/> **Settled 2026-12-28: skip.**
 - **2027-01-04**: MN, Who holds the Chief Justice seat since 2026-10-01; Aligada's seat; roster with seats (Gaitas's Associate Justice 2 term would end 2027-01-04). Open: <https://mncourts.gov/about-the-courts/newsandannouncements/gaitas-begins-tenure-as-chief-justice-aligada-joins-supreme-court>
 - **2027-01-04**: MN, How Associate Justice 2 came off the 2026 ballot (Gaitas's Associate Justice 2 term would end 2027-01-04). Open: <https://www.sos.mn.gov/>
 - **2027-01-04**: MT, Secretary of State: duties text, Jacobsen's first day and party, 2026 Board certification (members elected 2026 begin 2027-01-04 (Board due 2026-11-30)). Open: <https://sosmt.gov/>
@@ -92,22 +114,22 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 - **2027-01-05**: FL, Party of 2026 statewide candidates, DeSantis and Uthmeier; primary results (2026 winners take office). Open: <https://dos.elections.myflorida.com/candidates/>
 - **2027-01-05**: FL, Certified 2026 retention result for Justice Carlos G. Muñiz (Muñiz's current term ends 2027-01-05). Open: <https://results.elections.myflorida.com/>
 - **2027-01-05**: RI, House District 31: who holds it, or since when it is vacant (Current House terms end 2027-01-05). Open: <https://www.rilegislature.gov/>
-- **2027-01-06**: ME, 2026 Governor result: SOS tabulation, winner, party, certification date (Mills's term ends; new term begins). Open: <https://www.maine.gov/sos/cec/elec/results/>
-- **2027-01-06**: NH, 2026 Governor result (winner, party, totals) and any recount (returns canvassed; Ayotte's term ends). Open: <https://www.sos.nh.gov/>
+- **2027-01-06**: ME, 2026 Governor result: SOS tabulation, winner, party, certification date (Mills's term ends; new term begins). Open: <https://www.maine.gov/sos/cec/elec/results/> **Settled 2026-12-28: skip.**
+- **2027-01-06**: NH, 2026 Governor result (winner, party, totals) and any recount (returns canvassed; Ayotte's term ends). Open: <https://www.sos.nh.gov/> **Settled 2026-12-28: skip.**
 - **2027-01-06**: NH, Constitution: Governor's term start, canvass, term limit, succession, chambers (Ayotte's term ends; new term begins). Open: <https://www.nh.gov/glance/state-constitution>
-- **2027-01-11**: GA, Constitution Arts. V and III: executive and legislative terms, start days, limits, seat totals (current executives' terms end 2027-01-11 (Open States)). Open: <https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf>
+- **2027-01-11**: GA, Constitution Arts. V and III: executive and legislative terms, start days, limits, seat totals (current executives' terms end 2027-01-11 (Open States)). Open: <https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf> **Settled 2026-12-22: skip.**
 - **2027-01-11**: GA, O.C.G.A. Titles 21, 45/50: primaries, runoff rule, election day, term start, Treasurer (current terms end 2027-01-11 (Open States)). Open: <https://advance.lexis.com/container?config=00JAAyNDIyN2JjNC04NzBkLTRiNGQtYjcyNC04MjIxYTA1ZmI1OGYKAFBvZENhdGFsb2fj2wGx7D8FlWJs9VMmJTXe&crid=54ad7447-d946-448c-82fa-eab313e37135>
 - **2027-01-11**: GA, 2027 inauguration date for the Governor and other seven officers (winners added before about 2027-01-11). Open: <https://sos.ga.gov/>
 - **2027-01-11**: GA, Certification of the 2026-12-01 House District 151 runoff (2027 session convenes 2027-01-11). Open: <https://results.sos.ga.gov/results/public/Georgia/elections/12012026GeneralElectionRunoff>
-- **2027-01-11**: IL, Certified 2026 results for Secretary of State, Comptroller and Treasurer (current terms end 2027-01-11). Open: <https://www.elections.il.gov/>
-- **2027-01-11**: IL, Const. Art. V, Sec. 2: when the SoS, Comptroller and Treasurer terms begin (current terms end 2027-01-11 (computed)). Open: <https://lrb.ilga.gov/Commission/lrb/con5.htm>
+- **2027-01-11**: IL, Certified 2026 results for Secretary of State, Comptroller and Treasurer (current terms end 2027-01-11). Open: <https://www.elections.il.gov/> **Settled 2026-12-28: skip.**
+- **2027-01-11**: IL, Const. Art. V, Sec. 2: when the SoS, Comptroller and Treasurer terms begin (current terms end 2027-01-11 (computed)). Open: <https://lrb.ilga.gov/Commission/lrb/con5.htm> **Settled 2026-12-28: skip.**
 - **2027-01-11**: MO, State Auditor 2026: statewide count, Board of State Canvassers' statement, winner (Fitzpatrick's term ends 2027-01-11 (Board statement due 2026-12-08)). Open: <https://enr.sos.mo.gov/>
 - **2027-01-11**: OH, Official canvass of 2026 executive races; Senate President's January declaration (2026 winners' terms begin 2027-01-11 (computed)). Open: <https://www.ohiosos.gov/>
 - **2027-01-11**: OK, Certified 2026 results: Lt. Gov., AG, Treasurer, Insurance winners; all totals (new executive terms begin 2027-01-11). Open: <https://results.okelections.us/>
 - **2027-01-11**: OK, 2026 retention declarations filed with the Secretary of State (retained judges' new terms begin 2027-01-11). Open: <https://execleg.sos.ok.gov/>
 - **2027-01-11**: OR, Certified 2026 general results, Governor's result per the Speaker, 2027 inauguration (Kotek's current term ends 2027-01-11 (Open States); certification due 2026-12-10). Open: <https://sos.oregon.gov/elections/Pages/historical-data.aspx>
 - **2027-01-11**: WA, Seat the 2026 legislative class (both chambers) by 2027-01-11 (New members seated 2027-01-11 (RCW 44.04.021)). Open: <https://leg.wa.gov/>
-- **2027-01-12**: AR, Certified 2026 results for the seven statewide offices (Open States ends current terms 2027-01-12 (not a source)). Open: <https://arkansas.tally-enr.com/>
+- **2027-01-12**: AR, Certified 2026 results for the seven statewide offices (Open States ends current terms 2027-01-12 (not a source)). Open: <https://arkansas.tally-enr.com/> **Settled 2026-12-22: skip.**
 - **2027-01-12**: AR, Constitution: the day executive terms begin (Amendment 63, Art. 5) (Open States ends current terms 2027-01-12 (not a source)). Open: <https://ssl-sos-site.ark.org/uploads/education/ArkansasConstitution1874.pdf>
 - **2027-01-12**: IA, Governor Kim Reynolds's party; first days for Reynolds (May 2017) and Naig (2018) (Reynolds's term ends 2027-01-12). Open: <https://www.legis.iowa.gov/resources/officialRegister>
 - **2027-01-15**: TN, Certified 2026 Governor result and certification; State Senate districts on 2026 ballot (Lee's term ends 2027-01-15 (computed; Open States 2027-01-16)). Open: <https://sos.tn.gov/elections/results>
@@ -129,7 +151,9 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Also: <https://ltgov.alabama.gov/>, <https://www.sos.alabama.gov/>, <https://agi.alabama.gov/>
   - Look for: **Needed by 2027-01-18** (outgoing terms end 2027-01-18). Party for Ivey, Ainsworth, Allen and Pate (likely from the 2022 certified results), and the day each of the six first took office.
   - We have now: No party and no took_office_on for Ivey (data/al.yaml:377-384), Ainsworth (400-408), Allen (449-457), Pate (506-513); Boozer and Sorrell have party R from the 2026 canvass but no took_office_on (473-479, 489-496)
+  - Status 2026-12-21 (Claude, from the data): already settled: parties: all four Republican from the 2022 certified canvass, in data/al.yaml (#85). **Still needed: the day each of the six first took office.**
   - Found: (Joe, 2026-12-08) Parties: Ivey, Ainsworth, Allen and Pate all "(R)" on the 2022 certified canvass (https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/Final%20Canvass%20of%20Results%20%28canvassed%20by%20state%20canvassing%20board%2011-28-2022%29.pdf). First days: not found; still open in manual-checks.md. (The SOS 2026 administrative calendar confirms the inauguration-day rule, "Monday, January 18, 2027".)
+  - Review 2026-12-22 (Claude): Ivey 2017-04-10 (her page); Ainsworth and Pate 2019-01-14 (first elected 2018, computed from Sec. 116). **Still needed: first days for Allen, Boozer and Sorrell.**
 
 #### www.alabamaag.gov (1 item)
 
@@ -143,19 +167,19 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### arkansas.tally-enr.com (2 items)
 
-- [ ] **AR, Certified 2026 results for the seven statewide offices** (added 2026-12-04)
+- [x] **AR, Certified 2026 results for the seven statewide offices** (added 2026-12-04)
   - Open: <https://arkansas.tally-enr.com/> [robots.txt closed to tools: a person can still open it]
   - Also: <https://sos.arkansas.gov/elections/research/election-results>
   - Look for: **Needed by 2027-01-12** (Open States ends current terms 2027-01-12 (not a source)). Certified 2026 totals (or the certificate) for all seven statewide offices, and whether the results site's figures are final; confirms Cole Jester as Commissioner of State Lands-elect.
   - We have now: No holder-elect listed; results seen uncertified (data/ar.yaml:18-25)
-  - Found:
+  - Review 2026-12-22 (Claude): closed by Joe's saved file: "IsOfficial": true, all precincts in. Winners recorded in data/ar.yaml's header; they are listed once the start day is known.
 
 - [ ] **AR, 2026 Supreme Court results (Positions 3, 6) and 2016-2024 judicial results** (added 2026-12-05)
   - Open: <https://arkansas.tally-enr.com/> [robots.txt closed to tools: a person can still open it]
   - Also: <https://sos.arkansas.gov/elections/research/election-results>
   - Look for: **Needed by 2027-01-01** (Hiland's and Bronni's terms end 2027-01-01). Statewide certified 2026-03-03 result for Position 3 (Adams v. Bronni); who won Position 6 (unopposed?); no Supreme Court runoff on 2026-11-03; and Womack's 2024, Hudson's Position 2 term end, Wood's 2022 results.
   - We have now: Pulaski County only for Position 3 (data/ar.yaml:317-325); Position 6 winner unknown (326-329); no runoff inferred (330-331); Womack, Hudson, Wood terms left out (360-362, 433-438, 479-481)
-  - Found:
+  - Review 2026-12-22 (Claude): no November runoff (settled). The saved 2016-2024 files are November elections; justices are elected on the primary date. **Still needed: see visit 1 at the top.**
 
 #### ssl-sos-site.ark.org (2 items)
 
@@ -163,13 +187,19 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://ssl-sos-site.ark.org/uploads/education/ArkansasConstitution1874.pdf> [host unreachable to tools: a person can try it]
   - Look for: **Needed by 2027-01-12** (Open States ends current terms 2027-01-12 (not a source)). The constitutional or statutory day executive terms begin (needed for every 2027 holder-elect); Amendment 63's four-year term and Art. 5 in their own words.
   - We have now: Four-year terms from the SBEC handbook citing Amendment 63 (data/ar.yaml:7, 67-68); House two-year term via handbook citing Art. 5 (data/ar.yaml:171); no term start day (data/ar.yaml:18-25)
-  - Found:
+  - Found: Both of these constitution links are broken - they provide this error: "This site can’t be reached
+Check if there is a typo in ssl-sos-site.ark.org.
+DNS_PROBE_FINISHED_NXDOMAIN"
+
+Constituion link I found: https://advance.lexis.com/container?config=0145JAA3MTdkMDQ2Mi01Yjg3LTQ5YjUtOTM2NS05MzE5ZjhjNGY5N2MKAFBvZENhdGFsb2cWtateMur7cOlHYN8TgmNk&crid=119b0ea7-b337-40d3-af5b-8706ad4af922
+  - Review 2026-12-22 (Claude): dead link replaced by https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf, which Claude read. Four-year terms settled; the constitution gives no start day. **Still needed: an official 2027 inauguration date (Claude looks first).**
 
 - [ ] **AR, Amendment 80: when justices' terms begin; majority and runoff rule** (added 2026-12-05)
   - Open: <https://ssl-sos-site.ark.org/uploads/education/ArkansasConstitution1874.pdf> [host unreachable to tools: a person can try it]
   - Look for: **Needed by 2027-01-01** (winners of Positions 3, 6 start 2027-01-01 (inferred)). Amendment 80, Sec. 16 (when terms begin) and Sec. 17 (majority and runoff rule) in their own words; Amendment 29 too if wanted.
   - We have now: Eight-year term and nonpartisan ballot from arcourts.gov and the handbook (data/ar.yaml:220-228); Amendment 29 quoted via the court page (250-254); term start and runoff rule not read (247, 256-262)
-  - Found:
+  - Found: Same as above
+  - Review 2026-12-22 (Claude): read in https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf: eight-year terms (Sec. 16), majority rule (Sec. 18), runoff in November (Code 7-10-102). **Still needed: an official page giving the January 1 start.**
 
 #### candidates.arkansas.gov (1 item)
 
@@ -177,7 +207,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://candidates.arkansas.gov/> [only opens in a browser]
   - Look for: **Needed by 2027-01-01** (Bronni's term ends 2027-01-01). Who filed for Supreme Court Positions 3 and 6 in 2026, and whether anyone was unopposed.
   - We have now: Position 6 winner UNKNOWN (data/ar.yaml:326-329)
-  - Found:
+  - Review 2026-12-22 (Claude): the saved page lists only the Senate District 18 special election. News says Cody Hiland won Position 6 unopposed. **Still needed: an official page saying so (visit 1).**
 
 #### www.cosl.org (1 item)
 
@@ -185,7 +215,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://www.cosl.org/> [not a refusal: the home page names him only as a link]
   - Look for: Tommy Land's party and his term dates (first day and current term).
   - We have now: Name only (data/ar.yaml:284-290); the office's own description already from cosl.org (data/ar.yaml:144-146, 159-160)
-  - Found:
+  - Review 2026-12-22 (Claude): his page gives "In 2018, he was elected to his first term". **Still needed: party and exact term dates.** He leaves office in January 2027.
 
 ### AZ (6 items)
 
@@ -211,13 +241,18 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Also: <https://www.azleg.gov/viewDocument/?docName=http://www.azleg.gov/const/19/1.htm>
   - Look for: **Needed by 2027-01-04** (other AZ executive terms begin 2027-01-04). Open Art. XIX from the Constitution index (printable form const/19/<n>.htm) and find the Mine Inspector's term and the day it begins, so Matlock can be listed and Presmyk's appointed term given an end.
   - We have now: Term dates unknown; Matlock left out until the start day is known; Presmyk has no term (data/az.yaml:201-206, :566-580)
+  - Status 2026-12-21 (Claude, from the data): already settled: the term rule, "shall serve for four years" (https://www.azleg.gov/const/19/0.htm, #85). **Still needed: the day the 2027 term begins and the day Presmyk's term ends.**
   - Found: (Joe, 2026-12-08) Read https://www.azleg.gov/const/19/0.htm: the inspector "shall be elected at general elections, and shall serve for four years", with no start day. Still open in manual-checks.md.
+  - Review 2026-12-22 (Claude): the saved Ballotpedia page is a lead, not a source, and SCR 1031 is a proposed amendment that gives no start day. Still needed as above.
 
 - [ ] **AZ, Day Corporation Commission terms begin (seats elected 2022 and 2026)** (added 2026-12-05)
   - Open: <https://www.azleg.gov/ars/40/00102.htm>
   - Look for: Find the statute or swearing-in release giving the day the 2022 seats' terms began (January 2023) and the 2026 seats' begin (January 2027), e.g. A.R.S. Title 38 or the azcc.gov January 2023 news.
   - We have now: Month only; no term dates; Pratte and Hill wait on this day (data/az.yaml:601-613, :630-636, :643-647)
   - Found: (Joe, 2026-12-08) A.R.S. 40-102 is silent on the day (as are 38-211, 38-232 and 38-295). Only a newspaper gives one: Kevin Thompson sworn in "in Phoenix on Jan. 3, 2023" (azcentral photo caption), not an official source. Still open in manual-checks.md.
+New - ballotpedia link: https://ballotpedia.org/Arizona_Corporation_Commission 
+also saved in 'az' directory
+  - Review 2026-12-22 (Claude): Ballotpedia says "the first Monday in January after the year they are elected": a lead, not a source. Still needed as above.
 
 #### www.azcleanelections.gov (1 item)
 
@@ -233,7 +268,10 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://www.azed.gov/> [robots.txt closed to tools: a person can still open it]
   - Look for: **Needed by 2027-01-04** (Horne's term ends 2027-01-04). Confirm Tom Horne is Superintendent, his party and the day he took office; copy the Department's duties text and pick a resident action link.
   - We have now: Name only, sourced to azed.gov read before its robots answer was known; no party, no took_office_on, no action link (data/az.yaml:533-545, :184-188)
+  - Status 2026-12-21 (Claude, from the data): already settled: that Horne holds the office (State Board page, "Term Expires 01-04-2027") and his party (Republican). **Still needed: the Department's duties text and an action link; his first day is computed (2023-01-02), not read.**
   - Found: (Joe, 2026-12-08) Holds office: "SUPERINTENDENT TOM HORNE ... Term Expires 01-04-2027 ... Predecessor Kathy Hoffman" (https://azsbe.az.gov/about/leadership/superintendent-tom-horne); party Republican (Clean Elections CSV); first day 2023-01-02 computed from Art. V, Sec. 1(A). Still open: the Department's duties text and an action link (manual-checks.md).
+New: ballotpedia link: https://ballotpedia.org/Arizona_Superintendent_of_Public_Instruction
+  - Review 2026-12-22 (Claude): Ballotpedia's "January 2, 2023" agrees with our computed first day. Still needed as above.
 
 ### CA (6 items)
 
@@ -267,7 +305,10 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=VI> [robots.txt closed to tools: a person can still open it]
   - Look for: **Needed by 2027-01-04** (new justice terms begin 2027-01-04). Read Art. VI, Sec. 16's term start ("the Monday after January 1"), appointee and nomination rules, Sec. 2's court size and Art. II, Sec. 6, and settle whether a term ending in 2035 ends 2035-01-01 or 2035-01-08.
   - We have now: Court size and 12-year term from the court's pages, nonpartisan from county results and SOS (data/ca.yaml:247-276); start rule only from a Governor's release pattern; 2035 day left out (:287-293, :405-408)
+  - Status 2026-12-21 (Claude, from the data): already settled: the 2035 question: terms end 2035-01-08, from election guide section 5 (manual-checks.md, Checked by hand). **Still needed: the constitution text itself (Art. VI Secs. 16 and 2, Art. II Sec. 6).**
   - Found: (Joe, 2026-12-08) 2035 question settled: Jan. 8, 2035 (guide section 5, "CJ Patricia Guerrero Nov. 7, 2034 Jan. 8, 2035"). The constitution text itself is still unread; still open in manual-checks.md.
+New: "codes display text" for article 6 is in 'ca' directory
+  - Review 2026-12-22 (Claude): Art. VI, Secs. 2 and 16 read from Joe's saved page; they confirm our dates. **Still needed: Art. II, Sec. 6 only** (same site, Article II).
 
 #### voterguide.sos.ca.gov (1 item)
 
@@ -293,7 +334,16 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://results.elections.myflorida.com/> [robots.txt answers HTTP 403: a person can still open it]
   - Look for: **Needed by 2027-01-05** (current terms end; 2026 winners take office). Same as line 73: certified 2026 general results with party for Governor/LG, AG, CFO and Agriculture Commissioner (an alternative site to lines 73 and 75).
   - We have now: No holders-elect (data/fl.yaml:39-46)
+  - Status 2026-12-21 (Claude, from the data): already settled: totals, parties and winners, read by Joe 2026-12-08 (data/fl.yaml, #85). **Still needed: proof of certification: the Elections Canvassing Commission's certificate.**
   - Found: (Joe, 2026-12-08) Same results read on https://floridaelectionwatch.gov/StateOffices instead (see the dos.fl.gov item); the certificate is still open.
+  New: I cannot find the certified results anywhere online... even the dropdown on the link you provided only shows the 2026 Primary. It then shows 2024 General, 2024 Primary, and so on... so we need to keep an eye on this. The links from this page (https://floridaelectionwatch.gov/Downloads) all give me privacy errors: "
+Your connection is not private
+Attackers might be trying to steal your information from flelectionfiles.floridados.gov (for example, passwords, messages, or credit cards). Learn more about this warning
+net::ERR_CERT_AUTHORITY_INVALID
+flelectionfiles.floridados.gov normally uses encryption to protect your information. When Chrome tried to connect to flelectionfiles.floridados.gov this time, the website sent back unusual and incorrect credentials. This may happen when an attacker is trying to pretend to be flelectionfiles.floridados.gov, or a Wi-Fi sign-in screen has interrupted the connection. Your information is still secure because Chrome stopped the connection before any data was exchanged.
+
+You cannot visit flelectionfiles.floridados.gov right now because the website uses HSTS. Network errors and attacks are usually temporary, so this page will probably work later." at this link: https://flelectionfiles.floridados.gov/enightfilespublic/20261103_ElecResultsFL.txt?v=122112767
+  - Review 2026-12-22 (Claude): nothing waits on the certificate; the winners are listed. Joe's saved primary files are official precinct results and were not needed. Check again after January.
 
 - [x] **FL, Certified 2026 retention result for Justice Carlos G. Muñiz** (added 2026-12-05)
   - Open: <https://results.elections.myflorida.com/> [robots.txt closed to tools (Cloudflare challenge): a person can still open it]
@@ -317,7 +367,9 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://dos.fl.gov/elections/> [robots.txt closed to tools (Cloudflare challenge): a person can still open it]
   - Look for: **Needed by 2027-01-05** (current terms end; 2026 winners take office). The Elections Canvassing Commission's certificate (due 2026-11-17) and statewide totals with party for Governor/Lieutenant Governor (expected Donalds/Avila), Attorney General, CFO and Commissioner of Agriculture. Lines 74 and 75 are other sites for the same results; one answer covers all three.
   - We have now: No holders-elect; Donalds and Avila named only in the provisional Senate Journal of 2026-11-17 (data/fl.yaml:39-46, 303-307)
+  - Status 2026-12-21 (Claude, from the data): already settled: totals, parties and winners, read by Joe 2026-12-08 (data/fl.yaml, #85). **Still needed: the Elections Canvassing Commission's certificate (same as the item above).**
   - Found: (Joe, 2026-12-08) Results found on https://floridaelectionwatch.gov/StateOffices: Donalds/Avila REP 4,135,955; Uthmeier REP 4,181,567; Ingoglia REP 4,155,220; Simpson REP 4,164,233; holders-elect listed from it. Still open: the Elections Canvassing Commission's certificate (the page does not say the results are certified); kept open in manual-checks.md.
+  - Review 2026-12-22 (Claude): see the item above.
 
 #### supremecourt.flcourts.gov (1 item)
 
@@ -325,31 +377,33 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://supremecourt.flcourts.gov/> [robots.txt closed to tools: a person can still open it]
   - Look for: On the justices page: that all seven seats are filled (Couriel, Muñiz, Grosshans, Labarga, Francis, Sasso, Tanenbaum), each justice's first day (oath or investiture), Labarga's appointment date, the day Couriel's term as Chief Justice began, and the court's own description.
   - We have now: Seven justices named from Senate Journals of 2026-01-13 and 2026-11-17, no first days or term dates (data/fl.yaml:392-519); Couriel Chief Justice on 2026-11-17 (data/fl.yaml:272-278)
+  - Status 2026-12-21 (Claude, from the data): already settled: the roster of seven, Barrios (formerly Sasso) included, read by Joe (manual-checks.md, Checked by hand). **Still needed: each justice's first day, Labarga's appointment date, Couriel's chief-justice start day, the court's own description.**
   - Found: (Joe, 2026-12-08) Justices page (https://supremecourt.flcourts.gov/the-court/about-the-court/justices): seven sitting, Couriel (Chief Justice), Labarga, Muñiz, Grosshans, Francis, Barrios and Tanenbaum; Sasso is now listed as "Meredith L. Barrios", 93rd justice, appointed 2023. Not on the page: first days, Labarga's appointment date (only "2009"), the day Couriel became Chief Justice; still open in manual-checks.md.
 
 ### GA (8 items)
 
 #### sos.ga.gov (3 items)
 
-- [ ] **GA, Constitution Arts. V and III: executive and legislative terms, start days, limits, seat totals** (added 2026-12-04)
+- [x] **GA, Constitution Arts. V and III: executive and legislative terms, start days, limits, seat totals** (added 2026-12-04)
   - Open: <https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf> [robots.txt closed to tools: a person can still open it]
   - Also: <https://sos.ga.gov/sites/default/files/2023-08/Georgia%20Constitution%20-%20Electronic%20Version%20-%20January%2C%202023.pdf>
   - Look for: **Needed by 2027-01-11** (current executives' terms end 2027-01-11 (Open States)). In Art. V find the eight elected executives, their four-year terms, the day terms begin (inauguration), term limits beyond the Governor's, and separate election of Governor and Lieutenant Governor; in Art. III the 56/180 totals, two-year terms and the day members' terms begin.
   - We have now: Term lengths only from georgia.gov (Governor) and the results cycle (data/ga.yaml:45-57); separate election shown by results (data/ga.yaml:26-32); 56/180 counted from ballots (data/ga.yaml:309-316); no term start day for anyone
-  - Found:
+  - Found: both pdf files added to 'ga' directory
+  - Review 2026-12-22 (Claude): closed by Joe's PDFs. The exact start day moves to the inauguration item below.
 
 - [ ] **GA, 2027 inauguration date for the Governor and other seven officers** (added 2026-12-04)
   - Open: <https://sos.ga.gov/> [not a refusal: no readable official page states it]
   - Also: <https://gov.georgia.gov/>
   - Look for: **Needed by 2027-01-11** (winners added before about 2027-01-11). Find an official page stating the day the 2027 terms begin or the inauguration date (leads: 2027-01-12 State Farm Arena, or 2027-01-11 Capitol oath).
   - We have now: nothing: data/ga.yaml:59-72 lists the winners but holds them back until the start day is known
-  - Found:
+  - Review 2026-12-22 (Claude): the constitution installs the Governor at the session that opens 2027-01-11. News gives 2027-01-12, 11 a.m., for all eight officers. **Still needed: an official page with the date (Claude looks first).**
 
-- [ ] **GA, Constitution Art. VI Secs. VI-VII and Art. IV Sec. I: justices' terms, vacancies, CJ, PSC** (added 2026-12-05)
+- [x] **GA, Constitution Art. VI Secs. VI-VII and Art. IV Sec. I: justices' terms, vacancies, CJ, PSC** (added 2026-12-05)
   - Open: <https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf> [robots.txt closed to tools: a person can still open it]
   - Look for: Find the justices' nonpartisan six-year terms, when terms begin, how vacancies are filled and when an appointee runs (full term or not), and Chief Justice selection; Art. IV, Sec. I on the PSC is already covered.
   - We have now: PSC "five Commissioners ... elected statewide" from psc.ga.gov (data/ga.yaml:369-372); justices' term length only from results cycle (data/ga.yaml:457-459); vacancy and term-start rules missing (data/ga.yaml:847-850)
-  - Found:
+  - Review 2026-12-22 (Claude): closed by Joe's PDFs: six-year terms from the next January 1. New terms added for Bethel, Warren and Land.
 
 #### advance.lexis.com (2 items)
 
@@ -374,12 +428,12 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - We have now: data/ga.yaml:716-857: names and election results only; no took_office_on or terms
   - Found:
 
-- [ ] **GA, Supreme Court FAQ: how CJ and PJ are chosen; term length and start** (added 2026-12-05)
+- [x] **GA, Supreme Court FAQ: how CJ and PJ are chosen; term length and start** (added 2026-12-05)
   - Open: <https://www.gasupreme.gov/faq/>
   - Also: <https://www.gasupreme.gov/court-information/history/>
   - Look for: Find how the Chief Justice and Presiding Justice are chosen, the justices' term length, and the day terms begin.
   - We have now: data/ga.yaml:446-459: term_years 6 from the results cycle; CJ/PJ choice inferred from ballots; no term start
-  - Found:
+  - Review 2026-12-22 (Claude): closed by the constitution PDF (Art. VI, Secs. VI and VII).
 
 #### results.sos.ga.gov (1 item)
 
@@ -394,12 +448,12 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### sos.iowa.gov (1 item)
 
-- [ ] **IA, Board of Canvassers' 2026-11-24 adoption and signed certificates for five offices** (added 2026-12-04)
+- [x] **IA, Board of Canvassers' 2026-11-24 adoption and signed certificates for five offices** (added 2026-12-04)
   - Open: <https://sos.iowa.gov/elections/results/index.html> [Cloudflare challenge: a person can still open it]
   - Also: <https://sos.iowa.gov/>
   - Look for: **Needed by 2027-01-01** (Pate's, Smith's and Wettach's terms begin 2027-01-01). Find proof the State Board of Canvassers adopted the canvass on 2026-11-24 and signed certificates for Pate, Wettach, Smith, Naig and Willems; check the official totals match the packet's. (The minutes in row 108 would also prove adoption.)
   - We have now: Totals and unsigned certificates from the Board's packet (another official host): data/ia.yaml:14-34, 516-520, 558-563, 583-587, 610-614, 649-653; adoption and signatures not shown
-  - Found:
+  - Review 2026-12-28 (Claude): closed by Joe's saved minutes: the State Board of Canvass voted on 2026-11-24 to "officially adopt and accept the Canvass of the votes as it was tabulated". The saved results page is headed "Official Results" and its totals for Pate, Wettach, Smith, Naig and Willems match data/ia.yaml. Signed certificates were not seen and are not needed.
 
 #### state-treasury-ia.municodemeetings.com (1 item)
 
@@ -407,7 +461,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://state-treasury-ia.municodemeetings.com/bc-bc/page/board-canvass-meeting-17> [not posted yet: re-check later]
   - Look for: **Needed by 2027-01-01** (certified terms begin 2027-01-01; joint canvass 2027-01-11). Find the posted minutes showing the Board adopted the 2026 canvass; after 2027-01-11, the General Assembly's joint-convention canvass of the Governor and Lieutenant Governor votes (Sand/Muhlbauer).
   - We have now: Minutes not yet posted: data/ia.yaml:30-32; Governor-elect rows wait on the 2027-01-11 canvass: data/ia.yaml:138-151
-  - Found:
+  - Review 2026-12-28 (Claude): minutes settled (item above). **Still needed: the General Assembly's canvass of Governor and Lieutenant Governor, 2027-01-11 (Claude checks that week).**
 
 #### www.iowacourts.gov (1 item)
 
@@ -416,7 +470,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Also: <https://iowacourts.gov/>
   - Look for: Confirm Waterman, Mansfield, Christensen, McDonald, Oxley, McDermott and May all sit in December 2026 with no vacancy or nominating process; find each justice's first day and the date Christensen became chief justice. The court's description is already covered (data/ia.yaml:387-393, Official Register).
   - We have now: Seven from the 2025 Roster (through Nov 2025): data/ia.yaml:670-686; first days left out: data/ia.yaml:694-696; Christensen as chief in 2025 Roster: data/ia.yaml:421-426
-  - Found:
+  - Review 2026-12-28 (Claude): all seven are on the court's page saved 2026-12-27; Christensen has been chief justice since February 2020. Term ends, each "December 31": 2028 Waterman, Mansfield, Christensen, McDonald; 2030 Oxley, McDermott; 2032 May. **Still needed: exact first days** (the pages give a year or month only; nothing waits on them).
 
 #### www.legis.iowa.gov (1 item)
 
@@ -432,39 +486,41 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### www.elections.il.gov (2 items)
 
-- [ ] **IL, 2024 Supreme Court results (D1 Cunningham, D4 Holder White), justices' parties, 2026 ballot** (added 2026-12-05)
+- [x] **IL, 2024 Supreme Court results (D1 Cunningham, D4 Holder White), justices' parties, 2026 ballot** (added 2026-12-05)
   - Open: <https://www.elections.il.gov/> [robots.txt closed to tools: a person can still open it]
   - Look for: Find certified 2024 results for the First and Fourth District seats, each justice's party label in the 2020, 2022 and 2024 canvasses, and confirm no Supreme Court contest or retention question was on the 2026-11-03 ballot.
   - We have now: 2024 elections inferred, terms not set (data/il.yaml:514-533, 595-613); party left out (il.yaml:468-471); no 2026 contest assumed (il.yaml:486-489)
-  - Found:
+  - Review 2026-12-28 (Claude): closed by the saved State Board canvasses. Party on the ballot: Neville D and Overstreet R (2020), Rochford D and O'Brien D (2022), Cunningham D and Holder White R (2024). Tailor was appointed, so no party. The 2026 canvass lists no Supreme Court contest or retention.
 
-- [ ] **IL, Certified 2026 results for Secretary of State, Comptroller and Treasurer** (added 2026-12-05)
+- [x] **IL, Certified 2026 results for Secretary of State, Comptroller and Treasurer** (added 2026-12-05)
   - Open: <https://www.elections.il.gov/> [robots.txt closed to tools: a person can still open it]
   - Look for: **Needed by 2027-01-11** (current terms end 2027-01-11). Find each candidate with party, totals, the winner and the Board's certification date for the 2026 Secretary of State, Comptroller and Treasurer races.
   - We have now: No 2026 results; no holder-elect (data/il.yaml:370-377, 278-284)
-  - Found:
+  - Review 2026-12-28 (Claude): closed by the saved "OFFICIAL CANVASS General Election November 3, 2026": Giannoulias (DEM) 2,762,154; Croke (DEM) 2,573,812; Frerichs (DEM) 2,626,211; also Raoul (DEM) 2,630,889 for Attorney General and Pritzker/Mitchell (DEM) 2,582,134. No certification date is printed.
 
 #### lrb.ilga.gov (2 items)
 
-- [ ] **IL, Const. Art. VI, Sec. 12 (term start, vacancy, retention) and Secs. 2, 3, 10** (added 2026-12-05)
+- [x] **IL, Const. Art. VI, Sec. 12 (term start, vacancy, retention) and Secs. 2, 3, 10** (added 2026-12-05)
   - Open: <https://lrb.ilga.gov/Commission/lrb/con6.htm> [robots.txt closed to tools: a person can still open it]
   - Look for: Quote Art. VI, Sec. 12 on the term start, the vacancy rule and retention (no party designation, three-fifths, at the general election before the term ends); confirm Secs. 2, 3 and 10.
   - We have now: Secs. 2, 3, 10 quoted from this page at data/il.yaml:163-166; Sec. 12 not quoted, term dates left "expected, not stated" (il.yaml:472-478)
-  - Found:
+  - Status 2026-12-21 (Claude, from the data): already settled: Secs. 2, 3 and 10, quoted in data/il.yaml from https://lrb.ilga.gov/Commission/lrb/con6.htm. **Still needed: Art. VI, Sec. 12 quoted (term start, vacancy rule, retention).**
+  - Review 2026-12-28 (Claude): closed by the saved Article VI: retention needs "three-fifths of the electors voting on the question", "without party designation", "for a term commencing on the first Monday in December following his election" (Sec. 12(d)); vacancies are filled as the General Assembly provides, else by the Supreme Court (Sec. 12(c)).
 
-- [ ] **IL, Const. Art. V, Sec. 2: when the SoS, Comptroller and Treasurer terms begin** (added 2026-12-05)
+- [x] **IL, Const. Art. V, Sec. 2: when the SoS, Comptroller and Treasurer terms begin** (added 2026-12-05)
   - Open: <https://lrb.ilga.gov/Commission/lrb/con5.htm> [robots.txt closed to tools: a person can still open it]
   - Look for: **Needed by 2027-01-11** (current terms end 2027-01-11 (computed)). Quote the sentence giving when these terms begin (expected: second Monday of January after the election).
   - We have now: Terms 2023-01-09 to 2027-01-11 computed from illinois.gov's Governor rule (data/il.yaml:355-369, 397-454)
-  - Found:
+  - Review 2026-12-28 (Claude): closed by the saved Article V: these officers "shall hold office for four years beginning on the second Monday of January after their election" = 2027-01-11.
 
 #### experience.arcgis.com (1 item)
 
-- [ ] **IL, Party of each sitting Supreme Court justice from the State Board's district map** (added 2026-12-05)
+- [x] **IL, Party of each sitting Supreme Court justice from the State Board's district map** (added 2026-12-05)
   - Open: <https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/> [only opens in a browser]
   - Look for: Read each justice's party (Neville, Cunningham, Rochford, O'Brien, Holder White, Overstreet) on the district-official map.
   - We have now: Party left out for every justice (data/il.yaml:468-471)
-  - Found:
+  - Found: It doesn't look like the Map shows a Party for the justices.
+  - Review 2026-12-28 (Claude): the map has no party (Joe). Closed another way: the State Board canvasses in the first Illinois item give six justices' parties.
 
 ### IN (1 item)
 
@@ -476,7 +532,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Look for: **Needed by 2027-01-01** (Morales, Nieshalla, Elliott terms end 2027-01-01). Find the Secretary of State's certificate to the Governor (IC 3-12-5-7) or the results site switching to "Certified", confirming Bayh, Bailey and Elliott won.
   - We have now: data/in.yaml:80-90 and 459-556: uncertified counts in comments (Bayh, Bailey, Elliott winners); winners and new terms not listed
   - Second pass: re-read https://enr.indianavoters.in.gov/site/data/settings.json on 2026-12-07: still "Certified":"F" (WriteTime 2026-12-03T16:03:50).
-  - Found:
+  - Review 2026-12-28 (Claude): settings.json still reads "Certified":"F" (written 2026-12-11) on 2026-12-28. Joe's saved AllOfficeResults.json agrees with our counts (Bayh 1,007,815; Bailey 959,833; Elliott 980,239), but it is the same uncertified site. **Still needed: the certification.**
 
 ### KS (1 item)
 
@@ -487,32 +543,33 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Also: <https://kscourts.gov/>
   - Look for: That the seven sitting justices are Standridge, Biles, Wall, Rosen, Luckert, Walsh and Stegall with no vacancy or pending nomination; each justice's first day on the court; who is Chief Justice now (expected Luckert); and the court's own description.
   - We have now: Roster carried from SOS ballots, Rosen and Walsh proven sitting by 2026 filings, others by 2022 retention (data/ks.yaml:700-709); took_office_on left out for all (data/ks.yaml:711-713); no Chief Justice named (data/ks.yaml:408-414); duties from the constitution and KLRD (data/ks.yaml:339-360)
-  - Found:
+  - Review 2026-12-28 (Claude): The court's pages saved 2026-12-27 show K. Christopher Jayaram (appointed 2026, "Current term August 2026 to January 2029") and no Marla Luckert, whom data/ks.yaml listed in Justice 5 until it was fixed the same day. Eric S. Rosen is Chief Justice (investiture 2026-01-08). The other six justices we list match. No vacancy. **Still needed: Jayaram's exact first day and Luckert's last day** (news lead: she retired 2026-03-28).
 
 ### KY (3 items)
 
 #### elect.ky.gov (2 items)
 
-- [ ] **KY, Parties of Beshear, Jacqueline Coleman and Adams; Adams's 2023 re-election** (added 2026-12-04)
+- [x] **KY, Parties of Beshear, Jacqueline Coleman and Adams; Adams's 2023 re-election** (added 2026-12-04)
   - Open: <https://elect.ky.gov/results/2020-2029/Documents/Certification%20of%20Election%20Results%20for%202023%20General%20Election%20Final.pdf> [robots.txt closed to tools: a person can still open it]
   - Also: <https://elect.ky.gov/results/2020-2029/Pages/2023.aspx>
   - Look for: In the certified 2023 general results: the party label for Governor Andy Beshear / Lt. Governor Jacqueline Coleman, Michael G. Adams's party label, and that Adams won re-election as Secretary of State.
   - We have now: Beshear and Coleman have no party (data/ky.yaml:486-488, 508-509); Adams party Republican from a 2016 executive order only (data/ky.yaml:535-540, 546); his re-election not read, current term computed (data/ky.yaml:530-534)
-  - Found:
+  - Review 2026-12-28 (Claude): closed by the saved 2023 certification: Beshear and Coleman, Democratic Party, 694,482; Michael G. Adams, Republican Party, re-elected 785,237 to 510,090.
 
-- [ ] **KY, Supreme Court District 3 2026 result and certification (Lambert); 2026 primary certification** (added 2026-12-05)
+- [x] **KY, Supreme Court District 3 2026 result and certification (Lambert); 2026 primary certification** (added 2026-12-05)
   - Open: <https://elect.ky.gov/> [robots.txt closed to tools: a person can still open it]
   - Look for: **Needed by 2027-01-04** (Lambert's current term would end 2027-01-04). The certified 2026-11-03 result for the Third Supreme Court District (Debra Hembree Lambert, expected unopposed) and the 2026 primary certification showing no Third District primary (search lead: /Documents/2026 Primary Certification of Vote Totals Final.pdf).
   - We have now: Result unread, Lambert's term has no end and no holder-elect row (data/ky.yaml:724-739)
-  - Found:
+  - Review 2026-12-28 (Claude): closed by the saved 2026 certification: "3rd Supreme Court District Nonpartisan Debra Hembree LAMBERT ... Total Votes 97,761", unopposed. The primary certification was not read and is not needed.
 
 #### web.sos.ky.gov (1 item)
 
-- [ ] **KY, Lambert's 2026 candidate filing and any other 2026 Supreme Court filers** (added 2026-12-05)
+- [x] **KY, Lambert's 2026 candidate filing and any other 2026 Supreme Court filers** (added 2026-12-05)
   - Open: <https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=14> [page offers only the 2027 primary: past filings may need another page]
   - Look for: **Needed by 2027-01-04** (Lambert's current term would end 2027-01-04). Lambert's 2026 filing (lead: 'Justice of the Supreme Court 3rd Nonpartisan 11/10/2025') and whether anyone else filed for a 2026 Supreme Court seat.
   - We have now: nothing (data/ky.yaml:724-731)
-  - Found:
+  - Found: there are no other options in the dropdown other than 2027 primary
+  - Review 2026-12-28 (Claude): closed another way: Lambert is the only name on the certified 2026 result (item above), so the filing list is not needed.
 
 ### LA (2 items)
 
@@ -523,13 +580,13 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Also: <https://voterportal.sos.la.gov/Graphical>
   - Look for: **Needed by 2027-01-01** (Skrmetta's and Campbell's terms end; winners start 2027-01-01). Find the official vote counts and Secretary of State promulgation date for PSC District 1 (Hilferty R / Norris D / Justin No Party) and District 5 (Atkins R / Green D).
   - We have now: Candidates only, no winners: data/la.yaml:744-754 (District 1), data/la.yaml:852-859 (District 5)
-  - Found:
+  - Review 2026-12-28 (Claude): the saved Secretary of State results give District 1 Stephanie Hilferty (REP) 176,505, Norris (DEM) 83,259, Justin (NOPTY) 39,984; District 5 John E. Atkins (REP) 161,071, Green (DEM) 111,205. The file does not say official. **Still needed: the promulgation date or a page calling these results official.**
 
 - [ ] **LA, Proof Cole (Dist. 3), McCallum (Dist. 4) and Burris (Dist. 1) were declared elected** (added 2026-12-05)
   - Open: <https://www.sos.la.gov/> [robots.txt closed to tools: a person can still open it]
   - Look for: **Needed by 2027-01-01** (Cole's and McCallum's new terms begin 2027-01-01). Find the Secretary of State's promulgation or commission declaring Cole and McCallum elected for 2027-2036 and Burris elected.
   - We have now: Unopposed per candidate inquiry, promulgation unread, new terms not listed: data/la.yaml:935-947, 963-974; Burris unopposed: data/la.yaml:884-889
-  - Found:
+  - Review 2026-12-28 (Claude): not in the saved results file: unopposed candidates are not listed there. Still needed as above.
 
 ### MD (1 item)
 
@@ -540,18 +597,19 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Also: <https://www.mdcourts.gov/opinions/opinions>
   - Look for: The day each retained justice requalified (Booth and Biran after 2020, Gould after 2022, Eaves, Fader and Watts after 2024) and Killough's 2026 oath day, and that the opinions page loads for the action link.
   - We have now: Roster already from the Maryland Manual court page (data/md.yaml:539-546); no terms (data/md.yaml:555-559); no action link (data/md.yaml:404-406)
-  - Found:
+  - Found: the opinions page does load for me. 
+  - Review 2026-12-28 (Claude): the saved page lists the same seven justices as our data, the first days in the saved biographies match, and the opinions page loads (Joe). **Still needed: the days the retained justices requalified** (not on these pages; nothing waits on them).
 
 ### ME (1 item)
 
 #### www.maine.gov (1 item)
 
-- [ ] **ME, 2026 Governor result: SOS tabulation, winner, party, certification date** (added 2026-12-04)
+- [x] **ME, 2026 Governor result: SOS tabulation, winner, party, certification date** (added 2026-12-04)
   - Open: <https://www.maine.gov/sos/cec/elec/results/> [robots.txt closed to tools (CloudFront): a person can still open it]
   - Also: <https://www.maine.gov/sos/news/>
   - Look for: **Needed by 2027-01-06** (Mills's term ends; new term begins). The Secretary of State's official 2026 tabulation for Governor (winner, party, totals; lead: Hannah Pingree, D), the date statewide results were certified (lead: 2026-11-23), and any statement on whether ranked-choice tabulation was run for any race.
   - We have now: No 2026 winner; Mills's term ends 2027-01-06 (data/me.yaml:152-166); the general for Governor is plurality, not ranked-choice, by statute (data/me.yaml:51-61)
-  - Found:
+  - Review 2026-12-28 (Claude): closed by the saved "Governor - FINAL" tabulation: Hannah M. Pingree (Democratic) 391,364; Robert B. Charles (Republican) 272,710; Rick Bennett (Independent) 58,241. The file gives no certification date (news lead: 2026-11-23).
 
 ### MI (3 items)
 
@@ -585,29 +643,30 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
 
 #### www.sos.mn.gov (2 items)
 
-- [ ] **MN, Legislative recounts (House 32A, Senate 4) and Canvassing Board reconvening date** (added 2026-12-04)
+- [x] **MN, Legislative recounts (House 32A, Senate 4) and Canvassing Board reconvening date** (added 2026-12-04)
   - Open: <https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-recounts/> [bot CAPTCHA to tools: a person in a browser can open it]
   - Also: <https://electionresults.sos.mn.gov/Select/Recount/Index?ersElectionId=201>
   - Look for: **Needed by 2027-01-04** (legislators' terms begin 2027-01-04). Find the status and results of the House 32A and Senate 4 recounts and the date the Canvassing Board reconvenes (news lead: 2026-12-08).
   - We have now: data/mn.yaml:306-307, 335-336: recounts mentioned from Session Daily 2026-11-19; no outcome
   - Second pass: the House's member list, https://www.house.mn.gov/members/ (read 2026-12-07), lists 'Nolan West (32A, R)' under its Members-Elect tab, so House 32A looks settled for West; the Senate 4 recount and the reconvening date are still open.
-  - Found:
+  - Status 2026-12-21 (Claude, from the data): already settled: House 32A: Nolan West listed as member-elect after the recount (house.mn.gov/members, read 2026-12-07; research/incoming/leg-mn-2026.md). **Still needed: the Senate 4 recount outcome and the day the Canvassing Board reconvened.**
+  - Review 2026-12-28 (Claude): closed by the saved results file: Senate 4 Austin Peterson (R) 18,143, Rob Kupec (DFL) 18,138; House 32A Nolan West (R) 11,840, Amanda Matchett (DFL) 11,827. The Secretary of State set the board's second meeting for 2026-12-08, and news reports it certified the recount that day. Open States still lists Kupec: see the January legislature sweep.
 
 - [ ] **MN, How Associate Justice 2 came off the 2026 ballot** (added 2026-12-05)
   - Open: <https://www.sos.mn.gov/> [bot CAPTCHA to tools: a person in a browser can open it]
   - Also: <https://mncourts.gov/>
   - Look for: **Needed by 2027-01-04** (Gaitas's Associate Justice 2 term would end 2027-01-04). Find the 2026 candidate filings for Associate Justice 2 or any order or notice explaining why the seat was not on the 2026 ballot.
   - We have now: data/mn.yaml:761-774: seat absent from all Freeborn ballot styles and Hennepin's list; reason unknown
-  - Found:
+  - Review 2026-12-28 (Claude): not in the saved files; the results list only Associate Justices 1 and 4. Still needed as above.
 
 #### electionresults.sos.mn.gov (1 item)
 
-- [ ] **MN, 2026 canvass: Lt. Gov., Secretary of State, Attorney General, State Auditor winners** (added 2026-12-04, 2026-12-05)
+- [x] **MN, 2026 canvass: Lt. Gov., Secretary of State, Attorney General, State Auditor winners** (added 2026-12-04, 2026-12-05)
   - Open: <https://electionresults.sos.mn.gov/20261103> [bot CAPTCHA to tools: a person in a browser can open it]
   - Also: <https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/>, <https://www.sos.mn.gov/elections-voting/election-results>
   - Look for: **Needed by 2027-01-04** (new executive terms begin 2027-01-04). From the State Canvassing Board report or certified results, get the winners, party labels and totals for Governor/Lieutenant Governor, Secretary of State, Attorney General and State Auditor, and the certification date (expected 2026-11-19). Also: Get the certified totals (including write-ins) for Associate Justice 1 (Hennesy) and Associate Justice 4 (Thissen) and the certification date.
   - We have now: Governor-elect Klobuchar (DFL) and 2026-11-19 certification from House Session Daily (data/mn.yaml:521-541, 33-47); the other four winners not listed
-  - Found:
+  - Review 2026-12-28 (Claude): closed by the saved pages: certified 2026-11-19. Statewide sums of the 87 counties: Klobuchar/Schierer (DFL) 1,570,672; Simon (DFL) 1,530,090; Ellison (DFL) 1,521,927; Auditor Zack Filipovich (DFL) 1,474,891 over Jensen (R) 1,230,300; Hennesy 1,640,269 and Thissen 1,621,253, unopposed.
 
 #### mncourts.gov (1 item)
 
@@ -645,16 +704,17 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Look for: Whether special elections for House Districts 70 and 77 were held on 2026-11-03 or 2026-12-01 and who won; the absence of a Supreme Court race is already covered.
   - We have now: No Supreme Court race in 2026 from the SOS qualifying release, runoff sample ballot and county summaries (data/ms.yaml:679-692); 70 and 77 vacant, specials unknown (data/ms.yaml:431-436)
   - Second pass: Open States (openstates/people at commit dc7154a (2026-12-04)) ended Bo Brown (District 70) and Price Wallace (District 77) on 2026-07-29 (data/ms/retired/Bo-Brown-b8541474-47fd-4dd2-8576-53b7fe911039.yml, Price-Wallace-35bf01bd-be16-4ce6-b07c-bfff3d25e7e3.yml) and lists no successor.
-  - Found:
+  - Status 2026-12-21 (Claude, from the data): already settled: the specials were held 2026-11-03 and went to 2026-12-01 runoffs, Cheatham v. Lott (HD70) and Dunn v. Sullivan (HD77) (research/incoming/leg-ms-2026.md). **Still needed: the runoff winners, certification and oath days.**
+  - Review 2026-12-28 (Claude): the saved certificates are for the 2026-11-03 first round (HD70 Cheatham 3,427, Lott 2,432; HD77 Sullivan 3,364, Dunn 2,758), not the runoffs. Open States now lists Marcus Cheatham (70) and Melissa Sullivan (77), so both seats load without us. **Still needed: the 2026-12-01 runoff certificates, as confirmation only.**
 
 #### billstatus.ls.state.ms.us (1 item)
 
-- [ ] **MS, House vacancies: Districts 41, 70, 77; were 70 and 77 filled?** (added 2026-12-04)
+- [x] **MS, House vacancies: Districts 41, 70, 77; were 70 and 77 filled?** (added 2026-12-04)
   - Open: <https://billstatus.ls.state.ms.us/members/h_roster.pdf> [scanned PDF]
   - Look for: On the roster, which districts are vacant (41, 70, 77?) and whether 70 and 77 show members elected on 2026-11-03.
   - We have now: 70 and 77 vacant after deaths (data/ms.yaml:431-436); 41 not noted as vacant
   - Second pass: Open States (openstates/people at commit dc7154a (2026-12-04)) still lists Kabir Karriem in District 41 (data/ms/legislature/Kabir-Karriem-a1fef221-e3ca-4598-a7f9-cf6862b3007a.yml, no end_date) and has Districts 70 and 77 ending 2026-07-29 with no successor.
-  - Found:
+  - Found: (Claude, 2026-12-21, settled in the data, no hand check needed) As of 2026-12-07: District 41 is filled (Kabir Karriem, on the House member gallery and voting 2026-12-02); the 2026-12-02 House roll call reads "Vacancies--2." (https://billstatus.ls.state.ms.us/20262E/pdf/votes/house/0010003.pdf), Districts 70 and 77, which Open States already lists empty (data/ms.yaml, overrides comment, #71; research/incoming/leg-ms-2026.md). Whether the 2026-12-01 runoff winners have been sworn in since is asked in the House 70/77 specials item above.
 
 #### www.psc.ms.gov (1 item)
 
@@ -672,7 +732,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://sosmt.gov/> [Cloudflare firewall block: a person can still open it]
   - Look for: **Needed by 2027-01-04** (members elected 2026 begin 2027-01-04 (Board due 2026-11-30)). Find the Board of State Canvassers' 2026 certification and official canvass (25 Senate, 100 House seats); also the office's own duties text, Jacobsen's page (first day, expected 2021-01-04, and party), and a 2024 statewide canvass with party labels. Also: Find the Board's certification and statewide canvass for PSC District 1 (Pattison over Cheek), District 5 (Bukacek over Hamm) and Justice #4 (Eddy over Wilson).
   - We have now: Duties from MCA only: data/mt.yaml:193-197; Jacobsen first day computed, party from one county: data/mt.yaml:614-627; certification a hand check: data/mt.yaml:27-30, 721-726
-  - Found:
+  - Review 2026-12-28 (Claude): her page confirms the first day we list: "became Montana's 22nd Secretary of State on January 4, 2021". The saved workbook is a ballot count check, not candidate results. **Still needed: the Board's certified canvass and a page with her party.**
 
 ### NC (2 items)
 
@@ -684,7 +744,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Look for: **Needed by 2027-01-01** (House District 62 seat taken 2027-01-01). List the files in the 2026-11-24 canvass folder (any signed certificate or abstract) and the 2026-12-04 meeting folder (the supplemental canvass for House District 62 and DA District 21).
   - We have now: 2026 Canvass Report PDF from that folder is cited (data/nc.yaml:858); supplemental canvass result not posted when read (nc.yaml:29-32, 436-440)
   - Second pass: NCSBE's release of 2026-11-24 (https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections, read 2026-12-07) certified every contest 'except for contests still under recount', naming 'N.C. House District 62 (Guilford County)'; the 2026-12-04 agenda lists 'Supplemental canvass of November 3, 2026, general election'. No later release was posted when read.
-  - Found:
+  - Review 2026-12-28 (Claude): the saved canvass slides and the 2026-12-04 meeting notice hold no certificate and no supplemental result. Still needed as above.
 
 #### www.ncsbe.gov (1 item)
 
@@ -693,7 +753,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Look for: **Needed by 2027-01-01** (new House term begins 2027-01-01). Find the recount result for House District 62 (Headen vs. Blust) and the winner taking the seat 2027-01-01.
   - We have now: Pre-recount totals and Open States' incumbent Blust at data/nc.yaml:436-440
   - Second pass: see the NCSBE note under 'State Board canvass folders': no release on the House District 62 result yet (press-release list read 2026-12-07).
-  - Found:
+  - Review 2026-12-28 (Claude): the saved results page still has the pre-recount totals (Headen 21,426, Blust 21,157). News of 2026-11-24 says Headen gained in both recounts. Open States and the House site still list Blust. **Still needed: the State Board's 2026-12-04 supplemental canvass.**
 
 ### NH (2 items)
 
@@ -703,15 +763,15 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://www.nh.gov/glance/state-constitution> [robots.txt closed to tools (Akamai): a person can still open it]
   - Look for: **Needed by 2027-01-06** (Ayotte's term ends; new term begins). Part II Arts. 41-43 (Governor's term, the day it begins, canvass, any term limit) and Art. 49 (succession); Arts. 67, 3, 9, 11, 25-26 and the AG article only to confirm rules already sourced to statutes and manuals.
   - We have now: Governor's term start and term limit a hand check (data/nh.yaml:97-100); Organization Day from House Calendar No. 1 citing Part 2, Art. 3 (data/nh.yaml:137-146); AG appointed per RSA 21-M:3 (data/nh.yaml:70-72); SOS and Treasurer elected by the legislature per the Orientation Manual (data/nh.yaml:61-68)
-  - Found:
+  - Review 2026-12-28 (Claude): the saved Arts. 41 to 59 settle the canvass (returns go to the legislature "on the first Wednesday following the first Tuesday of January" = 2027-01-06, Art. 42) and succession (Arts. 49, 49-a); no term limit appears in them. They do not state the day the term begins. Nothing more needed from Joe: Claude decides with Joe how to source the start day.
 
 #### www.sos.nh.gov (1 item)
 
-- [ ] **NH, 2026 Governor result (winner, party, totals) and any recount** (added 2026-12-04)
+- [x] **NH, 2026 Governor result (winner, party, totals) and any recount** (added 2026-12-04)
   - Open: <https://www.sos.nh.gov/> [robots.txt closed to tools (Akamai): a person can still open it]
   - Look for: **Needed by 2027-01-06** (returns canvassed; Ayotte's term ends). Official 2026 general results for Governor (lead: Kelly Ayotte, R, over Cinde Warmington, D) and whether any RSA 660 recount is pending.
   - We have now: No 2027 term; results pending (data/nh.yaml:49-58); Ayotte's current term from Open States to 2027-01-06 (data/nh.yaml:106-115)
-  - Found:
+  - Review 2026-12-28 (Claude): closed by the saved state summary: Kelly Ayotte (r) 324,734; Cinde Warmington (d) 297,834; Stephen Villee (l) 9,630. No recount is mentioned.
 
 ### NJ (1 item)
 
@@ -721,7 +781,8 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Open: <https://www.nj.gov/governor/news/2026/approved/20261109a.shtml> [not a refusal: the page has no party; another official page is needed]
   - Look for: Any official page that states Emehelu's party; the appointment release and bios give none.
   - We have now: Party left out (data/nj.yaml:323-325)
-  - Found:
+  - Found: found her bio page, but no party listed - assuming Democrat, but didn't find anything to indicate that
+  - Review 2026-12-28 (Claude): her official page has no party either. We list a party only from an official source, so it stays blank. Nothing more for Joe to do.
 
 ### NV (2 items)
 
@@ -769,6 +830,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Look for: **Needed by 2027-01-01** (new legislative terms begin 2027-01-01). Whether Senate District 13 and House District 89 are vacant, and since when.
   - We have now: Notes only that Open States listed no member (data/oh.yaml:340-341, 363-365)
   - Second pass: Open States (openstates/people at commit dc7154a (2026-12-04)) ended Nathan Manning (Senate 13) on 2026-08-12 and D.J. Swearingen (House 89) on 2026-10-04, end_reason 'resigned to take a position at the U.S. Department of Justice' (data/oh/retired/Nathan-H-Manning-d3508136-3927-461f-a2f0-a85665845ab1.yml, D-J-Swearingen-cb2ddd04-e5b0-4c96-b217-d02b732eb896.yml), with no successor; whether either seat was filled by appointment is still open.
+  - Status 2026-12-21 (Claude, from the data): already settled: SD13 is vacant, read by Joe 2026-12-08 (manual-checks.md, Checked by hand). **Still needed: the day SD13 became vacant; for HD89, Swearingen's resignation date and whether Stidham was seated.**
   - Found: (Joe, 2026-12-08) Senate District 13 is vacant: https://www.legislature.ohio.gov/members/senate-directory reads "Vacant District 13 | R" (screenshot); since when is still open. House District 89: a possible appointee, "Caleb Stidham", was seen, but https://ohiohouse.gov/members/caleb-stidham would not load, so it is unconfirmed. Both still open in manual-checks.md.
 
 #### www.ohiosos.gov (1 item)
@@ -778,6 +840,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Also: <https://data.ohiosos.gov/>
   - Look for: **Needed by 2027-01-11** (2026 winners' terms begin 2027-01-11 (computed)). The SOS official canvass (due 2026-12-04, R.C. 3505.35) with statewide totals for Governor/Lt. Governor, AG, Auditor, SOS and Treasurer; then the Senate President's January declaration (R.C. 3505.34) and certificates of election.
   - We have now: No winner listed; only unofficial feed noted (data/oh.yaml:29-48, 128-134)
+  - Status 2026-12-21 (Claude, from the data): already settled: the official canvass, read by Joe 2026-12-08; holders-elect added in #85. **Still needed: the Senate President's declaration (R.C. 3505.34) and the certificates of election, due early January 2027.**
   - Found: (Joe, 2026-12-08) Official canvass found (https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx): Acton/Pepper (D) 2,460,474, Kulewicz (D) AG 2,339,658, LaRose (R) Auditor 2,339,850, Russo (D) SOS 2,340,984, Walsh (D) Treasurer 2,336,832; holders-elect listed from it. Still open: the Senate President's declaration and the certificates of election, due in the first week of January; kept open in manual-checks.md.
 
 #### liveresults.ohiosos.gov (1 item)
@@ -799,6 +862,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Look for: **Needed by 2026-12-15** (curate both chambers if Open States has not listed the 2026 class by mid-December). Check whether Open States lists the 2026 class; if not, get both chambers' current rosters (name, district, party) from the House and Senate sites to curate them.
   - We have now: data/ok.yaml:396-408, 435-445: Open States folder last updated 2026-10-22; still lists Kevin West in House District 54
   - Second pass: the House part can now be read by tools: https://www.okhouse.gov/representatives (read 2026-12-07) carries the '61st Legislature' ("current": true) with all 101 districts, names and parties in its page data, e.g. District 54 Heath Kufahl (Republican). Open States still lags (latest OK role start 2026-06-26). Only the Senate (oksenate.gov, JavaScript challenge) still needs a person.
+  - Status 2026-12-21 (Claude, from the data): already settled: the House: 24 overrides from https://www.okhouse.gov/representatives, read 2026-12-07 (#71). **Still needed: the Senate roster, all 48 seats (oksenate.gov refuses tools).**
   - Found:
 
 - [ ] **OK, House Districts 77 and 99 and Senate District 24: who holds each seat** (added 2026-12-05)
@@ -807,6 +871,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Look for: Find the current member for House Districts 77 and 99 and Senate District 24, or the date each became vacant.
   - We have now: nothing (Open States lists no current member; data/ok.yaml:396-445 relies on Open States)
   - Second pass: the House part is answered by https://www.okhouse.gov/representatives (read 2026-12-07, 61st Legislature): District 77 Kristina Gabriel (Democrat), District 99 Herschel Brown (Democrat). Open States (openstates/people at commit dc7154a (2026-12-04)) ended John Waldron (77) 2026-10-01, Ajay Pittman (99) 2026-02-11 and Darrell Weaver (Senate 24) 2026-07-29. Only Senate District 24 remains.
+  - Status 2026-12-21 (Claude, from the data): already settled: HD77 Kristina Gabriel and HD99 Herschel Brown, since 2026-11-18, from okhouse.gov member pages (#71). **Still needed: who holds Senate District 24, or the day it became vacant.**
   - Found:
 
 #### execleg.sos.ok.gov (1 item)
@@ -901,6 +966,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Look for: **Needed by 2027-01-05** (Current House terms end 2027-01-05). Who represents House District 31 now, or the day it became vacant.
   - We have now: nothing (House holders come from Open States, which lists no one there)
   - Second pass: Open States (openstates/people at commit dc7154a (2026-12-04)) ended Julie Casimiro's lower District 31 role on 2026-08-31 (data/ri/retired/Julie-A-Casimiro-6e1cd170-ab5c-4095-9fb2-8e92138f6db3.yml) and lists no successor; whether a special election filled the seat is still open.
+  - Status 2026-12-21 (Claude, from the data): already settled: the seat is vacant on official pages (House contact file and the 2026-12-01 House Journal roll call; research/incoming/leg-ri-2026.md). **Still needed: the day Casimiro left; James C. Sheehan takes the seat 2027-01-05 (not in the data yet).**
   - Found:
 
 ### SD (1 item)
@@ -940,6 +1006,7 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Look for: **Needed by 2026-12-15** (curate both chambers if Open States lags past mid-December). Find who holds House District 84 (or since when vacant) and the roster of both chambers' 2026 class, which took office 2026-11-03.
   - We have now: Open States lag and the curate decision at data/tn.yaml:214-229, 252-256
   - Second pass: Open States (openstates/people at commit dc7154a (2026-12-04)) ended Joe Towns's lower District 84 role on 2026-08-31 (data/tn/retired/Joe-Towns-Jr-7a3177a1-118c-48ce-bbb8-17ebb1240e00.yml) and has no TN role starting after 2026-05-07, so it still lacks the 2026 class.
+  - Status 2026-12-21 (Claude, from the data): already settled: HD84: Matthew Szalaj (Democratic) since 2026-11-03, from the Shelby County certified results PDF (#71). **Still needed: Szalaj's spelling confirmed by eye (the PDF is a scan), and the 2026 class for both chambers.**
   - Found:
 
 #### advance.lexis.com (1 item)
@@ -991,28 +1058,29 @@ Every Tier 1 item tied to a date, soonest first (84 items). The box to tick is i
   - Look for: **Needed by 2027-01-01** (Members elected 2026 take office 2027-01-01). The members taking office 2027-01-01 (to curate if Open States has not listed them by then), and whether House District 16 is vacant.
   - We have now: Both chambers from Open States, which lacks the 2026 newcomers (data/ut.yaml:323-332); House District 16 note (data/ut.yaml:359-363)
   - Second pass: House District 16 is answered: the legislature's feed https://le.utah.gov/data/legislators.json (read 2026-12-07) still lists 74 representatives and none for District 16, and Open States (openstates/people at commit dc7154a (2026-12-04)) ended Trevor Lee's District 16 role on 2026-09-28 (data/ut/retired/Trevor-A-Lee-3187c9ea-c509-45f3-9eb4-a8ba2d8fd7d9.yml), so the seat is vacant. The 2027 members remain.
+  - Status 2026-12-21 (Claude, from the data): already settled: HD16: vacant since 2026-09-28 (House release and https://le.utah.gov/data/legislators.json, read 2026-12-07; research/incoming/leg-ut-2026.md). **Still needed: the 2027 members of both chambers (31 changes drafted in leg-ut-2026.md; county canvass check still open).**
   - Found:
 
 ### VA (2 items)
 
 #### enr.elections.virginia.gov (1 item)
 
-- [ ] **VA, House District 20: certification of Sonia Ruth Vasquez Luna** (added 2026-12-04)
+- [x] **VA, House District 20: certification of Sonia Ruth Vasquez Luna** (added 2026-12-04)
   - Open: <https://enr.elections.virginia.gov/results/public/virginia/2026-November-General> [not posted yet: certification 2026-12-07]
   - Look for: **Needed by 2026-12-07** (State Board certifies 2026-12-07). After the State Board's 2026-12-07 meeting, that the results show official (isOfficialResults true) or the certificate lists Vasquez Luna for District 20. Line 281 asks the follow-up (Open States).
   - We have now: Win 16,825 to 7,150 from unofficial results; no row (data/va.yaml:298-311)
   - Second pass: re-read https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General/data on 2026-12-07 at 09:46: still "isOfficialResults": false, lastUpdated 2026-11-25.
-  - Found:
+  - Found: (Claude, 2026-12-21, settled in the data, no hand check needed) The results data reads "isOfficialResults": true, "publishDate": "2026-12-07T18:16:05Z" (https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General/data, read 2026-12-07), taken as certification; see data/va.yaml, openstates_overrides, House District 20 (#71). The signed certificate is unread, but this item accepts either.
 
 #### www.elections.virginia.gov (1 item)
 
-- [ ] **VA, District 20: after certification, does Open States list Vasquez Luna?** (added 2026-12-05)
+- [x] **VA, District 20: after certification, does Open States list Vasquez Luna?** (added 2026-12-05)
   - Open: <https://www.elections.virginia.gov/>
   - Also: <https://virginiageneralassembly.gov/>
   - Look for: **Needed by 2026-12-15** (mid-December Open States check). After the 2026-12-07 certification, whether Open States lists her; if not by mid-December, decide whether to curate the seat (line 277 covers the certification itself).
   - We have now: Win from unofficial results; House profile 'Member Since: November 5, 2026'; no row (data/va.yaml:298-311)
   - Second pass: Open States (openstates/people at commit dc7154a (2026-12-04)) ended Michelle Maldonado's lower District 20 role on 2026-06-03 (data/va/retired/Michelle-E-Maldonado-47e6d456-740e-4707-ae93-4b6efe8c0ce1.yml) and has no file for Vasquez Luna.
-  - Found:
+  - Found: (Claude, 2026-12-21, settled in the data, no hand check needed) Curated: #71 added an override listing Sonia Vásquez Luna since 2026-11-05 from her House profile (https://house.vga.virginia.gov/members/H0408, read 2026-12-07); Open States had no person file for her. data/va.yaml, openstates_overrides, House District 20.
 
 ### VT (1 item)
 

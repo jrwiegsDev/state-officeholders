@@ -414,8 +414,10 @@ offices:
   # more have continuously served during the same period the senior in age of
   # these shall be chief justice. A justice may decline or resign from the
   # office of chief justice without resigning from the court." (Art. 3, Sec.
-  # 2). Who holds it now is not confirmed on an open official page, so no one
-  # is named.
+  # 2). Eric S. Rosen holds it: "2026 to present, chief justice, Kansas
+  # Supreme Court", investiture 2026-01-08 (his page on the court's site,
+  # https://www.kscourts.gov/About-the-Courts/Supreme-Court/Supreme-Court-Justices/Supreme-Court-Justices/Eric-S-Rosen,
+  # read by hand by Joe on 2026-12-27).
   #
   # No action link: the court's opinions and case search are on kscourts.gov,
   # whose robots.txt has a Cloudflare-managed `User-agent: Claude-Web` group
@@ -698,25 +700,21 @@ holders:
   # general-election ballot: Justice 1 Beier 2004, 2010, 2016, Standridge
   # 2022; Justice 2 McFarland 2002, Biles 2010, 2016, 2022; Justice 3 Nuss
   # 2004, 2010, 2016, Wall 2022; Justice 4 Gernon 2004, Rosen 2008, 2014,
-  # 2020, 2026; Justice 5 Luckert 2004, 2010, 2016, 2022; Justice 6 Johnson
-  # 2008, 2014, Wilson 2022, Walsh 2026; Justice 7 Davis 2006, Moritz 2012,
+  # 2020, 2026; Justice 5 Luckert 2004, 2010, 2016, 2022 (she has since left;
+  # see Justice 5); Justice 6 Johnson 2008, 2014, Wilson 2022, Walsh 2026;
+  # Justice 7 Davis 2006, Moritz 2012,
   # Stegall 2016, 2022 (no Supreme Court race in 2018 or 2024). Names as the
   # official totals print them. No party (nonpartisan ballot).
   #
-  # Still serving? Rosen and Walsh are proven sitting in 2026: each filed a
-  # declaration to succeed himself, which only a sitting justice can do (Sec.
-  # 5(c)), and was retained. Standridge, Biles, Wall, Luckert and Stegall are
-  # carried as current on their 2022 retention: no open official page names
-  # them in 2025 or 2026, and a justice appointed after 2025-11-03 would first
-  # face voters in 2028, so the 2026 ballot cannot show a recent vacancy. The
-  # current roster is a hand check on the court's site, which is closed to
-  # tools (see the office), as are the Judicial Council (www.kjc.ks.gov) and
-  # the Governor's appointment releases (www.governor.ks.gov, robots.txt HTTP
-  # 403).
+  # Still serving? Yes, all seven: each has a current page on the court's own
+  # site (www.kscourts.gov, closed to tools; the seven pages were read by hand
+  # by Joe on 2026-12-27). K. Christopher Jayaram is the only change from the
+  # 2022 and 2026 ballots: he holds Justice 5, Marla Luckert's former seat
+  # (see his row).
   #
-  # took_office_on is left out for all seven: no open official page gives an
-  # appointment or swearing-in date. Each row's comment gives the justice's
-  # first retention year instead.
+  # took_office_on is left out for all seven: the court's pages give only the
+  # month or year of each appointment, not a first day. Most rows' comments
+  # give the justice's first retention year instead.
   #
   # Terms, computed from Art. 3, Sec. 5(c): a retained justice serves "the
   # regular term of six years from the second Monday in January following
@@ -826,23 +824,30 @@ holders:
       - https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
       - https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
 
-  # Justice 5. 2022 totals: "Supreme Court Justice 5 Marla Luckert -
-  # "YES" ... 577,028 65.83% ... 299,524 34.17%" (page 10). Candidate lists
-  # (2004, 2010, 2016, 2022 General): "Supreme Court Justice | Position 5 |
-  # Marla Luckert". First retention 2004. Term and next election computed
-  # (see above).
-  - id: be20218a-af78-4d4f-a106-e971679084fc
+  # Justice 5. "He was appointed to the Supreme Court in 2026 after serving as
+  # a district judge in the 10th Judicial District since 2021." and "Current
+  # term August 2026 to January 2029" (his page on the court's site,
+  # https://www.kscourts.gov/About-the-Courts/Supreme-Court/Supreme-Court-Justices/Supreme-Court-Justices/K-Christopher-Jayaram,
+  # read by hand by Joe on 2026-12-27). The page gives no seat number; it is
+  # Justice 5 because the other six justices sit in the other six seats and
+  # Marla Luckert, retained there in 2022 ("Supreme Court Justice 5 Marla
+  # Luckert - "YES" ... 577,028 65.83%", 2022 totals, page 10), has no page
+  # among the seven. His first day in August 2026 is not given, so began_on is
+  # left out (hand check). The term ends 2029-01-08, computed from Sec. 5(c)'s
+  # initial-term rule (above): twelve months in office pass in August 2027,
+  # the next general election is 2028-11-07, and the second Monday in January
+  # after it is 2029-01-08, which matches the page's "January 2029".
+  - id: 8304f07e-cdeb-4131-b9ae-b1f415a777a8
     office: supreme-court
     seat: Justice 5
-    name: Marla Luckert
+    name: K. Christopher Jayaram
     terms:
-      - began_on: 2023-01-09
-        ends_on: 2029-01-08
+      - ends_on: 2029-01-08
     next_election: 2028-11-07
     next_election_kind: retention
     sources:
-      - https://sos.ks.gov/elections/22elec/2022-General-Official-Vote-Totals.pdf
-      - https://sos.ks.gov/elections/elections_upcoming_candidate.aspx
+      - https://www.kscourts.gov/About-the-Courts/Supreme-Court/Supreme-Court-Justices/Supreme-Court-Justices/K-Christopher-Jayaram
+      - https://www.ksrevisor.gov/kanconst/093_003_0005.html
 
   # Justice 6. Retained in 2026, so his row lists both terms. 2026 candidate
   # list: "Supreme Court Justice | Position 6 | Larkin Walsh | Date Filed
