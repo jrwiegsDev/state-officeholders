@@ -58,26 +58,22 @@
 # Para. I). It gives no exact first day: "the Governor-elect shall be
 # installed in office at the next session of the General Assembly" (Sec. I,
 # Para. II), which meets "on the second Monday in January" (Art. III, Sec. IV,
-# Para. I), 2027-01-11. News gives 2027-01-12 for all eight, but no official
-# page read does (hand check), so no term date is given or computed for them. The next regular election, 2030-11-05, is computed from
+# Para. I), 2027-01-11. The state's transition page gives the day
+# (https://georgia.gov/georgias-2027-government-transition, read 2026-12-29):
+# "Governor-elect Keisha Lance Bottoms is scheduled to take the oath of office
+# on January 12, 2027, marking the beginning of her term as governor" and "The
+# lieutenant governor-elect and other statewide constitutional officers are
+# scheduled to participate in the January 12, 2027, inauguration ceremony",
+# with all eight offices listed below it. So the outgoing terms end and the new
+# ones begin 2027-01-12. The new terms have no ends_on: the 2031 day is set by
+# that session. The next regular election, 2030-11-05, is computed from
 # the four-year cycle in the official results (2014-11-04, 2018-11-06,
 # 2022-11-08, 2026-11-03) and the Tuesday after the first Monday in November;
 # the code's election-day rule was not read.
 #
-# Holders-elect: none is listed yet. Every 2026 race elected a new person,
-# certified on the page marked "OFFICIAL RESULTS" (2026-11-20). The winners,
-# each "(Dem)" on the ballot, with their shares from that page:
-# - Governor: Keisha Lance Bottoms, Democrat, 54.34%
-# - Lieutenant Governor: Josh McLaurin, Democrat, 55.97%
-# - Secretary of State: Penny Brown Reynolds, Democrat, 55.69%
-# - Attorney General: Tanya Miller, Democrat, 55.55%
-# - Commissioner of Agriculture: Katherine E. Juhan-Arnold, Democrat, 53.85%
-# - Commissioner of Insurance: Keisha Sean Waites, Democrat, 54.31%
-# - State School Superintendent: Lydia Powell, Democrat, 54.63%
-# - Commissioner of Labor: Nikki Porcher, Democrat, 54.64% (computed from the
-#   data feed: 2,271,896 of 4,157,662)
-# They are added once a hand check settles the day their terms begin, which
-# is needed before about 2027-01-11.
+# Holders-elect: every 2026 race elected a new person, certified on the page
+# marked "OFFICIAL RESULTS" (2026-11-20); votes are at each office. All eight
+# are listed below from 2027-01-12.
 #
 # Left out because they are not elected:
 # - State Treasurer: absent from georgia.gov's list of "the other elected
@@ -104,10 +100,11 @@ offices:
   # ... Governor ... Rick Jackson (Rep) 45.66% 1,910,926 ... Keisha Lance
   # Bottoms (Dem) 54.34% 2,273,918".
   #
-  # Open States has Brian Kemp, Burt Jones, Brad Raffensperger and Chris Carr
-  # for the first four offices, each ending 2027-01-11 with no successor
-  # (checked 2026-12-04). Holders come from Open States for now; the winners
-  # wait on the day the 2027 terms begin (see the top).
+  # Curated from 2026-12-29, as are the next three offices: Open States ends
+  # Brian Kemp's, Burt Jones's, Brad Raffensperger's and Chris Carr's terms on
+  # 2027-01-11 and lists no one after them
+  # (https://github.com/openstates/people/tree/main/data/ga/executive, checked
+  # 2026-12-29).
   - slug: governor
     title: Governor
     category: statewide
@@ -115,7 +112,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       # Duty source added 2026-12-09 for DoPolitics, which had only short text: georgia.gov's Governor's Office page (https://georgia.gov/organization/governors-office, read 2026-12-09): "The governor is the chief executive of the state and oversees the executive branch. He or she is the chief law enforcement officer and the commander-in-chief of the state’s military forces." and "The governor shall “take care that the laws are faithfully executed and shall be the conservator of the peace” in the state." and "He or she has the power to veto legislation, although the Georgia General Assembly can override the governor's veto with a two-thirds majority in each chamber."
       - https://georgia.gov/organization/governors-office
@@ -132,8 +129,7 @@ offices:
   # georgia.gov: "The other elected members of the executive branch include:
   # Lieutenant governor". 2026 results: "Lieutenant Governor ... Greg Dolezal
   # (Rep) 44.03% 1,835,227 ... Josh McLaurin (Dem) 55.97% 2,332,730". Term
-  # length shown by the four-year cycle in the official results. Open States
-  # ends Burt Jones's term 2027-01-11; the winner waits on the date.
+  # length shown by the four-year cycle in the official results.
   - slug: lieutenant-governor
     title: Lieutenant Governor
     category: statewide
@@ -141,7 +137,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       # Duty source added 2026-12-09 for DoPolitics, which had only short text: georgia.gov's Lieutenant Governor's Office page (https://georgia.gov/organization/lieutenant-governors-office, read 2026-12-09): "As the second highest elected official in the state and the President of the Senate, the Lieutenant Governor presides over debate in the Senate chamber and works with advocates to introduce legislation. In the event that the Governor is incapacitated, the Lieutenant Governor exercises those executive powers until either the Governor's recovery or the expiration of the gubernatorial term."
       - https://georgia.gov/organization/lieutenant-governors-office
@@ -158,8 +154,7 @@ offices:
   # ... Secretary of state". 2026 results: "Secretary of State ... Tim
   # Fleming (Rep) 44.31% 1,849,034 ... Penny Brown Reynolds (Dem) 55.69%
   # 2,323,906". Runs elections (see the top). Term length shown by the
-  # four-year cycle in the official results. Open States ends Brad
-  # Raffensperger's term 2027-01-11; the winner waits on the date.
+  # four-year cycle in the official results.
   #
   # sos.ga.gov is disallowed, and the My Voter Page (mvp.sos.ga.gov) answered
   # HTTP 403 with a Cloudflare challenge (hand checks), so the action is the
@@ -171,7 +166,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://georgia.gov/three-branches-georgias-state-government
       - https://georgia.gov/organization/georgia-secretary-state
@@ -188,8 +183,7 @@ offices:
   # Constitution and the laws of Georgia." (law.georgia.gov). 2026 results:
   # "Attorney General ... Brian Strickland (Rep) 44.45% 1,858,115 ... Tanya
   # Miller (Dem) 55.55% 2,322,364". Term length shown by the four-year cycle
-  # in the official results. Open States ends Chris Carr's term 2027-01-11;
-  # the winner waits on the date.
+  # in the official results.
   - slug: attorney-general
     title: Attorney General
     category: statewide
@@ -197,7 +191,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://law.georgia.gov/about-us/duties
       # Duty source added 2026-12-09 for DoPolitics, which had only short text, listed after the office's duties page (Joe, 2026-12-09): the Attorney General's Organization of the Office page (https://law.georgia.gov/about-us/organization-office, read 2026-12-09): "The Attorney General's Office is organized into the Executive Office, five legal divisions, four specialty units and an operations division." and "The Criminal Justice Division represents the State of Georgia in the Georgia Supreme Court in all capital felony appeals, including those in which the death penalty has been imposed." and "The Consumer Protection Division is the primary consumer protection organization for the State of Georgia." The duties page below was already cited and is the main duty source.
@@ -220,7 +214,7 @@ offices:
   # 1,923,456 ... Katherine E. Juhan-Arnold (Dem) 53.85% 2,244,295". Term
   # length shown by the four-year cycle in the official results.
   #
-  # Curated, as are the three offices below: Open States lacks the
+  # Curated: Open States lacks the
   # Commissioners of Agriculture, Insurance and Labor and the State School
   # Superintendent (checked 2026-12-04).
   - slug: agriculture-commissioner
@@ -508,12 +502,138 @@ offices:
       - https://results.sos.ga.gov/results/public/Georgia/elections/2018GenPri
 
 holders:
-  # One row each for the current holders of the four curated offices. All
-  # four lost the 2026 general election, so none has a next election in the
-  # office. No official page read gives the day the 2023-2027 terms began or
-  # end, so term dates are left out except where a quote states one. Party:
-  # the official 2022 results label each "(Rep)", except Holmes, who was
-  # first on a ballot in 2026.
+  # The outgoing and incoming holder of each of the eight offices. No outgoing
+  # holder has a next election in the office. Outgoing terms end 2027-01-12
+  # (see the top); no official page read gives the day the 2023-2027 terms
+  # began, so that is left out except where a quote states one. Party: the
+  # official 2022 results label each outgoing holder "(Rep)", except Holmes,
+  # who was first on a ballot in 2026; the 2026 results label each winner
+  # "(Dem)". Winners' names are as those results print them, and their votes
+  # are at each office above.
+
+  # "Brian Kemp / Governor" (georgia.gov's Elected Officials page). "since
+  # taking office as Georgia's 83rd governor in 2019 ... In 2022, Governor Kemp
+  # was re-elected to serve a second term" (his office's biography, read
+  # 2026-12-04); the days are not stated. 2022 results: "Governor | Brian Kemp
+  # (I) (Rep) 2111572 ; Stacey Abrams (Dem) 1813673 ; Shane Hazel (Lib) 28163".
+  # Id from his Open States file.
+  - id: 600e5c48-f5c0-4535-a219-60a5fd94c38f
+    office: governor
+    name: Brian Kemp
+    party: Republican
+    terms:
+      - ends_on: 2027-01-12
+    sources:
+      - https://gov.georgia.gov/about-us/about-governor-brian-p-kemp
+      - https://georgia.gov/elected-officials
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2022NovGen
+      - https://georgia.gov/georgias-2027-government-transition
+
+  # Id from Open States' data/ga/retired (Keisha-Lance-Bottoms-...yml, Mayor of
+  # Atlanta 2018 to 2022), whose own sources include the Governor's office.
+  - id: 9aaade2b-270f-4851-947e-0595759d6b09
+    office: governor
+    name: Keisha Lance Bottoms
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+      - https://georgia.gov/georgias-2027-government-transition
+
+  # "Burt Jones is a successful businessman, community leader, former State
+  # Senator and the 13th Lieutenant Governor of the state of Georgia." (his
+  # office, read 2026-12-04). 2022 results: "Lieutenant Governor | Burt Jones
+  # (Rep) 2009617 ; Charlie Bailey (Dem) 1815524 ; Ryan Graham (Lib) 85207". Id
+  # from his Open States file.
+  - id: ddfab174-3a42-42c0-946e-0ce3169c4d1b
+    office: lieutenant-governor
+    name: Burt Jones
+    party: Republican
+    terms:
+      - ends_on: 2027-01-12
+    sources:
+      - https://ltgov.georgia.gov/burt-jones
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2022NovGen
+      - https://georgia.gov/georgias-2027-government-transition
+
+  # Id from his Open States file (data/ga/legislature, Senate District 14; the
+  # official 2026 results elect Kevin Abel there).
+  - id: b83b0486-773f-4979-a1ce-e2f7f3e6d7e1
+    office: lieutenant-governor
+    name: Josh McLaurin
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+      - https://georgia.gov/georgias-2027-government-transition
+
+  # "Brad Raffensperger / Secretary of State" (georgia.gov). 2022 results:
+  # "Secretary of State | Brad Raffensperger (I) (Rep) 2081241 ; Bee Nguyen (Dem)
+  # 1719922 ; Ted Metz (Lib) 108884". Id from his Open States file.
+  - id: 02e75ac0-4350-4305-980e-8dc0462c5cc1
+    office: secretary-of-state
+    name: Brad Raffensperger
+    party: Republican
+    terms:
+      - ends_on: 2027-01-12
+    sources:
+      - https://georgia.gov/elected-officials
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2022NovGen
+      - https://georgia.gov/georgias-2027-government-transition
+
+  # Not in Open States (searched by name, 2026-12-29), so the id was minted
+  # 2026-12-29.
+  - id: 320815ce-3d17-461e-ad17-5d633faa578d
+    office: secretary-of-state
+    name: Penny Brown Reynolds
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+      - https://georgia.gov/georgias-2027-government-transition
+
+  # "Chris Carr has served as Georgia's Attorney General since 2016 ... He has
+  # won statewide election two times (2018 and 2022)" (his office, read
+  # 2026-12-04). 2022 results: "Attorney General | Chris Carr (I) (Rep) 2032500 ;
+  # Jennifer "Jen" Jordan (Dem) 1826437 ; Martin Cowen (Lib) 60107". Id from his
+  # Open States file.
+  - id: 57002bfc-2ba0-48cd-85d4-94673c5bf75a
+    office: attorney-general
+    name: Chris Carr
+    party: Republican
+    terms:
+      - ends_on: 2027-01-12
+    sources:
+      - https://law.georgia.gov/biography-attorney-general
+      - https://results.sos.ga.gov/results/public/Georgia/elections/2022NovGen
+      - https://georgia.gov/georgias-2027-government-transition
+
+  # Id from her Open States file (data/ga/legislature, House District 62; the
+  # official 2026 results elect Kenn Collier there).
+  - id: 6e5432a3-09ed-4813-b11d-e97222bb7e4d
+    office: attorney-general
+    name: Tanya Miller
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+      - https://georgia.gov/georgias-2027-government-transition
 
   # "Since being sworn in as Commissioner in January 2023, Harper has helped
   # deliver numerous wins for Georgia farmers and consumers". The day is not
@@ -524,23 +644,64 @@ holders:
     office: agriculture-commissioner
     name: Tyler J Harper
     party: Republican
+    terms:
+      - ends_on: 2027-01-12
     sources:
       - https://agr.georgia.gov/Commissioner-Tyler-Harper
       - https://results.sos.ga.gov/results/public/Georgia/elections/2022NovGen
+      - https://georgia.gov/georgias-2027-government-transition
+
+  # Not in Open States (searched by name, 2026-12-29), so the id was minted
+  # 2026-12-29.
+  - id: 7048363c-b2a5-4fdc-835c-b51fd10a2ed8
+    office: agriculture-commissioner
+    name: Katherine E. Juhan-Arnold
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+      - https://georgia.gov/georgias-2027-government-transition
 
   # "Insurance and Safety Fire Commissioner John F. King ... was sworn into
   # office July 1, 2019. He was elected to a full four-year term on November
-  # 8, 2022." That states took_office_on; the elected term's first and last
-  # days are not stated. 2022 results: "Commissioner of Insurance | John King
+  # 8, 2022." That states took_office_on; the elected term's first day is not
+  # stated. 2022 results: "Commissioner of Insurance | John King
   # (I) (Rep) 2107388 ; Janice Laws Robinson (Dem) 1788136".
   - id: 5be89448-2e3a-477e-a78c-9392b70082d2
     office: insurance-commissioner
     name: John F. King
     party: Republican
     took_office_on: 2019-07-01
+    terms:
+      - ends_on: 2027-01-12
     sources:
       - https://oci.georgia.gov/
       - https://results.sos.ga.gov/results/public/Georgia/elections/2022NovGen
+      - https://georgia.gov/georgias-2027-government-transition
+
+  # Id from Open States' data/ga/retired (Keisha-Waites-...yml, House District
+  # 60). The House's own page is that person: "Representative Keisha Waites 60th
+  # District • Democrat • Atlanta", member 801
+  # (https://www.legis.ga.gov/members/house/801?session=25, saved by Joe
+  # 2026-12-29). No official page found says she is the winner; Joe confirmed it
+  # on Ballotpedia (https://ballotpedia.org/Keisha_Sean_Waites) and Wikipedia,
+  # 2026-12-29, and kept the id. Only the id rests on this.
+  - id: 0b20b1b5-9c7c-4516-a77b-a158bfeeb3e9
+    office: insurance-commissioner
+    name: Keisha Sean Waites
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+      - https://georgia.gov/georgias-2027-government-transition
 
   # "My name is Richard Woods, and I've had the privilege of serving as
   # Georgia's State School Superintendent since 2015." The day is not stated,
@@ -550,15 +711,33 @@ holders:
     office: superintendent-of-public-instruction
     name: Richard Woods
     party: Republican
+    terms:
+      - ends_on: 2027-01-12
     sources:
       - https://gadoe.org/superintendent/
       - https://results.sos.ga.gov/results/public/Georgia/elections/2022NovGen
+      - https://georgia.gov/georgias-2027-government-transition
+
+  # Not in Open States (searched by name, 2026-12-29), so the id was minted
+  # 2026-12-29.
+  - id: 0bea07c3-10b0-4158-8970-35379f3d0198
+    office: superintendent-of-public-instruction
+    name: Lydia Powell
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+      - https://georgia.gov/georgias-2027-government-transition
 
   # "Commissioner Bárbara Rivera Holmes was appointed by Governor Brian Kemp
   # and sworn in as the 11th Commissioner of the Georgia Department of Labor
   # (GDOL) on April 4, 2025, becoming Georgia's first Latina constitutional
   # officer." That states took_office_on and, as an appointee finishing the
-  # 2023-2027 term, her own first day in it; the term's end is not stated.
+  # 2023-2027 term, her own first day in it.
   # Party: "Commissioner of Labor - Rep | Bárbara Rivera Holmes (I) 775766"
   # (2026 General Primary) and "(Rep)" on the 2026 general ballot.
   - id: b4d2ff91-5093-4c9f-9bed-b77fcb720e6a
@@ -568,10 +747,27 @@ holders:
     took_office_on: 2025-04-04
     terms:
       - began_on: 2025-04-04
+        ends_on: 2027-01-12
     sources:
       - https://dol.georgia.gov/biography-labor-commissioner
       - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
       - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+      - https://georgia.gov/georgias-2027-government-transition
+
+  # Not in Open States (searched by name, 2026-12-29), so the id was minted
+  # 2026-12-29.
+  - id: 894b4c00-149a-46e9-bce4-06b59c10bf71
+    office: labor-commissioner
+    name: Nikki Porcher
+    party: Democrat
+    took_office_on: 2027-01-12
+    terms:
+      - began_on: 2027-01-12
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+      - https://georgia.gov/georgias-2027-government-transition
 
   # ---------------- Public Service Commission (pass 2) ----------------
   # Dates are from each commissioner's own psc.ga.gov page ("Commissioner
@@ -905,3 +1101,53 @@ holders:
       - https://www.gasupreme.gov/court-information/biographies/
       - https://gov.georgia.gov/press-releases/2025-07-17/gov-kemp-announces-georgia-supreme-court-appointment
       - https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926
+
+# Official contacts for the eight offices, for whoever holds them: a curated
+# office gets no contact updates from Open States, and all eight change hands
+# on 2027-01-12. From georgia.gov's page for each office and the Attorney
+# General's contact page, read 2026-12-29.
+contacts:
+  # "Primary (404) 656-1776"
+  - office: governor
+    phone: 404-656-1776
+    website: https://gov.georgia.gov/
+    sources:
+      - https://georgia.gov/organization/governors-office
+  # "Primary (404) 656-5030"
+  - office: lieutenant-governor
+    phone: 404-656-5030
+    website: https://ltgov.georgia.gov/
+    sources:
+      - https://georgia.gov/organization/lieutenant-governors-office
+  # "Primary (404) 656-2881"
+  - office: secretary-of-state
+    phone: 404-656-2881
+    website: https://sos.ga.gov/
+    sources:
+      - https://georgia.gov/organization/georgia-secretary-state
+  # "For all other general office inquiries, please call (404) 458-3600."
+  - office: attorney-general
+    phone: 404-458-3600
+    website: https://law.georgia.gov/
+    sources:
+      - https://law.georgia.gov/contact-us
+  # "Primary (404) 656-3600"
+  - office: agriculture-commissioner
+    phone: 404-656-3600
+    sources:
+      - https://georgia.gov/organization/georgia-department-agriculture
+  # "Primary (404) 656-2070"
+  - office: insurance-commissioner
+    phone: 404-656-2070
+    sources:
+      - https://georgia.gov/organization/office-insurance-and-safety-fire-commissioner
+  # "Primary (404) 656-2800"
+  - office: superintendent-of-public-instruction
+    phone: 404-656-2800
+    sources:
+      - https://georgia.gov/organization/georgia-department-education
+  # No phone is printed.
+  - office: labor-commissioner
+    website: https://dol.georgia.gov/
+    sources:
+      - https://georgia.gov/organization/georgia-department-labor

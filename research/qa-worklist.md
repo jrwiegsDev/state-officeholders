@@ -35,19 +35,23 @@ Tiers: **Tier 1** changes who holds an office, a party, term dates, a 2026 resul
 
 Second pass, 2026-12-07: Tier 1 now keeps only items without which DoPolitics would show a wrong or missing holder, party or term date by 2027-01-18, or which gate a result marked certified. 146 items moved to Tier 2 (vote totals whose winner is already sourced, primary results, first days and oath days that set no term date, chief-justice notes, spellings, rules the data already applies, and second sources for a fact another Tier 1 item asks for); each carries a "Second pass:" line saying why. 10 items were settled (1 by Open States, 9 by a readable official page) and are listed under "Settled in the second pass". Items that stay may also carry a "Second pass:" line with what Open States or a re-read showed. Item text is otherwise unchanged.
 
-## Start here: seven visits, in date order
+## Start here: the four visits left, in date order
 
-Written 2026-12-22, when Joe stopped at Georgia. These replace working down the list: they cover 21 of the 42 offices still missing a January successor, plus two Arkansas court seats. Everything else in Tier 1 can wait. Claude found the pages by search and could not open them (the sites refuse tools), so only you can confirm each one.
+Written 2026-12-22 as seven visits, when Joe stopped at Georgia; refreshed 2026-12-29. These replace working down the list. Four of the seven are done (listed below), and Louisiana was added on 2026-12-29. Everything else in Tier 1 can wait. Claude found the pages by search and could not open them (the sites refuse tools), so only you can confirm each one.
 
-For each visit: open the page, save the file into `research/incoming/hand-checks/<state>/`, tick the box. No need to read or copy anything out of it; Claude does that.
+For each visit: open the page, save the file into `research/incoming/hand-checks/<state>/` (every state has a folder now), tick the box. No need to read or copy anything out of it; Claude does that.
 
 - [ ] **1. Arkansas** (by 2027-01-01, 2 court seats). Save the March 3, 2026 results: <https://arkansas.tally-enr.com/#election=7f77a178-af02-40ec-92db-c5cc50882c68>. Look for Supreme Court Position 3 (Adams v. Bronni) and note whether Position 6 is listed. If you have time, also <https://arkansas.tally-enr.com/#election=1845> (2024, Womack) and <https://arkansas.tally-enr.com/#election=1843> (2022, Wood).
-- [x] **2. Minnesota** (by 2027-01-04, 4 offices). Save the canvassing report from <https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/>. The signed certificate is document 20263751: <https://officialdocuments.sos.mn.gov/Document/Details/160996>. **Done 2026-12-28: Joe saved the canvassing page and county results.**
+- [ ] **2. Louisiana** (by 2027-01-01, 2 Public Service Commission seats). The results you saved name the winners (Hilferty, Atkins) but do not say they are official. On <https://www.sos.la.gov/>, look for a page or notice that calls the November 3, 2026 results official or "promulgated" (formally announced), with its date, and save it. No exact page was found: skip it if it is not quick to find.
 - [ ] **3. Wisconsin** (by 2027-01-04, 5 offices). Save "November 3, 2026 General Election Canvass Statements_Signed.pdf" from <https://elections.wi.gov/election-result/november-3-2026-general-election-results>.
-- [x] **4. Maine** (by 2027-01-06, Governor). Save the November 3, 2026 Governor tabulation from <https://www.maine.gov/sos/cec/elec/results/>. News says it was certified 2026-11-23. **Done 2026-12-28: Joe saved the FINAL tabulation.**
-- [x] **5. New Hampshire** (by 2027-01-06, Governor). From <https://www.sos.nh.gov/>, find the 2026 general election results and save the Governor file. No exact page was found. **Done 2026-12-28: Joe saved the Governor summary.**
-- [x] **6. Illinois** (by 2027-01-11, 6 offices). From <https://www.elections.il.gov/>, find the vote totals page for the 2026 general election and save the statewide offices. No exact page was found. **Done 2026-12-28: Joe saved the official canvass.**
-- [ ] **7. Oklahoma** (by 2027-01-11, 4 offices). Save the official November 3, 2026 general election results from <https://results.okelections.us/> (if it does not open, a search also shows results.okelections.gov).
+- [ ] **4. Oklahoma** (by 2027-01-11, 4 offices). Save the official November 3, 2026 general election results from <https://results.okelections.us/> (if it does not open, a search also shows results.okelections.gov).
+
+Done, nothing left to do:
+
+- [x] **Minnesota** (by 2027-01-04, 4 offices). Save the canvassing report from <https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/>. The signed certificate is document 20263751: <https://officialdocuments.sos.mn.gov/Document/Details/160996>. **Done 2026-12-28: Joe saved the canvassing page and county results.**
+- [x] **Maine** (by 2027-01-06, Governor). Save the November 3, 2026 Governor tabulation from <https://www.maine.gov/sos/cec/elec/results/>. News says it was certified 2026-11-23. **Done 2026-12-28: Joe saved the FINAL tabulation.**
+- [x] **New Hampshire** (by 2027-01-06, Governor). From <https://www.sos.nh.gov/>, find the 2026 general election results and save the Governor file. No exact page was found. **Done 2026-12-28: Joe saved the Governor summary.**
+- [x] **Illinois** (by 2027-01-11, 6 offices). From <https://www.elections.il.gov/>, find the vote totals page for the 2026 general election and save the statewide offices. No exact page was found. **Done 2026-12-28: Joe saved the official canvass.**
 
 Claude's part, no visit needed: Indiana's certification (3 offices, re-checked each session through 2026-12-30), and official start dates for Arkansas's and Georgia's executives.
 
