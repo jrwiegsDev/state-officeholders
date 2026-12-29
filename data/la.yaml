@@ -756,17 +756,7 @@ holders:
   # Republican". The current term's start, 2021-01-01, is computed (six
   # years ending 2026-12-31; R.S. 45:1161.1(C)). He was not on the 2026
   # ballot.
-  # 2026 race pending (Georgia precedent): the term would end 2027-01-01
-  # (the day after "12/31/2026"), but no ends_on is given while the
-  # 2026-11-03 winner is uncertified, so he stays listed. The candidate
-  # inquiry for 11/03/2026 (electionId=344, office 67989) lists "PSC
-  # District 1 | 1 to be elected | ... Stephanie Hilferty | 02/12/2026 |
-  # Republican | ... Christopher \"Chris\" Justin | 02/13/2026 | No Party |
-  # ... Connie Norris | 02/11/2026 | Democrat". The official result and the
-  # Secretary of State's promulgation are on www.sos.la.gov (closed) and the
-  # portal's disallowed results data, so no winner is listed (hand check).
-  # Once certified, end this term 2027-01-01 and add the winner's row: term
-  # 2027-01-01 to 2033-01-01 (through 2032-12-31), next election 2032-11-02.
+  # His term ends 2027-01-01, the day after "12/31/2026".
   - id: a59caa15-7d88-40ab-9502-7cb36306c0c9
     office: public-service-commission
     district: "1"
@@ -775,10 +765,36 @@ holders:
     took_office_on: 2009-01-01
     terms:
       - began_on: 2021-01-01
+        ends_on: 2027-01-01
     sources:
       - https://lpsc.louisiana.gov/District1
       - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=53
       - https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+
+  # PSC District 1, from 2027-01-01. The Secretary of State's results page headed
+  # "Official Results ... Election Tues Nov 3 2026" (saved by Joe 2026-12-29; the
+  # page is closed to tools), "PSC -- District 1", 608 of 608 precincts:
+  # "Stephanie Hilferty (REP) 59% 176,505", "Connie Norris (DEM) 28% 83,259",
+  # "Christopher "Chris" Justin (NOPTY) 13% 39,984". The page prints no "Elected"
+  # beside this race, but she has a majority of the votes. The term, 2027-01-01
+  # to 2033-01-01, and the next election are computed as above. Id from her Open
+  # States file (data/la/legislature, House District 94, the only Stephanie
+  # Hilferty there); the match is by name and party.
+  - id: de7591e7-6ae0-47c3-b1ea-12073106498c
+    office: public-service-commission
+    district: "1"
+    name: Stephanie Hilferty
+    party: Republican
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://voterportal.sos.la.gov/graphical
+      - https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+      - https://legis.la.gov/Legis/Law.aspx?d=99804
 
   # PSC District 2. LPSC: "Jean-Paul was elected to the Louisiana Public
   # Service Commission in November of 2024 and his current term ends
@@ -864,14 +880,7 @@ holders:
   # Name as the LPSC writes it. The current term's start, 2021-01-01, is
   # computed (six years ending 2026-12-31; R.S. 45:1161.1(C)). He was not on
   # the 2026 ballot.
-  # 2026 race pending (Georgia precedent): the term would end 2027-01-01,
-  # but no ends_on is given while the 2026-11-03 winner is uncertified. The
-  # candidate inquiry for 11/03/2026 (electionId=344, office 67990) lists
-  # "PSC District 5 | 1 to be elected | ... John E. Atkins | 02/11/2026 |
-  # Republican | ... James Edward Green | 02/11/2026 | Democrat". No winner
-  # is listed until the result is read (hand check, as District 1). Once
-  # certified, end this term 2027-01-01 and add the winner's row: term
-  # 2027-01-01 to 2033-01-01, next election 2032-11-02.
+  # His term ends 2027-01-01, the day after "12/31/2026".
   - id: 570f0dd4-4fe3-4fe9-8490-740784881298
     office: public-service-commission
     district: "5"
@@ -880,10 +889,32 @@ holders:
     took_office_on: 2003-01-01
     terms:
       - began_on: 2021-01-01
+        ends_on: 2027-01-01
     sources:
       - https://lpsc.louisiana.gov/District5
       - https://voterportal.sos.la.gov/Registration/Index/ElectedOfficials?uid=9
       - https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+
+  # PSC District 5, from 2027-01-01. The same "Official Results" page (see
+  # Hilferty), "PSC -- District 5", 869 of 869 precincts: "John E. Atkins (REP)
+  # 59% 161,071", "James Edward Green (DEM) 41% 111,205". Term and next election
+  # computed as above. Not in Open States' data/la (searched by name,
+  # 2026-12-29), so the id was minted 2026-12-29.
+  - id: f9fe746c-05a0-4c05-a29d-af2eb5d18e6e
+    office: public-service-commission
+    district: "5"
+    name: John E. Atkins
+    party: Republican
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2033-01-01
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://voterportal.sos.la.gov/graphical
+      - https://voterportal.sos.la.gov/CandidateInquiry/StatewideCandidate/CandidateList
+      - https://legis.la.gov/Legis/Law.aspx?d=99804
 
   # Supreme Court District 1. Voter Portal (St. Tammany): "Associate Justice
   # - 1st Supreme Court District of Louisiana | William \"Billy\" Burris |
@@ -1083,3 +1114,21 @@ district_maps:
         url: https://redist.legis.la.gov/2024_Files/2024LASSCAct7
         quote: "LA Supreme Court (SB255) ... SHAPEFILES Act_7_-__RS_(2024)_-_LASC.zip"
         read_on: 2026-12-08
+
+# Contacts for the two commissioners who start on 2027-01-01: the commission's
+# page for each district, which lists that commissioner's offices (District 1
+# read 2026-12-29, District 5 2026-12-05). No phone: the numbers printed there
+# now belong to the outgoing commissioners' offices.
+contacts:
+  - office: public-service-commission
+    person: de7591e7-6ae0-47c3-b1ea-12073106498c
+    name: Stephanie Hilferty
+    website: https://lpsc.louisiana.gov/District1
+    sources:
+      - https://lpsc.louisiana.gov/District1
+  - office: public-service-commission
+    person: f9fe746c-05a0-4c05-a29d-af2eb5d18e6e
+    name: John E. Atkins
+    website: https://lpsc.louisiana.gov/District5
+    sources:
+      - https://lpsc.louisiana.gov/District5
