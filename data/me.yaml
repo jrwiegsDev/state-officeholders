@@ -17,8 +17,8 @@
 # Every page on www.maine.gov (the Governor, the Secretary of State and its
 # election results, the Attorney General, the Treasurer, the State Auditor) is
 # closed to tools: its robots.txt answered HTTP 403 from CloudFront ("Request
-# blocked") twice on 2026-12-04. So no 2026 result for Governor was read, and
-# no executive office has an action link (hand check).
+# blocked") twice on 2026-12-04. So Joe saved the 2026 result for Governor by
+# hand (2026-12-27), and no executive office has an action link (hand check).
 #
 # Who runs elections: the Secretary of State, Shenna Bellows, who is chosen by
 # the Legislature, not by voters (see the left-out offices below). The
@@ -149,21 +149,11 @@ offices:
   # (quoted at the top). Nominated in ranked-choice party primaries (21-A
   # §331(1) and §1(27-C), quoted at the top); elected by plurality.
   #
-  # Open States lists Governor Janet Mills, 2019-01-02 to 2027-01-06
-  # (checked 2026-12-04), which covers her current term, 2023-01-04 to
-  # 2027-01-06, computed from Art. V, Part First, Sec. 2. So holders come from
-  # Open States. She was not on the 2026 ballot (two-consecutive-term limit,
-  # Art. V, Part First, Sec. 2).
-  #
-  # No winner is listed for 2026. The Secretary of State's results are on
-  # www.maine.gov, which refuses tools, so no official 2026 result was read
-  # (hand check). And the Legislature declares the Governor elected only on
-  # 2027-01-06 (Art. V, Part First, Sec. 3, computed; see the top), the day
-  # the new term begins. Open States has no successor, so once the winner is
-  # read on an official page (the Secretary of State's tabulation, or the
-  # House Legislative Record of 2027-01-06), this office should turn
-  # `curated`, with Mills's row (id 3a068db0-d252-4bf9-929d-feb15cb84087,
-  # from her Open States file) ending 2027-01-06.
+  # Curated from 2026-12-29: Open States ends Mills's term on 2027-01-06 and
+  # lists no one after her
+  # (https://github.com/openstates/people/tree/main/data/me/executive, checked
+  # 2026-12-29), so both the outgoing and the incoming Governor are listed
+  # below.
   #
   # No action link: the Governor's contact page is on www.maine.gov (hand
   # check).
@@ -174,7 +164,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://legislature.maine.gov/ros/LawsOfMaine/Content/documents/2024%20Constitution%20of%20Maine.pdf
       - https://legislature.maine.gov/statutes/21-A/title21-Asec331.html
@@ -279,3 +269,64 @@ district_names:
     - name: Mi'kmaq Nation
       codes: []
       note: A nonvoting tribal representative, not elected from a district on the map.
+
+holders:
+  # Term dates are computed from Art. V, Part First, Sec. 2 (quoted at the
+  # top): the first Wednesday after the first Tuesday of January, which is
+  # 2019-01-02, 2023-01-04, 2027-01-06 and 2031-01-08.
+
+  # Oath 2019-01-02, with the proclamation that "effective at midnight Janet
+  # Trafton Mills is Governor and Commander-in-Chief of the State of Maine"
+  # (House Legislative Record 2019-01-02, p. H-33). Second oath 2023-01-04 (House
+  # Legislative Record 2023-01-04). Party: that day's return of the 2022 votes
+  # prints "Janet T. Mills Farmington Democrat". Not on the 2026 ballot: two
+  # consecutive terms (Art. V, Part First, Sec. 2). Name and id from her Open
+  # States file.
+  - id: 3a068db0-d252-4bf9-929d-feb15cb84087
+    office: governor
+    name: Janet Mills
+    party: Democrat
+    took_office_on: 2019-01-02
+    terms:
+      - began_on: 2023-01-04
+        ends_on: 2027-01-06
+    sources:
+      - https://legislature.maine.gov/house/house/Repository/Documents/129/LegislativeRecords/adfb1a96-be82-425a-8519-6e1cc3c29d44_20190102.pdf
+      - https://legislature.maine.gov/house/house/Repository/Documents/131/LegislativeRecords/d08084d7-f5fe-4eb6-8fa3-5264bc2d84fd_20230104.pdf
+      - https://legislature.maine.gov/ros/LawsOfMaine/Content/documents/2024%20Constitution%20of%20Maine.pdf
+
+  # Open seat, elected 2026-11-03. The Secretary of State's final tabulation
+  # ("Governor - FINAL.xlsx", saved by Joe 2026-12-27), "Statewide Total":
+  # "Pingree, Hannah M." (Democratic) 391,364; "Charles, Robert B."
+  # (Republican) 272,710; "Bennett, Rick" (Independent) 58,241; others 109. The
+  # file prints no certification date. The Legislature examines the returns
+  # and declares the winner on 2027-01-06, the day the term begins (Art. V,
+  # Part First, Sec. 3, quoted at the top); check the House Legislative Record
+  # for that day. Name as the tabulation prints it. Not in Open States
+  # (searched by name, 2026-12-29), so the id was minted 2026-12-29.
+  - id: 4eb9423b-7dc3-42e0-bc90-8ba37d06dc6f
+    office: governor
+    name: Hannah M. Pingree
+    party: Democrat
+    took_office_on: 2027-01-06
+    terms:
+      - began_on: 2027-01-06
+        ends_on: 2031-01-08
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/Governor%20-%20FINAL.xlsx
+      - https://legislature.maine.gov/ros/LawsOfMaine/Content/documents/2024%20Constitution%20of%20Maine.pdf
+
+# The Governor's office phone, for whoever holds the office: a curated office
+# gets no contact updates from Open States. USA.gov: "Governor Janet T. Mills
+# ... Phone: 1-207-287-3531 Main address: 1 State House Station Augusta, ME
+# 04333", read 2026-12-29; the office's letterhead prints the same number
+# (testimony on LD 1619, 2023-05-01). No website: the page USA.gov links is
+# Mills's own, and www.maine.gov is closed to tools.
+contacts:
+  - office: governor
+    phone: 207-287-3531
+    sources:
+      - https://www.usa.gov/states/maine
+      - https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=177714

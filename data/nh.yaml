@@ -5,9 +5,10 @@
 # www.governor.nh.gov, www.nh.gov (which hosts the constitution),
 # www.council.nh.gov, www.treasury.nh.gov, www.doj.nh.gov and
 # www.courts.nh.gov, and sos.nh.gov answered HTTP 503 (all about 22:10 UTC
-# 2026-12-04). So the constitution, the 2026 election results and the
-# Governor's own pages are hand checks. Everything below comes from the
-# legislature's host, gc.nh.gov, read on 2026-12-04: the statutes (RSA), one
+# 2026-12-04). So Joe saved the 2026 result for Governor and Part 2, Arts. 41
+# to 59 of the constitution by hand on 2026-12-28; the Governor's own pages are
+# still a hand check. Everything else below comes from the
+# legislature's host, gc.nh.gov, read on 2026-12-04 unless dated: the statutes (RSA), one
 # page per section or a merged chapter page
 # (https://gc.nh.gov/rsa/html/<title>/<chapter>/<chapter>-mrg.htm); the House
 # Record (journals and calendars, PDFs served from
@@ -46,16 +47,19 @@
 # Tuesday following the first Monday in November of every even-numbered
 # year." (RSA 653:7). The next is 2028-11-07, computed from that rule.
 #
-# 2026 results: pending. The Secretary of State's results are on
-# www.sos.nh.gov (closed), and the Governor's returns are laid before the
-# legislature in joint convention on convening day, as in 2025: "In
+# 2026 results: the Secretary of State's statewide summary for Governor
+# (https://www.sos.nh.gov/2026-general-election-results, saved by Joe
+# 2026-12-28; votes at the holder's row) names the winner. The Governor's
+# returns are then laid before the legislature "on the first Wednesday
+# following the first Tuesday of January to be by them examined, and in case
+# of an election by a plurality of votes through the state, the choice shall
+# be by them declared and published" (Part 2, Art. 42,
+# https://www.nh.gov/glance/state-constitution/executive-power-governor), as in 2025: "In
 # accordance with Article 42, Part 2 of the New Hampshire Constitution, David
 # M. Scanlan, Secretary of State, appeared before the Joint Convention and
 # presented the return votes for Governor" (House Journal No. 2, 2025-01-08).
 # Convening day 2027 is "the first Wednesday following the first Tuesday in
-# January (January 6, 2027)" (House Calendar No. 1, 2026-11-25). News
-# reports Governor Kelly Ayotte re-elected; that is not an official source,
-# so no 2027 term is listed.
+# January (January 6, 2027)" (House Calendar No. 1, 2026-11-25).
 #
 # Left out because voters do not elect them:
 # - Secretary of State and State Treasurer, elected by the legislature: "The
@@ -95,24 +99,22 @@ state: NH
 offices:
   # RSA 653:1 (quoted at the top): the Governor is elected by the voters of
   # the state for a two-year term. "State officers-elect shall assume office
-  # on the date set by the New Hampshire Constitution." (RSA 653:10). The
-  # constitution could not be read (www.nh.gov is closed), so the day a term
-  # begins and any term limit are hand checks. In 2025 the returns were
+  # on the date set by the New Hampshire Constitution." (RSA 653:10). Part 2,
+  # Arts. 41 to 59 (read in Joe's saved copy) set the day the returns are
+  # examined (Art. 42, quoted at the top) but not the day a term begins, and
+  # give no term limit. In 2025 the returns were
   # canvassed on convening day (2025-01-08) and the oath given the next day:
   # "The Honorable Gordon J. MacDonald, Chief Justice of the New Hampshire
   # Supreme Court administered the oath of office to Governor Kelly Ayotte."
-  # (House Journal No. 3, 2025-01-09).
+  # (House Journal No. 3, 2025-01-09). 2027 follows the same pattern:
+  # "Inauguration Day for the Governor will be Thursday, January 7, 2027, at
+  # 11:30 a.m." (House Calendar No. 4). So terms here run from inauguration
+  # day to inauguration day.
   #
-  # Holders from Open States, which lists Kelly Ayotte (Republican) from
-  # 2025-01-09 to 2027-01-06 (checked 2026-12-04, file
-  # Kelly-Ayotte-3eabef50-....yml). Its start date matches the 2025 oath; no
-  # official page read contradicts its end date. Two hand checks are pending:
-  # the term end (2027-01-06 is convening day; by the 2025 pattern the next
-  # oath would come a day later, but the constitution's rule is unread) and
-  # the 2026 result (canvassed 2027-01-06). Open States lists no next term,
-  # so once the result is confirmed this office becomes curated, with
-  # Ayotte's row (Open States id 3eabef50-7d86-44cf-87db-8c549d2d21bd) given
-  # her current term and, if re-elected, the new one.
+  # Curated from 2026-12-29: Open States ends Ayotte's term on 2027-01-07 and
+  # lists no new one
+  # (https://github.com/openstates/people/tree/main/data/nh/executive, checked
+  # 2026-12-29), though she was re-elected.
   #
   # No action link: the Governor's contact page is on www.governor.nh.gov
   # (HTTP 403, Akamai; hand check).
@@ -123,7 +125,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 2
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://gc.nh.gov/rsa/html/LXIII/653/653-mrg.htm
       - https://gc.nh.gov/rsa/html/LXIII/652/652-mrg.htm
@@ -312,6 +314,44 @@ offices:
       - https://gc.nh.gov/house/calendars_journals/viewer.aspx?fileName=journals%5C2025%5CHJ%2001%20December%204%2C%202024.pdf
       - https://gc.nh.gov/house/calendars_journals/viewer.aspx?fileName=calendars%5C2027%5CHC%201.pdf
       - https://gc.nh.gov/house/aboutthehouse/RDSE.pdf
+
+holders:
+  # Oath 2025-01-09 (House Journal No. 3, quoted at the office). Re-elected
+  # 2026-11-03: "State of New Hampshire - General Election ... Governor ...
+  # TOTALS", "Kelly Ayotte, r" 324,734; "Cinde Warmington, d" 297,834; "Stephen
+  # Villee, l" 9,630; write-ins 745. The legislature examines the returns and
+  # declares the winner on 2027-01-06 (see the top); check the House Journal for
+  # that day. The new term begins on inauguration day, 2027-01-07 (House
+  # Calendar No. 4). It has no ends_on: no official page gives the 2029
+  # inauguration day (2029-01-04 by the pattern above). The next election is
+  # computed from RSA 653:7. Id from her Open States file.
+  - id: 3eabef50-7d86-44cf-87db-8c549d2d21bd
+    office: governor
+    name: Kelly Ayotte
+    party: Republican
+    took_office_on: 2025-01-09
+    terms:
+      - began_on: 2025-01-09
+        ends_on: 2027-01-07
+      - began_on: 2027-01-07
+    next_election: 2028-11-07
+    next_election_kind: contested
+    sources:
+      - https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-summary.xlsx
+      - https://gc.nh.gov/house/calendars_journals/viewer.aspx?fileName=journals%5C2025%5CHJ%2003%20January%209%2C%202025.pdf
+      - https://gc.nh.gov/house/calendars_journals/calendars/2027/HC%204.pdf
+      - https://gc.nh.gov/rsa/html/LXIII/653/653-mrg.htm
+
+# The Governor's office contacts: a curated office gets no contact updates
+# from Open States. USA.gov: "Governor Kelly Ayotte ... Phone: 1-603-271-2121
+# Main address: 107 North Main Street Concord, NH 03301", linking
+# https://www.governor.nh.gov/; read 2026-12-29.
+contacts:
+  - office: governor
+    phone: 603-271-2121
+    website: https://www.governor.nh.gov/
+    sources:
+      - https://www.usa.gov/states/new-hampshire
 
 # Districts Open States writes as names. Its New Hampshire files (sparse
 # clone of openstates/people, commit dc7154a, 2026-12-04) write every House

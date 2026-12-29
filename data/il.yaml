@@ -269,23 +269,27 @@ holders:
   # (https://www.illinois.gov/government/executive-branch.html, read
   # 2026-12-04). The second Monday of January 2027 is 2027-01-11. The 2023
   # terms all began Monday 2023-01-09, the second Monday, as the rule gives.
-  # The constitution (Art. V, Sec. 2) could not be re-read: every ilga.gov
-  # host answered robots.txt with HTTP 403 on 2026-12-04 (hand check).
+  # The constitution gives the same rule for all six offices: they "shall hold
+  # office for four years beginning on the second Monday of January after their
+  # election" and "shall be elected at the general election in 1978 and every
+  # four years thereafter" (Art. V, Sec. 2,
+  # https://lrb.ilga.gov/Commission/lrb/con5.htm, saved by Joe 2026-12-27; the
+  # host refuses tools). So new terms run 2027-01-11 to 2031-01-13, and the
+  # next election is 2030-11-05 (computed).
   #
   # Party: Democrat for all three, from Joe's 2026-12-04 hand check of the
   # State Board of Elections' district map
   # (https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/;
   # research/manual-checks.md, Checked by hand). No official page tools can
   # read states it: the Governor's page only implies his ("the highest vote
-  # share for any Democratic governor"), and the canvass is unreadable (below).
+  # share for any Democratic governor"). The 2026 canvass (below) prints all
+  # three as DEM.
   #
-  # The 2026 results, for all three offices: no certified result is on file
-  # here, and no official count either. The only official statewide canvass is
-  # the State Board of Elections' (https://www.elections.il.gov/), whose
-  # robots.txt is "Disallow: /", and the Secretary of State's site gave no
-  # robots.txt answer, so neither was read. No official date for the canvass
-  # was found; it is a hand check, to be read after 2026-12-04. No winner is
-  # listed until certified, so each office shows no one once its term ends.
+  # The 2026 results, for all six offices, are from the State Board of
+  # Elections' "OFFICIAL CANVASS General Election November 3, 2026", which marks
+  # each winner "(Won)". It prints no certification date. Joe saved it by hand
+  # on 2026-12-27, with the Board's 2020, 2022 and 2024 results, because
+  # elections.il.gov's robots.txt is "Disallow: /".
 
   # Governor. "Governor JB Pritzker is Illinois' 43rd Governor, elected in
   # 2018 and reelected in 2022". "Gov. Pritzker Embarks on Second Term ...
@@ -294,7 +298,9 @@ holders:
   # takes place on the second Monday in January following a gubernatorial
   # election in November" (illinois.gov), applied to January 2019; Executive
   # Order 2019-1 is "Issued by Governor: January 15, 2019". The term's end,
-  # 2027-01-11, is computed from the same rule.
+  # 2027-01-11, is computed from the same rule. Re-elected 2026: "JB Pritzker
+  # [Christian Mitchell]" (DEM) 2,582,134; "Darren Bailey [Aaron B. Del Mar]"
+  # (REP) 1,520,909; "Collin Corbett [Carolyn Schofield]" (IND) 143,014.
   - id: db3adc7a-d2f8-4e61-a017-bf5d3804ba33
     office: governor
     name: JB Pritzker
@@ -303,12 +309,18 @@ holders:
     terms:
       - began_on: 2023-01-09
         ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
     sources:
       - https://gov.illinois.gov/about/the-governor.html
       - https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/
       - https://gov.illinois.gov/newsroom/press-release.25879.html
       - https://www.illinois.gov/government/executive-branch.html
       - https://www.illinois.gov/government/executive-orders/executive-order.executive-order-number-1.2019.html
+      - https://lrb.ilga.gov/Commission/lrb/con5.htm
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1ZX6%2f0lBROK1DmIXy%2fEucNyaXZqwll6ndvejVr6lkKL1sYsp9%2bSoVxwYUC5MB9a8%2fdRmQCJg81KsXkrD1hsTpmew2BYj2n3bVZ01cpHMFtu0C
 
   # Lieutenant Governor. "Juliana Stratton proudly serves as the 48th
   # Lieutenant Governor of Illinois" and "Prior to her election in 2018, she
@@ -318,7 +330,11 @@ holders:
   # as the Lieutenant Governor". took_office_on, 2019-01-14, and the term's
   # end, 2027-01-11, are computed from "The lieutenant governor of Illinois
   # serves four-year terms. Inauguration takes place on the second Monday in
-  # January following a gubernatorial election." (illinois.gov).
+  # January following a gubernatorial election." (illinois.gov). Not on the
+  # 2026 ticket: she was elected U.S. Senator ("(Won) Juliana Stratton DEM
+  # 2,627,752", 2026 canvass, p. 1), and a new Congress begins 2027-01-03. No
+  # official page read says she leaves this office before her term ends, so the
+  # end stays 2027-01-11 (check in early January).
   - id: c8b35f07-1a0b-4019-b476-9fa032494c5e
     office: lieutenant-governor
     name: Juliana Stratton
@@ -333,52 +349,61 @@ holders:
       - https://gov.illinois.gov/newsroom/press-release.25879.html
       - https://www.illinois.gov/government/executive-branch.html
 
+  # Elected 2026 on Pritzker's ticket, one joint vote (Art. V, Sec. 4): "JB
+  # Pritzker [Christian Mitchell]" (DEM) 2,582,134 (see the Governor). Name as
+  # the canvass prints it. Id from Open States' data/il/retired
+  # (Christian-L-Mitchell-...yml), his Illinois House record (District 26, to
+  # 2019); the Governor's office says the former Deputy Governor "previously was
+  # elected State Representative for Illinois' 26th District" (release of
+  # 2024-03-01).
+  - id: 772f7e16-4036-4186-a6e3-8ac00b34cfe4
+    office: lieutenant-governor
+    name: Christian Mitchell
+    party: Democrat
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1ZX6%2f0lBROK1DmIXy%2fEucNyaXZqwll6ndvejVr6lkKL1sYsp9%2bSoVxwYUC5MB9a8%2fdRmQCJg81KsXkrD1hsTpmew2BYj2n3bVZ01cpHMFtu0C
+      - https://lrb.ilga.gov/Commission/lrb/con5.htm
+      - https://gov.illinois.gov/news/press-release.29684.html
+
   # Attorney General. "He was sworn in as Illinois' 42nd Attorney General in
-  # 2019 and took the oath to serve a second term on January 9, 2023." No
-  # took_office_on: the biography gives only the year, and no page read
-  # states the start rule for this office. The term's end, 2027-01-11, is
-  # computed from the second-Monday rule above, which illinois.gov states for
-  # the Governor and Lieutenant Governor; it matches Open States' date and his
-  # 2023 oath on a second Monday. Art. V, Sec. 2's sentence for this office
-  # is a hand check.
+  # 2019 and took the oath to serve a second term on January 9, 2023."
+  # took_office_on, 2019-01-14, is the second Monday of January 2019, computed
+  # from Art. V, Sec. 2 (above); it matches Open States. The term's end,
+  # 2027-01-11, is from the same rule. Re-elected 2026: "Kwame Raoul" (DEM)
+  # 2,630,889; "Robert W. Fioretti" (REP) 1,589,803.
   - id: 65ee6848-68bd-430d-890c-a121fb6e8577
     office: attorney-general
     name: Kwame Raoul
     party: Democrat
+    took_office_on: 2019-01-14
     terms:
       - began_on: 2023-01-09
         ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
     sources:
       - https://illinoisattorneygeneral.gov/about/biography/
       - https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/
       - https://www.illinois.gov/government/executive-branch.html
+      - https://lrb.ilga.gov/Commission/lrb/con5.htm
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1ZX6%2f0lBROK1DmIXy%2fEucNyaXZqwll6ndvejVr6lkKL1sYsp9%2bSoVxwYUC5MB9a8%2fdRmQCJg81KsXkrD1hsTpmew2BYj2n3bVZ01cpHMFtu0C
 
   # ---- Secretary of State, Comptroller, Treasurer (2026-12-05) ----
   # Added from research/incoming/curated-gap-il-tx.md; every page below was
   # read 2026-12-05 unless marked.
-  # Term dates for all three: illinois.gov states the start rule only for the
-  # Governor and Lieutenant Governor, "Inauguration takes place on the second
-  # Monday in January following a gubernatorial election in November. A
-  # single term ends four years later."
-  # (https://www.illinois.gov/government/executive-branch.html). Its
-  # Secretary of State, Comptroller and Treasurer sections give
-  # qualifications and duties but no term rule, and Art. V, Sec. 2 could not
-  # be read (lrb.ilga.gov answered robots.txt with HTTP 403, "IIS 10.0
-  # Detailed Error - 403", and www.ilga.gov with 403, "Access Denied", on
-  # 2026-12-05; hand check). So, as for Raoul above, each term, 2023-01-09 to
-  # 2027-01-11, is computed from that rule: the second Mondays of January
-  # 2023 and 2027. Official pages from all three offices fit it: Frerichs
-  # signed an order as Treasurer on 2015-01-12, Mendoza was "sworn in Monday"
-  # 2019-01-14, and the Secretary of State changed hands 2023-01-09, all
-  # second Mondays.
-  # The 2026 results for all three: none could be read (no candidates, no
-  # winners, no certification). The only official statewide canvass is the
-  # State Board of Elections' (https://www.elections.il.gov/), whose
-  # robots.txt is "User-agent: *" / "Disallow: /" (re-read 2026-12-05), and
-  # the Secretary of State's own host (ilsos.gov) gives no robots.txt answer.
-  # So no holder-elect is listed, and each office shows no one after
-  # 2027-01-11 until the canvass is read by hand (research/manual-checks.md).
-  # A 2026 winner's term would run 2027-01-11 to 2031-01-13 (computed).
+  # Term dates and 2026 results for all three: Art. V, Sec. 2 and the State
+  # Board's canvass, both described above the Governor. Official pages from all
+  # three offices fit the second-Monday rule: Frerichs signed an order as
+  # Treasurer on 2015-01-12, Mendoza was "sworn in Monday" 2019-01-14, and the
+  # Secretary of State changed hands 2023-01-09.
 
   # Secretary of State. "Press Release - Monday, January 09, 2023" ...
   # "Officially retiring today is one of Illinois' finest leaders ever. ...
@@ -392,6 +417,8 @@ holders:
   # Name as the Governor's office writes it. Party: checked by hand by Joe on
   # 2026-12-04 on the State Board of Elections' district map, "Alexi
   # Giannoulias (D) Illinois" (research/manual-checks.md, "Checked by hand").
+  # Re-elected 2026: "Alexi Giannoulias" (DEM) 2,762,154; "Diane M. Harris"
+  # (REP) 1,456,341.
   # Id minted 2026-12-05: Open States has no file for him (data/il/executive,
   # retired and legislature searched for "Giannoulias" and "Alexi").
   - id: 94415940-1e8c-42f7-88c7-8f6e8cfb6674
@@ -402,10 +429,16 @@ holders:
     terms:
       - began_on: 2023-01-09
         ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
     sources:
       - https://gov.illinois.gov/newsroom/press-release.25879.html
       - https://www.illinois.gov/government/executive-branch.html
       - https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/
+      - https://lrb.ilga.gov/Commission/lrb/con5.htm
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1ZX6%2f0lBROK1DmIXy%2fEucNyaXZqwll6ndvejVr6lkKL1sYsp9%2bSoVxwYUC5MB9a8%2fdRmQCJg81KsXkrD1hsTpmew2BYj2n3bVZ01cpHMFtu0C
 
   # Comptroller. "Susana A. Mendoza (Democrat) took office on Dec. 5, 2016,
   # serving the last two years of her friend Comptroller Judy Baar Topinka's
@@ -416,7 +449,7 @@ holders:
   # found in the office's sitemap (2,108 URLs searched), so the term dates are
   # computed from the second-Monday rule above. Party from the biography;
   # Joe's 2026-12-04 hand check also reads "Susana A. Mendoza (D) Illinois".
-  # Whether she ran in 2026 is unknown (no official page read says). Id from
+  # Not on the 2026 ballot (canvass, p. 23). Id from
   # Open States' data/il/retired (Susana-A-Mendoza-...yml), her Illinois House
   # record (District 1, 2003-01-01 to 2012-12-31).
   - id: 067a762e-1b3b-4af0-8594-7cff4adc9ddb
@@ -433,6 +466,26 @@ holders:
       - https://gov.illinois.gov/newsroom/press-release.25879.html
       - https://www.illinois.gov/government/executive-branch.html
 
+  # Open seat, elected 2026: "Margaret Croke" (DEM) 2,573,812; "Bryan Drew" (REP)
+  # 1,594,539; "Anna Schiefelbein" (write-in) 1,990. Id from her Open States
+  # file (data/il/legislature, House District 12 since 2021-01-13). The Board's
+  # canvasses fit one person: "(Won) Margaret Croke DEM 43,586" in that district
+  # in 2024, and Paul Kendrick won it in 2026.
+  - id: adf823d2-7e3e-4a4d-898c-2dd404679012
+    office: comptroller
+    name: Margaret Croke
+    party: Democrat
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1ZX6%2f0lBROK1DmIXy%2fEucNyaXZqwll6ndvejVr6lkKL1sYsp9%2bSoVxwYUC5MB9a8%2fdRmQCJg81KsXkrD1hsTpmew2BYj2n3bVZ01cpHMFtu0C
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1Ze1iXEwZay4hPK3eAEa%2f2we615l6oeLwg6WnqfsqBpfS16M6PmGy9Dt7N1XgkzRcofsjw55Vc%2bpMeEB%2b4sl5i6NDqjYzckAEtSg5JKZ0EWm8
+      - https://lrb.ilga.gov/Commission/lrb/con5.htm
+
   # Treasurer. "Michael W. Frerichs was first elected Illinois State
   # Treasurer in November 2014. He has been re-elected twice and began his
   # third term in January 2023." (his office's biography; its heading writes
@@ -447,7 +500,9 @@ holders:
   # pages; Joe's 2026-12-04 hand check, "Michael Frerichs (D) Illinois"
   # (research/manual-checks.md, "Checked by hand"). Id from Open States'
   # data/il/retired (Michael-W-Frerichs-...yml), his Illinois Senate record
-  # (District 52, 2007-01-01 to 2016-12-31).
+  # (District 52, 2007-01-01 to 2016-12-31). Re-elected 2026: "Michael W.
+  # Frerichs" (DEM) 2,626,211; "Max Solomon" (REP) 1,550,831; "Timothea Papas"
+  # (write-in) 8,924.
   - id: ebc9cd68-4923-47e3-bee8-36f083691501
     office: treasurer
     name: Michael W. Frerichs
@@ -456,11 +511,17 @@ holders:
     terms:
       - began_on: 2023-01-09
         ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
     sources:
       - https://illinoistreasurer.gov/home/office-of-the-treasurer/treasurer-michael-frerichs/
       - https://illinoistreasurer.gov/news/executive-order-15-01-employee-bill-of-rights/
       - https://www.illinois.gov/government/executive-branch.html
       - https://experience.arcgis.com/experience/b62f98ad44314d18ade2545833aa498a/
+      - https://lrb.ilga.gov/Commission/lrb/con5.htm
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1ZX6%2f0lBROK1DmIXy%2fEucNyaXZqwll6ndvejVr6lkKL1sYsp9%2bSoVxwYUC5MB9a8%2fdRmQCJg81KsXkrD1hsTpmew2BYj2n3bVZ01cpHMFtu0C
 
   # ---- Supreme Court (pass 2, 2026-12-05) ----
   # The seven justices on "Meet the Justices"
@@ -469,16 +530,16 @@ holders:
   # Justice David K. Overstreet, Chief Justice P. Scott Neville, Jr., Justice
   # Lisa Holder White, Justice Elizabeth M. Rochford, Justice Sanjay T.
   # Tailor". No vacancy.
-  # Party is left out of every row: the ballot for open seats is partisan,
-  # but no official page that could be read states any justice's party (the
-  # State Board of Elections' canvass is "Disallow: /"; hand check), and
-  # Tailor was appointed by the court, not elected.
+  # Party is the ballot label at each justice's election to this court, from
+  # the State Board of Elections' results (saved by Joe 2026-12-27, see the
+  # Governor). Tailor was appointed by the court, not elected, so his row has
+  # no party.
   # Terms and next elections: only Tailor's term is stated by an official
   # page. Every other term start and end, and every election date, would be
-  # computed from rules that could not be quoted (Const. Art. VI, Sec. 12,
-  # "first Monday in December", and the November general-election day; the
-  # constitution and Election Code are on ilga.gov, whose robots.txt answers
-  # HTTP 403). So those rows carry no terms and no next_election; each
+  # computed. Const. Art. VI, Sec. 12(d) (saved by Joe 2026-12-27) states the
+  # start only for a judge kept by a retention vote, "for a term commencing on
+  # the first Monday in December following his election"; no page read states
+  # it for a first election. So those rows carry no terms and no next_election; each
   # comment gives the expected dates, marked "expected, not stated". The
   # court's own dates fit both rules (appointments ending Monday 2024-12-02
   # and 2028-12-04; oaths on Monday 2022-12-05). Retention: a justice who was
@@ -487,9 +548,9 @@ holders:
   # court's history column, 2022-11-29: "In 2020, the 5th and 1st districts
   # had an election, and the 3rd district had a retention election",
   # https://www.illinoiscourts.gov/News/1181/Illinois-Supreme-Court-history-Election-of-judges/news-detail/).
-  # 2026: no seat was on the 2026-11-03 ballot as far as the term dates read
-  # show, so there is no holder-elect (the State Board's 2026 contest list
-  # could not be read to confirm it; hand check). Justice Mary Jane Theis
+  # 2026: no seat was on the 2026-11-03 ballot (the State Board's 2026 canvass
+  # lists no Supreme Court contest or retention vote), so there is no
+  # holder-elect. Justice Mary Jane Theis
   # (District 1) retired effective 2026-01-29 and is not listed.
   # Ids: Open States lists none of these justices except Mary K. O'Brien (in
   # data/il/retired, from her Illinois House service). The others' ids were
@@ -502,39 +563,43 @@ holders:
   # Justices). "On June 15, 2018, Justice P. Scott Neville, Jr. was elevated
   # from the Appellate Court ... On December 4, 2020, after his November 3,
   # 2020 election, Justice Neville ... was sworn in" (release 960). The
-  # stretch since 2018-06-15 is unbroken. Expected, not stated: term
+  # stretch since 2018-06-15 is unbroken. 2020: "(Won) P. SCOTT NEVILLE, JR. DEM
+  # 1,765,329". Expected, not stated: term
   # 2020-12-07 to 2030-12-02 (first Monday in December), next election a
   # retention vote on 2030-11-05.
   - id: 25b04104-9eb9-4155-8c4c-0406a6509476
     office: supreme-court
     district: "1"
     name: P. Scott Neville, Jr.
+    party: Democrat
     took_office_on: 2018-06-15
     sources:
       - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
       - https://www.illinoiscourts.gov/News/960/Justice-P-Scott-Neville-Jr-swornin-to-the-Illinois-Supreme-Court/news-detail/
       - https://www.illinoiscourts.gov/News/1615/Justice-P-Scott-Neville-Jr-selected-as-next-Chief-Justice-of-the-Illinois-Supreme-Court/news-detail/
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1ZeVciCixC%2bz1ZNJL5NtW4Bxejud%2fndV9iL%2bJYWPjg8O2tVC%2bLC7piiIXnBtFe1eDyXD0GPteWHbYNpR4L4bVXrYOVjR6C82%2fwvGkDf1f1MRI
 
   # District 1. "The Supreme Court ... has appointed First District Appellate
   # Justice Joy V. Cunningham to fill the seat vacated by Chief Justice Burke.
   # Justice Cunningham, whose term is effective December 1, 2022, through
   # December 2, 2024" (release 1140, 2022-09-27); "sworn-in on Dec. 1"
   # (release 1185). The history page lists "Joy V. Cunningham - 2022-Present"
-  # and Meet the Justices lists her for the First District. Her 2024
-  # election is inferred, not read: her appointment "concludes on December
-  # 2, 2024" and she still sits; the 2024 canvass is a hand check. Expected,
+  # and Meet the Justices lists her for the First District. Elected 2024:
+  # "(Won) Joy Virginia Cunningham DEM 1,571,500". Expected,
   # not stated: term 2024-12-02 to 2034-12-04, next election a retention vote
-  # on 2034-11-07 (both rest on that inference).
+  # on 2034-11-07.
   - id: f1fe83e6-2edd-49b8-81c8-b51e6c9ac6db
     office: supreme-court
     district: "1"
     name: Joy V. Cunningham
+    party: Democrat
     took_office_on: 2022-12-01
     sources:
       - https://www.illinoiscourts.gov/News/1140/Chief-Justice-Anne-M-Burke-announces-retirement-from-Illinois-Supreme-Court/news-detail/
       - https://www.illinoiscourts.gov/News/1185/Justice-Joy-V-Cunningham-joins-Illinois-Supreme-Court/news-detail/
       - https://www.illinoiscourts.gov/courts/supreme-court/illinois-supreme-court-justices/
       - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1Ze1iXEwZay4hPK3eAEa%2f2we615l6oeLwg6WnqfsqBpfS16M6PmGy9Dt7N1XgkzRcofsjw55Vc%2bpMeEB%2b4sl5i6NDqjYzckAEtSg5JKZ0EWm8
 
   # District 1, Justice Theis's seat. "Illinois Supreme Court Justice Mary
   # Jane Theis has announced her retirement from the Illinois Supreme Court
@@ -567,16 +632,19 @@ holders:
   # District ... Both Justices join the court following victories in the
   # November 2022 elections" (release 1186, 2022-12-02). "Justice Rochford
   # was elected to the Illinois Supreme Court from the Second Judicial
-  # District in 2022" (Meet the Justices). Expected, not stated: term
+  # District in 2022" (Meet the Justices); 2022 results, "2ND SUPREME - THOMAS
+  # VACANCY": Rochford (DEMOCRATIC) 318,281. Expected, not stated: term
   # 2022-12-05 to 2032-12-06, next election a retention vote on 2032-11-02.
   - id: 873fdc28-6326-4fc0-9c0e-4324a28e797d
     office: supreme-court
     district: "2"
     name: Elizabeth M. Rochford
+    party: Democrat
     took_office_on: 2022-12-05
     sources:
       - https://www.illinoiscourts.gov/News/1186/Judge-Elizabeth-M-Rochford-and-Justice-Mary-K-OBrien-join-Illinois-Supreme-Court/news-detail/
       - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1ZSMw8T%2bTP0Bu5MYScFngpt7DT1jIISrO8vbwEz2j1UaUFk4Ught6jyKPD0J6ZjQaef6%2fy5lLn0i%2brhqAS%2fOCDIRvrRtL96BN5g%3d%3d
 
   # District 3. "Third District Appellate Court Justice Mary K. O’Brien was
   # sworn-in on Dec 5. at 3:30 p.m. as the Justice representing the Third
@@ -585,16 +653,19 @@ holders:
   # retired file Mary-K-OBrien-d3f7fb56-ae56-40e6-88c6-b84e10e9a5f0.yml (file
   # name confirmed 2026-12-05), her Illinois House record (district 75),
   # which her court bio confirms. Its end date, 2004-12-31, does not match
-  # the bio's "until December 2003". Expected, not stated: term 2022-12-05 to
+  # the bio's "until December 2003". 2022 results, "3RD SUPREME - KILBRIDE
+  # VACANCY": O'Brien (DEMOCRATIC) 349,164. Expected, not stated: term 2022-12-05 to
   # 2032-12-06, next election a retention vote on 2032-11-02.
   - id: d3f7fb56-ae56-40e6-88c6-b84e10e9a5f0
     office: supreme-court
     district: "3"
     name: Mary K. O'Brien
+    party: Democrat
     took_office_on: 2022-12-05
     sources:
       - https://www.illinoiscourts.gov/News/1186/Judge-Elizabeth-M-Rochford-and-Justice-Mary-K-OBrien-join-Illinois-Supreme-Court/news-detail/
       - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1ZSMw8T%2bTP0Bu5MYScFngpt7DT1jIISrO8vbwEz2j1UaUFk4Ught6jyKPD0J6ZjQaef6%2fy5lLn0i%2brhqAS%2fOCDIRvrRtL96BN5g%3d%3d
 
   # District 4. "She fills the vacancy created by the retirement of Justice
   # Rita B. Garman ... The appointment of Justice Holder White to the Court is
@@ -602,34 +673,38 @@ holders:
   # will be filled by the November 2024 General Election" (release 1101,
   # 2022-06-28). Still "Justice on the Supreme Court of Illinois from the
   # Fourth Judicial District" on 2025-02-07 (release 1498) and on Meet the
-  # Justices. Her 2024 election is inferred, not read: her appointment
-  # "concludes on December 2, 2024" and she still sits; the 2024 canvass is a
-  # hand check. Expected, not stated: term 2024-12-02 to 2034-12-04, next
-  # election a retention vote on 2034-11-07 (both rest on that inference).
+  # Justices. Elected 2024: "(Won) Lisa Holder White REP 732,695". Expected,
+  # not stated: term 2024-12-02 to 2034-12-04, next election a retention vote
+  # on 2034-11-07.
   - id: 27b192f5-41a1-4278-a2b3-5f80709578ea
     office: supreme-court
     district: "4"
     name: Lisa Holder White
+    party: Republican
     took_office_on: 2022-07-08
     sources:
       - https://www.illinoiscourts.gov/News/1101/Justice-Lisa-Holder-White-to-become-newest-member-of-Supreme-Court-of-Illinois/news-detail/
       - https://www.illinoiscourts.gov/News/1498/Celebrating-Black-History-Month-with-Justice-Holder-White/news-detail/
       - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1Ze1iXEwZay4hPK3eAEa%2f2we615l6oeLwg6WnqfsqBpfS16M6PmGy9Dt7N1XgkzRcofsjw55Vc%2bpMeEB%2b4sl5i6NDqjYzckAEtSg5JKZ0EWm8
 
   # District 5. "On December 3, 2020, Fifth District Appellate Justice David
   # K. Overstreet was sworn-in as the newest Justice of the Illinois Supreme
   # Court" (release 961); "elected to the Illinois Supreme Court from the
   # Fifth Judicial District in 2020" (Meet the Justices). took_office_on is
-  # the oath day the court states. Expected, not stated: term 2020-12-07 to
+  # the oath day the court states. 2020: "(Won) DAVID K. OVERSTREET REP
+  # 388,129". Expected, not stated: term 2020-12-07 to
   # 2030-12-02, next election a retention vote on 2030-11-05.
   - id: 17e33c19-3fb2-4035-ac91-66ebdc508557
     office: supreme-court
     district: "5"
     name: David K. Overstreet
+    party: Republican
     took_office_on: 2020-12-03
     sources:
       - https://www.illinoiscourts.gov/News/961/Justice-David-K-Overstreet-SwornIn/news-detail/
       - https://www.illinoiscourts.gov/courts/supreme-court/meet-the-justices/
+      - https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1ZeVciCixC%2bz1ZNJL5NtW4Bxejud%2fndV9iL%2bJYWPjg8O2tVC%2bLC7piiIXnBtFe1eDyXD0GPteWHbYNpR4L4bVXrYOVjR6C82%2fwvGkDf1f1MRI
 
 # Official contacts that take the place of Open States'.
 contacts:
@@ -646,6 +721,23 @@ contacts:
     contact_form: https://www.illinois.gov/about/contact-us.html
     sources:
       - https://www.illinois.gov/about/contact-us.html
+  # Two offices change hands on 2027-01-11, so their office contacts are given
+  # for whoever holds them; Open States' record for Croke has her House office.
+  # "Springfield Office 214 State House ... Phone: (217) 558-3085", read
+  # 2026-12-29. The page's email address names Stratton, so it is left out.
+  - office: lieutenant-governor
+    phone: 217-558-3085
+    website: https://ltgov.illinois.gov/
+    sources:
+      - https://ltgov.illinois.gov/contact-us.html
+  # "Illinois Office of Comptroller - Springfield ... Phone: (217) 782-6000",
+  # read 2026-12-29; the message form is at the end of the same page.
+  - office: comptroller
+    phone: 217-782-6000
+    website: https://illinoiscomptroller.gov/
+    contact_form: https://illinoiscomptroller.gov/about/contact-us/send-us-a-message
+    sources:
+      - https://illinoiscomptroller.gov/about/contact-us/phone-mailing-addresses
 
 # District parts (added 2026-12-06; Joe approved district_parts, option (a)):
 # the county lists quoted in the comments above the supreme-court office,
