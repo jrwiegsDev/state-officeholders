@@ -34,12 +34,11 @@
 # agenda for that day's 5:00 P.M. meeting lists "possible action regarding
 # the certification of the results in the General Election" (item 4,
 # https://oklahoma.gov/content/dam/ok/en/elections/agendas/agendas-2026/agenda-20261110.pdf).
-# The official results page links only "OK ELECTION RESULTS PAGE" on
-# results.okelections.us, whose robots.txt answered HTTP 403, so no certified
-# vote total was read (hand check). A holder-elect is listed below only where
-# another official page names the winner; the winners for Lieutenant
-# Governor, Attorney General, State Treasurer and Insurance Commissioner are
-# pending.
+# The totals are from the Board's results site, headed "Official Results -
+# General Election ... Election Date: 11/03/2026", 1984 of 1984 precincts
+# (https://results.okelections.gov/, linked from
+# https://oklahoma.gov/elections/elections-results/election-results.html). Joe
+# saved them by hand on 2026-12-29, because the site refuses tools.
 #
 # Who runs elections: the State Election Board, led by its Secretary, who by
 # law is also the Secretary of the State Senate, not elected by voters.
@@ -155,19 +154,10 @@ offices:
   # including serving as Chairman of the Oklahoma Tourism Commission and
   # Route 66 Centennial Commission." (https://oklahoma.gov/ltgovpinnell.html).
   #
-  # Open States lists Matt Pinnell, 2019-01-14 to 2027-01-11 (checked
-  # 2026-12-04), which matches his current term, 2023-01-09 to 2027-01-11,
-  # computed from the second-Monday rule. So holders come from Open States.
-  #
-  # No winner is listed for 2026. It is an open seat (Pinnell did not file;
-  # filers: R Darrell Weaver, H. Victor Flores, T. W. Shannon, Justin JJ
-  # Humphrey, Brian Hill, David Ostrowe; D Kelly Forbes). The Board certified
-  # the state results on 2026-11-10, but its results host refuses tools and no
-  # readable official page names the winner (hand check). Open States has no
-  # successor, so once the winner is read on an official page this office
-  # should turn `curated`, with Pinnell's row (id
-  # c363ab87-72b9-4c52-af58-c5cb2da323d2, from his Open States file) ending
-  # 2027-01-11.
+  # Curated from 2026-12-29, as is the Attorney General: Open States ends both
+  # terms on 2027-01-11 and lists no one after them
+  # (https://github.com/openstates/people/tree/main/data/ok/executive, checked
+  # 2026-12-29).
   - slug: lieutenant-governor
     title: Lieutenant Governor
     category: statewide
@@ -175,7 +165,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
@@ -200,17 +190,7 @@ offices:
   # advertising or sales practices."
   # (https://oklahoma.gov/oag/about/divisions/cpu.html).
   #
-  # Open States lists Gentner Drummond, 2023-01-09 to 2027-01-11 (checked
-  # 2026-12-04). His own page agrees on the start ("Sworn in as Attorney
-  # General on Jan. 9, 2023", https://oklahoma.gov/oag/about/bio.html), and
-  # the Terms PDF gives the end. So holders come from Open States.
-  #
-  # No winner is listed for 2026. It is an open seat (Drummond filed for
-  # Governor; filers: R Jon Echols, Jeff Starling; D Nick Coffey), and no
-  # readable official page names the winner (hand check). Once one does,
-  # this office should turn `curated`, with Drummond's row (id
-  # e55fbb4f-73e3-4ee7-a4c6-6e5ae860d360, from his Open States file) ending
-  # 2027-01-11.
+  # Curated (see the Lieutenant Governor).
   - slug: attorney-general
     title: Attorney General
     category: statewide
@@ -218,7 +198,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
@@ -239,11 +219,7 @@ offices:
   # their unclaimed property".
   # (https://oklahoma.gov/treasurer/inside-the-office.html).
   #
-  # Curated: Open States has no State Treasurer (checked 2026-12-04). Only
-  # the current holder is listed: the 2026 winner is pending. Todd Russ, the
-  # incumbent, ran for re-election against sitting State Auditor Cindy Byrd
-  # in the Republican primary, and L Kiefer Perry also filed; no readable
-  # official page names the winner (hand check).
+  # Curated: Open States has no State Treasurer (checked 2026-12-04).
   - slug: treasurer
     title: State Treasurer
     category: statewide
@@ -299,9 +275,9 @@ offices:
   # Curated: Open States has no Superintendent (checked 2026-12-04). When
   # appointing the current holder in 2025, the Governor asked the Legislature
   # to send voters "a State Question to make the State Superintendent an
-  # appointed position". Whether State Question 845 or 847 (both on the
-  # 2026-11-03 ballot) did so was not read (hand check); if one did, the
-  # office's 2030 election changes. No action link: the Department's About
+  # appointed position". State Questions 845 and 847, both on the 2026-11-03
+  # ballot, were rejected ("AGAINST THE PROPOSAL - NO" 777,246 and 585,734,
+  # official results), so neither changed the office. No action link: the Department's About
   # page is informational, and no resident-facing tool was checked.
   - slug: superintendent-of-public-instruction
     title: State Superintendent of Public Instruction
@@ -357,10 +333,6 @@ offices:
   # fairly." (https://www.oid.ok.gov/).
   #
   # Curated: Open States has no Insurance Commissioner (checked 2026-12-04).
-  # Only the current holder is listed: the 2026 winner is pending. It is an
-  # open seat (Glen Mulready did not file; filers: R Marty L Quinn, Bob
-  # Sullivan, Greta Shuler, Chris Merideth; D Craig MacIntyre), and no
-  # readable official page names the winner (hand check).
   - slug: insurance-commissioner
     title: Insurance Commissioner
     category: statewide
@@ -654,8 +626,7 @@ holders:
   # end is stated in the Terms PDF as the next term's start. Terms won in
   # 2026 run 2027-01-11 (stated) to 2031-01-13 (computed from the
   # second-Monday rule). The Board certified the state results on
-  # 2026-11-10 (see the top); a holder-elect is listed only where an official
-  # page names the winner. The next election, 2030-11-05, is computed (see
+  # 2026-11-10; votes are its official results (see the top). The next election, 2030-11-05, is computed (see
   # the top). Party for current holders: 2024 Roster ("R - Republican"); for
   # holders-elect: the 2026 candidate list's party heading. Ids are Open
   # States' where it lists the person, in any folder (an id is the person).
@@ -680,9 +651,8 @@ holders:
 
   # "\"Congratulations to my friend Mike Mazzei on being elected the 29th
   # Governor of Oklahoma,\" said Governor Stitt." (Governor's release,
-  # November 4, 2026). Certified with the state results on 2026-11-10
-  # (review PDF, p. 8); the certified totals are on the closed results site
-  # (hand check). took_office_on and the term start, 2027-01-11, are stated
+  # November 4, 2026). Official results: "MIKE MAZZEI (REP)" 582,039; "CYNDI
+  # MUNSON (DEM)" 514,776; three independents 24,115. took_office_on and the term start, 2027-01-11, are stated
   # in the Terms PDF; the end, 2031-01-13, is computed from the second-Monday
   # rule. Party: 2026 candidate list, "GOVERNOR Republican ... 00056 MIKE
   # MAZZEI Tulsa, OK" (p. 6). Open States id from its retired folder: a
@@ -702,12 +672,81 @@ holders:
       - https://oklahoma.gov/governor/newsroom/newsroom/2026/governor-stitt-congratulates-governor-elect-mike-mazzei--looks-a.html
       - https://oklahoma.gov/content/dam/ok/en/elections/election-results/2026-election-results/20261103-reporting-issues-review.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+      - https://results.okelections.gov/
+
+  # "Matt Pinnell was elected as the 17th Lieutenant Governor of Oklahoma on
+  # November 6, 2018." took_office_on, 2019-01-14, and the current term are
+  # computed from the second-Monday rule; Open States has the same days. Roster:
+  # "Lieutenant Governor - Matt Pinnell, R, Tulsa" (p. 1). He did not file in
+  # 2026. Id from his Open States file.
+  - id: c363ab87-72b9-4c52-af58-c5cb2da323d2
+    office: lieutenant-governor
+    name: Matt Pinnell
+    party: Republican
+    took_office_on: 2019-01-14
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://oklahoma.gov/ltgovpinnell.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+
+  # Official results: "T. W. SHANNON (REP)" 646,619; "KELLY FORBES (DEM)" 472,357.
+  # Id from Open States' data/ok/retired: a Republican representative (District
+  # 62), 2011 to 2014, the only T. W. Shannon in its Oklahoma data.
+  - id: 076e2d36-f84f-4502-82fa-77a875e2c448
+    office: lieutenant-governor
+    name: T. W. Shannon
+    party: Republican
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://results.okelections.gov/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+
+  # "Sworn in as Attorney General on Jan. 9, 2023" (his office). Roster:
+  # "Attorney General - Gentner F. Drummond, R, Hominy" (p. 1). He filed for
+  # Governor in 2026. Id from his Open States file.
+  - id: e55fbb4f-73e3-4ee7-a4c6-6e5ae860d360
+    office: attorney-general
+    name: Gentner Drummond
+    party: Republican
+    took_office_on: 2023-01-09
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+    sources:
+      - https://oklahoma.gov/oag/about/bio.html
+      - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+
+  # Official results: "JON ECHOLS (REP)" 617,671; "NICK COFFEY (DEM)" 498,671. Id
+  # from Open States' data/ok/retired: a Republican representative (District 90),
+  # 2012 to 2024, the only Jon Echols in its Oklahoma data.
+  - id: e3430b28-db75-4427-a9b3-9fe5e535e672
+    office: attorney-general
+    name: Jon Echols
+    party: Republican
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://results.okelections.gov/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
 
   # "The position of state treasurer, the chief elected financial officer of
   # the state, is held by Todd Russ, who assumed office on January 9, 2023."
   # That states took_office_on and the current term's start. Roster: "State
-  # Treasurer - Todd Russ, R, Cordell" (p. 1). The 2026 winner is pending
-  # (see the office). Open States id from its retired folder: a Republican
+  # Treasurer - Todd Russ, R, Cordell" (p. 1). He sought re-election in 2026 but
+  # was not on the November ballot (see Byrd). Open States id from its retired folder: a Republican
   # Oklahoma representative (District 55) whose role ends 2022-11-23, the
   # only Todd Russ in its Oklahoma data.
   - id: 5d10cf52-65f1-4534-bba8-c8637c428f41
@@ -722,12 +761,29 @@ holders:
       - https://oklahoma.gov/treasurer/inside-the-office.html
       - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
 
+  # Official results: "CINDY BYRD (REP)" 780,978; "KIEFER PERRY (LIB)" 255,029. She
+  # moves from State Auditor and Inspector the same day, and keeps the id of that
+  # row below (an id is the person).
+  - id: 16227697-2839-455d-b33b-9639d62df512
+    office: treasurer
+    name: Cindy Byrd
+    party: Republican
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://results.okelections.gov/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
+
   # Roster: "State Auditor and Inspector - Cindy Byrd, R, Coalgate" (p. 1).
   # The current term's start, 2023-01-09, is computed from the second-Monday
   # rule (the office was on the 2026 ballot with a four-year term). Her first
   # day in office is not on any page read (www.sai.ok.gov disallows tools;
-  # hand check), so took_office_on is left out. She filed for Treasurer in
-  # 2026, not for this office. Open States has no record of her in data/ok,
+  # hand check), so took_office_on is left out. She was elected Treasurer in
+  # 2026 (above). Open States has no record of her in data/ok,
   # so the id is new.
   - id: 16227697-2839-455d-b33b-9639d62df512
     office: auditor
@@ -793,8 +849,8 @@ holders:
   # educational experience, a collaborative leadership style, and a deep
   # commitment to supporting students, educators, and schools throughout
   # Oklahoma." (State Department of Education). "Franklin will take office in
-  # January 2027." (Department release). Certified with the state results on
-  # 2026-11-10 (review PDF, p. 8); totals not read (hand check).
+  # January 2027." (Department release). Official results: "ROBERT FRANKLIN (REP)"
+  # 732,586; "JENNETTIE MARSHALL (DEM)" 377,002.
   # took_office_on and the term start, 2027-01-11, are stated in the Terms
   # PDF; the end, 2031-01-13, is computed from the second-Monday rule. Party:
   # 2026 candidate list, "SUPERINTENDENT OF PUBLIC INSTRUCTION Republican ...
@@ -815,6 +871,7 @@ holders:
       - https://oklahoma.gov/education/divisions/media/newsroom/2026/superintendent-franklin-names-baker-chief-of-staff.html
       - https://oklahoma.gov/content/dam/ok/en/elections/election-results/2026-election-results/20261103-reporting-issues-review.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+      - https://results.okelections.gov/
 
   # "Leslie Osborn was elected as Oklahoma's twentieth Labor Commissioner in
   # 2018 and is currently serving a four-year term." took_office_on,
@@ -837,9 +894,9 @@ holders:
 
   # "In the last two years, Gann, Rep. Rick West, R-Heavener, and
   # now-Labor Commissioner-elect Kevin West, have filed 16 appeals at the
-  # Oklahoma Supreme Court" (House news post, 2026-12-04). Certified with the
-  # state results on 2026-11-10 (review PDF, p. 8); totals not read (hand
-  # check). took_office_on and the term start, 2027-01-11, are stated in the
+  # Oklahoma Supreme Court" (House news post, 2026-12-04). Official results: "KEVIN
+  # WEST (REP)" 620,848; "KEVIN DAWSON (DEM)" 436,655; "MIKE HALL (LIB)" 53,364.
+  # took_office_on and the term start, 2027-01-11, are stated in the
   # Terms PDF; the end, 2031-01-13, is computed from the second-Monday rule.
   # Party: 2026 candidate list, "COMMISSIONER OF LABOR ... Republican 00064
   # KEVIN WEST Moore, OK" (p. 12). Open States id from its legislature
@@ -860,6 +917,7 @@ holders:
       - https://www.okhouse.gov/posts/news-20261204_1
       - https://oklahoma.gov/content/dam/ok/en/elections/election-results/2026-election-results/20261103-reporting-issues-review.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+      - https://results.okelections.gov/
 
   # "Glen Mulready serves as Oklahoma's 13th insurance commissioner. ... he
   # was recently unopposed in his bid for reelection, and will start a
@@ -868,7 +926,7 @@ holders:
   # 2019-01-14, is computed from the second-Monday rule: the start of the
   # four-year first term that ended as his second began in 2023.
   # Roster: "Insurance Commissioner - Glen Mulready, R, Tulsa" (p. 1). He did
-  # not file in 2026; the winner is pending (see the office). Open States id
+  # not file in 2026. Open States id
   # from its retired folder: a Republican Oklahoma representative (District
   # 68) whose role ends 2018-11-06, the only Glen Mulready in its Oklahoma
   # data.
@@ -883,6 +941,23 @@ holders:
     sources:
       - https://www.oid.ok.gov/about-oid/commissioner/
       - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+  # Official results: "BOB SULLIVAN (REP)" 656,019; "CRAIG MacINTYRE (DEM)" 454,436.
+  # Not in Open States' data/ok (searched by name, 2026-12-29), so the id was
+  # minted 2026-12-29.
+  - id: 83cc0bf1-e5dc-4164-ba53-052b03cd6d1c
+    office: insurance-commissioner
+    name: Bob Sullivan
+    party: Republican
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://results.okelections.gov/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
 
   # ---------------- Pass 2: Corporation Commission ----------------
   # Party: 2024 Roster, "Corporation Commissioner – J. Brian Bingman, R,
@@ -952,22 +1027,8 @@ holders:
   # "Todd Hiett 01/11/2021 01/11/2027". He did not file in 2026 (candidate
   # list, p. 14) and reaches the 12-year limit in January 2027.
   #
-  # 2026 result unreadable (Joe's Ohio call, 2026-12-06, on the Georgia and
-  # California precedents): his current term has NO ends_on, so he stays
-  # listed past 2027-01-11, and no holder-elect row is added. The state
-  # results were certified 2026-11-10 (see the top), but the certified count
-  # is only on results.okelections.us (robots.txt HTTP 403), and no other
-  # official page read names the winner. Leads (Wikipedia, News 9, Oklahoma
-  # Voice) say Republican Brad Boles beat Democrat Rhonda Eastman, "Boles
-  # 647,395 (58.42%), Eastman 460,830 (41.58%)". A hand check due before
-  # 2027-01-11 reads the certified result, and a small PR then ends this
-  # term 2027-01-11 and adds the winner. If it is Boles: party Republican
-  # (candidate list p. 14, "Republican ... 00072 BRAD BOLES Marlow, OK");
-  # took_office_on and term start 2027-01-11 (Terms PDF); term end
-  # 2033-01-10 (computed, second Monday of January 2033); next election
-  # 2032-11-02 (computed), contested; id be4edaae-b522-4ce0-bc1d-98b813424f57
-  # from his Open States legislature file (House District 51). Open States
-  # has no Todd Hiett in data/ok (checked 2026-12-06), so the id is new.
+  # Open States has no Todd Hiett in data/ok (checked 2026-12-06), so the id is
+  # new.
   - id: f6d0feff-2295-431e-b5aa-74ba648b62af
     office: corporation-commission
     name: Todd Hiett
@@ -975,12 +1036,33 @@ holders:
     took_office_on: 2015-01-12
     terms:
       - began_on: 2021-01-11
+        ends_on: 2027-01-11
     sources:
       - https://oklahoma.gov/occ/about/commissioners/todd-hiett.html
       - https://oklahoma.gov/occ/about/commissioners.html
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/candidate-filing-archives/2026-candidate-filing-archives/2026-candidate-list-book.pdf
+
+  # Hiett's seat. Official results: "BRAD BOLES (REP)" 647,395; "RHONDA EASTMAN
+  # (DEM)" 460,830. took_office_on and the term's start, 2027-01-11, are the Terms
+  # PDF's; the end, 2033-01-10 (second Monday of January 2033), and the next
+  # election, 2032-11-02, are computed. Id from Open States' data/ok/retired: a
+  # Republican representative (District 51), 2018 to 2026, the only Brad Boles in
+  # its Oklahoma data.
+  - id: be4edaae-b522-4ce0-bc1d-98b813424f57
+    office: corporation-commission
+    name: Brad Boles
+    party: Republican
+    took_office_on: 2027-01-11
+    terms:
+      - began_on: 2027-01-11
+        ends_on: 2033-01-10
+    next_election: 2032-11-02
+    next_election_kind: contested
+    sources:
+      - https://results.okelections.gov/
+      - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
 
   # ---------------- Pass 2: Supreme Court ----------------
   # Names: 2024 Roster, "JUSTICES OF THE SUPREME COURT District 1 – Matthew
@@ -998,16 +1080,12 @@ holders:
   # www.oscn.net (closed). Next elections: computed from the Board's
   # "1st Tuesday after 1st Monday" rule for the Terms PDF's year.
   #
-  # 2026 retention (Joe's Ohio call, 2026-12-06, on the Georgia and
-  # California precedents): Kane (D1), Kuehn (D6) and Darby (D9) were on the
-  # 2026-11-03 retention ballot (Terms PDF), and Jett (D4) probably was
-  # (computed, see his row). The results were certified 2026-11-10 with the
-  # rest of the general election, but the counts are only on
-  # results.okelections.us (robots.txt HTTP 403), so each keeps the current
-  # term with no ends_on and no next_election (hand check due before
-  # 2027-01-11). If retained, Kane, Kuehn and Darby begin a new term
-  # 2027-01-11 (Terms PDF) to 2033-01-10 (computed, second Monday of January
-  # 2033), with next election 2032-11-02 (computed), retention.
+  # 2026 retention, official results (they name the district, not the justice):
+  # "SUPREME COURT DISTRICT 1" (Kane) yes 585,202, no 423,329; "DISTRICT 4" (Jett)
+  # yes 578,340, no 427,585; "DISTRICT 6" (Kuehn) yes 590,648, no 415,271; "DISTRICT
+  # 9" (Darby) yes 530,984, no 475,654. All four were retained. Kane, Kuehn and
+  # Darby begin a new term 2027-01-11 (Terms PDF) to 2033-01-10 (computed, second
+  # Monday of January 2033), next election 2032-11-02 (computed), retention.
   #
   # Ids: Open States has no court data and no file for any justice in data/ok
   # (checked 2026-12-06; John-Kane in data/ok/legislature is the sitting
@@ -1019,18 +1097,24 @@ holders:
   # appointment fills the vacancy for District 1 created by the retirement of
   # John F. Reif." (Governor's release, 2019-09-17; no took_office_on, see
   # above). Terms PDF: "District 1 (Kane) 6 2026 2nd Monday in January
-  # January 11, 2027 (h)". Current term from 2021-01-11 (computed); no
-  # ends_on while the 2026 retention result is pending (see above).
+  # January 11, 2027 (h)". Current term from 2021-01-11 (computed);
+  # retained in 2026 (see above).
   - id: 5cb764a7-75e7-4b0b-8c61-318ea6eacbb9
     office: supreme-court
     seat: District 1
     name: Matthew John Kane, IV
     terms:
       - began_on: 2021-01-11
+        ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2033-01-10
+    next_election: 2032-11-02
+    next_election_kind: retention
     sources:
       - https://oklahoma.gov/governor/newsroom/newsroom/2019/september/governor-stitt-appoints-judge-kane-to-supreme-court-of-oklahoma.html
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+      - https://results.okelections.gov/
 
   # District 2. "Rowe's appointment fills the vacancy for District 2 created
   # by former Justice Patrick Wyrick's appointment to become a federal judge"
@@ -1077,28 +1161,27 @@ holders:
   # (Terms PDF: "District 4 (VACANT) 6 2030 2nd Monday in January January 13,
   # 2031"), so his term has no began_on (no oath date read).
   #
-  # Probably on the 2026 ballot (computed): the Election Board reads Art. 7B,
-  # Sec. 5 as "James R. Huber, appointed April 6, 2023, will have served 12
-  # months on or before the next general election following appointment and
-  # shall continue in the office until the next general election. Therefore,
-  # the office will appear on the 2024 retention ballot for an unexpired
-  # term." (2024 Terms PDF). Jett, appointed 2025-04-14, had served more than
-  # 12 months by 2026-11-03, so that was his first retention vote, for the
-  # rest of the term to 2031-01-13. The 3/2025 Terms PDF, written while the
-  # seat was vacant, shows "2030". Whether he was on the ballot and the
-  # result are unread (results host and SOS filings closed; hand check), so
-  # no ends_on and no next_election (Joe, 2026-12-06). If retained: the term
-  # runs to 2031-01-13 and the next election is 2030-11-05 (computed); if
-  # not, District 4 is vacant from 2027-01-11 (computed).
+  # Retained in 2026 (see above), his first retention vote, for the rest of the
+  # term: the Election Board reads Art. 7B, Sec. 5 as "James R. Huber, appointed
+  # April 6, 2023, will have served 12 months on or before the next general
+  # election following appointment and shall continue in the office until the
+  # next general election. Therefore, the office will appear on the 2024
+  # retention ballot for an unexpired term." (2024 Terms PDF). So the term runs to
+  # 2031-01-13 and the next election is 2030-11-05 (computed).
   - id: 1e459513-d9c2-4a2f-a6bb-84023ef093de
     office: supreme-court
     seat: District 4
     name: Travis Jett
+    terms:
+      - ends_on: 2031-01-13
+    next_election: 2030-11-05
+    next_election_kind: retention
     sources:
       - https://oklahoma.gov/governor/newsroom/newsroom/2025/governor-stitt-appoints-travis-jett-to-the-oklahoma-supreme-cour.html
       - https://okjnc.com/855/supreme-court-judicial-district-4/
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2024-terms-of-office.pdf
+      - https://results.okelections.gov/
 
   # District 5. Terms PDF: "District 5 (Winchester) 6 2028 2nd Monday in
   # January January 8, 2029 (h)". Term from 2023-01-09 (computed); next
@@ -1123,19 +1206,25 @@ holders:
   # Court of Criminal Appeals seat she left); the Governor's release is dated
   # Monday, July 26, 2021. No oath date read, so no took_office_on. She
   # joined the District 6 term (2021-01-11 to 2027-01-11, computed) mid-term,
-  # so it has no began_on, and no ends_on while her 2026 retention result is
-  # pending (Terms PDF: "District 6 (Kuehn) 6 2026 2nd Monday in January
-  # January 11, 2027 (h)"; see above), so no terms are listed. Vice Chief
+  # so it has no began_on. Terms PDF: "District 6 (Kuehn) 6 2026 2nd Monday in
+  # January January 11, 2027 (h)". Retained in 2026 (see above). Vice Chief
   # Justice per leads only.
   - id: 8354ea4a-0212-4be8-b0a2-6da8d457ef2d
     office: supreme-court
     seat: District 6
     name: Dana Kuehn
+    terms:
+      - ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2033-01-10
+    next_election: 2032-11-02
+    next_election_kind: retention
     sources:
       - https://okjnc.com/392/oklahoma-court-of-criminal-appeals-district-1/
       - https://oklahoma.gov/governor/newsroom/newsroom/2021/july/governor-kevin-stitt-appoints-judge-dana-l--kuehn-to-the-supreme.html
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+      - https://results.okelections.gov/
 
   # District 7. Terms PDF: "District 7 (Edmondson) 6 2030 2nd Monday in
   # January January 13, 2031 (h)". Term from 2025-01-13 (computed); next
@@ -1171,8 +1260,8 @@ holders:
       - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
 
   # District 9. Terms PDF: "District 9 (Darby) 6 2026 2nd Monday in January
-  # January 11, 2027 (h)". Current term from 2021-01-11 (computed); no
-  # ends_on while the 2026 retention result is pending (see above). His
+  # January 11, 2027 (h)". Current term from 2021-01-11 (computed); retained in
+  # 2026 (see above). His
   # first day is not on an open official page.
   - id: 43cff8fe-0e5f-4a16-a902-c6e680d6ac3d
     office: supreme-court
@@ -1180,9 +1269,15 @@ holders:
     name: Richard Blake Darby
     terms:
       - began_on: 2021-01-11
+        ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2033-01-10
+    next_election: 2032-11-02
+    next_election_kind: retention
     sources:
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+      - https://results.okelections.gov/
 
   # ---------------- Pass 2: Court of Criminal Appeals ----------------
   # Names: 2024 Roster p. 4 and the court's Judges page ("Vice Presiding
@@ -1197,11 +1292,10 @@ holders:
   # computed from the Board's "1st Tuesday after 1st Monday" rule.
   #
   # 2026 retention: only District 2 (Hudson); District 3 left the ballot when
-  # Lumpkin retired (see his row). Result unread (results host closed), so
-  # Hudson keeps his current term with no ends_on and no next_election (Joe's
-  # Ohio call, 2026-12-06; hand check due before 2027-01-11). If retained:
-  # new term 2027-01-11 (Terms PDF) to 2033-01-10 (computed), next election
-  # 2032-11-02 (computed), retention.
+  # Lumpkin retired (see his row). Official results: "COURT OF CRIMINAL APPEALS
+  # DISTRICT 2" yes 581,236, no 425,663, so Hudson was retained: new term
+  # 2027-01-11 (Terms PDF) to 2033-01-10 (computed), next election 2032-11-02
+  # (computed), retention.
   #
   # Ids: Open States has no court data and no file for any of the six in
   # data/ok (checked 2026-12-06; Jack-Fry and Lewis-Moore in data/ok/retired
@@ -1238,8 +1332,7 @@ holders:
   # 11, 2015 by Governor, Mary Fallin." (court bio, which also says "in April
   # of 2015"; no took_office_on). Terms PDF: "District 2 (Hudson) 6 2026 2nd
   # Monday in January January 11, 2027 (i)". Current term from 2021-01-11
-  # (computed); no ends_on while the 2026 retention result is pending (see
-  # above). The court's "Judges for Retention" page says only "The next
+  # (computed); retained in 2026 (see above). The court's "Judges for Retention" page says only "The next
   # retention election is on November 3, 2026".
   - id: b9ae5ce8-d85f-47a0-90ac-4ba7f908053d
     office: court-of-criminal-appeals
@@ -1247,10 +1340,16 @@ holders:
     name: Robert L. Hudson
     terms:
       - began_on: 2021-01-11
+        ends_on: 2027-01-11
+      - began_on: 2027-01-11
+        ends_on: 2033-01-10
+    next_election: 2032-11-02
+    next_election_kind: retention
     sources:
       - https://www.okcca.net/judges/robert-l-hudson/
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+      - https://results.okelections.gov/
 
   # District 3, outgoing. "he has announced that he will retire at the end of
   # his present term on January 1, 2027. Appointed to the Oklahoma Court of
@@ -1352,6 +1451,23 @@ holders:
       - https://www.okcca.net/past-judges/
       - https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2025-terms-of-office.pdf
       - https://oklahoma.gov/content/dam/ok/en/elections/rosters/officer-roster-2024.pdf
+
+# Official contacts for the two offices that turned curated, for whoever holds
+# them: a curated office gets no contact updates from Open States. Read
+# 2026-12-29. No website for the Lieutenant Governor: the address is named after
+# the outgoing one (/ltgovpinnell).
+contacts:
+  # "Office of the Lieutenant Governor of Oklahoma ... Office: (405) 521-2161".
+  - office: lieutenant-governor
+    phone: 405-521-2161
+    sources:
+      - https://oklahoma.gov/ltgovpinnell/contact/staff.html
+  # "OKC Phone: (405) 521-3921".
+  - office: attorney-general
+    phone: 405-521-3921
+    website: https://oklahoma.gov/oag.html
+    sources:
+      - https://oklahoma.gov/oag/about/contact.html
 
 openstates_overrides:
   # Oklahoma House, 2026-11-18: the 61st Legislature's House took office on the 15th day after the 2026-11-03

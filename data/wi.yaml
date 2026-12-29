@@ -7,15 +7,18 @@
 # headed "Updated 2023-24 Wis. Stats. Published and certified under s. 35.18.
 # December 4, 2026."), on 2026-12-04.
 #
-# No 2026 result is certified here. The Elections Commission's results page
-# (https://elections.wi.gov/elections/election-results) answered HTTP 403
-# with a Cloudflare "Just a moment... Enable JavaScript and cookies to
-# continue" challenge, so the statewide canvass, its certification and the
-# statewide totals were not read (hand check). The canvass was due by
-# 2026-12-01: "the chairperson of the commission ... shall publicly canvass
-# the returns and make his or her certifications and determinations on or
-# before ... the first day of December following a general election" (Wis.
-# Stat. 7.70(3)(a), https://docs.legis.wisconsin.gov/statutes/statutes/7.pdf).
+# 2026 results: certified. The Elections Commission's signed "Statement of
+# Canvass for Statewide Constitutional Officers, General Election - November 3,
+# 2026": "I DO, THEREFORE, DETERMINE AND CERTIFY that the following candidates,
+# having each received the greatest number of votes, are duly elected Statewide
+# Officers: ... Governor David Crowley, Lieutenant Governor Sarah Godlewski,
+# Attorney General Josh Kaul, Secretary of State JoCasta Zamarripa, State
+# Treasurer Yee Leng Xiong ... Done in the City of Madison, this 30th day of
+# November 2026. ... Commissioner Don M. Millis, Chairperson"
+# (https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf).
+# Joe saved it by hand on 2026-12-29, because the site answers tools with a
+# Cloudflare challenge; it is a scan, read as images. It prints no parties and
+# no vote totals.
 # The only official counts read are Dane County's, one of 72 counties: "The
 # County Clerk's office is responsible for tabulating and certifying the
 # results of elections for county, state and federal offices and referenda.
@@ -23,12 +26,7 @@
 # (https://elections.countyofdane.com/Election-Result/197 for 2026-11-03;
 # /145 for 2022, /179 for the 2025 spring election, /130 for the 2021 spring
 # election). Those county pages give the nominees and their ballot labels, not
-# the winners. The latest official naming of any 2026 winner is the
-# Governor's office's "Gov. Tony Evers releases statement on victory of
-# Gov.-elect David Crowley" (2026-11-03,
-# https://content.govdelivery.com/accounts/WIGOV/bulletins/43191cf), which is
-# not a canvass. So no holder-elect is listed for any office, and the offices
-# Open States lists correctly stay with Open States until the canvass is read.
+# the winners.
 #
 # Who runs elections: the Wisconsin Elections Commission, an appointed board,
 # with local clerks. "The elections commission shall have the responsibility
@@ -126,26 +124,10 @@ offices:
   # naval forces of the state" and "shall take care that the laws be
   # faithfully executed" (Art. V, Sec. 4).
   #
-  # Open States lists Governor Tony Evers, 2019-01-07 to 2027-01-04 (checked
-  # 2026-12-04). That covers his current term, 2023-01-03 (the stated oath
-  # day; see the top) to 2027-01-04, computed from 8.25(4)(b)2. So holders
-  # come from Open States. He was not a 2026 candidate: Dane's 2026 canvass
-  # lists only "REP Tom Tiffany /David Varnam (REP)" and "DEM David Crowley
-  # /Sarah Godlewski (DEM)".
-  #
-  # 2026 winner pending the Elections Commission's canvass (Wis. Stat.
-  # 7.70(3)(a), due by 2026-12-01; not readable, see the top). The latest
-  # official naming: "Gov. Tony Evers releases statement on victory of
-  # Gov.-elect David Crowley" (Governor's office, 2026-11-03,
-  # https://content.govdelivery.com/accounts/WIGOV/bulletins/43191cf). Dane
-  # County only: "REP Tom Tiffany /David Varnam (REP) 19.5% 60,842" and "DEM
-  # David Crowley /Sarah Godlewski (DEM) 80.3% 250,411". Once the canvass is
-  # read, this office should turn `curated`, with Evers's row (id
-  # 44ad52d1-4ba8-4ca2-b1e1-cda1621a0bc7, from his Open States file) ending
-  # 2027-01-04 and the winner's row from 2027-01-04 to 2031-01-06. Open
-  # States has a retired record for David Crowley
-  # (7f5ef6aa-65d9-4f2b-bd93-27c2b928d08f); confirm it is the same person
-  # before reusing it.
+  # Curated from 2026-12-29, as are the next two offices: Open States ends all
+  # three terms on 2027-01-04 and lists no one after them
+  # (https://github.com/openstates/people/tree/main/data/wi/executive, checked
+  # 2026-12-29).
   - slug: governor
     title: Governor
     category: statewide
@@ -153,7 +135,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/V,1
       - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/V,3
@@ -172,21 +154,7 @@ offices:
   # of the unexpired term" (Art. V, Sec. 7). Nominated separately, elected
   # jointly (8.16(6) and Art. V, Sec. 3, quoted at the top).
   #
-  # Open States lists Sara Rodriguez (file "Sara-J-Rodriguez"), 2023-01-02 to
-  # 2027-01-04 (checked 2026-12-04). The end matches 8.25(4)(b)2; the start
-  # does not match her official page: "Lt. Gov. Sara Rodriguez, MSN, MPH, RN,
-  # was sworn in as Wisconsin's 46th Lieutenant Governor on January 3, 2023."
-  # (https://evers.wi.gov/ltgov/Pages/About_LG.aspx). The term she serves now
-  # is right, so holders come from Open States. She was not on the 2026 ballot
-  # for this office.
-  #
-  # 2026 winner pending the canvass, as for the Governor. The vote is joint
-  # (Art. V, Sec. 3) and Dane's 2026 canvass prints the ticket "DEM David
-  # Crowley /Sarah Godlewski (DEM)", but no official page names a Lieutenant
-  # Governor-elect. Once the canvass is read, this office should turn
-  # `curated`, with Rodriguez's row (id 827a69f2-8b85-4a72-ac01-14be2c08aa6c)
-  # ending 2027-01-04. If the winner is Sarah Godlewski, she keeps the id of
-  # her Secretary of State row below (an id is the person).
+  # Curated (see the Governor).
   #
   # No action link: the office's pages under evers.wi.gov/ltgov offer only
   # the Governor's shared contact forms.
@@ -197,7 +165,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/V,1
       - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/V,3
@@ -213,18 +181,7 @@ offices:
   # "Investigating crimes that are statewide in nature, importance, or
   # influence".
   #
-  # Open States lists Josh Kaul, 2019-01-07 to 2027-01-04 (checked
-  # 2026-12-04). "Josh Kaul was sworn in as Wisconsin's 45th Attorney General
-  # on January 7, 2019." (DOJ home page). His current term ends 2027-01-04,
-  # computed from 8.25(4)(b)2. So holders come from Open States.
-  #
-  # 2026 winner pending the canvass: Kaul was on the 2026 ballot, and no
-  # official page read names the winner. Dane County only: "REP Eric Toney
-  # (REP) 19.5% 60,593" and "DEM Josh Kaul (DEM) 80.4% 249,358". Once the
-  # canvass is read, this office should turn `curated` (a re-elected Kaul
-  # keeps one row, id 21c76f44-b31e-4300-b8d1-bb8d4b93bc51, with the term
-  # 2027-01-04 to 2031-01-06 added; a new person gets a row from
-  # 2027-01-04).
+  # Curated (see the Governor), though Kaul was re-elected.
   #
   # Use www.wisdoj.gov: the bare host wisdoj.gov answered robots.txt with
   # HTTP 401.
@@ -235,7 +192,7 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://docs.legis.wisconsin.gov/document/wisconsinconstitution/VI,1
       - https://www.wisdoj.gov/Pages/home.aspx
@@ -489,12 +446,103 @@ offices:
 holders:
   # Current partisan terms end 2027-01-04, computed from Wis. Stat.
   # 8.25(4)(b)2 ("on the first Monday of January, next succeeding the
-  # officer's election"; see the top). No 2026 winner is listed: the
-  # Elections Commission's canvass was not readable (see the top). Ids are
-  # Open States' where it lists the person, in any folder (an id is the
-  # person); none of these three is in Open States' executive, legislature or
-  # retired folders for Wisconsin (checked 2026-12-04), so all three ids are
-  # new.
+  # officer's election"; see the top), and the terms won in 2026 run 2027-01-04
+  # to 2031-01-06 by the same rule. Winners are from the signed canvass (see the
+  # top), with names as it prints them; their party is their ballot label on
+  # Dane County's official canvass. Ids are Open States' where it lists the
+  # person, in any folder (an id is the person).
+
+  # "Today, January 7, 2019, Governor Tony Evers will be sworn in as the 46th
+  # Governor of the State of Wisconsin". The current term's start is the stated
+  # oath day (see the top). Party: "DEM Tony Evers /Sara Rodriguez (DEM)" (Dane,
+  # 2022). Not a 2026 candidate. Id from his Open States file.
+  - id: 44ad52d1-4ba8-4ca2-b1e1-cda1621a0bc7
+    office: governor
+    name: Tony Evers
+    party: Democrat
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-04
+    sources:
+      - https://evers.wi.gov/Pages/Newsroom/Press-Releases/010719-Governor-Evers-Sworn-in.aspx
+      - https://content.govdelivery.com/accounts/WIGOV/bulletins/3402316
+      - https://elections.countyofdane.com/Election-Result/145
+
+  # Certified: "Governor David Crowley". Party: "DEM David Crowley /Sarah
+  # Godlewski (DEM) 80.3% 250,411" (Dane, 2026). Id from Open States'
+  # data/wi/retired: a Democratic Assembly member (District 17), 2017 to 2020,
+  # the only David Crowley in its Wisconsin data. The match is by name and
+  # party; no official page read states his Assembly service.
+  - id: 7f5ef6aa-65d9-4f2b-bd93-27c2b928d08f
+    office: governor
+    name: David Crowley
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+      - https://elections.countyofdane.com/Election-Result/197
+      - https://content.govdelivery.com/accounts/WIGOV/bulletins/43191cf
+      - https://docs.legis.wisconsin.gov/statutes/statutes/8.pdf
+
+  # "Lt. Gov. Sara Rodriguez, MSN, MPH, RN, was sworn in as Wisconsin's 46th
+  # Lieutenant Governor on January 3, 2023." Party as for Evers. Not on the 2026
+  # ballot for this office. Id from her Open States file.
+  - id: 827a69f2-8b85-4a72-ac01-14be2c08aa6c
+    office: lieutenant-governor
+    name: Sara Rodriguez
+    party: Democrat
+    took_office_on: 2023-01-03
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-04
+    sources:
+      - https://evers.wi.gov/ltgov/Pages/About_LG.aspx
+      - https://elections.countyofdane.com/Election-Result/145
+
+  # Certified: "Lieutenant Governor Sarah Godlewski". Party as for Crowley. She
+  # keeps the id of her Secretary of State row below (an id is the person).
+  - id: b5880058-9015-4627-b9a4-9cd40314e81e
+    office: lieutenant-governor
+    name: Sarah Godlewski
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+      - https://elections.countyofdane.com/Election-Result/197
+      - https://docs.legis.wisconsin.gov/statutes/statutes/8.pdf
+
+  # "Josh Kaul was sworn in as Wisconsin's 45th Attorney General on January 7,
+  # 2019." The current term's start is the stated 2023 changeover day (see the
+  # top). Certified in 2026: "Attorney General Josh Kaul". Party: "DEM Josh Kaul
+  # (DEM)" (Dane, 2022 and 2026). Id from his Open States file.
+  - id: 21c76f44-b31e-4300-b8d1-bb8d4b93bc51
+    office: attorney-general
+    name: Josh Kaul
+    party: Democrat
+    took_office_on: 2019-01-07
+    terms:
+      - began_on: 2023-01-03
+        ends_on: 2027-01-04
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://www.wisdoj.gov/Pages/home.aspx
+      - https://content.govdelivery.com/accounts/WIGOV/bulletins/3402316
+      - https://elections.countyofdane.com/Election-Result/197
+      - https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
 
   # "Godlewski's appointment is effective March 18, 2023, and will fill the
   # remainder of La Follette's four-year term ending in January 2027."
@@ -505,14 +553,8 @@ holders:
   # by Governor Evers as the 29th Secretary of State of Wisconsin" (her
   # office). Party: her 2026 ticket label on Dane's official canvass, "DEM
   # David Crowley /Sarah Godlewski (DEM)". She did not run for Secretary of
-  # State in 2026; she was the Democratic nominee for Lieutenant Governor,
-  # result pending (see that office), so no next election here.
-  #
-  # Secretary of State 2026: pending, open seat. Dane County only: "REP Jay
-  # Schroeder (REP) 60,261", "DEM JoCasta Zamarripa (DEM) 234,433", "GRN Pete
-  # Karas (GRN) 13,117". No winner is named on any official page read (hand
-  # check). Open States has a retired record for JoCasta Zamarripa
-  # (2c6705eb-4edd-45b4-8b61-45b60031af3f) to check if she is the winner.
+  # State in 2026; she was elected Lieutenant Governor (above), so no next
+  # election here.
   - id: b5880058-9015-4627-b9a4-9cd40314e81e
     office: secretary-of-state
     name: Sarah Godlewski
@@ -526,6 +568,25 @@ holders:
       - https://sos.wi.gov/Pages/About.aspx
       - https://elections.countyofdane.com/Election-Result/197
 
+  # Certified: "Secretary of State JoCasta Zamarripa". Party: "DEM JoCasta
+  # Zamarripa (DEM) 234,433" (Dane, 2026). Id from Open States' data/wi/retired: a
+  # Democratic Assembly member (District 8) to 2020, the only JoCasta Zamarripa
+  # in its Wisconsin data. The match is by name and party.
+  - id: 2c6705eb-4edd-45b4-8b61-45b60031af3f
+    office: secretary-of-state
+    name: JoCasta Zamarripa
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+      - https://elections.countyofdane.com/Election-Result/197
+      - https://docs.legis.wisconsin.gov/statutes/statutes/8.pdf
+
   # "John Leiber was elected Wisconsin State Treasurer in November 2022 and
   # began serving in January 2023." (his office). The day, 2023-01-03, is
   # from the Governor's release of that day naming "constitutional officers
@@ -535,10 +596,7 @@ holders:
   # official canvass ("REP John S. Leiber (REP)"); his office writes "John
   # Leiber". Party: Dane's 2022 and 2026 official canvasses, "REP".
   #
-  # State Treasurer 2026: pending. Leiber was on the ballot. Dane County
-  # only: "REP John S. Leiber (REP) 21.8% 67,034" and "DEM Yee Leng Xiong
-  # (DEM) 78.1% 239,679". No winner is named on any official page read (hand
-  # check), so no next election or successor is listed.
+  # He was on the 2026 ballot and lost (see Xiong), so no next election.
   - id: c288cc79-c290-439f-a332-6d9db428d1c7
     office: treasurer
     name: John S. Leiber
@@ -552,6 +610,24 @@ holders:
       - https://content.govdelivery.com/accounts/WIGOV/bulletins/3402316
       - https://elections.countyofdane.com/Election-Result/145
       - https://elections.countyofdane.com/Election-Result/197
+
+  # Certified: "State Treasurer Yee Leng Xiong". Party: "DEM Yee Leng Xiong (DEM)
+  # 78.1% 239,679" (Dane, 2026). Not in Open States (searched by name,
+  # 2026-12-29), so the id was minted 2026-12-29.
+  - id: 26ca7493-ea7d-4385-8575-18da8fcd0702
+    office: treasurer
+    name: Yee Leng Xiong
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+        ends_on: 2031-01-06
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+      - https://elections.countyofdane.com/Election-Result/197
+      - https://docs.legis.wisconsin.gov/statutes/statutes/8.pdf
 
   # "Dr. Jill Underly was re-elected as Wisconsin's state superintendent of
   # Public Instruction in April 2025, marking the start of her second term in
@@ -781,3 +857,39 @@ holders:
       - https://www.wicourts.gov/courts/supreme/justices/taylor.htm
       - https://www.wicourts.gov/news/view.jsp?id=1779
       - https://elections.countyofdane.com/Election-Result/190
+
+# Official contacts for the five offices filled on 2027-01-04, for whoever
+# holds them: a curated office gets no contact updates from Open States. All
+# read 2026-12-29. No website for the Governor and Lieutenant Governor: theirs
+# is evers.wi.gov, named after the outgoing Governor.
+contacts:
+  # USA.gov: "Governor Tony Evers ... Phone: 1-608-266-1212".
+  - office: governor
+    phone: 608-266-1212
+    sources:
+      - https://www.usa.gov/states/wisconsin
+  # "19 East Capitol Madison, WI 53702 (608) 266-3516".
+  - office: lieutenant-governor
+    phone: 608-266-3516
+    sources:
+      - https://evers.wi.gov/ltgov/Pages/About_LG.aspx
+  # The home page prints no phone; it links the "contact-doj" form.
+  - office: attorney-general
+    website: https://www.wisdoj.gov/
+    contact_form: https://wi.accessgov.com/doj-wi/Forms/Page/doj-wi/contact-doj
+    sources:
+      - https://www.wisdoj.gov/Pages/home.aspx
+  # "(608) 266-8888 statesec@wisconsin.gov".
+  - office: secretary-of-state
+    phone: 608-266-8888
+    email: statesec@wisconsin.gov
+    website: https://sos.wi.gov/
+    sources:
+      - https://sos.wi.gov/Pages/About.aspx
+  # "(608) 266-1714 treasurer@wisconsin.gov".
+  - office: treasurer
+    phone: 608-266-1714
+    email: treasurer@wisconsin.gov
+    website: https://statetreasurer.wi.gov/
+    sources:
+      - https://statetreasurer.wi.gov/Pages/Home.aspx
