@@ -1396,3 +1396,410 @@ photo_terms:
     terms_url: https://le.utah.gov/documents/disclaimer.htm
     quote: "anyone may view, copy, or distribute information found on a legislative web site for personal use without owing an obligation to the Legislature."
     read_on: 2026-12-06
+openstates_overrides:
+  # Utah, both chambers, 2027-01-01. Winners are from the State Board of Canvassers' certified canvass, read
+  # 2026-12-07 (all 75 House districts and 15 Senate districts), and were compared on 2026-12-30 with whom Open
+  # States would list on 2027-01-05 (openstates/people 62845fdc1032). 33 seats are fixed here. 18 would be empty.
+  # In the other 15 it gives the departing member no end date, so that person would keep showing. Races inside
+  # one county are listed in the canvass with the winner only, no votes: "These results were certified at the
+  # county level and are included here for informational purposes only." since: Const. Art. VI, Secs. 3 and 4,
+  # quoted at the offices above. Patrick Belmont (House 3) and Sergio Sotelo (House 38) ran as "Unaffiliated",
+  # written "Independent", Open States' word. Nelson Abbott (House 57) was re-elected and is ended by mistake.
+  # He, Doug Fiefia (House 48 to Senate 18) and Rosemary Lesser (House 10, a former member) keep their Open
+  # States ids. The other 30 are new; JR Bird (House 67) is not shown to be the former member Jim Bird.
+  - office: state-house
+    district: "3"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 4c0c8c85-cb64-4d4c-b0c5-e27903ae8b41
+      name: Patrick Belmont
+      party: Independent
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 3: Patrick Belmont (Unaffiliated)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "4"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 6d274075-5e89-42b3-aa82-efa3a9df75ff
+      name: Zane Woolstenhulme
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 4: Zane Woolstenhulme (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "8"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 223d60e4-a9db-4cf0-b6af-ba4650138dbc
+      name: Kim James
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 8: Kim James (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "9"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 1eb1c903-9063-4bcf-9c94-e66e0edf397c
+      name: Angela Choberka
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 9: Angela Choberka (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "10"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 0989a302-a2e5-4baa-a5be-42a7a20486ed
+      name: Rosemary Lesser
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 10: Rosemary T Lesser (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "13"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 9d99f4c7-5d9b-4309-b8a0-2bbedbc86026
+      name: Erik R. Craythorne
+      party: Republican
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 13: Erik R. Craythorne (Republican)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "14"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: c905ab4a-8b8c-49a6-88f9-03f29700ed76
+      name: John Taylor
+      party: Republican
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 14: John Taylor (Republican)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "16"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: d025ab47-35a2-4d3c-bde2-df76e3f27d35
+      name: Bob J Stevenson
+      party: Republican
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 16: Bob J Stevenson (Republican)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "17"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: cf090f41-a373-4eb2-b641-5fc308191273
+      name: Lili Bitner
+      party: Republican
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 17: Lili Bitner (Republican)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "20"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 449af423-c374-4175-97e0-811a597b4667
+      name: Phil Graves
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 20: Phil Graves (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "21"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: cd117f3a-ccb9-467a-bc3e-925da7c354e2
+      name: Stephen Otterstrom
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 21: Stephen Otterstrom (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "26"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: da0595c4-4a6b-4243-84e8-207ca1d61d8f
+      name: Michael E Finch
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 26: Michael E Finch (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "27"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 3f50654d-5965-401c-b0f2-be5241eea910
+      name: Liz Oates
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 27: Liz Oates (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "29"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 9e155362-b990-4ce5-85ec-578654f80d8c
+      name: Sheldon Birch
+      party: Republican
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 29: Sheldon Birch (Republican)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "34"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: d348c7e4-67f8-4e75-b653-736668d44dfc
+      name: Julie Jackson
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 34: Julie Jackson (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "36"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 06b88297-ff1d-4a78-ba92-a57cddf25faf
+      name: Blake Townsend
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 36: Blake Townsend (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "38"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: c3330a61-ffb8-453d-b5df-f22f6db6df47
+      name: Sergio Sotelo
+      party: Independent
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 38: Sergio Sotelo (Unaffiliated)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "39"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: afe968b8-4c6a-403e-8702-6ff651447a23
+      name: Drew Howells
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 39: Drew Howells (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "42"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 759bccb8-39b1-496c-a6d3-dfd2161caac2
+      name: Iva Williams
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 42: Iva Williams (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "43"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 3d422c5d-5dc0-4bde-b1d3-6a691bcff08b
+      name: Ofa Matagi
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 43: Ofa Matagi (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "44"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 79d83b78-3b71-475e-904b-da11b66455b5
+      name: Jess Birtcher
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 44: Jess Birtcher (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "48"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 304dde26-cc2c-42c4-9595-87b1d8ab417d
+      name: Jake Hunsaker
+      party: Republican
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 48: Jake Hunsaker (Republican)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "57"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 00670b53-62f7-4c0f-b229-eb1fad6dbbbc
+      name: Nelson Abbott
+      party: Republican
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 57: Nelson Abbott (Republican)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "59"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: e07c5812-172a-443c-890e-76308a3b91ef
+      name: Celeste T. Johnson
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 59: Celeste T. Johnson (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "62"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 21fa443c-b9da-427c-9418-63b9078f8633
+      name: David Chappell
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 62: David Chappell (Democratic)"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "67"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 9b39177d-68a8-4a78-8195-001b6b06f212
+      name: JR Bird
+      party: Republican
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State House District 67: JR Bird (Republican)"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "5"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ef044b9a-4f8f-49c3-8246-51e9f4752fee
+      name: Christina Hernandez
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State Senate District 5: \"CJ\" Christina Hernandez (Democratic)"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "6"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: bdd36587-4df6-4e4d-a79a-7a24ebe79128
+      name: Tami Tran
+      party: Republican
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State Senate District 6: Tami Tran (Republican)"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "7"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 5fe8c342-95d7-4843-a31b-476630be4e08
+      name: Stephanie Hollist
+      party: Republican
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State Senate District 7: Stephanie Hollist (Republican)"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "11"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: d70f1b13-1198-4c0d-9516-f079295d24ac
+      name: Brooks Benson
+      party: Republican
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State Senate District 11: Brooks Benson (Republican)"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "13"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 7613d67f-1e4f-4a89-a6a2-ee4f6659c7cf
+      name: Silvia Catten
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State Senate District 13: Silvia Catten (Democratic)"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "18"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ea11beb4-7128-4549-9174-fa7b40cacca8
+      name: Doug Fiefia
+      party: Republican
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State Senate District 18: Doug Fiefia (Republican)"
+        read_on: 2026-12-07
+  - office: state-senate
+    district: "19"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: a9058976-dc4a-4645-8fdc-80efd54a5663
+      name: Shana Anderson
+      party: Democratic
+    sources:
+      - url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+        quote: "State Senate District 19: Shana Anderson (Democratic)"
+        read_on: 2026-12-07

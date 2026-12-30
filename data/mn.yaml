@@ -894,7 +894,7 @@ contacts:
 openstates_overrides:
   # Both chambers, 2027-01-04. All 201 seats were elected 2026-11-03. Every winner in the Secretary of State's results
   # file (see the top) was compared on 2026-12-30 with whom Open States would list on 2027-01-05 (openstates/people
-  # 62845fdc1032). It ends 50 members on 2027-01-03 with nobody after them, and House 21A is already empty (Joe
+  # 62845fdc1032). It ends 50 members (45 on 2027-01-03, five on 2027-01-04) with nobody after them, and House 21A is already empty (Joe
   # Schomacker resigned effective 2026-06-21), so these 51 seats, 33 House and 18 Senate, are filled here. The other
   # 150 agree, among them four senators it already lists from 2027-01-04 (Districts 5, 20, 43, 52).
   # Quotes from the results file are sums: it has one row per candidate and county, and each quote gives the winner's
