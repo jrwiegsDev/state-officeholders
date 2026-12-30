@@ -53,7 +53,7 @@ Done, nothing left to do:
 - [x] **New Hampshire** (by 2027-01-06, Governor). From <https://www.sos.nh.gov/>, find the 2026 general election results and save the Governor file. No exact page was found. **Done 2026-12-28: Joe saved the Governor summary.**
 - [x] **Illinois** (by 2027-01-11, 6 offices). From <https://www.elections.il.gov/>, find the vote totals page for the 2026 general election and save the statewide offices. No exact page was found. **Done 2026-12-28: Joe saved the official canvass.**
 
-Claude's part, no visit needed: Indiana's certification (3 offices, re-checked each session through 2026-12-30), and an official start date for Arkansas's executives.
+Claude's part, no visit needed: Indiana's certification (the 3 winners are listed from the final count since 2026-12-30; re-check it each session until it is certified), and an official start date for Arkansas's executives.
 
 ## Deadlines first
 
@@ -537,6 +537,7 @@ You cannot visit flelectionfiles.floridados.gov right now because the website us
   - We have now: data/in.yaml:80-90 and 459-556: uncertified counts in comments (Bayh, Bailey, Elliott winners); winners and new terms not listed
   - Second pass: re-read https://enr.indianavoters.in.gov/site/data/settings.json on 2026-12-07: still "Certified":"F" (WriteTime 2026-12-03T16:03:50).
   - Review 2026-12-28 (Claude): settings.json still reads "Certified":"F" (written 2026-12-11) on 2026-12-28. Joe's saved AllOfficeResults.json agrees with our counts (Bayh 1,007,815; Bailey 959,833; Elliott 980,239), but it is the same uncertified site. **Still needed: the certification.**
+  - Status 2026-12-30 (Claude): still "Certified":"F". Joe chose to list the three winners from the final count, with a note in data/in.yaml, so no office goes empty on 2027-01-01. **Still needed: the certification, to confirm them.**
 
 ### KS (1 item)
 
