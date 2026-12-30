@@ -77,17 +77,20 @@
 # and Treasurer "no person shall be eligible to either of said offices, more
 # than eight years in any period of twelve years." (Art. 6, Sec. 1).
 #
-# 2026 results are NOT certified. The results page says "Results for the
-# November 2026 General Election are final, subject to pending local
-# recounts/special elections." (rendered 2026-12-04), but its settings file
+# NOTE: the 2026 winners are listed from the final count, BEFORE
+# certification (Joe, 2026-12-30), because all three terms end 2027-01-01.
+# The results page says "Results for the November 2026 General Election are
+# final, subject to pending local recounts/special elections." (rendered
+# 2026-12-04), but its settings file
 # (https://enr.indianavoters.in.gov/site/data/settings.json, "WriteTime":
-# "2026-12-03T16:03:50.59") has "Certified":"F", while the 2022 and 2024
-# archives have "Certified":"T". The Secretary of State is to "certify to
-# the governor the candidate receiving the highest number of votes for each
-# office" after the Election Division's tabulation (IC 3-12-5-7); no
-# certificate or announcement was found. So no 2026 winner and no new term
-# is listed; the counts are in comments above each office's holders, and
-# the winners are added once certification is confirmed (hand check).
+# "2026-12-11T20:03:08.07") still had "Certified":"F" on 2026-12-30, while the
+# 2022 and 2024 archives have "Certified":"T". The Secretary of State is to
+# "certify to the governor the candidate receiving the highest number of votes
+# for each office" after the Election Division's tabulation (IC 3-12-5-7); no
+# certificate or announcement was found. The precinct file Joe saved from the
+# results site on 2026-12-27 adds up to the same counts. Confirming the
+# certification stays a hand check; if a recount or the certificate names
+# someone else, correct the holder.
 #
 # Left out because they are appointed:
 # - Secretary of Education (formerly the elected Superintendent of Public
@@ -470,21 +473,20 @@ offices:
 holders:
   # Each current term ends 2027-01-01, computed from "shall take office on
   # January 1 following the individual's election" (IC 4-5-1-1(a), 4-7-1-1(a)
-  # and 4-8.1-2-4(a)). No 2026 winner or re-election term is listed, since
-  # the results are not certified (see the top); the winners' new terms
-  # would begin 2027-01-01, computed from the same rule. No next_election is
-  # given: Morales did not run, Nieshalla lost on the uncertified count, and
-  # Elliott, if his win is certified, could not run in 2030 (eight years in
-  # twelve, Art. 6, Sec. 1).
+  # and 4-8.1-2-4(a)). The 2026 winners' terms, from the final count that is
+  # not yet certified (see the note at the top), run 2027-01-01 to 2031-01-01,
+  # computed from the same rule. Next election 2030-11-05, computed from IC
+  # 3-10-2-7(a) ("2026, 2030, 2034"). None is given for Morales, who did not
+  # run, Nieshalla, who lost, or Elliott, who cannot run in 2030 (eight years
+  # in twelve, Art. 6, Sec. 1).
 
-  # Secretary of State. 2026 results, not certified ("Certified":"F"):
+  # Secretary of State. 2026 results, final count, not certified ("Certified":"F"):
   # "Secretary Of State: Beau Bayh (D) 1,007,815 isWinner T; Max Engling (R)
   # 829,083; Greg Ballard (Lp) 70,068; Lauri A. Shillings (L) 38,663; Andrew
   # Delano (W/I) 139" (https://enr.indianavoters.in.gov/site/data/OffCatC_1041_B.json).
   # Morales was not a candidate: "Indiana Secretary of State Diego Morales
   # congratulates Beau Bayh on his election as Indiana's next Secretary of
-  # State" (2026-11-04). The winner is added once certification is confirmed
-  # (hand check).
+  # State" (2026-11-04).
   #
   # "Diego Morales is Indiana's 63rd Secretary of State. He made history in
   # 2022 as the first Latino elected to a statewide office in Indiana." The
@@ -508,11 +510,28 @@ holders:
       - https://enr.indianavoters.in.gov/archive/2022General/data/OffCatC_1040_A.json
       - https://events.in.gov/event/indiana-secretary-of-state-diego-morales-congratulates-beau-bayh-pledges-commitment-to-smooth-transition
 
-  # State Comptroller. 2026 results, not certified ("Certified":"F"): "State
+  # Elected 2026, not yet certified (count above Morales; note at the top).
+  # Name and party as the results print them. New id: Open States has no
+  # Indiana record under this name (checked 2026-12-30).
+  - id: 17c3828f-978b-4efb-aa23-e819ee00f17f
+    office: secretary-of-state
+    name: Beau Bayh
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://enr.indianavoters.in.gov/site/data/OffCatC_1041_B.json
+      - https://events.in.gov/event/indiana-secretary-of-state-diego-morales-congratulates-beau-bayh-pledges-commitment-to-smooth-transition
+      - https://iga.in.gov/laws/2026/ic/titles/4
+
+  # State Comptroller. 2026 results, final count, not certified ("Certified":"F"): "State
   # Comptroller (Auditor Of State): Jessica Bailey (D) 959,833 isWinner T;
   # Elise Nieshalla (R) 909,968; John Schick (L) 55,948"
-  # (https://enr.indianavoters.in.gov/site/data/OffCatC_1047_B.json). The
-  # winner is added once certification is confirmed (hand check).
+  # (https://enr.indianavoters.in.gov/site/data/OffCatC_1047_B.json).
   #
   # Nieshalla filled a vacancy (the 2022 winner was "Tera K. Klutz (R)
   # 1,108,377 isWinner T"). Her office's release: "FOR IMMEDIATE RELEASE
@@ -542,12 +561,28 @@ holders:
       - https://www.in.gov/sos/elections/files/Candidate_List_Abbreviated_20260922_011251PM.xlsx
       - https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-(As-Amended-2026).pdf
 
-  # Treasurer of State. 2026 results, not certified ("Certified":"F"):
+  # Elected 2026, not yet certified (count above Nieshalla; note at the top).
+  # Name and party as the results print them. New id: Open States has no
+  # Indiana record under this name (checked 2026-12-30).
+  - id: 163b2bc8-65b1-468a-9938-4dd12acc9600
+    office: comptroller
+    name: Jessica Bailey
+    party: Democrat
+    took_office_on: 2027-01-01
+    terms:
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://enr.indianavoters.in.gov/site/data/OffCatC_1047_B.json
+      - https://iga.in.gov/laws/2026/ic/titles/4
+
+  # Treasurer of State. 2026 results, final count, not certified ("Certified":"F"):
   # "Treasurer Of State: Daniel Elliott (R) 980,239 isWinner T; Coumba Kebe
   # (D) 941,117" (https://enr.indianavoters.in.gov/site/data/OffCatC_1037_B.json).
-  # His re-election term, 2027-01-01 to 2031-01-01 (computed from IC
-  # 4-8.1-2-4(a)), is added once certification is confirmed (hand check). On
-  # that count it would be his last: eight years in twelve (Art. 6, Sec. 1).
+  # His re-election term, 2027-01-01 to 2031-01-01, is computed from IC
+  # 4-8.1-2-4(a). It is his last: eight years in twelve (Art. 6, Sec. 1).
   #
   # "Daniel Elliott was elected as the 56th Indiana State Treasurer on
   # November 8th, 2022. ... Since taking office on January 1, 2023". That
@@ -562,6 +597,8 @@ holders:
     terms:
       - began_on: 2023-01-01
         ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2031-01-01
     sources:
       - https://www.in.gov/tos/about-the-office/about-the-treasurer/
       - https://enr.indianavoters.in.gov/archive/2022General/data/OffCatC_1036_A.json
