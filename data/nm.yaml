@@ -960,3 +960,143 @@ openstates_overrides:
       - url: https://www.nmlegis.gov/Members/Legislator?SponCode=HJAYO
         quote: "Representative Yolanda Jaramillo - (D) District: 41 County: Rio Arriba, Sandoval, Santa Fe & Taos Service: Representative since 2026"
         read_on: 2026-12-07
+  # New Mexico House, 11 more districts, 2027-01-01. Winners are from the Secretary of State's results, "Official
+  # Results ... last updated: 11/24/2026", read 2026-12-07 (district totals are sums of the county pages), and
+  # were compared on 2026-12-30 with whom Open States would list on 2027-01-05 (openstates/people 62845fdc1032).
+  # It ends ten members with nobody after them, and District 64 is already vacant. No other seat changes: Senate
+  # 33, the only Senate seat on the ballot, was won by its holder. since: Const. Art. XX, Sec. 3(A), quoted at
+  # the state-house office above. The results print names in capitals; written here in mixed case. Andi Reeb
+  # ("ANDREA R REEB", District 64) held the seat until 2026-10-21 and keeps the Open States id; the other ten are
+  # new.
+  - office: state-house
+    district: "4"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 2f714137-f663-4734-82b6-d8fe068a7c3d
+      name: Heather Scott Ellison
+      party: Republican
+    sources:
+      - url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+        quote: "State House District 4: Heather Scott Ellison (Republican) 5,299"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "7"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: c2c6ccb7-4aa7-4d0c-b019-75e5813e828a
+      name: Rickie Allen Gonzales II
+      party: Democratic
+    sources:
+      - url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+        quote: "State House District 7: Rickie Allen Gonzales II (Democratic) 4,280"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "27"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 04c28173-0783-4fc2-86b2-71d7f3f09e53
+      name: Abby Christine Foster
+      party: Democratic
+    sources:
+      - url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+        quote: "State House District 27: Abby Christine Foster (Democratic) 7,929"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "38"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: c36fc9f9-89db-44ca-a7d9-08427a771924
+      name: David L Mooney
+      party: Democratic
+    sources:
+      - url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+        quote: "State House District 38: David L Mooney (Democratic) 4,891"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "39"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 1ca5cf21-b57e-409b-a887-6a28a19b0034
+      name: Raul S Turrieta
+      party: Democratic
+    sources:
+      - url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+        quote: "State House District 39: Raul S Turrieta (Democratic) 6,325"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "50"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: e3a12c54-94be-4c3a-b3c0-4c4718855733
+      name: Sarah Boses
+      party: Democratic
+    sources:
+      - url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+        quote: "State House District 50: Sarah Boses (Democratic) 11,287"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "57"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: e248d58a-9994-404a-a906-d772a405f039
+      name: Chriselle Verene Martinez
+      party: Democratic
+    sources:
+      - url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+        quote: "State House District 57: Chriselle Verene Martinez (Democratic) 7,411"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "59"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 6715d5c5-8279-4caa-bf31-98096bddc27b
+      name: Stephen Ryan Dodson
+      party: Republican
+    sources:
+      - url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+        quote: "State House District 59: Stephen Ryan Dodson (Republican) 6,655"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "63"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ddbe5693-4474-401e-b2b7-7af1171aa868
+      name: Seth H Martin
+      party: Republican
+    sources:
+      - url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+        quote: "State House District 63: Seth H Martin (Republican) 4,173"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "64"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: c4caca3c-faa3-445f-91e0-cce9edd53a5a
+      name: Andi Reeb
+      party: Republican
+    sources:
+      - url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+        quote: "State House District 64: Andrea R Reeb (Republican) 7,152"
+        read_on: 2026-12-07
+  - office: state-house
+    district: "66"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: cf8d5755-aedf-4047-8df6-b869b4f0f140
+      name: Leanne Gandy
+      party: Republican
+    sources:
+      - url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+        quote: "State House District 66: Leanne Gandy (Republican) 5,496"
+        read_on: 2026-12-07

@@ -1009,3 +1009,616 @@ photo_terms:
     terms_url: https://www.senatorjimrunestad.com/photos/
     quote: "Photos are intended for media and public use and may be freely reproduced."
     read_on: 2026-12-06
+openstates_overrides:
+  # Michigan, both chambers, 2027-01-01. Every winner in the Secretary of State's official results file (one row
+  # per candidate and county, so each quoted total is a sum; the results page reads "STATE GENERAL, OFFICIAL";
+  # Joe saved both, as the host refuses tools) was compared on 2026-12-30 with whom Open States would list on
+  # 2027-01-05 (openstates/people 62845fdc1032). 50 seats are fixed here. 26 would be empty. In 23 it gives the
+  # departing member no end date, so that person would keep showing. Senate 5 lists both Dayna Polehanki, who
+  # moves to Senate 8, and the winner, Matt Koleszar, from 2027-01-02; it needs an entry because Polehanki's old
+  # role there has no end. Nine more Senate seats (7, 10, 19, 23, 24, 26, 30, 33, 38) also list the departing
+  # member and the winner; DoPolitics shows the later starter, so they have no entry. since: MCL 168.173, quoted
+  # at the offices above. Tyrone Carter (House 1) was re-elected and is ended by mistake. Ids are Open States'
+  # for Carter, Koleszar, Polehanki and six former members matched by name and party: Jaime Churches (House 27),
+  # Jim Haadsma (House 44), Pamela Hornberger (House 63), Lynn Afendoulis (House 90), Felicia Brabec (Senate 15)
+  # and Andrew Beeler (Senate 25). The other 41 are new.
+  - office: state-house
+    district: "1"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 38d2f8c4-f40c-44b7-a2dd-57a4d5375572
+      name: Tyrone Carter
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 1: Tyrone Carter (DEMOCRATIC) 18,521; Valerie Whittaker (REPUBLICAN) 2,089"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "2"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 7186af6a-e4f2-4970-b241-087bf19f9aa8
+      name: Joanna Whaley
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 2: Joanna Whaley (DEMOCRATIC) 22,356; Ron Kokinda (REPUBLICAN) 13,417"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "4"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 8b67ba46-7fe2-43f1-a13c-024bdfdfc058
+      name: Regina Ross
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 4: Regina Ross (DEMOCRATIC) 27,192; Everett Davis (REPUBLICAN) 1,082"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "5"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: f4b30e97-d5bf-4f5f-a830-3cb0317db225
+      name: Candace Calloway
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 5: Candace Calloway (DEMOCRATIC) 36,511; Chris Venable (REPUBLICAN) 2,987"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "6"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 9e1932c3-7b67-4f19-b06c-bffe88f2b781
+      name: Melanie Macey
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 6: Melanie Macey (DEMOCRATIC) 37,775; Mike Steger (REPUBLICAN) 16,587"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "8"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 5a0e5d18-51a3-4f5b-8faf-8f37f0735e69
+      name: Chris Gilmer-Hill
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 8: Chris Gilmer-Hill (DEMOCRATIC) 34,333; Bruce P. Langran (REPUBLICAN) 2,871"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "9"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: fb14ef74-4efc-4282-9192-c23cd92ab13a
+      name: Willie Burton
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 9: Willie Burton (DEMOCRATIC) 28,815; Michele Lundgren (REPUBLICAN) 1,511"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "11"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 182bb2a6-f0af-4183-8118-79212b59008e
+      name: Kimberly Fisher
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 11: Kimberly Fisher (DEMOCRATIC) 23,867; Matthew Stafford (REPUBLICAN) 3,759"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "15"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: dc835af1-78e7-4b60-be47-f7cbc595e944
+      name: Jalal Abdallah
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 15: Jalal Abdallah (DEMOCRATIC) 26,215; Hassan H Nehme (REPUBLICAN) 9,972"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "18"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: a86c96f1-598e-46a9-9960-f92ac1109220
+      name: Kelly Garrett
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 18: Kelly Garrett (DEMOCRATIC) 38,445; Ryan Foster (REPUBLICAN) 8,878"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "22"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b80a2588-229b-4d07-8e6c-cfd816ebfcbf
+      name: Lisa McIntyre
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 22: Lisa McIntyre (DEMOCRATIC) 30,245; Casey J. Noce (REPUBLICAN) 23,966"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "27"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 8a444713-86ab-4a98-b26f-3f19302f0348
+      name: Jaime Churches
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 27: Jaime Churches (DEMOCRATIC) 23,122; Rylee Linting (REPUBLICAN) 21,472"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "28"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: e7a32cc9-33a7-4dbb-973c-c42b8b722b7e
+      name: Sherry A. Berecz
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 28: Sherry A. Berecz (DEMOCRATIC) 20,937; Jamie Thompson (REPUBLICAN) 20,211"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "31"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 065d68d8-035d-4446-9388-05938e28b6dc
+      name: Shannon Dare Wayne
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 31: Shannon Dare Wayne (DEMOCRATIC) 24,612; Laura M. Perry (REPUBLICAN) 21,408"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "41"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: f46bee2e-8859-42ef-abfc-da1bda46e95f
+      name: Jen Strebs
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 41: Jen Strebs (DEMOCRATIC) 27,728; Nicole C. Sabel (REPUBLICAN) 5,973"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "44"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 7ac8386b-fa1e-4f5d-aaeb-e5614e771141
+      name: Jim Haadsma
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 44: Jim Haadsma (DEMOCRATIC) 17,939; Steve Frisbie (REPUBLICAN) 15,634"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "46"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: e53b54d9-e6ab-4c49-a1cc-50a0d7ad865d
+      name: Jan Maino
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 46: Jan Maino (DEMOCRATIC) 18,645; Kathy Schmaltz (REPUBLICAN) 15,813"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "54"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 2b81c88f-cd9f-414f-bd01-42a624ccef3e
+      name: Sarah Pounds
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 54: Sarah Pounds (DEMOCRATIC) 25,881; Roman Gaskey (REPUBLICAN) 23,023"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "55"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 38bd3e66-febb-4084-8ff1-ddfe801db631
+      name: Alex Hawkins
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 55: Alex Hawkins (DEMOCRATIC) 24,902; Mark Tisdel (REPUBLICAN) 23,139"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "57"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 2d5b3999-34ca-4d1b-87a3-d6f61d3255b0
+      name: Tom Turner
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 57: Tom Turner (DEMOCRATIC) 19,870; Thomas E. Kuhn (REPUBLICAN) 19,566"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "58"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 3a736770-395e-4c79-b88b-5ca1ccaebda1
+      name: Katrina Manetta
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 58: Katrina Manetta (DEMOCRATIC) 21,070; Ron Robinson (REPUBLICAN) 18,952"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "59"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: f2bccf36-180f-4e80-9b5f-0e56b2b2d9ec
+      name: Sylvia Grot
+      party: Republican
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 59: Sylvia Grot (REPUBLICAN) 28,532; Jason Robbins (DEMOCRATIC) 17,932"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "63"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 9b47e606-d5cc-45de-9b60-00cc0878c750
+      name: Pamela Hornberger
+      party: Republican
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 63: Pamela Hornberger (REPUBLICAN) 28,889; Jamie Sonneberger (DEMOCRATIC) 17,097"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "68"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 84f7379c-aa84-4343-9ce5-b216708c12f7
+      name: Matt Schlinker
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 68: Matt Schlinker (DEMOCRATIC) 22,833; David W. Martin (REPUBLICAN) 21,554"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "74"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: e95272b5-155f-44fb-a312-d9da79794737
+      name: Harold A. Pope
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 74: Harold A. Pope (DEMOCRATIC) 28,909; Clinton Tarver (REPUBLICAN) 10,633"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "78"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 5de63910-fea6-4818-8304-5f63520f519c
+      name: Brandon L. Strong
+      party: Republican
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 78: Brandon L. Strong (REPUBLICAN) 24,212; Rachel Gross (DEMOCRATIC) 15,299"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "80"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 2c1ada2b-a494-46d0-93df-22d8cf231503
+      name: Lily Cheng-Schulting
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 80: Lily Cheng-Schulting (DEMOCRATIC) 29,074; Doug Lee (REPUBLICAN) 16,937"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "84"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: cb057df7-dd29-4c86-af7f-36efa38e3959
+      name: Khristian Silvis
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 84: Khristian Silvis (DEMOCRATIC) 26,618; Drew Jake Robbins (REPUBLICAN) 17,363"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "86"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: dfc19ad8-0c77-4a83-9c30-333fef11d1e8
+      name: Joseph McClusky
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 86: Joseph McClusky (DEMOCRATIC) 22,751; Nancy DeBoer (REPUBLICAN) 21,241"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "89"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ac65c3fd-5aab-45e0-8799-2615ec8254bb
+      name: Joe Moss
+      party: Republican
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 89: Joe Moss (REPUBLICAN) 26,907; Meegan Zickus (DEMOCRATIC) 16,200"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "90"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 3041fb9b-bac2-42a1-b472-035baa289052
+      name: Lynn Afendoulis
+      party: Republican
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 90: Lynn Afendoulis (REPUBLICAN) 29,216; Rachel Crowther (DEMOCRATIC) 21,772"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "97"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: a39826b5-bd15-4b7b-bb06-86aa1a6712ff
+      name: Briar Bearss
+      party: Republican
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 97: Briar Bearss (REPUBLICAN) 27,030; Jack Bader (DEMOCRATIC) 15,985"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "101"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 8eb7f13e-64fb-4e41-a271-718045ba0b56
+      name: Jaxon Deur
+      party: Republican
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 101: Jaxon Deur (REPUBLICAN) 28,074; Christopher R. Crain (DEMOCRATIC) 14,282"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "108"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 3fc3aac8-415a-4804-95c5-cd6953d2a560
+      name: Larry Johnson
+      party: Republican
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 108: Larry Johnson (REPUBLICAN) 25,051; Rachel M. Keys (DEMOCRATIC) 14,833"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "109"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b410f07f-ac28-45ba-8976-c056c8b5fe26
+      name: Anna Aho Rink
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State House District 109: Anna Aho Rink (DEMOCRATIC) 23,811; Karl Bohnak (REPUBLICAN) 20,602"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "1"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: bdc5441f-5d0f-4be4-a426-c500238ea053
+      name: Justin Onwenu
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 1: Justin Onwenu (DEMOCRATIC) 67,761; Patrick O'Connell (REPUBLICAN) 13,560"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "2"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b3da7844-2f16-4e9a-b774-89e1147c6053
+      name: Abbas Alawieh
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 2: Abbas Alawieh (DEMOCRATIC) 72,358; Harry Sawicki (REPUBLICAN) 27,265"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "3"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: c4326da1-5f54-42bc-876c-b89456cd2ffb
+      name: John Conyers
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 3: John Conyers (DEMOCRATIC) 77,316; Mark Ashley Price (REPUBLICAN) 3,474"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "5"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 42a456fa-8979-468f-b2a6-30f81ff20299
+      name: Matt Koleszar
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 5: Matt Koleszar (DEMOCRATIC) 83,399; Estelle Oliansky (REPUBLICAN) 42,757"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "8"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: f266a938-3705-4c7c-994f-859b2b6024dc
+      name: Dayna Polehanki
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 8: Dayna Polehanki (DEMOCRATIC) 85,083; Kenneth D. Massey (REPUBLICAN) 56,675"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "9"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 7b9d25ae-8903-4fe5-816b-7b86cbc4d27b
+      name: Theresa Brooks
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 9: THERESA BROOKS (DEMOCRATIC) 64,588; MICHAEL WEBBER (REPUBLICAN) 55,960"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "13"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 0ba411a7-d10d-4cca-96e9-8a4b4175da70
+      name: Sean Carlson
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 13: Sean Carlson (DEMOCRATIC) 71,616; Ryan Berman (REPUBLICAN) 63,387"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "15"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ccfacab2-ec54-40f8-add5-2dfe02908055
+      name: Felicia Brabec
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 15: Felicia Brabec (DEMOCRATIC) 104,340; Jason Rogers (REPUBLICAN) 32,358"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "20"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 71934661-464f-4978-9123-fdeaad18a0ac
+      name: Chris Moraitis
+      party: Republican
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 20: Chris Moraitis (REPUBLICAN) 67,861; Dale Murney (DEMOCRATIC) 53,569"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "22"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 19d82326-a3c3-4dd7-bfeb-ab3a5ce5d398
+      name: Mike Murphy
+      party: Republican
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 22: Mike Murphy (REPUBLICAN) 87,894; Robert Hower (DEMOCRATIC) 57,884"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "25"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 77456985-a7be-4384-9dfe-70373b8031f6
+      name: Andrew Beeler
+      party: Republican
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 25: Andrew Beeler (REPUBLICAN) 81,080; April L. Osentoski (DEMOCRATIC) 42,900"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "28"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 7c4417bf-07bc-4708-88d8-84eebb673172
+      name: Rashida Harrison
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 28: Rashida Harrison (DEMOCRATIC) 71,741; Julie L. DeRose (REPUBLICAN) 51,061"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "29"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: aad47e6d-e4b7-4da7-b2d2-3c7aa224da86
+      name: Abbie Groff-Blaszak
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 29: Abbie Groff-Blaszak (DEMOCRATIC) 75,355; Brady A. Middleton (REPUBLICAN) 34,662"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "31"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: a9d13b97-f6dd-4961-859c-a473d636882b
+      name: John Wetzel
+      party: Republican
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 31: John Wetzel (REPUBLICAN) 82,119; Chris Kleinjans (DEMOCRATIC) 60,140"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "32"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: f594ffc5-f4f5-4c9a-a875-0f255c6b38d2
+      name: Rebecca Amidon
+      party: Democratic
+    sources:
+      - url: https://mvic.sos.state.mi.us/VoteHistory/GetElectionResultFile?electionId=707
+        quote: "State Senate District 32: Rebecca Amidon (DEMOCRATIC) 62,498; Kim Cole (REPUBLICAN) 61,266"
+        read_on: 2026-12-30

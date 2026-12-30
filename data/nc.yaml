@@ -1222,3 +1222,470 @@ photo_terms:
     terms_url: https://www.ncleg.gov/Disclaimer
     quote: "Photos of House and Senate Members on the individual NCGA Website member webpages are not published on the NCGA Website until we receive copyright release from the photographer so these specific photos are considered in the public domain once they are published on the NCGA Website."
     read_on: 2026-12-06
+openstates_overrides:
+  # North Carolina, both chambers, 2027-01-01. Every winner in the State Board's results file (120 House and 50
+  # Senate districts) was compared on 2026-12-30 with whom Open States would list on 2027-01-05
+  # (openstates/people 62845fdc1032). 38 seats differ. 21 would be empty; in the other 17 it gives the departing
+  # member no end date, so that person would keep showing. The State Board certified the results 2026-11-24
+  # except House 62 (see the top). NOTE: House 62 is listed before any certification was found. The Board's page
+  # is headed "OFFICIAL GENERAL ELECTION RESULTS" and has Shelly Headen ahead by 269 votes; the recount and the
+  # supplemental canvass are a hand check. If the certificate names someone else, correct it. since: Const. Art.
+  # II, Sec. 9, quoted at the offices above. April Montgomery (House 51) ran as "UNA" (unaffiliated), written
+  # "Independent", Open States' word. Nicknames in parentheses are left out. James D. Gailliard (Senate 11) keeps
+  # his Open States id as a former House member; the other 37 ids are new.
+  - office: state-house
+    district: "5"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 298b570b-0cca-43cb-823d-fb19d58ddc57
+      name: Sam Davis III
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 5: Sam Davis III (DEM) 16,223; Bill Ward (REP) 14,425"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "7"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 75efc91e-1f47-44e4-b357-c87aa6d099f2
+      name: Mark Speed
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 7: Mark Speed (DEM) 19,997; Cory Thornton (REP) 18,744"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "9"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: af90263f-83c7-45ea-bdd9-c32398d83d23
+      name: Claire Kempner
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 9: Claire Kempner (DEM) 18,358; Timothy Reeder (REP) 18,136"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "20"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: c1268ec4-321f-4b62-904c-6060382e1104
+      name: Tim Merrick
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 20: Tim Merrick (DEM) 22,154; Dane Scalise (REP) 22,076"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "22"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 4b18e562-1a00-4539-9ffb-1a258865a3a5
+      name: Wellie Jackson
+      party: Republican
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 22: Wellie Jackson (REP) 19,187"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "23"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 68420c26-4386-4a75-b91b-0ce6c080577a
+      name: Patricia Smith
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 23: Patricia Smith (DEM) 20,805; Brent Roberson (REP) 12,995"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "25"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b535f479-54aa-49ca-b2d4-dc4700116efb
+      name: Lorenza M. Wilkins
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 25: Lorenza M. Wilkins (DEM) 20,563; Allen Chesser (REP) 17,392"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "26"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 1aadb350-8cba-494a-9d7d-263a21c2c492
+      name: L'Bertrice Solomon
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 26: L'Bertrice Solomon (DEM) 21,749; Donna McDowell White (REP) 19,264"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "35"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 42bd7823-27d1-4852-8ebb-222eb02f65b1
+      name: Evonne S. Hopkins
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 35: Evonne S. Hopkins (DEM) 25,659; Mike Schietzelt (REP) 21,030"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "37"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b5587aad-2f1b-49c9-9078-b9a65f187610
+      name: Winn Decker
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 37: Winn Decker (DEM) 26,755; Erin Pare (REP) 22,119"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "43"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: d23fe7d5-e34a-4e84-851c-fe3c5d9ec594
+      name: Janene Ackles
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 43: Janene Ackles (DEM) 15,899; Diane Wheatley (REP) 14,589"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "51"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: d1100a30-5779-49f2-b06e-babb60e49e68
+      name: April Montgomery
+      party: Independent
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 51: April Montgomery (UNA) 13,992; Charles M. Taylor (REP) 13,579"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "55"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 8af2784d-27b0-4c8c-a170-0ce68299f098
+      name: Clancy Baucom
+      party: Republican
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 55: Clancy Baucom (REP) 16,002; John J. Kirkpatrick IV (DEM) 12,745"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "59"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 1a49ea35-b326-43eb-9386-8760f350c6e6
+      name: Elma Hairston
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 59: Elma Hairston (DEM) 22,477; Alan Branson (REP) 20,852"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "62"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 1f7ebe81-b602-42b3-a0f9-e20aba9da849
+      name: Shelly Headen
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 62: Shelly Headen (DEM) 21,426; John M. Blust (REP) 21,157"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "63"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: dc18d009-5d0e-499e-a4fa-a13a175fd58a
+      name: Ian Baltutis
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 63: Ian Baltutis (DEM) 16,575; Ryan Moffitt (REP) 16,289"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "64"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 0e37d3a4-6f94-4e76-9717-165dfa95ecfb
+      name: LeVon Barnes
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 64: LeVon Barnes (DEM) 18,385; Dennis Riddell (REP) 16,422"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "65"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b068daa2-a166-4016-853e-e43f0546afc6
+      name: Seth Woodall
+      party: Republican
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 65: Seth Woodall (REP) 21,522; Gavin McGaughey (DEM) 12,568"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "73"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 0637fef7-8279-4241-8e7c-ac39889e6283
+      name: Thomas J. Monks
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 73: Thomas J. Monks (DEM) 17,434; Jonathan Almond (REP) 14,935"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "74"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b4b979f3-cfdc-41ac-a50c-39e6f365f368
+      name: Amy Taylor North
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 74: Amy Taylor North (DEM) 23,516; Jeff Zenger (REP) 17,695"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "75"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 01c5f877-3f06-4bf2-a681-95d1b2f08084
+      name: Jen Wiles
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 75: Jen Wiles (DEM) 18,637; Donny C. Lambeth (REP) 15,855"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "76"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b901fb7b-3739-4e3e-b659-3657b5b59670
+      name: Greg Edds
+      party: Republican
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 76: Greg Edds (REP) 16,121; Scott Huffman (DEM) 14,232"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "79"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 946e727d-384f-4017-b32e-893452afa8fe
+      name: Darren Armstrong
+      party: Republican
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 79: Darren Armstrong (REP) 26,481"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "82"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: e0255d5b-d3e3-4965-92a2-40f5f81b19a6
+      name: Chris Bishopp
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 82: Chris Bishopp (DEM) 21,045; Brian Echevarria (REP) 16,524"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "93"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 17dfca6e-0dc1-4f42-8a9b-bea75cc8bb1a
+      name: Charlie Wallin
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 93: Charlie Wallin (DEM) 19,070; Ray Pickett (REP) 18,729"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "99"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 66478417-7c06-49d6-b89f-2121db526649
+      name: Veleria M. Levy
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 99: Veleria M. Levy (DEM) 24,127"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "105"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 33a9d1bd-4cc3-4908-9181-5c364110f862
+      name: Ken McCool
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 105: Ken McCool (DEM) 24,647; Tricia Ann Cotham (REP) 18,505"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "106"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 3401019f-0dea-4262-99da-8077b63ef860
+      name: Rodney Sadler
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 106: Rodney Sadler (DEM) 33,346"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "109"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 142a72d1-b4d9-4904-9314-c0422b6c733b
+      name: Mark D. Carver
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 109: Mark D. Carver (DEM) 18,843; Donnie Loftis (REP) 17,619"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "110"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 13512397-4db0-4709-bf9b-8b97234aa9ce
+      name: Caroline Eason
+      party: Republican
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 110: Caroline Eason (REP) 16,757; Mary Silver (DEM) 12,148"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "117"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: c0210478-a2ea-4a2a-bed0-cc12c27eb82a
+      name: Lynne Russo
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 117: Lynne Russo (DEM) 22,717; Chelsea Walsh (REP) 21,203"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "118"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 86f998dc-54c6-4b06-80cc-c3d547fce0f8
+      name: James M. Rogers
+      party: Republican
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 118: James M. (Jimmy) Rogers (REP) 19,559; Danny E. Davis (DEM) 18,943"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "119"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: f1ea0e92-d24a-46e9-86af-3f7847c0739a
+      name: Mark Burrows
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State House District 119: Mark Burrows (DEM) 19,617; Anna Ferguson (REP) 17,806"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "4"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 2b0a3444-42f9-460f-a52e-580f3f104691
+      name: Jessica Rivera
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State Senate District 4: Jessica (Jess) Rivera (DEM) 37,821; Buck Newton (REP) 36,109"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "7"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 9062de5d-c2c4-46a3-8326-8f1bca3907da
+      name: Jessica Bichler
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State Senate District 7: Jessica Bichler (DEM) 48,535; Michael Lee (REP) 43,718"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "11"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: a0596076-75fc-4380-ae7f-f9d7a59f603a
+      name: James D. Gailliard
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State Senate District 11: James D. Gailliard (DEM) 45,634; Lisa Stone Barnes (REP) 40,966"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "26"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: eb58522d-1294-4706-bea0-b77cb17d75d4
+      name: Sam Page
+      party: Republican
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State Senate District 26: Sam Page (REP) 50,369; Steve Luking (DEM) 43,410"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "34"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ecd6d234-c62c-415a-8fff-9590e6c4286d
+      name: April Cook
+      party: Democratic
+    sources:
+      - url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+        quote: "State Senate District 34: April Cook (DEM) 47,029; Kevin Crutchfield (REP) 34,432"
+        read_on: 2026-12-30
