@@ -908,12 +908,12 @@ You cannot visit flelectionfiles.floridados.gov right now because the website us
 
 #### sos.oregon.gov (1 item)
 
-- [ ] **OR, Certified 2026 general results, Governor's result per the Speaker, 2027 inauguration** (added 2026-12-04)
+- [x] **OR, Certified 2026 general results, Governor's result per the Speaker, 2027 inauguration** (added 2026-12-04)
   - Open: <https://sos.oregon.gov/elections/Pages/historical-data.aspx> [not a refusal: not yet certified on 2026-12-04]
   - Also: <https://results.oregonvotes.gov/>
   - Look for: **Needed by 2027-01-11** (Kotek's current term ends 2027-01-11 (Open States); certification due 2026-12-10). After 2026-12-10: the Secretary of State's certified 2026 general results; the Governor's result as published by the Speaker before the Legislative Assembly (Art. V, Sec. 4); and the 2027 inauguration date.
   - We have now: Unofficial count only, no winner or new term listed (data/or.yaml:26-35, 137-151)
-  - Found:
+  - Found: (Joe, 2026-12-30) saved both official abstracts; totals are in data/or.yaml. Still to check: the House Journal of 2027-01-11 for the day the Governor's term began.
 
 ### PA (6 items)
 
@@ -2673,13 +2673,13 @@ You cannot visit flelectionfiles.floridados.gov right now because the website us
 
 #### records.sos.state.or.us (1 item)
 
-- [ ] **OR, Statewide May 2026 primary totals: Garrett (Supreme Court Pos. 4) majority, BOLI winner** (added 2026-12-06)
+- [x] **OR, Statewide May 2026 primary totals: Garrett (Supreme Court Pos. 4) majority, BOLI winner** (added 2026-12-06)
   - Open: <https://records.sos.state.or.us/ORSOSCMSearch/Search/DocumentStream.ashx?uri=16180585> [server error (HTTP 500): retry later]
   - Also: <https://sos.oregon.gov/elections/Pages/historical-data.aspx>
   - Look for: **Needed by 2027-01-04** (Garrett's and Stephenson's new terms begin 2027-01-04). In the 2026 May Primary Official Results PDF: Garrett's statewide total and that it is a majority for Position 4, and the statewide BOLI Commissioner result (Stephenson).
   - We have now: Both winners taken from Multnomah County's official summary plus the SOS certification release (data/or.yaml:284-302, 641-655); no statewide totals
   - Second pass: moved from Tier 1: vote totals whose winners are already sourced (Multnomah summary and the SOS certification release).
-  - Found:
+  - Found: (Joe, 2026-12-30) saved both official abstracts; totals are in data/or.yaml.
 
 #### www.courts.oregon.gov (1 item)
 
