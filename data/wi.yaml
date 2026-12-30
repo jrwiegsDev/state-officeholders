@@ -306,8 +306,9 @@ offices:
   # the term of 4 years" (Art. IV, Sec. 5), "by single districts". Dane's 2026
   # canvass lists "State Senator District 15 - Official Canvass ... State
   # Senator District 17 - Official Canvass ... State Senator District 27 -
-  # Official Canvass", so the odd-numbered districts were on the 2026 ballot
-  # (one county's evidence; the statewide list is a hand check). Even-numbered
+  # Official Canvass", so the odd-numbered districts were on the 2026 ballot,
+  # and the signed state canvass (see the top) names winners in all 17 of
+  # them, 1 to 33. Even-numbered
   # seats are next elected 2028-11-07 and odd-numbered seats 2030-11-05, both
   # computed from that alternation and Art. XIII, Sec. 1. Members elected
   # 2026-11-03 take office 2027-01-04, computed from "The legislature shall
@@ -893,3 +894,428 @@ contacts:
     website: https://statetreasurer.wi.gov/
     sources:
       - https://statetreasurer.wi.gov/Pages/Home.aspx
+openstates_overrides:
+  # Both chambers, 2027-01-04. Every winner in the Elections Commission's signed canvass (the PDF at the top of this
+  # file, pages 3 to 6: 17 odd-numbered Senate districts and all 99 Assembly districts, "duly elected") was compared on
+  # 2026-12-30 with whom Open States would list on 2027-01-05 (openstates/people 62845fdc1032). It has no 2027 member
+  # yet, and 27 seats differ. It ends seven Assembly members on 2027-01-03 with nobody after them (8, 30, 51, 61, 85,
+  # 88, 92). In the other 20 (Assembly 13, 21, 33, 50, 53, 56, 57, 58, 59, 60, 76, 82; Senate 1, 5, 9, 11, 17, 21, 23,
+  # 25) it gives the departing member no end date, so that person would keep showing.
+  # since: members take the oath on the first Monday of January (Wis. Stat. 13.02(1), quoted at the state-senate office
+  # above), 2027-01-04. The Legislative Reference Bureau's "Wisconsin State Officers, January 2025" agrees: "The terms
+  # of all representatives to assembly districts expire January 4, 2027." and "The terms of senators in odd-numbered
+  # districts expire January 4, 2027." (https://legis.wisconsin.gov/lrb/media/sdndcgqh/2025-wis-state-officers-91.pdf,
+  # read 2026-12-30).
+  # Names as the canvass prints them, except Romaine Quinn, whom the Bureau's list prints without "Robert". Party:
+  # the canvass prints none, so it is from the Commission's "Candidates on Ballot by Election, 2026 General Election -
+  # 11/3/2026" (printed 8/25/2026; Joe saved it by hand on 2026-12-30, as the site refuses tools). All 116 winners are
+  # on it: 53 Democratic and 46 Republican in the Assembly, 8 and 9 in the Senate districts voted on.
+  # Ids are Open States' for the six it has a file for: Robyn Vining (now Assembly 13), Jenna Jacobson (Assembly 50),
+  # Romaine Quinn (Senate 25), and, from data/wi/retired, former Assembly members Amy Binsfeld (27), Ellen Schutt (31)
+  # and Erik Severson (28), matched by name and party. The other 21 are new.
+  # No contacts yet: the Legislature's 2027 member pages answered HTTP 404 on 2026-12-30.
+  - office: state-house
+    district: "8"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 063b27dd-3568-4071-b0e0-295ddd9f1a35
+      name: Ismael Luna
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "8th District Ismael Luna"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 8 ... Ismael Luna Democratic"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "13"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: df8296dc-31ab-4c7b-884e-42854ee615d3
+      name: Amy Zimmerman
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "13th District Amy Zimmerman"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 13 ... Amy Zimmerman Democratic"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "21"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 3e7e8e1a-727e-4d0c-8876-1c34f81b0e93
+      name: Daniel J. Bukiewicz
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "21st District Daniel J. Bukiewicz"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 21 ... Daniel J. Bukiewicz Democratic"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "30"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: dd9910c1-07df-4f22-a380-723961dea48b
+      name: Kevin Knoke
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "30th District Kevin Knoke"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 30 ... Kevin Knoke Democratic"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "33"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 36ce48b0-a983-45cd-a656-55b580dde43b
+      name: Steve Wicklund
+      party: Republican
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "33rd District Steve Wicklund"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 33 ... Steve Wicklund Republican"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "50"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: b2cdb790-08b7-4163-a04e-8483d73d01eb
+      name: Bill Oemichen
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "50th District Bill Oemichen"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 50 ... Bill Oemichen Democratic"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "51"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 934ceb6d-0e42-4841-b97d-0fb8a27b1abd
+      name: Ben Gruber
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "51st District Ben Gruber"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 51 ... Ben Gruber Democratic"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "53"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 8b03ed47-6d91-4648-9b60-1918e70d29fc
+      name: Becky Nichols
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "53rd District Becky Nichols"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 53 ... Becky Nichols Democratic"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "56"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 4be76ade-e434-465a-b67e-e57980f6971a
+      name: Anthony W. Phillips
+      party: Republican
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "56th District Anthony W. Phillips"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 56 ... Anthony W. Phillips Republican"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "57"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 5d503ca1-61a6-467c-919a-6e6720253981
+      name: Kevin Krentz
+      party: Republican
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "57th District Kevin Krentz"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 57 ... Kevin Krentz Republican"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "58"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 267d7813-d402-45d5-aef8-c10811724d55
+      name: Bernie Newman
+      party: Republican
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "58th District Bernie Newman"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 58 ... Bernie Newman Republican"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "59"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: b8c117ac-7e49-410c-9e5c-63e49361cf03
+      name: Bradley Petersen
+      party: Republican
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "59th District Bradley Petersen"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 59 ... Bradley Petersen Republican"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "60"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: bc9c99d5-e609-46c0-8163-0da3bd2c96f4
+      name: Marty Ryan
+      party: Republican
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "60th District Marty Ryan"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 60 ... Marty Ryan Republican"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "61"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 74a2668b-2551-4947-a462-9b998368c9a0
+      name: Ben Brist
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "61st District Ben Brist"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 61 ... Ben Brist Democratic"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "76"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 508741d6-256a-4fbd-b196-bc212db91a9c
+      name: Dina Nina Martinez-Rutherford
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "76th District Dina Nina Martinez-Rutherford"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 76 ... Dina Nina Martinez-Rutherford Democratic"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "82"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 5bdccd54-e874-489e-9586-3f731ae19253
+      name: Bryson Reyes
+      party: Republican
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "82nd District Bryson Reyes"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 82 ... Bryson Reyes Republican"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "85"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 4114c080-dec7-48e5-a08d-38c78515512e
+      name: John Kroll
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "85th District John Kroll"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 85 ... John Kroll Democratic"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "88"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: bb1b1c7d-687a-48f2-9472-a321e52a7637
+      name: Brandy Tollefson
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "88th District Brandy Tollefson"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 88 ... Brandy Tollefson Democratic"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "92"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: e35b3f40-624e-4b82-a98d-04e6cdb3b749
+      name: Jeremiah Fredrickson
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "92nd District Jeremiah Fredrickson"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "REPRESENTATIVE TO THE ASSEMBLY DISTRICT 92 ... Jeremiah Fredrickson Democratic"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "1"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 120dfa7f-0f1d-4369-808c-ce7bae33b5a7
+      name: Nic Cravillion
+      party: Republican
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "1st District Nic Cravillion"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "STATE SENATOR DISTRICT 1 ... Nic Cravillion Republican"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "5"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 5faa0c8c-6ceb-4629-819b-b13779b93754
+      name: Robyn Vining
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "5th District Robyn Vining"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "STATE SENATOR DISTRICT 5 ... Robyn Vining Democratic"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "9"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 7ec80da8-b6c1-47d1-98bf-d4940cce195d
+      name: Amy Binsfeld
+      party: Republican
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "9th District Amy Binsfeld"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "STATE SENATOR DISTRICT 9 ... Amy Binsfeld Republican"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "11"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 62a56543-1edc-4606-bc82-9ec10082e2df
+      name: Ellen Schutt
+      party: Republican
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "11th District Ellen Schutt"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "STATE SENATOR DISTRICT 11 ... Ellen Schutt Republican"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "17"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: a38a3643-e446-419c-b255-97d88f880634
+      name: Jenna Jacobson
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "17th District Jenna Jacobson"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "STATE SENATOR DISTRICT 17 ... Jenna Jacobson Democratic"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "21"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: d38d1ed9-c5ee-4aa3-a2e9-af1dfc428d0d
+      name: Trevor Jung
+      party: Democratic
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "21st District Trevor Jung"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "STATE SENATOR DISTRICT 21 ... Trevor Jung Democratic"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "23"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 003644e8-cb82-45c6-b875-e52bc28424bb
+      name: Romaine Quinn
+      party: Republican
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "23rd District Romaine Robert Quinn"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "STATE SENATOR DISTRICT 23 ... Romaine Robert Quinn Republican"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "25"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: e5c31bbe-e623-4cf6-b68c-b9dd3ba55a76
+      name: Erik Severson
+      party: Republican
+    sources:
+      - url: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf
+        quote: "25th District Erik Severson"
+        read_on: 2026-12-30
+      - url: https://elections.wi.gov/sites/default/files/documents/Candidates%20on%20Ballot%20By%20Election_November%203%202026%20General%20Election.pdf
+        quote: "STATE SENATOR DISTRICT 25 ... Erik Severson Republican"
+        read_on: 2026-12-30
