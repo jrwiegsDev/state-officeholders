@@ -889,3 +889,492 @@ holders:
       - https://governor.iowa.gov/press-release/2022-07-27/gov-reynolds-appoints-david-may-supreme-court
       - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Packet-970af300230e49f4a38af865c7c6f3e2.pdf
       - https://mccmeetings.blob.core.usgovcloudapi.net/iowasttres-pubu/MEET-Minutes-970af300230e49f4a38af865c7c6f3e2.pdf
+openstates_overrides:
+  # Iowa, both chambers, January 2027. Every winner in the Secretary of State's results ("Official Results", last
+  # updated November 24, 2026; 100 House districts and the 25 odd-numbered Senate districts; Joe saved the page
+  # 2026-12-27, as the host refuses tools) was compared on 2026-12-30 with whom Open States would list on
+  # 2027-01-05 (openstates/people 62845fdc1032). It ends 40 members with nobody after them, and those seats are
+  # filled here. One, Norlin Mommsen (House 70), was re-elected and is ended by mistake. since: 2027-01-01 for
+  # the House and 2027-01-02 for the Senate (rules quoted at each office above). Ids are Open States' for Mommsen
+  # and for two former members matched by name and party, Nate Boulton (House 39) and Molly Buck (House 41); the
+  # other 37 are new.
+  - office: state-house
+    district: "1"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 2f604111-03d9-42bb-81fc-0343000c3594
+      name: Shawn Olorundami
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 1: Shawn Olorundami (DEM) 4,343; Josh Steinhoff (REP) 2,664"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "3"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: bc2aeafe-4f8a-49b4-b1cd-cc9fa514d9ce
+      name: Robert Driesen
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 3: Robert Driesen (REP) 10,583; Write-in (WI) 126"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "5"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: dc8285e7-57c6-4b71-a983-4dfdd3d6f8a8
+      name: Keith Glienke
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 5: Keith Glienke (REP) 9,235; Stephanie Steiner (DEM) 2,927"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "15"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 0133def9-adbf-4fcc-b24d-5ad3d8052f13
+      name: Jason Sherer
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 15: Jason Sherer (REP) 9,063; Benjamin Schauer (DEM) 4,697"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "20"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 6cb97006-0e0b-49b1-8083-ea757153f42c
+      name: Eric Armstrong
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 20: Eric Armstrong (DEM) 4,603; Keith Jones (REP) 3,737"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "28"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: f65bf9a1-6582-4aa3-989c-3fbbf9b0e811
+      name: Tom Walton
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 28: Tom Walton (DEM) 9,022; David Young (REP) 8,282"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "32"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 2a58fe1c-4d20-425f-adfa-23401aef358b
+      name: Mike Jones
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 32: Mike Jones (DEM) 11,386; Write-in (WI) 374"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "33"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 0e340dbe-914c-47e8-ba8b-af6ac8c01bb7
+      name: Ivette Muhammad
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 33: Ivette Muhammad (DEM) 6,336; Lynn Hammel (REP) 2,533"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "37"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: fe3a22c5-fa7b-46db-a26e-4e060ea30501
+      name: Jason Sandholdt
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 37: Jason Sandholdt (REP) 12,974; Write-in (WI) 270"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "38"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 2c90ea17-6b5f-4191-b8b4-8c8257665078
+      name: Matthew Oleson
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 38: Matthew Oleson (REP) 6,868; Brad Magg (DEM) 6,332"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "39"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 8902ec21-c923-4923-853e-2eeecbc51793
+      name: Nate Boulton
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 39: Nate Boulton (DEM) 7,387; Troy Clark (REP) 4,673"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "40"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 141125df-9b2a-4083-8a4d-0462e2e959b5
+      name: Heather Sievers
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 40: Heather Sievers (DEM) 8,146; Bill Gustoff (REP) 6,832"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "41"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 1ca8e33b-4983-4e18-ab06-414f8b119916
+      name: Molly Buck
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 41: Molly Buck (DEM) 10,531; Ryan Weldon (REP) 8,712"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "42"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ce6722e9-9769-4c68-9397-1e339c959ed5
+      name: Amy Tagliareni
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 42: Amy Tagliareni (DEM) 8,769; Heather Stephenson (REP) 7,137"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "43"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: d364e583-4429-4e06-8a2a-48c3212d63a9
+      name: Jill Alesch
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 43: Jill Alesch (DEM) 9,567; Nicole Hasso (REP) 7,319"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "45"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 5ab5c176-6f88-49aa-87bb-57805ba35158
+      name: Austin Stubbs
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 45: Austin Stubbs (REP) 10,207; Kendra Haug (DEM) 7,473"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "46"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: dc913f1e-ca7b-484d-a4f5-defed05b281a
+      name: Mandy Newton Rosenow
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 46: Mandy Newton Rosenow (DEM) 9,071; Dan Gehlbach (REP) 8,802"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "52"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 715ac25e-1b8f-4f04-a695-2fe968467714
+      name: Mike Tupper
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 52: Mike Tupper (DEM) 5,818; David Blom (REP) 4,833"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "55"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 024a1f27-904a-447f-b82d-6ffeb95a4b68
+      name: Beau Klaver
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 55: Beau Klaver (REP) 8,367; Cynthia Oppedal Paschen (DEM) 4,561"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "59"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 5fc3278b-a161-4431-a9a1-96576639bf14
+      name: Jacob Welper
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 59: Jacob Welper (DEM) 6,795; Christian Hermanson (REP) 6,098"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "60"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: be090e39-93ee-4abd-ab3d-3881c3262904
+      name: Dani Ollenburg
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 60: Dani Ollenburg (REP) 8,755; Alexander Schmidt (DEM) 5,514"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "61"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 8bd2debd-c9e9-41ca-b89e-e5b290a473c3
+      name: Vincent Collis
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 61: Vincent Collis (DEM) 7,093; Lucas Hewitt (None) 2,224"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "69"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 06152347-9e74-40b5-82ca-fccd9b2552bb
+      name: Randy Meier
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 69: Randy Meier (DEM) 5,961; Tom Determann (REP) 5,567"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "70"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: e8a08a29-2cc5-4b0b-a461-61983aa0771c
+      name: Norlin Mommsen
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 70: Norlin Mommsen (REP) 7,453; George Pickup (DEM) 7,025"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "71"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: a655546c-a28f-4d25-85d9-84e781893d84
+      name: Sam Wooden
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 71: Sam Wooden (DEM) 8,882; Write-in (WI) 292"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "72"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: a5164bb0-9274-48ce-a8ed-b1d80981f2c6
+      name: Matt Robinson
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 72: Matt Robinson (DEM) 7,370; Jennifer Smith (REP) 6,352"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "75"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 55ba7ddd-5aaf-4b6d-9fdc-8387609d57a1
+      name: Drew Stensland
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 75: Drew Stensland (DEM) 10,405; Write-in (WI) 242"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "76"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: edcffbc9-0e82-4ddd-808f-8848c333fc54
+      name: Matt Reisetter
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 76: Matt Reisetter (REP) 8,187; Calvin Horn (DEM) 6,669"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "96"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 16ffcb14-dc40-4f19-a786-0afbc213ee49
+      name: Nick Salazar
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 96: Nick Salazar (DEM) 5,621; Mark Cisneros (REP) 5,101"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "97"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 7a293ed3-a718-448b-a998-4a8db1b5f6d1
+      name: Adam Peters
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 97: Adam Peters (DEM) 7,394; Charlie Helmick (REP) 3,264"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "98"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: e792b277-ed48-41ff-bfe0-ba958affc06a
+      name: Andrew Fitzgerald
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 98: Andrew Fitzgerald (DEM) 6,359; Nathan Ramker (REP) 4,141"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "99"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: bb8b8582-adfd-47c6-ad6e-c3478dec5584
+      name: Jennifer Kirkman
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State House District 99: Jennifer Kirkman (DEM) 6,444; Matthew Rinker (REP) 5,260"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "9"
+    kind: holder
+    since: 2027-01-02
+    person:
+      id: af18a612-6aae-4f99-a9bb-74a7d9723f5c
+      name: Steve Baier
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State Senate District 9: Steve Baier (REP) 16,134; James Uhlenkamp (DEM) 7,781"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "11"
+    kind: holder
+    since: 2027-01-02
+    person:
+      id: 2c3c1bd4-bb1c-42d2-adf7-c447349549b2
+      name: Hollie Arlene Zajicek
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State Senate District 11: Hollie Arlene Zajicek (REP) 17,255; Sinikka Waugh (DEM) 14,703"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "13"
+    kind: holder
+    since: 2027-01-02
+    person:
+      id: 599bd6e7-8ec2-4fca-ba92-8723ac8cfc18
+      name: Jeff Kulmatycki
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State Senate District 13: Jeff Kulmatycki (REP) 13,314; Brenda Case (DEM) 8,089"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "17"
+    kind: holder
+    since: 2027-01-02
+    person:
+      id: b97485ed-e90f-4819-b955-f92c6d00d137
+      name: Samy El-Baroudi
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State Senate District 17: Samy El-Baroudi (DEM) 13,661; Ronald Langston (REP) 4,045"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "23"
+    kind: holder
+    since: 2027-01-02
+    person:
+      id: a8dc54e7-ec12-42db-b254-08e023fb51d8
+      name: Wes Enos
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State Senate District 23: Wes Enos (REP) 18,308; Tony Thompson (DEM) 17,120"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "35"
+    kind: holder
+    since: 2027-01-02
+    person:
+      id: 2496a9b5-820b-4250-a13c-89851142180c
+      name: Joe Stutting
+      party: Republican
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State Senate District 35: Joe Stutting (REP) 13,515; Mike Zimmer (DEM) 12,532"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "43"
+    kind: holder
+    since: 2027-01-02
+    person:
+      id: df7c70dc-d847-45bd-9efd-f268fb246d7e
+      name: Meghann Foster
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State Senate District 43: Meghann Foster (DEM) 25,743; Write-in (WI) 469"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "47"
+    kind: holder
+    since: 2027-01-02
+    person:
+      id: 587b64fa-2c82-4a40-bc88-f1ee3ad8949b
+      name: Nikhil Wagle
+      party: Democratic
+    sources:
+      - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
+        quote: "State Senate District 47: Nikhil Wagle (DEM) 15,930; Scott Webster (REP) 15,779"
+        read_on: 2026-12-30

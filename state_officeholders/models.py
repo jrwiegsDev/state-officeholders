@@ -442,6 +442,55 @@ def first_overlap(overrides: Iterable[OpenStatesOverride]) -> date | None:
     return None
 
 
+class NoticeAbout(StrEnum):
+    """Which detail a notice says is out of date."""
+
+    # The email, phone, office address, website or contact form.
+    CONTACT = "contact"
+
+
+class Notice(Strict):
+    """A detail known to be out of date, with no official correction found yet.
+
+    DoPolitics shows its own sentence beside the detail, with checked_on as
+    "Last checked", and lists the source links with the office's others. The
+    quotes and the rest never appear on the page. A notice stays, even past
+    recheck_by, until the change that corrects the detail removes it. Where
+    an official page gives the correct detail, add that instead.
+    """
+
+    office: Slug
+    # Whose detail it is: an Open States person ("ocd-person/<uuid>"), or a
+    # holder's id in this file for a curated office, as contacts name people.
+    person: OpenStatesId | UUID | None = None
+    # Or the seat it belongs to: the district exactly as Open States writes it,
+    # or, for a curated office, as its holder's row here does.
+    district: Text | None = None
+    about: NoticeAbout
+    # The day an official source was last checked.
+    checked_on: date
+    # The day to look again.
+    recheck_by: date
+    # What shows that the detail is out of date.
+    sources: list[Quote] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def check_notice(self) -> Self:
+        """Check that the notice is for a person or a seat, and its dates' order.
+
+        No date is compared with today's, or a file would start failing by
+        itself once a notice fell due.
+        """
+        where = f"notice {self.office}"
+        if self.person is not None and self.district is not None:
+            raise ValueError(f"{where}: give a person or a district, not both")
+        if self.recheck_by <= self.checked_on:
+            raise ValueError(f"{where}: recheck_by must come after checked_on")
+        if any(source.read_on > self.checked_on for source in self.sources):
+            raise ValueError(f"{where}: checked_on is before a source was read")
+        return self
+
+
 class DistrictName(Strict):
     """How Open States names a district, and the map districts it stands for."""
 
@@ -644,6 +693,8 @@ class StateFile(Strict):
     # Legislature seats where Open States lags or is wrong: vacant, or held by
     # someone it does not list there.
     openstates_overrides: list[OpenStatesOverride] = []
+    # Details known to be out of date that no official source corrects yet.
+    notices: list[Notice] = []
 
     @model_validator(mode="after")
     def check_across_fields(self) -> Self:
@@ -905,6 +956,68 @@ class StateFile(Strict):
             day = first_overlap(overrides)
             if day is not None:
                 raise ValueError(f"person {person_id}: holds two seats on {day}")
+        return self
+
+    @model_validator(mode="after")
+    def check_notices(self) -> Self:
+        """Check that each notice points at one person or seat here, once each."""
+        offices = {office.slug: office for office in self.offices}
+        holder_ids = {(holder.office, holder.id) for holder in self.holders}
+        held = {(holder.office, holder.district) for holder in self.holders}
+        seen: set[tuple[str, str | UUID | None, str | None, NoticeAbout]] = set()
+        for notice in self.notices:
+            where = f"notice {notice.office}"
+            office = offices.get(notice.office)
+            if office is None:
+                raise ValueError(f"{where}: no office {notice.office} here")
+
+            person, district = notice.person, notice.district
+            if isinstance(person, UUID):
+                if office.holders_from is not HoldersFrom.CURATED:
+                    raise ValueError(
+                        f"{where}: {office.slug} comes from Open States, so name"
+                        " the person by their ocd-person id"
+                    )
+                if (office.slug, person) not in holder_ids:
+                    raise ValueError(f"{where}: no {office.slug} holder {person}")
+            elif person is not None:
+                if office.holders_from is HoldersFrom.CURATED:
+                    raise ValueError(
+                        f"{where}: {office.slug} is curated, so name the person"
+                        " by their holder id here"
+                    )
+            elif district is not None:
+                if office.districts is None:
+                    raise ValueError(
+                        f"{where}: {office.slug} is not elected by district"
+                    )
+                seats = office.seats_by_district.get(district, office.seats)
+                if seats > 1:
+                    raise ValueError(
+                        f"{where}: district {district} has {seats} seats, so name"
+                        " the person"
+                    )
+                # An Open States office's districts can't be checked here.
+                curated = office.holders_from is HoldersFrom.CURATED
+                if curated and (office.slug, district) not in held:
+                    raise ValueError(
+                        f"{where}: no {office.slug} holder in district {district}"
+                    )
+            elif office.districts is not None:
+                raise ValueError(f"{where}: give a person or a district")
+            elif office.seats > 1:
+                raise ValueError(
+                    f"{where}: give a person, since the office has {office.seats} seats"
+                )
+
+            key = (office.slug, person, district, notice.about)
+            if key in seen:
+                who = f" district {district}" if district else ""
+                who = f" person {person}" if person else who
+                raise ValueError(
+                    f"{office.slug}{who} has more than one {notice.about} notice"
+                )
+            seen.add(key)
         return self
 
     @model_validator(mode="after")

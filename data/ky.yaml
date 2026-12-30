@@ -917,3 +917,287 @@ district_parts:
                  "21195", "21197", "21201", "21205", "21237"]
       sources:
         - https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51896
+openstates_overrides:
+  # Kentucky, both chambers, 2027-01-01. Every winner in the state's "Official 2026 General Election Results"
+  # (100 House districts and the 19 even-numbered Senate districts; Joe saved the file, as elect.ky.gov refuses
+  # tools) was compared on 2026-12-30 with whom Open States would list on 2027-01-05 (openstates/people
+  # 62845fdc1032). 23 seats differ. 22 would be empty; in Senate 36 it gives the departing member, Julie Adams,
+  # no end date. D.J. Johnson (House 13) was re-elected and is ended by mistake, so he keeps his Open States id;
+  # the other 22 ids are new. since: Const. Sec. 30, quoted at the offices above. The results print surnames in
+  # capitals; written here in mixed case.
+  - office: state-house
+    district: "13"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ed9307f1-cd95-4004-9e72-46970ea64adf
+      name: D.J. Johnson
+      party: Republican
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 13: D. J. JOHNSON (Republican Party) 7,083; Rhondalyn RANDOLPH (Democratic Party) 5,728"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "14"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: c10bcd4d-adc8-4933-a024-90babc9105d8
+      name: Wes Pate
+      party: Republican
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 14: Wes PATE (Republican Party) 10,236; Donna HAYNES (Democratic Party) 3,806"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "27"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 4ee9808b-a00a-4eea-983e-33b9f4358f31
+      name: Joseph Redmon
+      party: Republican
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 27: Joseph REDMON (Republican Party) 6,898; Susan C. DOMAN (Democratic Party) 5,338"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "28"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: d2c64f16-a468-46a2-974d-7e4fa15e329a
+      name: Almaria Baker
+      party: Democratic
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 28: Almaria BAKER (Democratic Party) 7,090; Jared A. BAUMAN (Republican Party) 6,116"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "29"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 9ce2a113-c75a-443e-b259-37250dabb310
+      name: Cassie Blausey
+      party: Democratic
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 29: Cassie BLAUSEY (Democratic Party) 9,596; Chris LEWIS (Republican Party) 8,647"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "30"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: f9a9c7b0-0b37-4835-b5cd-e4f846a7a470
+      name: Mitra Subedi
+      party: Democratic
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 30: Mitra SUBEDI (Democratic Party) 8,234"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "31"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 8837cd3f-cb98-48ed-aeeb-e9efa9c9d709
+      name: Tim Hall
+      party: Democratic
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 31: Tim HALL (Democratic Party) 10,375; Susan Tyler WITTEN (Republican Party) 7,825"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "33"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 4cf597ec-a408-4730-a670-65ccee1e0116
+      name: Jennifer Hardin
+      party: Democratic
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 33: Jennifer HARDIN (Democratic Party) 9,857; Jason Michael NEMES (Republican Party) 9,323"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "39"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 45734387-9581-4654-9c85-a38ecc7ed476
+      name: Ryan Stanford
+      party: Democratic
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 39: Ryan STANFORD (Democratic Party) 7,846; Matt LOCKETT (Republican Party) 7,630"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "43"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 5b2b5d24-e5d4-46cf-b038-d06e571e7a12
+      name: Robert LeVertis Bell
+      party: Democratic
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 43: Robert LeVertis BELL (Democratic Party) 9,472; Lisa HARRIS (Write-In) 73"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "44"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 277599ed-5e6d-45bc-b4d1-d447606fd2b0
+      name: Kenya Wade
+      party: Democratic
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 44: Kenya WADE (Democratic Party) 10,107"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "48"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ba6d39d0-0187-42d3-90a0-fa0b2bb1642f
+      name: Suhas Kulkarni
+      party: Democratic
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 48: Suhas KULKARNI (Democratic Party) 11,446; Ken FLEMING (Republican Party) 10,635"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "52"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 8f301a25-1e33-4c39-862f-42b2e3b330dc
+      name: Kevin G. Jones
+      party: Republican
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 52: Kevin G. JONES (Republican Party) 10,180"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "63"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 7c9098d5-ae83-46d1-a78d-385384d549ef
+      name: Cole Cuzick
+      party: Republican
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 63: Cole CUZICK (Republican Party) 8,518"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "65"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 88205ef6-1ae5-4e9f-9e6c-4a6af13a671a
+      name: Aaron John Currin
+      party: Democratic
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 65: Aaron John CURRIN (Democratic Party) 7,648; Stephanie A. DIETZ (Republican Party) 6,769"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "70"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 1e849fd4-ffb4-4e27-bb28-510b255b650e
+      name: Mike Fisher
+      party: Republican
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 70: Mike FISHER (Republican Party) 10,348; Charlotte HARRIS (Democratic Party) 5,446"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "73"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 5d83c48a-666f-4dca-ab35-d4034797d56b
+      name: Daniel Konstantopoulos
+      party: Republican
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 73: Daniel KONSTANTOPOULOS (Republican Party) 8,584; Chelsea KIRK (Democratic Party) 7,196"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "74"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ceabc888-d764-4db0-8011-f81dfd095c4f
+      name: David F. Charles
+      party: Republican
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 74: David F. CHARLES (Republican Party) 11,091"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "91"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: dac1b6f5-2d85-467b-b3d6-dfce7e72debe
+      name: Darrell Billings
+      party: Republican
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 91: Darrell BILLINGS (Republican Party) 8,427; David JOHNSON (Democratic Party) 5,457"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "95"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 479e8c5a-3c13-42bc-aa6f-c0e6962f7db1
+      name: Tanner Hesterberg
+      party: Republican
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State House District 95: Tanner HESTERBERG (Republican Party) 8,452; Johnny Ray TURNER (Democratic Party) 5,598"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "6"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 21aa7c1b-19e3-473f-a65d-adf27142baec
+      name: Christian Furman
+      party: Democratic
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State Senate District 6: Christian FURMAN (Democratic Party) 24,735; Lindsey TICHENOR (Republican Party) 23,582"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "14"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: c7d6652e-cf17-4021-b1ec-d4670352de77
+      name: Ben Mudd
+      party: Republican
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State Senate District 14: Ben MUDD (Republican Party) 25,927; Carrie Gribbins TRUITT (Democratic Party) 13,473"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "36"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 1f64b4c4-4643-4c79-a27e-adc93a6370e8
+      name: Sarah Cole McIntosh
+      party: Democratic
+    sources:
+      - url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+        quote: "State Senate District 36: Sarah Cole McINTOSH (Democratic Party) 26,755; Julie Raque ADAMS (Republican Party) 24,663"
+        read_on: 2026-12-30

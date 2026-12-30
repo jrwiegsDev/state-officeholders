@@ -586,3 +586,613 @@ openstates_overrides:
       - url: https://www.nysenate.gov/senators/aber-kawas/contact
         quote: "Albany Office Capitol Building, Room 427 Albany, NY 12247 Phone: (518) 455-3486"
         read_on: 2026-12-07
+  # New York, both chambers, 2027-01-01. Every winner in the State Board of Elections' certified results (150
+  # Assembly and 63 Senate districts; each quoted total adds a candidate's party lines and counties; Joe saved
+  # the workbook, as the host refuses tools) was compared on 2026-12-30 with whom Open States would list on
+  # 2027-01-05 (openstates/people 62845fdc1032). 50 seats are fixed here. 14 would be empty. In the other 36 it
+  # gives the departing member no end date, so that person would keep showing. Two more are covered above: Senate
+  # 12 (Aber Kawas) and Senate 35, which stays vacant because Andrea Stewart-Cousins, re-elected on 2026-11-03,
+  # died 2026-11-27. since: Const. Art. XIII, Sec. 4, quoted at the offices above. Party is the winner's first
+  # line on the ballot. Six Assembly members move to the Senate and keep their Open States ids (Jake Blumencranz,
+  # Jarett Gandolfo, Jessica González-Rojas, Grace Lee, Chris Tague, Jon Rivera), as does Marcus Molinaro
+  # (Assembly 102), a former member matched by name and party. The other 43 are new.
+  - office: state-house
+    district: "3"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 761210c0-51d2-422a-9d79-a7f562d8bf6f
+      name: Joshua P. Slaughter
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 3: Joshua P. Slaughter (DEM/WOR) 20,597; Joseph P. De Stefano (REP/CON) 19,414"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "7"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 8e31571a-96ae-44b4-889f-6e2a063e506b
+      name: Dawn Marie D. Kuhn
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 7: Dawn Marie D. Kuhn (REP/CON) 28,338; Patricia A. Kopp (DEM/WOR) 24,311"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "12"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 5bc23cff-1a9f-42cd-a9b4-bb2059a0c3c9
+      name: Craig G. Herskowitz
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 12: Craig G. Herskowitz (DEM/WOR) 27,555; David D. Weber Jr (REP/CON) 25,516"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "14"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 6d3c073a-8dcc-42f8-add6-ca5274bbdafd
+      name: Shannon R. Fredericks
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 14: Shannon R. Fredericks (REP/CON) 35,805; John E. Brooks (DEM) 25,333"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "15"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 9994950a-878f-485a-9f03-7caf3f5a725d
+      name: Paolo A. Pironi
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 15: Paolo A. Pironi (REP/CON) 27,165; Dean Tarulli (DEM) 24,405"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "16"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 88dd64af-fd09-4b10-95fd-5f6839b3fb34
+      name: Kim Keiserman
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 16: Kim Keiserman (DEM) 27,798; David Hassid (REP/CON) 25,271"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "23"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 87ada513-f51c-4184-860f-a8ac8027bd30
+      name: Pesach Osina
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 23: Pesach Osina (DEM/CF) 18,695; Thomas P. Sullivan (REP/CON/WTP) 16,841"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "30"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 6d116e9f-328a-419a-81f2-4dbd2f99279f
+      name: Patrick Martinez
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 30: Patrick Martinez (DEM) 16,044; Brandon P. Castro (REP/CON/AC/REF) 6,517"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "32"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 94204e74-8b89-4185-a281-ee98e639cb1a
+      name: Nathaniel Hezekiah III
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 32: Nathaniel Hezekiah III (DEM) 24,831; Paul Nichols (TA) 448"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "34"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: f780acb7-a71b-4a81-89cd-55b210d9e912
+      name: Brian Romero
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 34: Brian Romero (DEM/WOR) 22,379"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "37"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: f60586fb-a4a1-4b07-8df1-fc4ee060bae5
+      name: Samantha Kattan
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 37: Samantha Kattan (DEM/WOR) 30,197"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "38"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: a479c608-610a-4556-9d5e-0673532dadfc
+      name: David Orkin
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 38: David Orkin (DEM/WOR) 17,275; Ruben D. Cruz II (REP/QU) 6,217"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "45"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 726aed1a-fca7-4d4d-9b0d-2e520209eaab
+      name: Joey Cohen-Saban
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 45: Joey Cohen-Saban (DEM/FAS) 15,018; Michael Novakhov (REP/CON) 9,158"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "46"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 12283937-af03-45db-a1fc-d5a7bd01b62d
+      name: Chris McCreight
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 46: Chris McCreight (DEM/WOR/AS) 17,863; Alec Brook-Krasny (REP/CON) 14,088"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "49"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 554a4241-bc3d-4246-bd23-e7992ede8b61
+      name: Joyce Xiaoqiong Xie
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 49: Joyce Xiaoqiong Xie (DEM) 8,241; Lester Chang (REP/CON) 7,172"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "54"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 74b2e6c7-68fc-4a42-8215-c0d098fa69f0
+      name: Christian Celeste Tate
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 54: Christian Celeste Tate (DEM/WOR) 19,600"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "56"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 49462031-05e9-48ca-9642-5d73be886412
+      name: Eon Huntley
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 56: Eon Huntley (DEM/WOR) 35,145"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "65"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: f893fccb-e860-461f-a130-fcfe9a4f7675
+      name: Illapa Sairitupac
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 65: Illapa Sairitupac (DEM) 23,695; Helen Qiu (REP) 7,805"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "66"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: aa60a199-2e66-47e9-bb7b-2ceb902ffc43
+      name: David Siffert
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 66: David Siffert (DEM) 37,556"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "68"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: d4e72722-db31-4d49-8a1f-a41d25b4db8b
+      name: Diana I. Ayala
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 68: Diana I. Ayala (DEM/WOR) 29,704"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "69"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b03f7d47-0478-493b-95bf-ecc801d40068
+      name: Eli Northrup
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 69: Eli Northrup (DEM/WOR) 44,707"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "73"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 56d2198b-fe48-4fea-8334-ce030a4f6042
+      name: Vanessa Aronson
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 73: Vanessa Aronson (DEM/WOR) 38,547"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "102"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 29acf497-09f4-4cef-a771-d54b8c607c75
+      name: Marcus Molinaro
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 102: Marcus Molinaro (REP) 31,660; Janet S. Tweed (DEM/WOR) 25,588"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "107"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: e5dd070d-0cfa-435e-9054-3bd84c5ba5e6
+      name: Chloe E. Pierce
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 107: Chloe E. Pierce (DEM/WOR) 32,588; Scott H. Bendett (REP/CON) 30,111"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "117"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: df0bdf95-bb48-4948-98b4-2e65f1ba3c70
+      name: Tammie Nabywaniec
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 117: Tammie Nabywaniec (REP/CON) 27,179; Dennis Gordon (DEM/WOR) 12,561"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "118"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 9c83f92b-200b-47d5-b28b-3472d9701c40
+      name: Heather A. Scribner
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 118: Heather A. Scribner (REP/CON) 31,553; Colleen Maxwell (DEM) 16,205"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "119"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 805425b1-c4bf-4559-9fea-39a2cd4298d3
+      name: Michael C. Gentile
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 119: Michael C. Gentile (REP/CON) 18,613; Jonathan E. Lipe (DEM/WOR/MVF) 16,959"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "120"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 4af993b9-9e92-49a6-8846-902182be8ab4
+      name: Jim Weatherup
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 120: Jim Weatherup (REP/CON) 30,012; Timothy C. Allers (DEM) 17,659"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "123"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: e1ace5ee-91d5-4a6a-875f-ae77dc3f1716
+      name: Dan Norton
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 123: Dan Norton (DEM) 24,992; Lynn E. Parker (REP/CON) 16,641"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "126"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 28738b31-ab09-4280-a2d4-bb90109d7dd6
+      name: Ian Phillips
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 126: Ian Phillips (DEM/WOR) 29,786; John Lemondes Jr (REP/CON) 29,346"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "129"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b629ac17-5f08-4dd8-b26d-381a86ce4afe
+      name: Maurice Mo Brown
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 129: Maurice Mo Brown (DEM/WOR) 23,208; Shawn M. Fiato (REP/CON) 11,972"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "130"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 501b36a3-f1bf-4d57-a098-bf9229369323
+      name: George Dobbins
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 130: George Dobbins (REP/CON) 30,680; Carl Fitzsimmons (DEM) 22,643"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "131"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 21019423-f8a8-4434-b347-be781cc2f152
+      name: Mark Benjamin
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 131: Mark Benjamin (REP/CON) 29,589; Phillip Fleming (DEM) 23,465"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "141"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: f9117dcf-a92d-4573-99cc-e10ac58cbcce
+      name: Leah M. Halton-Pope
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 141: Leah M. Halton-Pope (DEM) 28,320"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "143"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: d173fca9-0733-464b-9dc4-087f75321dce
+      name: Ryan J. Taughrin
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 143: Ryan J. Taughrin (DEM/WOR) 23,528; Patrick J. Chludzinski (REP/CON) 22,811"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "145"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 72ce70f5-99d6-4c9c-8ad3-c48712068eb5
+      name: Becky Wydysh
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 145: Becky Wydysh (REP/CON) 27,672; Nathan D. McMurray (DEM) 21,745"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "149"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 5bfe315e-65f2-4ecb-b8b1-4054cadb9b2d
+      name: Adam L. Bojak
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Assembly District 149: Adam L. Bojak (DEM/WOR) 26,869; Frank M. Bogulski (REP/CON) 16,035"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "1"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 3e8baa5f-bf67-485d-b879-eed635278251
+      name: E. Christopher Murray
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 1: E. Christopher Murray (DEM/WOR) 65,427; Anthony H. Palumbo (REP/CON) 60,128"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "7"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: aa1af232-61bb-427c-b30e-81169c18d15d
+      name: Jake Blumencranz
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 7: Jake Blumencranz (REP/CON) 63,821; Rory Lancman (DEM) 59,328"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "8"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 603a62e0-5ca7-4259-b071-db52bc9f2569
+      name: Jarett Gandolfo
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 8: Jarett C. Gandolfo (REP/CON) 81,842; Joshua James Taveras (DEM) 51,942"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "9"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: fba05003-05e2-4357-a1bc-cda3719858a1
+      name: Lisa Malkie Vider
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 9: Lisa Malkie Vider (DEM) 63,776; Patricia M. Canzoneri-Fitzpatrick (REP/CON) 59,626"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "13"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 5a115673-aa3c-4518-94bc-b2a5dadeb8af
+      name: Jessica González-Rojas
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 13: Jessica Gonzalez-Rojas (DEM/WOR) 36,583; John Patrick Healy (REP) 9,508"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "17"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 6ef5b85d-46ab-4926-b541-1a0f0dc658c7
+      name: Larry He
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 17: Larry He (DEM) 24,312; Steve Chan (REP/CON/SM) 17,858"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "27"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 18830756-58c1-4fd1-b1b0-d16041b10e12
+      name: Grace Lee
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 27: Grace Lee (DEM/WOR) 71,099; Jason C. Murillo (REP/CON) 14,323"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "38"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 856507e4-0117-4aa3-be17-e76a2c999968
+      name: Joseph W. Rand
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 38: Joseph W. Rand (DEM/WOR) 63,610; Bill Weber (REP/CON) 53,656"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "39"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 34ce9bb7-0fc6-460d-b1ff-db90341c6a83
+      name: Lisa Kaul
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 39: Lisa Kaul (DEM/WOR) 64,556; Robert G. Rolison (REP/CON) 51,727"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "43"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 0e1e31bc-aaa1-4686-86a1-af6fa843a6b4
+      name: Devin R. Lander
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 43: Devin R. Lander (DEM/WOR) 61,024; Jake Ashby (REP/CON) 60,686"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "44"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 2e5af303-29fc-4855-9c3a-21ae580727a5
+      name: Sarah F. Rogerson
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 44: Sarah F. Rogerson (DEM/WOR) 68,216; James N. Tedisco (REP/CON/VA) 61,429"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "51"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 4af5cab3-9d9c-4d27-8eda-d39dcaa74bd0
+      name: Chris Tague
+      party: Republican
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 51: Christopher W. Tague (REP/CON) 65,336; Michele Frazier (DEM/WOR) 56,194"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "61"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 869acf23-9c50-48da-897c-515c5a7adcfe
+      name: Jon Rivera
+      party: Democratic
+    sources:
+      - url: https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx
+        quote: "State Senate District 61: Jonathan D. Rivera (DEM/WOR) 85,422"
+        read_on: 2026-12-30

@@ -23,15 +23,11 @@
 # in the presence of both houses of the Legislative Assembly" (Const. Art. V,
 # Sec. 4).
 #
-# The 2026 general results are not yet certified, so no November winner is
-# listed. The Secretary of State's "Current & Upcoming Elections" page
+# The 2026 general results are certified: "Official final election results
+# were certified on December 10 and are available now."
 # (https://sos.oregon.gov/elections/Pages/current-election.aspx, read
-# 2026-12-04) says "Election results are unofficial until they are
-# certified" and "Final election results will be certified and made
-# available on December 10." December 10 is the 37th day after 2026-11-03,
-# the ORS 254.555(1) deadline (computed). The results site,
-# https://results.oregonvotes.gov/, is headed "Unofficial ... General
-# Election November 3, 2026 ... Results last updated: 12/4/2026 | 3:15 PM PT".
+# 2026-12-30). December 10 is the ORS 254.555(1) deadline, the 37th day after
+# 2026-11-03.
 # Of the five executives only the Governor was on the November ballot; the
 # Commissioner of the Bureau of Labor and Industries was decided at the May
 # primary (see that office), and the other three were elected in 2024.
@@ -125,30 +121,20 @@ offices:
   # (ORS 326.300(1), https://www.oregonlegislature.gov/bills_laws/ors/ors326.html),
   # so that is not a separate office.
   #
-  # Open States lists Governor Tina Kotek, 2023-01-09 to 2027-01-11 (checked
-  # 2026-12-04). Blue Book: "Tina Kotek, Portland; Democrat; elected 2022;
-  # term expires January 2027." So holders come from Open States. The
-  # 2027-01-11 end is Open States', not computed from a date rule: the term
-  # ends when the successor is declared and sworn in (ORS 176.020). Recent
-  # terms began on the second Monday of January, the day legislators' terms
-  # begin (Blue Book history: "Kotek, Tina—D Jan. 9, 2023–"; "Kitzhaber,
-  # John—D Jan. 10, 2011–"), but no page read states the 2027 date.
+  # Curated: Open States lists Tina Kotek, 2023-01-09 to 2027-01-11, and
+  # nobody after that (checked 2026-12-30), though she was re-elected (see her
+  # row). Blue Book: "Tina Kotek, Portland; Democrat; elected 2022; term
+  # expires January 2027."
   #
-  # The 2026 result is pending, so no successor or new term is listed. The
-  # Secretary of State does not canvass the Governor's general-election vote
-  # (ORS 254.555(1)(a)); the Speaker publishes the returns before both houses
-  # (Art. V, Sec. 4), and the term begins on that publication (ORS 176.010).
-  # The latest official figure is the unofficial count: "Governor ... 1318
-  # out of 1318 Precincts Reported ... Brett Smith Pacific Green 58,308 ...
-  # Tina Kotek Democrat, Working Families 1,062,797 ... Christine Drazan
-  # Republican, Libertarian 869,593 ... Write-in 2,402 ... total votes
-  # 1,993,100" (https://results.oregonvotes.gov/resultsSW.aspx?type=SWPAR&map=CTY,
-  # "Results last updated: 12/4/2026 | 3:15 PM PT"); the page marks no
-  # winner. Once the Legislative Assembly declares the result and the start
-  # day is stated, curate this office with Kotek's row (id
-  # c136922d-c34a-4b53-a56b-2201b139d469, from her Open States executive
-  # file; she also has a retired record as a former representative,
-  # 818b4cd1-...).
+  # Start of the 2027 term: 2027-01-11. It begins when the Speaker publishes
+  # the returns before both houses (Art. V, Sec. 4; ORS 176.010, above), which
+  # needs the new Legislature in session, and the Senate's 2027 Session
+  # Calendar gives January 11 as "Org. Days Swearing In"
+  # (https://www.oregonlegislature.gov/secretary-of-senate/Documents/2027%20Session%20Calendar.pdf,
+  # read 2026-12-30). No official page read names the Governor's own day. It is
+  # the second Monday of January, as recent terms were (Blue Book history:
+  # "Kotek, Tina—D Jan. 9, 2023–"; "Kitzhaber, John—D Jan. 10, 2011–"), and
+  # Open States' end date. Check the House Journal of 2027-01-11.
   - slug: governor
     title: Governor
     category: statewide
@@ -156,13 +142,13 @@ offices:
     ballot: party-nominated
     selection: contested
     term_years: 4
-    holders_from: openstates
+    holders_from: curated
     sources:
       - https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx
       - https://www.oregonlegislature.gov/bills_laws/ors/ors176.html
       - https://sos.oregon.gov/blue-book/government/Pages/governor-bio.aspx
       - https://sos.oregon.gov/elections/Pages/current-election.aspx
-      - https://results.oregonvotes.gov/resultsSW.aspx?type=SWPAR&map=CTY
+      - https://www.oregonlegislature.gov/secretary-of-senate/Documents/2027%20Session%20Calendar.pdf
     actions:
       # Loaded 2026-12-04 (HTTP 200) with forms for messages, help with state
       # services, event invitations, meetings and public records.
@@ -287,19 +273,11 @@ offices:
   # were certified 2026-06-25: "Today, Oregon Secretary of State Tobias Read
   # certified the results of the 2026 May statewide election."
   # (https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/secretary-read-certifies-may-2026-election-results-confirms-historic-turnout).
-  # That release names no winners, and the "2026 May Primary Election
-  # Official Results" PDF
-  # (https://records.sos.state.or.us/ORSOSCMSearch/Search/RecordViewer.aspx?uri=16180585)
-  # answered HTTP 500. The winner is taken from Multnomah County's final
-  # official summary instead (Arizona precedent, Joe 2026-12-05; this office
-  # approved 2026-12-06): "Commissioner of the Bureau of Labor and Industries
-  # (Vote for 1) ... Chris Lynch 32819 20.26% Christina E Stephenson 128675
-  # 79.45% Write-in 462 0.29% Total 161956"
-  # (https://multco.us/file/2026-05_report_09.pdf/download, county figures
-  # only). With the race absent from November, a majority winner was elected
-  # in May (ORS 249.088(1)), and the incumbent led the only other candidate
-  # four to one in Multnomah County, so Stephenson was re-elected; the
-  # statewide total stays a hand check. The new term, 2027-01-04 to
+  # The official abstract marks "**Stephenson, Christina E" as elected, Total
+  # 595,583 to Chris Lynch 341,903, miscellaneous 4,535
+  # (https://sos.oregon.gov/elections/Documents/statistics/2026-May-Primary-Election-Official-Results.pdf,
+  # saved by Joe 2026-12-30). A majority elects in May (ORS 249.088(1)), so
+  # Stephenson was re-elected. The new term, 2027-01-04 to
   # 2031-01-06, is computed from Art. II, Sec. 14.
   #
   # The action link redirects (301) to https://complaints.boli.oregon.gov/home/landing
@@ -469,6 +447,34 @@ holders:
   # below states them. Ids are Open States' where it lists the person, in
   # any folder (an id is the person).
 
+  # First day: "Kotek, Tina—D Jan. 9, 2023–" (Blue Book history). Party: Blue
+  # Book, "Democrat". Re-elected 2026-11-03: the official abstract marks
+  # "**Tina Kotek (D)" as elected, with TOTALS 1,062,797 to Christine Drazan
+  # (R) 869,594 and Brett Smith (PG) 58,308
+  # (https://sos.oregon.gov/elections/Documents/statistics/2026-November-General-Election-Official-Results.pdf,
+  # saved by Joe 2026-12-30). Her office's
+  # release of 2026-12-22 is headed "Governor Announces Restructure of Her
+  # Office in Preparation for Second Term". The new term begins 2027-01-11 (see
+  # the office). It has no ends_on: the term ends when a successor is sworn in
+  # (ORS 176.020), not on a set date. No next election: she cannot run in 2030
+  # (eight years in twelve, Art. V, Sec. 1). Id from her Open States executive
+  # file; she also has a retired record as a representative, 818b4cd1-....
+  - id: c136922d-c34a-4b53-a56b-2201b139d469
+    office: governor
+    name: Tina Kotek
+    party: Democrat
+    took_office_on: 2023-01-09
+    terms:
+      - began_on: 2023-01-09
+        ends_on: 2027-01-11
+      - began_on: 2027-01-11
+    sources:
+      - https://sos.oregon.gov/elections/Documents/statistics/2026-November-General-Election-Official-Results.pdf
+      - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
+      - https://sos.oregon.gov/blue-book/government/Pages/governor-bio.aspx
+      - https://sos.oregon.gov/elections/Pages/current-election.aspx
+      - https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-announces-restructure-of-her-office-in-preparation-for-second-term
+
   # "Elizabeth Steiner; Portland; Democrat; elected November 2024; term
   # expires January 2029." (Blue Book). "Elizabeth Steiner is Oregon's 30th
   # Treasurer." (https://www.oregon.gov/treasury/Pages/About-Treasurer-Steiner.aspx).
@@ -522,7 +528,7 @@ holders:
       - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
       - https://sos.oregon.gov/blue-book/government/Pages/labor-industries-bio.aspx
       - https://www.oregon.gov/boli/about/Pages/about-the-commissioner.aspx
-      - https://multco.us/file/2026-05_report_09.pdf/download
+      - https://sos.oregon.gov/elections/Documents/statistics/2026-May-Primary-Election-Official-Results.pdf
       - https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/secretary-read-certifies-may-2026-election-results-confirms-historic-turnout
 
   # Supreme Court (pass 2). Positions, titles and term ends are from the Blue
@@ -638,21 +644,11 @@ holders:
   # took_office_on is that effective date (Joe's decision above); the Blue
   # Book's "Appointed" date is 2019-01-02.
   #
-  # 2026 (Arizona precedent, decision by Joe 2026-12-05): Garrett was the
-  # only candidate printed for Position 4 at the 2026-05-19 primary, and a
-  # majority there elects outright (ORS 249.088(1)(b)); no Supreme Court
-  # contest is on the November 2026 ballot
-  # (https://results.oregonvotes.gov/resultsSW.aspx?type=SWNON&map=CTY, read
-  # 2026-12-06). Certification is taken from two official pages: Multnomah
-  # County's final official summary, "Judge of the Supreme Court, Position 4
-  # (Vote for 1) ... Christopher L Garrett 106039 98.50% Write-in 1610 1.50%
-  # Total 107649 100.00%" (county figures only; report dated 2026-06-15,
-  # footer "Official Results"; its results page says "Final official results
-  # certified on June 15, 2026"), and the Secretary of State's release of
-  # 2026-06-25, "Today, Oregon Secretary of State Tobias Read certified the
-  # results of the 2026 May statewide election." (names no winners). The
-  # statewide abstract (records.sos.state.or.us, uri 16180585) answered HTTP
-  # 500, so Garrett's statewide total is a hand check. One row, two terms:
+  # 2026: the official abstract of the 2026-05-19 primary marks "**Garrett,
+  # Christopher L" as elected to Position 4, Total 653,189, miscellaneous
+  # 17,619 (https://sos.oregon.gov/elections/Documents/statistics/2026-May-Primary-Election-Official-Results.pdf,
+  # saved by Joe 2026-12-30). A majority there elects outright (ORS
+  # 249.088(1)(b)). One row, two terms:
   # the current one, computed 2021-01-04 (after the 2020 election) to
   # 2027-01-04, and the new one, computed 2027-01-04 to 2033-01-03 (six
   # years, Const. Art. VII (Amended), Sec. 1; first-Monday rule).
@@ -677,8 +673,7 @@ holders:
       - https://sos.oregon.gov/blue-book/government/Pages/supreme-images.aspx
       - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
       - https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-brown-appoints-chris-garrett-to-the-oregon-supreme-court-8423
-      - https://multco.us/file/2026-05_report_09.pdf/download
-      - https://multco.us/info/may-19-2026-election-results-multnomah-county
+      - https://sos.oregon.gov/elections/Documents/statistics/2026-May-Primary-Election-Official-Results.pdf
       - https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/secretary-read-certifies-may-2026-election-results-confirms-historic-turnout
       - https://results.oregonvotes.gov/resultsSW.aspx?type=SWNON&map=CTY
       - https://www.oregonlegislature.gov/bills_laws/ors/ors249.html
@@ -747,3 +742,14 @@ holders:
       - https://sos.oregon.gov/blue-book/government/Pages/supreme-images.aspx
       - https://sos.oregon.gov/blue-book/government/Documents/history-officials.pdf
       - https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kate-brown-appoints-judges-to-oregon-supreme-court--oregon-court-of-appeals--and-multnomah-county-circuit-court-21485
+
+contacts:
+  # "Office of the Governor 900 Court Street, Suite 254 Salem, OR 97301-4047
+  # Telephone: 503-378-4582" (read 2026-12-30). The page has the web forms; it
+  # prints no email address.
+  - office: governor
+    phone: 503-378-4582
+    website: https://www.oregon.gov/gov/Pages/index.aspx
+    contact_form: https://www.oregon.gov/gov/pages/contact-us.aspx
+    sources:
+      - https://www.oregon.gov/gov/pages/contact-us.aspx
