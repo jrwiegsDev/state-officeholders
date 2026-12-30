@@ -1231,3 +1231,200 @@ def test_a_mapped_body_refuses_a_padded_district():
     message = refusal(with_maps([district_map()], [justice("02")]))
 
     assert "district 02 is not a whole number written unpadded" in message
+
+
+# Notices that a detail is known to be out of date.
+
+
+def notice(**changes):
+    """A valid contact notice for house district 12."""
+    return {
+        "office": "state-house",
+        "district": "12",
+        "about": "contact",
+        "checked_on": "2026-12-29",
+        "recheck_by": "2027-01-29",
+        "sources": [source(read_on="2026-12-29")],
+    } | changes
+
+
+def with_notices(notices, offices=None, holders=()):
+    """A state file with a house, a comptroller and the given notices."""
+    data = state(offices if offices is not None else [house(), office()], holders)
+    data["notices"] = list(notices)
+    return data
+
+
+def test_a_file_needs_no_notices():
+    assert StateFile.model_validate(state([office()])).notices == []
+
+
+def test_a_notice_for_one_seat_loads():
+    loaded = StateFile.model_validate(with_notices([notice()]))
+
+    assert loaded.notices[0].about == "contact"
+    assert loaded.notices[0].district == "12"
+    assert loaded.notices[0].person is None
+
+
+def test_a_notice_for_an_open_states_person_loads():
+    loaded = StateFile.model_validate(
+        with_notices([notice(district=None, person=OPEN_STATES_ID)])
+    )
+
+    assert loaded.notices[0].person == OPEN_STATES_ID
+
+
+def test_a_notice_for_a_curated_holder_uses_their_id_here():
+    held = holder()
+
+    loaded = StateFile.model_validate(
+        with_notices(
+            [notice(office="comptroller", district=None, person=held["id"])],
+            holders=[held],
+        )
+    )
+
+    assert str(loaded.notices[0].person) == held["id"]
+
+
+def test_an_office_with_one_seat_needs_no_person_or_district():
+    loaded = StateFile.model_validate(
+        with_notices([notice(office="comptroller", district=None)])
+    )
+
+    assert loaded.notices[0].person is None
+    assert loaded.notices[0].district is None
+
+
+def test_a_notice_is_only_about_contacts():
+    assert "about" in refusal(with_notices([notice(about="party")]))
+
+
+def test_a_notice_names_a_person_or_a_district_not_both():
+    assert "give a person or a district, not both" in refusal(
+        with_notices([notice(person=OPEN_STATES_ID)])
+    )
+
+
+def test_a_notice_is_rechecked_after_it_was_checked():
+    assert "recheck_by must come after checked_on" in refusal(
+        with_notices([notice(recheck_by="2026-12-29")])
+    )
+
+
+def test_a_notice_is_not_checked_before_its_sources_were_read():
+    sources = [source(read_on="2026-12-29"), source(read_on="2026-12-30")]
+
+    assert "checked_on is before a source was read" in refusal(
+        with_notices([notice(sources=sources)])
+    )
+
+
+def test_an_overdue_notice_still_loads():
+    old = notice(
+        checked_on="2020-01-01",
+        recheck_by="2020-02-01",
+        sources=[source(read_on="2020-01-01")],
+    )
+
+    StateFile.model_validate(with_notices([old]))
+
+
+def test_a_notice_needs_a_quoted_source():
+    message = refusal(with_notices([notice(sources=[])]))
+
+    assert "notices.0.sources" in message
+    assert "at least 1 item" in message
+
+
+def test_a_notice_needs_an_office_in_the_file():
+    assert "no office treasurer" in refusal(with_notices([notice(office="treasurer")]))
+
+
+def test_a_notice_for_a_district_office_says_which_seat():
+    assert "give a person or a district" in refusal(
+        with_notices([notice(district=None)])
+    )
+
+
+def test_a_notice_for_an_office_with_several_seats_names_the_person():
+    assert "give a person" in refusal(
+        with_notices([notice(office="comptroller", district=None)], [office(seats=3)])
+    )
+
+
+def test_a_notice_gives_a_district_only_where_the_office_has_them():
+    assert "comptroller is not elected by district" in refusal(
+        with_notices([notice(office="comptroller")])
+    )
+
+
+def test_a_notice_for_a_district_with_several_seats_names_the_person():
+    assert "district 12 has 2 seats, so name the person" in refusal(
+        with_notices([notice()], [house(seats=2)])
+    )
+
+
+def test_a_notice_counts_the_seats_of_its_own_district():
+    offices = [house(seats=2, seats_by_district={"12": 1})]
+
+    StateFile.model_validate(with_notices([notice()], offices))
+    assert "district 7 has 2 seats" in refusal(
+        with_notices([notice(district="7")], offices)
+    )
+
+
+def test_a_notice_for_a_curated_person_must_match_a_holder_of_that_office():
+    assert "no comptroller holder" in refusal(
+        with_notices(
+            [notice(office="comptroller", district=None, person=str(uuid.uuid4()))],
+            holders=[holder()],
+        )
+    )
+
+
+def test_a_notice_for_an_open_states_office_takes_no_holder_id():
+    assert "state-house comes from Open States" in refusal(
+        with_notices([notice(district=None, person=str(uuid.uuid4()))])
+    )
+
+
+def test_a_notice_for_a_curated_office_takes_no_open_states_id():
+    assert "comptroller is curated" in refusal(
+        with_notices(
+            [notice(office="comptroller", district=None, person=OPEN_STATES_ID)]
+        )
+    )
+
+
+def test_a_seat_has_one_notice_about_contacts():
+    assert "state-house district 12 has more than one contact notice" in refusal(
+        with_notices([notice(), notice(recheck_by="2027-02-28")])
+    )
+
+
+def test_a_person_has_one_notice_about_contacts():
+    person = notice(district=None, person=OPEN_STATES_ID)
+
+    assert "has more than one contact notice" in refusal(with_notices([person, person]))
+
+
+def test_two_seats_can_each_have_a_notice():
+    StateFile.model_validate(with_notices([notice(), notice(district="13")]))
+
+
+def test_a_notice_for_a_curated_seat_loads():
+    held = holder(office="supreme-court", district="2")
+
+    StateFile.model_validate(
+        with_notices([notice(office="supreme-court", district="2")], [court()], [held])
+    )
+
+
+def test_a_notice_for_a_curated_seat_must_match_a_holder_s_district():
+    held = holder(office="supreme-court", district="2")
+
+    assert "no supreme-court holder in district 77" in refusal(
+        with_notices([notice(office="supreme-court", district="77")], [court()], [held])
+    )

@@ -512,6 +512,85 @@
       "title": "MemberKind",
       "type": "string"
     },
+    "Notice": {
+      "additionalProperties": false,
+      "description": "A detail known to be out of date, with no official correction found yet.\n\nDoPolitics shows its own sentence beside the detail, with checked_on as\n\"Last checked\", and lists the source links with the office's others. The\nquotes and the rest never appear on the page. A notice stays, even past\nrecheck_by, until the change that corrects the detail removes it. Where\nan official page gives the correct detail, add that instead.",
+      "properties": {
+        "office": {
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "title": "Office",
+          "type": "string"
+        },
+        "person": {
+          "anyOf": [
+            {
+              "pattern": "^ocd-person/[0-9a-f-]{36}$",
+              "type": "string"
+            },
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Person"
+        },
+        "district": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "District"
+        },
+        "about": {
+          "$ref": "#/$defs/NoticeAbout"
+        },
+        "checked_on": {
+          "format": "date",
+          "title": "Checked On",
+          "type": "string"
+        },
+        "recheck_by": {
+          "format": "date",
+          "title": "Recheck By",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/Quote"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "office",
+        "about",
+        "checked_on",
+        "recheck_by",
+        "sources"
+      ],
+      "title": "Notice",
+      "type": "object"
+    },
+    "NoticeAbout": {
+      "description": "Which detail a notice says is out of date.",
+      "enum": [
+        "contact"
+      ],
+      "title": "NoticeAbout",
+      "type": "string"
+    },
     "Office": {
       "additionalProperties": false,
       "description": "One elected office in the state.",
@@ -1276,6 +1355,14 @@
         "$ref": "#/$defs/OpenStatesOverride"
       },
       "title": "Openstates Overrides",
+      "type": "array"
+    },
+    "notices": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Notice"
+      },
+      "title": "Notices",
       "type": "array"
     }
   },
