@@ -370,9 +370,9 @@ offices:
   # 2). Open States writes the districts as plain numbers, 1 to 99 (checked
   # 2026-12-04; it listed no current member for District 89 that day), so no
   # district_names are needed.
-  # District 89: a possible appointee, "Caleb Stidham", is unconfirmed: Joe
-  # saw the name on 2026-12-08, but https://ohiohouse.gov/members/caleb-stidham
-  # would not load (hand check), so nothing is changed.
+  # District 89: Caleb Stidham (R) won it on 2026-11-03, 27,823 to 21,521
+  # (official canvass), and Open States lists Stidham there from 2026-11-10.
+  # When an appointment began is a hand check.
   - slug: state-house
     title: State Representative
     category: legislature
@@ -1014,3 +1014,437 @@ holders:
       - https://www.supremecourt.ohio.gov/courts/judicial-system/supreme-court-of-ohio/justices-overview/megan-shanahan/
       - https://vote.franklincountyohio.gov/getmedia/56ef63fe-ed53-4a3a-9e62-771e85c21f9e/2024-General-Election-Candidates
       - https://vote.franklincountyohio.gov/candidates/elected-officials
+openstates_overrides:
+  # Ohio, both chambers, 2027-01-01. Every winner in the "General Assembly" sheet of the Secretary of State's
+  # official canvass (the workbook at the top of this file; 99 House districts and the 17 odd-numbered Senate
+  # districts; its Total row equals the sum of the 88 counties in every race) was compared on 2026-12-30 with
+  # whom Open States would list on 2027-01-05 (openstates/people 62845fdc1032). 35 seats differ. 19 would be
+  # empty; in the other 16, all in the House, it gives the departing member no end date, so that person would
+  # keep showing. In House 87 the winner is Jeffrey A. McClain and the departing member is Riordan McClain, a
+  # different person. since: Const. Art. II, Sec. 2, quoted at the state-house office above; members are seated
+  # at the convening on 2027-01-04. Ids are Open States' for ten people. Four move from the House to the Senate:
+  # Phil Plummer (5), Gayle Manning (13), Latyna Humphrey (15) and Bride Sweeney (23). Six are former House
+  # members matched by name and party: Christina Hagan (House 48), Matt Lundy (House 53), John A. Boccieri (House
+  # 58; Open States has two files under the name, and this is the later one), Shawn Stevens (House 61), Jeffrey
+  # A. McClain (House 87) and Craig S. Riedel (Senate 1). The other 25 are new. Senate 13 has been vacant;
+  # Manning fills it from 2027-01-01.
+  - office: state-house
+    district: "2"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 507bf96e-dc79-460c-a94e-4e906aed827f
+      name: Charity Martin King
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 2: Charity Martin King (Democratic) 32,015"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "7"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 683ab807-80c7-49c1-a560-dfde3646e04e
+      name: Ukeme Awakessien Jeter
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 7: Ukeme Awakessien Jeter (Democratic) 37,155; William Mercier (Republican) 12,779"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "16"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 9c046fa0-9a22-4fb9-9768-76e3fd5a0c71
+      name: Scott DiMauro
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 16: Scott DiMauro (Democratic) 35,620; Sophia Tjotjos (Republican) 19,795"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "17"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 22d5efa1-819e-492d-9891-51026c41a6cd
+      name: Megan Coy
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 17: Megan Coy (Democratic) 29,183; Mike Dovilla (Republican) 26,658"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "18"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 65f6044f-1866-4952-847c-8a78dfa791b2
+      name: Davida Russell
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 18: Davida Russell (Democratic) 47,349; Maureen Lynn (Republican) 4,592"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "19"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: e4a97710-acda-463b-a429-6489a47c2791
+      name: Nicole Sigurdson
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 19: Nicole Sigurdson (Democratic) 35,247; Ed Hargate (Republican) 21,984"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "20"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: d54835aa-c121-4949-a4c1-f0f8a9800cdb
+      name: Eugene Miller
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 20: Eugene Miller (Democratic) 24,376"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "29"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 774465c7-57c8-4bc6-a296-fbe3d482d261
+      name: Jonathan R. Bradner
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 29: Jonathan R. Bradner (Democratic) 24,476; Cindy Abrams (Republican) 24,095"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "31"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 17fc98da-61e4-4083-a0a9-f17ca51debef
+      name: J. Noah Spinner
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 31: J. Noah Spinner (Democratic) 31,919; Mike Kahoe (Republican) 23,881"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "35"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 64c28d2c-c7af-472f-aa3c-a2522c9a7099
+      name: Samantha Salamon
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 35: Samantha Salamon (Democratic) 34,798; Vik Sandhu (Republican) 27,573"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "36"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ebecb8cd-6304-47f9-b9a3-196211610ea7
+      name: Rose Lounsbury
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 36: Rose Lounsbury (Democratic) 26,535; Andrea White (Republican) 19,964"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "37"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 8975d7b7-e5a0-478c-9d1e-21e449ce73bf
+      name: Tom Herner
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 37: Tom Herner (Democratic) 27,018; Tom Young (Republican) 26,782"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "39"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 9e2ee5de-3c10-4798-8615-904193f33e2d
+      name: Daquan Neal
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 39: Daquan Neal (Democratic) 23,444; Mark Campbell (Republican) 21,648"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "44"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b7bac8ed-7d6e-410d-9693-036989c68673
+      name: David J. Fournier
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 44: David J. Fournier (Democratic) 27,363; Edward L. Schimmel (Republican) 27,051"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "48"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 20cd2ca4-54aa-423e-b313-a93eb8674793
+      name: Christina Hagan
+      party: Republican
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 48: Christina M. Hagan (Republican) 30,745; Nick Morris (Democratic) 23,014"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "49"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: d45a885b-c55a-4d02-ad8a-b2cbb077ed70
+      name: Krista L Allison
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 49: Krista L Allison (Democratic) 21,936; Jim Thomas (Republican) 17,851"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "52"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ea320f74-1b75-4733-9a9c-2ef72c2a4623
+      name: Mike Baker
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 52: Mike Baker (Democratic) 28,681; Cliff Winkel (Republican) 23,491"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "53"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 5fcf6544-b529-4441-afc8-ba245faf6fbb
+      name: Matt Lundy
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 53: Matt Lundy (Democratic) 27,490; Bradley Lacko (Republican) 17,783"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "57"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: a1b5e80b-0deb-4230-8e0b-21ec2e515923
+      name: Jesse Styles
+      party: Republican
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 57: Jesse Styles (Republican) 29,908; Rick Walker (Democratic) 23,677"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "58"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 24113102-7ccd-4c2a-9ddf-18b1ba2d432d
+      name: John A. Boccieri
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 58: John A Boccieri (Democratic) 26,077; Heather Fronk (Republican) 14,863"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "60"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 8495d30c-6142-40fd-be47-a43323dd2de5
+      name: Shelby Kimball
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 60: Shelby Kimball (Democratic) 32,904; Brian Lorenz (Republican) 30,118"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "61"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 31fc7ec8-c447-4b19-a4bf-75eb52069ed0
+      name: Shawn Stevens
+      party: Republican
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 61: Shawn Stevens (Republican) 35,106; Vince McGrail (Democratic) 28,080"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "75"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 34ebd372-4ae1-4fcd-8d06-e9d71e984d5d
+      name: Richard J. Rettig
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 75: Richard J. Rettig (Democratic) 23,722; Haraz N. Ghanbari (Republican) 23,528"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "81"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 31479b0a-0e7e-4611-8572-40333bc84c05
+      name: Patti Rockey
+      party: Republican
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 81: Patti Rockey (Republican) 30,185; David Swanson (Democratic) 14,276"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "86"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 547e7a05-58c6-4941-80d6-23967d3e487a
+      name: Ben Weber
+      party: Republican
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 86: Ben Weber (Republican) 26,744; Kent Halloran (Democratic) 18,456"
+        read_on: 2026-12-30
+  - office: state-house
+    district: "87"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ad0255cf-8d4e-45a1-8033-1ec9fa1de18e
+      name: Jeffrey A. McClain
+      party: Republican
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State House District 87: Jeffrey A. McClain (Republican) 30,329; Lora Covrett (Democratic) 11,111"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "1"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ce20bc95-5ed9-4465-ae6d-790ffe78b3d3
+      name: Craig S. Riedel
+      party: Republican
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State Senate District 1: Craig S. Riedel (Republican) 103,948"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "3"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 51e74a4c-0b08-4c15-b9fb-b19da83b030c
+      name: Stacie A. Baker
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State Senate District 3: Stacie A. Baker (Democratic) 69,042; Michele Reynolds (Republican) 63,191"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "5"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 1e218942-95f6-43fe-b935-b19ab70fd5fc
+      name: Phil Plummer
+      party: Republican
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State Senate District 5: Phil Plummer (Republican) 91,976; Jeffrey Harris (Democratic) 52,024"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "7"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 948f08da-aa5c-49bf-b565-c3fa370d1582
+      name: Zac Haines
+      party: Republican
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State Senate District 7: Zac Haines (Republican) 89,252; Cara Jacob (Democratic) 80,047"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "13"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b29aadca-f2da-4f09-8a1d-7aa328768507
+      name: Gayle Manning
+      party: Republican
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State Senate District 13: Gayle Manning (Republican) 74,664; Joe Miller (Democratic) 72,886"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "15"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: b2c76bf8-569f-4e80-bd3d-fa8273a8356c
+      name: Latyna Humphrey
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State Senate District 15: Latyna M. Humphrey (Democratic) 96,997; Joseph Healy (Republican) 16,822"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "19"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 060f1092-c31a-49f1-8ac9-c09e50765a1f
+      name: Ryan Rivers
+      party: Republican
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State Senate District 19: Ryan Rivers (Republican) 90,036; Scott Charland (Democratic) 71,720"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "23"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: 2481dfc7-d260-49c6-9461-9e6048ed27a2
+      name: Bride Sweeney
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State Senate District 23: Bride Rose Sweeney (Democratic) 96,892; Robert E. Dintaman (Republican) 26,966"
+        read_on: 2026-12-30
+  - office: state-senate
+    district: "27"
+    kind: holder
+    since: 2027-01-01
+    person:
+      id: ed00a6c4-0d3b-4ed1-ac4b-b52d5be964bd
+      name: Mike Roberto
+      party: Democratic
+    sources:
+      - url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election:%20November%203,%202026/group1/statewide-races-summary.xlsx
+        quote: "State Senate District 27: Mike Roberto (Democratic) 88,431; Steve Demetriou (Republican) 76,104"
+        read_on: 2026-12-30
