@@ -474,3 +474,170 @@ holders:
       - https://www.ri.gov/officials/
       - https://www.ri.gov/election/results/2022/general_election/
       - https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+
+openstates_overrides:
+  # Rhode Island, both chambers, 2027-01-05. Every winner in the state's official results ("isOfficialResults":
+  # true, published 2026-11-25; 75 House and 38 Senate districts) was compared on 2026-12-31 with whom Open
+  # States would list on 2027-01-07 (openstates/people 62845fdc1032). 13 seats are fixed here, 11 House and 2
+  # Senate. Six would be empty (House 31 is empty already); in the other seven Open States gives the departing
+  # member no end date, so that person would keep showing. since: Const. Art. IV, Sec. 1, "the first Tuesday of
+  # January", quoted at the offices above. James C. Sheehan (House 31) keeps the Open States id of the former
+  # senator of the same name and party. Allan W. Fung (House 15), elected as an independent, has a new id: Open
+  # States has a file for a former Cranston mayor of that name, with no party, and no official page read ties the
+  # two together. The other 11 are new.
+  - office: state-house
+    district: "7"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: 274c8940-6fb7-4ef6-8011-3d0ed0a1eae5
+      name: Amy J. Santiago
+      party: Democratic
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State House District 7: Amy J. Santiago (Democratic) 2,714; Christopher L. Ireland (Republican) 573"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "12"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: d6193b71-41fe-4c6e-97d8-7dc5ab4db0e7
+      name: Arlette Hidalgo
+      party: Democratic
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State House District 12: Arlette Hidalgo (Democratic) 2,094; Write-in 40"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "15"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: 9ca69c6b-c81e-4255-876b-1655035c7ecc
+      name: Allan W. Fung
+      party: Independent
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State House District 15: Allan W. Fung (Independent) 2,523; Colleen M. Crudele (Democratic) 2,040"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "22"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: 83bc09b2-ee30-4a2f-8c41-31fc622498e1
+      name: Zakary J. Pereira
+      party: Democratic
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State House District 22: Zakary J. Pereira (Democratic) 3,070; Barbara Quigley (Republican) 2,144"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "23"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: 262ba9f5-6c94-46d3-86fb-6f9c0c2d5e50
+      name: William Muto
+      party: Democratic
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State House District 23: William Muto (Democratic) 3,248; Dana James Traversie (Republican) 2,032"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "27"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: deb8642d-0c71-44dd-9711-574a170a7383
+      name: Angela S. Coburn
+      party: Democratic
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State House District 27: Angela S. Coburn (Democratic) 3,054; Lawrence P. Almagno, Jr. (Republican) 2,397"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "31"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: 56821a41-f868-489f-8d40-84414ae98169
+      name: James C. Sheehan
+      party: Democratic
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State House District 31: James C. Sheehan (Democratic) 4,946; Write-in 246"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "41"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: e8db15c1-bb13-4c8c-9dec-c05840cd3736
+      name: Michael J. Riley
+      party: Republican
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State House District 41: Michael J. Riley (Republican) 3,695; Shaina N. Smith (Democratic) 2,597"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "42"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: 430c6219-c482-4690-a792-b3cf2561b5a7
+      name: Edward W. Stravato
+      party: Democratic
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State House District 42: Edward W. Stravato (Democratic) 2,534; Richard R. Fascia (Republican) 2,266"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "49"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: 54c3a917-47d3-4824-bf17-bb6bc4960838
+      name: Veronicka Vega
+      party: Democratic
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State House District 49: Veronicka Vega (Democratic) 1,375; Jon D. Brien (Independent) 1,259"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "67"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: 4a6258db-978e-41e7-9387-e186ead942f2
+      name: Nicole P. Jellinek
+      party: Democratic
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State House District 67: Nicole P. Jellinek (Democratic) 3,479; Joseph A. DePasquale (Independent) 2,231"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "17"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: 45987586-91fa-4bde-a5cb-7da5b69cdc73
+      name: Nelly Burdette
+      party: Democratic
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State Senate District 17: Nelly Burdette (Democratic) 4,851; Thomas J. Paolino (Republican) 4,335"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "34"
+    kind: holder
+    since: 2027-01-05
+    person:
+      id: 1ac40a07-42d1-443f-a550-c5a86d8de705
+      name: Samantha R. Wilcox
+      party: Democratic
+    sources:
+      - url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+        quote: "State Senate District 34: Samantha R. Wilcox (Democratic) 6,771; Elaine J. Morgan (Republican) 6,077"
+        read_on: 2026-12-31

@@ -500,3 +500,435 @@ photo_terms:
     terms_url: https://portal.ct.gov/lt-governor/about-lt-governor-susan-bysiewicz/official-portraits-of-the-lt-governor
     quote: "You can download or print the portraits for public use."
     read_on: 2026-12-06
+
+openstates_overrides:
+  # Connecticut, both chambers, 2027-01-06. Every winner in the Secretary of the State's results (151 House and
+  # 36 Senate districts; the data behind the site headed "Official Results"; see the top on certification) was
+  # compared on 2026-12-31 with whom Open States would list on 2027-01-07 (openstates/people 62845fdc1032). 35
+  # seats are fixed here, 26 House and 9 Senate. 21 would be empty; in the other 14 Open States gives the
+  # departing member no end date, so that person would keep showing. Senate 2, 11 and 13 list both the departing
+  # member and the winner (Maryam Khan, Al Paolillo, Jack Fazzino, who move up from the House); DoPolitics shows
+  # the later starter, so they have no entry. Each quoted total adds a candidate's party lines; party is the main
+  # party line. since: Const. Art. Third, Sec. 10, quoted at the offices above. Three former members matched by
+  # name and party keep their Open States ids: Melissa H. Ziobron (House 34), David W. Kiner (Senate 7) and Joe
+  # de la Cruz (Senate 18). The other 32 are new.
+  - office: state-house
+    district: "5"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 9eb5be75-5f16-45df-a856-4e23a130d8b3
+      name: Kyle Anderson
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 5: Kyle Anderson (Democratic) 6,322"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "8"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 3dd6198f-c1a1-4945-8c55-f1bb07d282a1
+      name: Francis Lombard
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 8: Francis Lombard (Democratic) 6,100; William Gifford (Republican) 5,460"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "10"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: defba172-5ff9-45e5-b219-475ef39e43db
+      name: Angie Parkinson
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 10: Angie Parkinson (Democratic) 4,418; Chris Tierinni (Republican) 1,427"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "18"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: f7881f0e-d6c5-4e24-9dea-f3725669fb8f
+      name: Tiffani McGinnis
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 18: Tiffani McGinnis (Democratic) 7,693; Philip Tummescheit (Republican) 2,049"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "19"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 813f86fe-824c-4cc9-bf84-0a1096ecdfdc
+      name: Olaleye Onikuyide
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 19: Olaleye Onikuyide (Democratic) 9,317"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "23"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: b6bf9c2b-4a75-4cae-9ff7-0ee1f898ba63
+      name: Jane Wisialowski
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 23: Jane Wisialowski (Democratic) 7,528; Barbara Labriola (Republican) 5,499"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "31"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: b4906867-d721-45a2-94c3-ca4edfaca0ec
+      name: Moise Carelus
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 31: Moise \"Moses\" Carelus (Democratic) 6,448; Jill Barry (Republican) 4,637"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "34"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 80a95fb7-e7a3-4b68-addd-66e0e1a66f24
+      name: Melissa H. Ziobron
+      party: Republican
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 34: Melissa Ziobron (Republican) 5,821; Meghan Rosenfeld (Democratic) 5,761"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "35"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 294dc2aa-4345-49a5-8365-87829366bdc2
+      name: Cinzia Lettieri
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 35: Cinzia Lettieri (Democratic) 6,511; Chris Aniskovich (Republican) 5,137"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "43"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 3de5ac3a-e750-4a67-aa96-ecff90abf684
+      name: Bill Heughins
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 43: Bill Heughins (Democratic) 5,920; Greg Howard (Republican) 4,989"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "48"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 1e5d72d2-7561-4d08-9c5c-53a18fbaba5a
+      name: Bob Fernandez
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 48: Bob Fernandez (Democratic) 5,797; Mark DeCaprio (Republican) 5,745"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "55"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 91a934a3-641f-48ef-b65a-a36f2e88fa84
+      name: Ellen Paul
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 55: Ellen Paul (Democratic) 6,693; Steve Weir (Republican) 5,979"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "59"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 32f1c9a6-06d2-4517-8522-37f4e1bccebb
+      name: Rick LeBorious
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 59: Rick LeBorious (Democratic) 4,953; Carol Hall (Republican) 4,346"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "62"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 432b00b5-42ab-4c0c-8ac6-ac2bdf0c6016
+      name: Kim Becker
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 62: Kim Becker (Democratic) 6,106; Mark W. Anderson (Republican) 6,063"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "77"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 8854ccbe-d4ce-4f0b-9a84-967e17e2c3ef
+      name: DeWayne K. Wynn, Jr.
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 77: DeWayne K. Wynn, Jr. (Democratic) 5,178; Cara C. Pavalock-D'Amato (Republican) 4,097"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "83"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 3cc8a0b0-1641-4c07-b2a2-3a975ad39fb0
+      name: Chad Cardillo
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 83: Chad Cardillo (Democratic) 5,225; Bob Ham (Republican) 4,310"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "85"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 13bdc464-b4ce-4cc0-b00a-72e2c934352c
+      name: Samuel Carmody
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 85: Samuel Carmody (Democratic) 5,065; Tom Laffin (Republican) 3,628"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "90"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 57c64023-b83d-49f0-bd55-a0721aaf6597
+      name: David J. Fritz
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 90: David J. Fritz (Democratic) 5,474; Craig C. Fishbein (Republican) 5,142"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "92"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 1ad5136d-0423-4079-9162-f753fcfa09c8
+      name: Eli Sabin
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 92: Eli Sabin (Democratic) 5,323"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "97"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 978fe325-32eb-41da-b4af-f59b95a1733e
+      name: Wildaliz Bermudez
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 97: Wildaliz Bermudez (Democratic) 4,007; Anthony Acri (Republican) 1,210"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "106"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: d72d48d9-7bbe-4736-b3b2-70431e94b067
+      name: Michelle Embree Ku
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 106: Michelle Embree Ku (Democratic) 6,633; Mitch Bolinsky (Republican) 5,483"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "107"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 68ad8e16-bab8-4067-b743-9b2fe2d27783
+      name: Julie Kerton
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 107: Julie Kerton (Democratic) 5,583; Martin J. Foncello (Republican) 5,314"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "113"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: dc12351f-5bbb-4862-9875-e5a88c60397a
+      name: Bryan Lizotte
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 113: Bryan Lizotte (Democratic) 4,864; Joe Lauretti (Republican) 4,494"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "118"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 2232b985-3325-4f95-b8bd-ad887490f4d9
+      name: Toni Lombardi
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 118: Toni Lombardi (Democratic) 6,102; Steve Visconti (Republican) 3,804"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "122"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: eee038bf-a6ac-456e-abf3-a72d28841460
+      name: Mandy Kilmartin
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 122: Mandy Kilmartin (Democratic) 5,649; Ben McGorty (Republican) 5,142"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "136"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 4cdbce7b-0e04-4d74-91b4-a642c6e0debd
+      name: Lee Goldstein
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State House District 136: Lee Goldstein (Democratic) 7,309; Douglas Ouellette (Republican) 2,722"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "7"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 5009585e-fc84-4e33-8a11-628e95908f7f
+      name: David W. Kiner
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State Senate District 7: David W. Kiner (Democratic) 22,124; John A. Kissel (Republican) 17,785"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "18"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 4361534b-c294-475d-b2d8-384bc355ad17
+      name: Joe de la Cruz
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State Senate District 18: Joe de la Cruz (Democratic) 19,915; Heather Somers (Republican) 18,002"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "21"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 5b5ee032-5f2e-4775-8d06-545754018309
+      name: Carolann Reid
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State Senate District 21: Carolann Reid (Democratic) 21,407; Jason Perillo (Republican) 20,676"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "26"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: d21b2126-a05b-4028-9a6b-f4d5b791a3f0
+      name: Samantha Nestor
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State Senate District 26: Samantha Nestor (Democratic) 28,585; Alma Sarelli (Republican) 15,114"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "28"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 8461ad91-83ae-45e5-88ab-cb80cc756c1f
+      name: Rob Blanchard
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State Senate District 28: Rob Blanchard (Democratic) 27,855; Amybeth Laroche (Republican) 17,791"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "30"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: d3390424-a2ce-4972-a2f1-55d7fd982381
+      name: Aaron Zimmer
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State Senate District 30: Aaron Zimmer (Democratic) 23,464; Stephen G. Harding (Republican) 21,972"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "34"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 0ec42cc8-8589-494e-9a11-f9c75c97fb27
+      name: Brandi Mandato
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State Senate District 34: Brandi Mandato (Democratic) 19,549; Paul Cicarella (Republican) 19,290"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "35"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 0af9253e-d43e-4c82-b6b4-adb0795d8123
+      name: Ethan Werstler
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State Senate District 35: Ethan Werstler (Democratic) 22,719; Jeffrey Gordon (Republican) 19,294"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "36"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 8debc352-d20f-43a8-9b82-6d6cd660bd3d
+      name: Jill Oberlander
+      party: Democratic
+    sources:
+      - url: https://ctemspublic.tgstg.net/#/home
+        quote: "State Senate District 36: Jill Oberlander (Democratic) 22,896; Joe Kelly (Republican) 18,761"
+        read_on: 2026-12-31

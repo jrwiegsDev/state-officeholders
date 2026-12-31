@@ -1228,3 +1228,188 @@ district_maps:
         url: https://sos.nebraska.gov/elections/district-subdivision-maps
         quote: "GIS Shapefiles (.zip) ... Supreme Court: SUP21-39001"
         read_on: 2026-12-08
+
+openstates_overrides:
+  # Nebraska, 2027-01-06. Every winner in the Board of State Canvassers' official report (the 24 even-numbered
+  # districts and District 41; pages 26 to 28, read as images) was compared on 2026-12-31 with whom Open States
+  # would list on 2027-01-07 (openstates/people 62845fdc1032). 16 seats are fixed here. Five would be empty; in
+  # the other 11 Open States gives the departing member no end date, so that person would keep showing. Brian
+  # Hardin (District 48) was re-elected and is ended by mistake. since: "Term Start: January 6, 2027." (page 25).
+  # District 41's term is two years. He and Patty Pansing Brooks (District 28), a former member of the same name,
+  # keep their Open States ids; the other 14 are new. No party: the ballot is nonpartisan.
+  - office: legislature
+    district: "2"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 4c5de4dc-6121-4163-8b09-b86c7b1d408b
+      name: Dean Helmick
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 2: Dean Helmick 9,863; Caitlin Knutson 8,993"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "4"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 1f0768b2-82b3-4371-8a62-964ef9342580
+      name: Cindy Maxwell-Ostdiek
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 4: Cindy Maxwell-Ostdiek 9,281; R. Brad von Gillern 8,864"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "6"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: f6301df5-413a-40b5-8fa3-9a0be04ef5aa
+      name: Patrick Leahy
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 6: Patrick Leahy 8,336; Nate Ostdiek 6,180"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "8"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 02d72540-136c-4f52-b1e4-294a4ae48820
+      name: Erin Feichtinger
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 8: Erin Feichtinger 9,719; Josh Livingston 3,600"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "10"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: aeeb94f2-4e88-42e5-a94b-8a0962214c3a
+      name: Cindy Johnson
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 10: Cindy Johnson 8,187; Rebecca Rens 5,710"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "12"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 734f53e4-4553-4c13-912e-bd46cdf5bdde
+      name: Christy Knorr
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 12: Christy Knorr 6,938; Merv Riepe 5,448"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "14"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 2ba437b0-c62a-433e-9b3f-c54c6735a351
+      name: Bill Bowes
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 14: Bill Bowes 7,714; SuAnn Witt 7,509"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "16"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 9ae0341f-2359-4e1b-9be3-6ee6ac68bb03
+      name: Ted Japp
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 16: Ted Japp 9,950; Cindy Chatt 5,653"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "18"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: b32c2eda-3c95-4c45-bff7-b9d1d937708e
+      name: Jess Goldoni
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 18: Jess Goldoni 8,313; Taylor Royal 7,807"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "22"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 9f0e2d87-7765-441a-9668-9f951c448aac
+      name: Dawson Brunswick
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 22: Dawson Brunswick 9,517"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "28"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: b66d58c3-9efe-43f5-a3d8-42a8d2058dc3
+      name: Patty Pansing Brooks
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 28: Patty Pansing Brooks 9,467; Colby L. Woodson 3,062"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "30"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 41f087b0-56d4-4ea4-84c4-1a6640aa4f18
+      name: Cally Ideus
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 30: Cally Ideus 10,036; Janet M. Bock 7,239"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "32"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 97a95632-5b70-4931-bbe9-4497deeb8aaa
+      name: Mark Schoenrock
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 32: Mark Schoenrock 8,615; Shay Smith 5,467"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "38"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: bda6bf6c-cfcc-40fa-abb2-55af33f4690b
+      name: Tim Anderson
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 38: Tim Anderson 8,061; Janell Anderson Ehrke 7,647"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "41"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: d86e666d-cec4-4120-a28b-84044878aca9
+      name: Joe Johnson
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 41: Joe Johnson 7,600; Jeremy Heneger 4,407"
+        read_on: 2026-12-31
+  - office: legislature
+    district: "48"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: a98b3cf6-9bf8-40a3-94f3-1c196e233ebd
+      name: Brian Hardin
+    sources:
+      - url: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+        quote: "Legislative District 48: Brian Hardin 7,576; Jessica M. Landers 4,085"
+        read_on: 2026-12-31

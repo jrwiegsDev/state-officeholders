@@ -1196,3 +1196,630 @@ district_parts:
                         "084", "091", "092", "099"]
       sources:
         - https://mca.legmt.gov/bills/mca/title_0690/chapter_0010/part_0010/section_0040/0690-0010-0010-0040.html
+
+openstates_overrides:
+  # Montana, both chambers, 2027-01-04. Every winner on the Secretary of State's results site ("Results last
+  # updated: 12/10/2026"; 100 House districts and the 25 Senate districts on the ballot) was compared on
+  # 2026-12-31 with whom Open States would list on 2027-01-07 (openstates/people 62845fdc1032). 36 seats are
+  # fixed here, 30 House and 6 Senate. 11 would be empty; in the other 25 Open States gives the departing member
+  # no end date, so that person would keep showing. Ten more seats list both the departing member and the winner
+  # (House 81; Senate 4, 8, 12, 14, 18, 29, 32, 34, 43); DoPolitics shows the later starter, so they have no
+  # entry. All 125 winners and their parties match the Legislature's own list for the 70th Legislature
+  # (https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3), which gives the names as written
+  # here and the email. since: MCA 5-2-102, quoted at the offices above; that list also gives
+  # "startDate":"2027-01-04". House 83 goes from Jill Cohenour to Joe Cohenour, two people with one surname.
+  # Becky Edwards (House 61 to House 57) keeps her Open States id, as do four former members matched by name and
+  # party: Wayne Rusk (House 86), Steve Gunderson (Senate 1), Steven Galloway (Senate 11) and Kathleen Williams
+  # (Senate 31). The other 31 are new.
+  - office: state-house
+    district: "1"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 4b09f423-0a62-48e6-a50f-73c839592e6e
+      name: Michelle Bianco
+      party: Republican
+      contacts:
+        email: Michelle.Bianco@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 1: MICHELLE BIANCO (Republican) 4,546; DAKOTA V ADAMS (Democrat) 1,425"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Michelle.Bianco@legmt.gov\",\"firstName\":\"Michelle\" ... \"lastName\":\"Bianco\" ... \"HOUSE DISTRICT 1\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "4"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 4f41a417-c7b3-41b3-b9e4-cb38324e84f0
+      name: Paula Koch
+      party: Democratic
+      contacts:
+        email: Paula.Koch@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 4: PAULA KOCH (Democratic) 2,797; SHAUN PANDINA (Republican) 2,335"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Paula.Koch@legmt.gov\",\"firstName\":\"Paula\" ... \"lastName\":\"Koch\" ... \"HOUSE DISTRICT 4\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "6"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 01d27224-d3b1-44d8-b0e2-d4f76b2e6109
+      name: Jim Riley
+      party: Republican
+      contacts:
+        email: Jim.Riley@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 6: JIM RILEY (Republican) 4,091; DARREN FIX (Democrat) 2,370"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Jim.Riley@legmt.gov\",\"firstName\":\"Jim\" ... \"lastName\":\"Riley\" ... \"HOUSE DISTRICT 6\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "13"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 9f04d848-baaf-41a5-a112-ae3aedae9cf8
+      name: Finley Warden
+      party: Republican
+      contacts:
+        email: Finley.Warden@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 13: FINLEY WARDEN (Republican) 2,780; DALTON BRADFORD (Democrat) 2,308"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Finley.Warden@legmt.gov\",\"firstName\":\"Finley\" ... \"lastName\":\"Warden\" ... \"HOUSE DISTRICT 13\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "16"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 05e21612-3626-4ac6-9984-517b288c1bbf
+      name: Lona Running Wolf
+      party: Democratic
+      contacts:
+        email: Lona.RunningWolf@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 16: LONA R RUNNING WOLF (Democratic) 2,546"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Lona.RunningWolf@legmt.gov\",\"firstName\":\"Lona\" ... \"lastName\":\"Running Wolf\" ... \"HOUSE DISTRICT 16\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "17"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: d5f6a6c9-fdc3-4f3f-9649-68bf71a68788
+      name: Justin Cleveland
+      party: Republican
+      contacts:
+        email: Justin.Cleveland@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 17: JUSTIN W CLEVELAND (Republican) 3,751; CHRIS BECHTOLD (Democrat) 1,605"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Justin.Cleveland@legmt.gov\",\"firstName\":\"Justin\" ... \"lastName\":\"Cleveland\" ... \"HOUSE DISTRICT 17\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "20"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 3e2828a4-5639-45a8-92a6-869af033f883
+      name: Steve Keller
+      party: Democratic
+      contacts:
+        email: Steve.Keller@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 20: STEVE KELLER (Democratic) 1,988; MELISSA NIKOLAKAKOS (Republican) 1,940"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Steve.Keller@legmt.gov\",\"firstName\":\"Steve\" ... \"lastName\":\"Keller\" ... \"HOUSE DISTRICT 20\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "21"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 9e254dab-bfa8-4759-af5e-b7e751465d72
+      name: Trevor Funseth
+      party: Republican
+      contacts:
+        email: Trevor.Funseth@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 21: TREVOR P FUNSETH (Republican) 2,511; LELA GRAHAM (Democrat) 1,798"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Trevor.Funseth@legmt.gov\",\"firstName\":\"Trevor\" ... \"lastName\":\"Funseth\" ... \"HOUSE DISTRICT 21\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "22"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 04b24f29-5c7c-4cda-952a-a35ba1567765
+      name: Jason Lorang
+      party: Republican
+      contacts:
+        email: Jason.Lorang@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 22: JASON LORANG (Republican) 1,325; NEAL MILLER (Democrat) 1,146"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Jason.Lorang@legmt.gov\",\"firstName\":\"Jason\" ... \"lastName\":\"Lorang\" ... \"HOUSE DISTRICT 22\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "28"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 38c2eaad-dcce-492d-87e4-48b64c02bc83
+      name: Chisholm Christensen
+      party: Republican
+      contacts:
+        email: Chisholm.Christensen@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 28: CHISHOLM B CHRISTENSEN (Republican) 3,649"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Chisholm.Christensen@legmt.gov\",\"firstName\":\"Chisholm\" ... \"lastName\":\"Christensen\" ... \"HOUSE DISTRICT 28\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "31"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: e41c1c07-7880-49dc-b3be-7679c3f7e870
+      name: Natalie Weeks O'Neal
+      party: Democratic
+      contacts:
+        email: Natalie.ONeal@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 31: NATALIE ONEAL (Democratic) 1,724"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Natalie.ONeal@legmt.gov\",\"firstName\":\"Natalie\" ... \"lastName\":\"Weeks O'Neal\" ... \"HOUSE DISTRICT 31\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "36"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 7babb926-2380-46ad-822a-7a01799bd4a8
+      name: Ty Linger
+      party: Republican
+      contacts:
+        email: Ty.Linger@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 36: TY LINGER (Republican) 2,766; BENJAMIN KEYES (Democrat) 1,020"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Ty.Linger@legmt.gov\",\"firstName\":\"Ty\" ... \"lastName\":\"Linger\" ... \"HOUSE DISTRICT 36\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "49"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 90ba3702-5801-4dd5-9b1e-5d9fe42d3714
+      name: Charlie Loveridge
+      party: Republican
+      contacts:
+        email: Charlie.Loveridge@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 49: CHARLIE LOVERIDGE (Republican) 2,088; REBECCA NOELL (Democrat) 1,750"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Charlie.Loveridge@legmt.gov\",\"firstName\":\"Charlie\" ... \"lastName\":\"Loveridge\" ... \"HOUSE DISTRICT 49\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "50"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 13fc755a-2b7e-44c0-8ee0-7e710236969e
+      name: Stewart Harris
+      party: Republican
+      contacts:
+        email: Stewart.Harris@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 50: STEWART HARRIS (Republican) 3,003; MARK PETERS (Democrat) 1,857"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Stewart.Harris@legmt.gov\",\"firstName\":\"Stewart\" ... \"lastName\":\"Harris\" ... \"HOUSE DISTRICT 50\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "53"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: ea49dc52-88e7-444d-87dd-b05d04f58f1e
+      name: Troy Charbonneau
+      party: Republican
+      contacts:
+        email: Troy.Charbonneau@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 53: TROY CHARBONNEAU (Republican) 3,664; MATTHEW J HANKINS (Democrat) 1,418"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Troy.Charbonneau@legmt.gov\",\"firstName\":\"Troy\" ... \"lastName\":\"Charbonneau\" ... \"HOUSE DISTRICT 53\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "57"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 94db4829-5bc5-433b-9617-f1e9740ad694
+      name: Becky Edwards
+      party: Democratic
+      contacts:
+        email: Becky.Edwards@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 57: BECKY EDWARDS (Democratic) 3,654; BOB CRANK (Republican) 2,941"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Becky.Edwards@legmt.gov\",\"firstName\":\"Becky\" ... \"lastName\":\"Edwards\" ... \"HOUSE DISTRICT 57\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "61"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: d16a8ea6-6516-4448-af39-45d8250d8430
+      name: Rio Roland
+      party: Democratic
+      contacts:
+        email: Rio.Roland@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 61: RIO ROLAND (Democratic) 2,421; ERIC JACOBS (Republican) 400"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Rio.Roland@legmt.gov\",\"firstName\":\"Rio\" ... \"lastName\":\"Roland\" ... \"HOUSE DISTRICT 61\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "64"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: f179006c-3a1d-4025-9a5d-b20f1385c5f6
+      name: Brady Bremer
+      party: Democratic
+      contacts:
+        email: Brady.Bremer@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 64: BRADY BREMER (Democratic) 3,114; DANIEL RICARDO MARTINEZ (Republican) 1,949"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Brady.Bremer@legmt.gov\",\"firstName\":\"Brady\" ... \"lastName\":\"Bremer\" ... \"HOUSE DISTRICT 64\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "68"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 86c52818-a9c7-48de-8e5b-e64670c0dd7f
+      name: Randy Chamberlin
+      party: Republican
+      contacts:
+        email: Randy.Chamberlin@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 68: RANDY CHAMBERLIN (Republican) 3,120; JOCELYN KENT (Democrat) 1,513"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Randy.Chamberlin@legmt.gov\",\"firstName\":\"Randy\" ... \"lastName\":\"Chamberlin\" ... \"HOUSE DISTRICT 68\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "69"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 7610245a-1e8c-41ed-8ecd-5e2e4516944f
+      name: Trevor Walter
+      party: Republican
+      contacts:
+        email: Trevor.Walter@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 69: TREVOR WALTER (Republican) 4,532"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Trevor.Walter@legmt.gov\",\"firstName\":\"Trevor\" ... \"lastName\":\"Walter\" ... \"HOUSE DISTRICT 69\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "76"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 699801e7-306a-4e64-90bf-61e82e494183
+      name: Trish Schreiber
+      party: Republican
+      contacts:
+        email: Trish.Schreiber@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 76: TRISH SCHREIBER (Republican) 3,632; SHAYNE MORGAN (Independent) 1,816"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Trish.Schreiber@legmt.gov\",\"firstName\":\"Trish\" ... \"lastName\":\"Schreiber\" ... \"HOUSE DISTRICT 76\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "80"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 816b5b82-8cab-4394-bae2-9267e1f877f3
+      name: Megan Lane
+      party: Democratic
+      contacts:
+        email: Megan.Lane@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 80: MEGAN LANE (Democratic) 2,603; KATIE FRUITS (Republican) 1,899"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Megan.Lane@legmt.gov\",\"firstName\":\"Megan\" ... \"lastName\":\"Lane\" ... \"HOUSE DISTRICT 80\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "83"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 9517da6f-7241-4f23-bd78-b666cbd4e69a
+      name: Joe Cohenour
+      party: Democratic
+      contacts:
+        email: Joe.Cohenour@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 83: JOE COHENOUR (Democratic) 3,376; AARON J LEAS (Republican) 2,052"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Joe.Cohenour@legmt.gov\",\"firstName\":\"Joe\" ... \"lastName\":\"Cohenour\" ... \"HOUSE DISTRICT 83\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "84"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 52e7637b-e3dc-45ac-b5ea-fbf94dd5b77e
+      name: Roy Caldwell
+      party: Republican
+      contacts:
+        email: Roy.Caldwell@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 84: ROY CALDWELL (Republican) 3,815; TIA NELSON (Democrat) 2,222"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Roy.Caldwell@legmt.gov\",\"firstName\":\"Roy\" ... \"lastName\":\"Caldwell\" ... \"HOUSE DISTRICT 84\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "85"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 87d4dbce-a3de-4266-90ca-c42612345f5e
+      name: Kim Dailey
+      party: Republican
+      contacts:
+        email: Kim.Dailey@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 85: KIM DAILEY (Republican) 4,411; LAURA JACKSON (Democrat) 1,685"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Kim.Dailey@legmt.gov\",\"firstName\":\"Kim\" ... \"lastName\":\"Dailey\" ... \"HOUSE DISTRICT 85\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "86"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: aa752348-5ef1-4ff2-adef-779e750129bb
+      name: Wayne Rusk
+      party: Republican
+      contacts:
+        email: Wayne.Rusk@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 86: WAYNE RUSK (Republican) 3,314; ARCHIE THOMAS (Democrat) 2,210"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Wayne.Rusk@legmt.gov\",\"firstName\":\"Wayne\" ... \"lastName\":\"Rusk\" ... \"HOUSE DISTRICT 86\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "90"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 0db112e7-fa7a-4ce3-8c1d-43d88ed9650e
+      name: Jeff Stanek
+      party: Republican
+      contacts:
+        email: Jeff.Stanek@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 90: JEFF STANEK (Republican) 4,301"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Jeff.Stanek@legmt.gov\",\"firstName\":\"Jeff\" ... \"lastName\":\"Stanek\" ... \"HOUSE DISTRICT 90\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "92"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 5a74af49-95e8-4051-8d51-3169c6015378
+      name: Monica Tranel
+      party: Democratic
+      contacts:
+        email: Monica.Tranel@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 92: MONICA TRANEL (Democratic) 4,107"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Monica.Tranel@legmt.gov\",\"firstName\":\"Monica\" ... \"lastName\":\"Tranel\" ... \"HOUSE DISTRICT 92\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "93"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 0df94102-edee-4b48-aee7-d5163985481a
+      name: Ben Davis
+      party: Democratic
+      contacts:
+        email: Ben.Davis@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 93: BEN DAVIS (Democratic) 3,918; ROY HANDLEY (Republican) 1,836"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Ben.Davis@legmt.gov\",\"firstName\":\"Ben\" ... \"lastName\":\"Davis\" ... \"HOUSE DISTRICT 93\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "94"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 3ffad2c8-ce85-41a7-a798-662b38d87e30
+      name: Robin Kendall
+      party: Democratic
+      contacts:
+        email: Robin.Kendall@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=HOUSE&map=DIST
+        quote: "State House District 94: ROBIN KENDALL (Democratic) 4,104; GREG WOODWARD (Republican) 2,166"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Robin.Kendall@legmt.gov\",\"firstName\":\"Robin\" ... \"lastName\":\"Kendall\" ... \"HOUSE DISTRICT 94\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "1"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: ce731f49-51e1-46f1-8d9b-83ada28520cc
+      name: Steve Gunderson
+      party: Republican
+      contacts:
+        email: Steve.Gunderson@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=SENATE&map=DIST
+        quote: "State Senate District 1: STEVE GUNDERSON (Republican) 8,340; JONATHAN RUSSELL JAMESON (Democrat) 2,675"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Steve.Gunderson@legmt.gov\",\"firstName\":\"Steve\" ... \"lastName\":\"Gunderson\" ... \"SENATE DISTRICT 1\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "10"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: d561218f-082a-43dd-976f-13d7671afd91
+      name: Margaret Mitchell
+      party: Democratic
+      contacts:
+        email: Margaret.Mitchell@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=SENATE&map=DIST
+        quote: "State Senate District 10: MARGARET MITCHELL (Democratic) 3,703; JESSICA DYRDAHL (Republican) 2,832"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Margaret.Mitchell@legmt.gov\",\"firstName\":\"Margaret\" ... \"lastName\":\"Mitchell\" ... \"SENATE DISTRICT 10\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "11"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 01d8976a-5dc4-4e73-b9db-770ff58a89fc
+      name: Steven Galloway
+      party: Republican
+      contacts:
+        email: Steven.Galloway@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=SENATE&map=DIST
+        quote: "State Senate District 11: STEVEN GALLOWAY (Republican) 3,680; VALYNDA HOLLAND (Democrat) 3,087"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Steven.Galloway@legmt.gov\",\"firstName\":\"Steven\" ... \"lastName\":\"Galloway\" ... \"SENATE DISTRICT 11\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "19"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: e4ed2a2d-15f6-4c6b-b7bc-ffdfb557c217
+      name: Chris Rindal
+      party: Republican
+      contacts:
+        email: Chris.Rindal@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=SENATE&map=DIST
+        quote: "State Senate District 19: CHRIS RINDAL (Republican) 8,165; DEANNA J DAIGREPONT (Democrat) 2,160"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Chris.Rindal@legmt.gov\",\"firstName\":\"Chris\" ... \"lastName\":\"Rindal\" ... \"SENATE DISTRICT 19\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "31"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 9f55f57b-730b-4bb5-960d-100b5d17a814
+      name: Kathleen Williams
+      party: Democratic
+      contacts:
+        email: Kathleen.Williams@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=SENATE&map=DIST
+        quote: "State Senate District 31: KATHLEEN WILLIAMS (Democratic) 5,382; RICHARD AUNGIER (Republican) 2,337"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Kathleen.Williams@legmt.gov\",\"firstName\":\"Kathleen\" ... \"lastName\":\"Williams\" ... \"SENATE DISTRICT 31\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "41"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 77cc1095-ba17-4412-aa76-8b64694d1f69
+      name: Erin Farris-Olsen
+      party: Democratic
+      contacts:
+        email: Erin.FarrisOlsen@legmt.gov
+    sources:
+      - url: https://electionresults.mt.gov/resultsSW.aspx?type=SENATE&map=DIST
+        quote: "State Senate District 41: ERIN FARRIS-OLSEN (Democratic) 6,084; DRU KOESTER (Libertarian) 3,215"
+        read_on: 2026-12-31
+      - url: https://bearbeta.legmt.gov/legislators/v1/legislators?legislatureId=3
+        quote: "\"emailAddress\":\"Erin.FarrisOlsen@legmt.gov\",\"firstName\":\"Erin\" ... \"lastName\":\"Farris-Olsen\" ... \"SENATE DISTRICT 41\" ... \"ordinals\":\"70\",\"startDate\":\"2027-01-04\""
+        read_on: 2026-12-31

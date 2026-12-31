@@ -803,3 +803,549 @@ holders:
       - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Judicial_Summary.pdf
       - https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf
       - https://sos.wyo.gov/Elections/Docs/2026/2026_WY_General_Election_Candidates.csv
+
+openstates_overrides:
+  # Wyoming, both chambers, 2027-01-04. The Legislature's own 2027 member lists (62 representatives, 31 senators;
+  # the data behind https://wyoleg.gov/Legislators) were compared on 2026-12-31 with whom Open States would list
+  # on 2027-01-07 (openstates/people 62845fdc1032). 38 seats are fixed here, 30 House and 8 Senate. None would be
+  # empty: Open States gives no Wyoming member an end date, so in all 38 the departing member would keep showing.
+  # The lists are the new class, not last year's carried over: House 37 is Brian Costello (Steve Harshman becomes
+  # Superintendent) and Senate 23 is Abby Angelos (Eric Barlow becomes Governor). The Secretary of State's
+  # canvass could not be read again on 2026-12-31 (its robots.txt redirects), so a check against it is a hand
+  # check. since: Const. Art. 3, Sec. 5, quoted at the offices above. Bob Davis (House 47 to Senate 11) and Abby
+  # Angelos (House 3 to Senate 23) keep their Open States ids, as do three former members back in their old
+  # districts: Albert Sommers (House 20), Tony Niemiec (House 60) and R. J. Kost (Senate 19). The other 33 ids
+  # are new. Contacts: the legislative email on the same lists; addresses and phones there may be personal, so
+  # they are left out.
+  - office: state-house
+    district: "1"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: f716db6a-1ccf-4e1f-a7dd-1c2b595f3fcd
+      name: Troy Claycomb
+      party: Republican
+      contacts:
+        email: Troy.Claycomb@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Troy Claycomb\" ... \"party\": \"R\", \"district\": \"H01\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "3"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 8f8ab59a-1b97-458b-b197-79c6355c9329
+      name: Earl Collier
+      party: Republican
+      contacts:
+        email: Earl.Collier@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Earl Collier\" ... \"party\": \"R\", \"district\": \"H03\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "5"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 7b235944-22bb-491e-b831-dd2176f4f3b5
+      name: Joe Speckner
+      party: Republican
+      contacts:
+        email: Joe.Speckner@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Joe Speckner\" ... \"party\": \"R\", \"district\": \"H05\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "8"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 4c4fbfc9-a772-4bba-809f-3a66e34f7b22
+      name: Luke Reiner
+      party: Republican
+      contacts:
+        email: Luke.Reiner@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Luke Reiner\" ... \"party\": \"R\", \"district\": \"H08\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "9"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 4e75d427-72ad-460d-aba8-a904c0b7c220
+      name: Boyd Wiggam
+      party: Republican
+      contacts:
+        email: Boyd.Wiggam@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Boyd Wiggam\" ... \"party\": \"R\", \"district\": \"H09\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "11"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 80ce3cc5-af87-4bdf-82f2-fb2d934660bd
+      name: Britney Tennant
+      party: Democratic
+      contacts:
+        email: Britney.Tennant@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Britney Tennant\" ... \"party\": \"D\", \"district\": \"H11\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "17"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: ac97ce2b-f746-4731-8183-fe2ff38c46f2
+      name: Elizabeth Bingham
+      party: Republican
+      contacts:
+        email: Elizabeth.Bingham@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Elizabeth Bingham\" ... \"party\": \"R\", \"district\": \"H17\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "18"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 59b45c57-1d62-420b-b992-6688bb545ad4
+      name: Kenneth Roberts
+      party: Republican
+      contacts:
+        email: Kenneth.Roberts@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Kenneth Roberts\" ... \"party\": \"R\", \"district\": \"H18\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "19"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 9b10d952-e532-4cf2-9131-fc4c5fc84792
+      name: Chad Stephens
+      party: Republican
+      contacts:
+        email: Chad.Stephens@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Chad Stephens\" ... \"party\": \"R\", \"district\": \"H19\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "20"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: a0478325-589a-465b-af7d-1b255fd250c7
+      name: Albert Sommers
+      party: Republican
+      contacts:
+        email: Albert.Sommers@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Albert Sommers\" ... \"party\": \"R\", \"district\": \"H20\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "24"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: ecae911c-caef-4de7-8689-b860a88bd724
+      name: Quin Blair
+      party: Republican
+      contacts:
+        email: Quin.Blair@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Quin Blair\" ... \"party\": \"R\", \"district\": \"H24\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "25"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 55eefb79-51fa-4f1e-ad7b-592eea2595fe
+      name: John Wetzel
+      party: Republican
+      contacts:
+        email: John.Wetzel@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"John Wetzel\" ... \"party\": \"R\", \"district\": \"H25\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "28"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 1e99785d-cfeb-4534-ab11-7cec6d05b37a
+      name: Allen Hogg
+      party: Republican
+      contacts:
+        email: Allen.Hogg@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Allen Hogg\" ... \"party\": \"R\", \"district\": \"H28\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "29"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 9f35a67d-88ba-4026-b101-4c89e8356d19
+      name: Myca Sturtevant
+      party: Republican
+      contacts:
+        email: Myca.Sturtevant@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Myca Sturtevant\" ... \"party\": \"R\", \"district\": \"H29\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "30"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 0a54a6a9-8b45-42ad-9064-4c022bff0e93
+      name: Ryan Koltiska
+      party: Republican
+      contacts:
+        email: Ryan.Koltiska@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Ryan Koltiska\" ... \"party\": \"R\", \"district\": \"H30\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "31"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 79058859-610b-4934-8224-594ba3056981
+      name: Douglas Moore
+      party: Republican
+      contacts:
+        email: Douglas.Moore@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Douglas Moore\" ... \"party\": \"R\", \"district\": \"H31\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "35"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 39ecc6b2-5fdb-471e-bc31-cf78f9ddc653
+      name: Christopher Dresang
+      party: Republican
+      contacts:
+        email: Christopher.Dresang@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Christopher Dresang\" ... \"party\": \"R\", \"district\": \"H35\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "37"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 9a6197c7-a71d-4d30-920f-f8e16155a7d3
+      name: Brian Costello
+      party: Republican
+      contacts:
+        email: Brian.Costello@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Brian Costello\" ... \"party\": \"R\", \"district\": \"H37\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "38"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: bf70aff1-3f09-462c-8094-a6fc83db2073
+      name: Robert Hendry
+      party: Republican
+      contacts:
+        email: Robert.Hendry@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Robert Hendry\" ... \"party\": \"R\", \"district\": \"H38\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "41"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: bcc85011-bdce-466d-9ce6-1c35ccdc23be
+      name: Erin Edwards
+      party: Republican
+      contacts:
+        email: Erin.Edwards@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Erin Edwards\" ... \"party\": \"R\", \"district\": \"H41\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "43"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 378f67c4-403d-4436-90d8-4d10e019f378
+      name: Jessica Crowder
+      party: Republican
+      contacts:
+        email: Jessica.Crowder@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Jessica Crowder\" ... \"party\": \"R\", \"district\": \"H43\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "46"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 1615865a-f596-4703-8995-c08de9e9c240
+      name: Cam Wright
+      party: Republican
+      contacts:
+        email: Cam.Wright@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Cam Wright\" ... \"party\": \"R\", \"district\": \"H46\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "47"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 8931dc94-db0b-4682-b7f1-b62dc765e56a
+      name: Eamon O'Toole
+      party: Republican
+      contacts:
+        email: Eamon.Otoole@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Eamon O'Toole\" ... \"party\": \"R\", \"district\": \"H47\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "48"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: b433ed09-0fbc-421d-800e-a920ae4b56e6
+      name: Jim Wamsley
+      party: Republican
+      contacts:
+        email: James.Wamsley@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Jim Wamsley\" ... \"party\": \"R\", \"district\": \"H48\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "49"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 780a9f99-9756-4b4f-93af-9dd80810463b
+      name: David Walton
+      party: Republican
+      contacts:
+        email: David.Walton@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"David Walton\" ... \"party\": \"R\", \"district\": \"H49\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "50"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 9d85f233-3e0f-4bc9-8d87-68d7fec5759f
+      name: David Hill
+      party: Republican
+      contacts:
+        email: David.Hill@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"David Hill\" ... \"party\": \"R\", \"district\": \"H50\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "52"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 17a51f07-66b8-4d84-8fe9-e69890d15172
+      name: Ronda Boller
+      party: Republican
+      contacts:
+        email: Ronda.Boller@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Ronda Boller\" ... \"party\": \"R\", \"district\": \"H52\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "55"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: d96aab1c-fa17-40bd-bda8-eae320bfe078
+      name: Carl Manning
+      party: Republican
+      contacts:
+        email: Carl.Manning@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Carl Manning\" ... \"party\": \"R\", \"district\": \"H55\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "60"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 7be1f0fc-a31f-45b8-b686-fc580d3cb8bb
+      name: Tony Niemiec
+      party: Republican
+      contacts:
+        email: Tony.Niemiec@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Tony Niemiec\" ... \"party\": \"R\", \"district\": \"H60\""
+        read_on: 2026-12-31
+  - office: state-house
+    district: "61"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 7cd0539a-7943-4f61-a473-3e47d44ffe1c
+      name: Andrew Server
+      party: Republican
+      contacts:
+        email: Andrew.Server@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/H
+        quote: "\"name\": \"Andrew Server\" ... \"party\": \"R\", \"district\": \"H61\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "5"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 1c99d2ac-3604-4bc5-ae12-362f748410a4
+      name: Lauren Schoenfeld
+      party: Republican
+      contacts:
+        email: Lauren.Schoenfeld@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/S
+        quote: "\"name\": \"Lauren Schoenfeld\" ... \"party\": \"R\", \"district\": \"S05\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "7"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: d671d122-fcad-48f1-8ca0-ba4b1f2e12f8
+      name: Mark Rinne
+      party: Republican
+      contacts:
+        email: Mark.Rinne@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/S
+        quote: "\"name\": \"Mark Rinne\" ... \"party\": \"R\", \"district\": \"S07\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "11"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 8ddb8078-482c-4df5-983d-ece9e5825cc2
+      name: Bob Davis
+      party: Republican
+      contacts:
+        email: Bob.Davis@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/S
+        quote: "\"name\": \"Bob Davis\" ... \"party\": \"R\", \"district\": \"S11\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "19"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 5d69d54b-44ac-4d6d-9b17-de5bbddf5e9b
+      name: R. J. Kost
+      party: Republican
+      contacts:
+        email: RJ.Kost@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/S
+        quote: "\"name\": \"R. J. Kost\" ... \"party\": \"R\", \"district\": \"S19\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "21"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: f67626ca-37d2-4b2d-a8dd-c3d58b24e79f
+      name: Melissa Butcher
+      party: Republican
+      contacts:
+        email: Melissa.Butcher@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/S
+        quote: "\"name\": \"Melissa Butcher\" ... \"party\": \"R\", \"district\": \"S21\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "23"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 9995703e-90eb-4d20-a2f6-bfd9542102bd
+      name: Abby Angelos
+      party: Republican
+      contacts:
+        email: Abby.Angelos@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/S
+        quote: "\"name\": \"Abby Angelos\" ... \"party\": \"R\", \"district\": \"S23\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "27"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: a235270e-a2fb-4d35-92c8-06f21b0bc775
+      name: Kevin Helling
+      party: Republican
+      contacts:
+        email: Kevin.Helling@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/S
+        quote: "\"name\": \"Kevin Helling\" ... \"party\": \"R\", \"district\": \"S27\""
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "29"
+    kind: holder
+    since: 2027-01-04
+    person:
+      id: 54aa7ecd-0084-4e56-aae8-6291aaf2a39a
+      name: Lisa Engebretsen
+      party: Republican
+      contacts:
+        email: Lisa.Engebretsen@wyoleg.gov
+    sources:
+      - url: https://web.wyoleg.gov/LsoService/api/legislator/2027/S
+        quote: "\"name\": \"Lisa Engebretsen\" ... \"party\": \"R\", \"district\": \"S29\""
+        read_on: 2026-12-31

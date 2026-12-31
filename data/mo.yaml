@@ -786,8 +786,8 @@ openstates_overrides:
   # than" date: if she resigned before taking the post, the seat fell vacant earlier. She was still serving on
   # 2026-09-16 (Senate Journal, veto session: "O'Laughlin" present, https://www.senate.mo.gov/26info/Journals/VDay0109161-2.pdf,
   # read 2026-12-07). No resignation letter is published; the Senate has not met since (hand check). No until: the
-  # seat was on the 2026 ballot and the winner, who takes office when the General Assembly convenes (2027-01-06,
-  # computed from Art. III, Sec. 20), is unread, so the January pass replaces this row. The nine other official
+  # winner, Greg Sharpe (36,376 votes; results cited below), takes office when the General Assembly convenes
+  # (2027-01-06, computed from Art. III, Sec. 20). Open States lists him from that day, which ends this row by itself. The nine other official
   # vacancies (SD10; HD29, 95, 99, 110, 114, 149, 159, 160) already show no one in Open States, so they have none.
   - office: state-senate
     district: "18"
@@ -806,3 +806,1188 @@ openstates_overrides:
       - url: https://revisor.mo.gov/main/OneSection.aspx?section=III++++12&bid=31750&constit=y
         quote: "When any senator or representative accepts any office or employment under the United States, this state or any municipality thereof, his office shall thereby be vacated"
         read_on: 2026-12-07
+  # Missouri, Senate District 6: vacant until its new member takes office, but Open States still lists Mike
+  # Bernskoetter with no end date. The Senate's list still named him on 2026-12-07. since is a "no later than" date,
+  # the day the page was read; no reason or date is given there (hand check).
+  - office: state-senate
+    district: "6"
+    kind: vacant
+    since: 2026-12-31
+    until: 2027-01-06
+    sources:
+      - url: https://www.senate.mo.gov/senators/index
+        quote: "Vacant District 6"
+        read_on: 2026-12-31
+  # Missouri, both chambers, 2027-01-06. Every winner in the Secretary of State's results ("Official Results As
+  # announced by the Board of State Canvassers on December 04, 2026"; 163 House districts and the 17
+  # even-numbered Senate districts; Joe saved the page 2026-12-08, as the host refuses tools) was compared on
+  # 2026-12-31 with whom Open States would list on 2027-01-07 (openstates/people 62845fdc1032). 70 seats are
+  # fixed here, 64 House and 6 Senate. 27 would be empty, nine of them empty already (House 29, 95, 99, 110, 114,
+  # 149, 159, 160; Senate 10); in the other 43 Open States gives the departing member no end date, so that person
+  # would keep showing. Senate 8, 14, 16, 30 and 34 list both the departing member and the winner; DoPolitics
+  # shows the later starter, so they have no entry. All 163 House winners match the House's own 2027 roster in
+  # surname and party; names and Capitol phones of the 64 are as that roster prints them, without nicknames.
+  # House 127 goes from Ann Kelley to Brenden Kelley, two people with one surname. since: Const. Art. III, Sec.
+  # 20, quoted at the offices above. Four former members matched by name and party keep their Open States ids:
+  # Tony Lovasco (House 63), Chris Dinkins (House 144), Jeff Shawan (House 152) and Gina Mitten (Senate 4). The
+  # other 66 are new.
+  - office: state-house
+    district: "2"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: bd3d6bdd-54d8-49e3-9ae7-bce4e9f801b2
+      name: Phillip Fox
+      party: Republican
+      contacts:
+        phone: 573-751-4285
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 2: Phil Fox (Republican) 8,599; Casey Scott (Democratic) 2,636"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Fox, Phillip 002 R Galt 573-751-4285 235-BA"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "3"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 92939928-4725-49ac-b894-d23d540eceb1
+      name: Jeremy Mosley
+      party: Republican
+      contacts:
+        phone: 573-751-3647
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 3: P. Jeremy Mosley (Republican) 6,676; Corey Luebbering (Democratic) 3,415"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Mosley, Jeremy 003 R Pollock 573-751-3647 235-BB"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "4"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 664cd2a2-36e8-469b-b581-db1b3ba8926d
+      name: Keith Gudehus
+      party: Republican
+      contacts:
+        phone: 573-751-3644
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 4: Keith Gudehus (Republican) 8,241; Tristan Sutton (Democratic) 2,445"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Gudehus, Keith 004 R Edina 573-751-3644 236-B"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "5"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: ccac23ba-1462-4abe-bfc7-7e3e47170127
+      name: Roth McElvain
+      party: Republican
+      contacts:
+        phone: 573-751-3613
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 5: Roth Mcelvain (Republican) 8,931; John Paul Tomko (Democratic) 3,361"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "McElvain, Roth 005 R Palmyra 573-751-3613 201-CA"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "6"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 4d990491-2817-483b-a67c-e0b2f5932721
+      name: Kelly Gatts
+      party: Republican
+      contacts:
+        phone: 573-751-6566
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 6: Kelly Gatts (Republican) 7,200; Robert Johnson (Democratic) 3,063"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Gatts, Kelly 006 R Moberly 573-751-6566 409-B"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "7"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 21830bd8-1939-4224-a22a-eda7914f4fc8
+      name: Jeremy Clevenger
+      party: Republican
+      contacts:
+        phone: 573-751-2917
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 7: Jeremy Clevenger (Republican) 8,567; Adrian Cooper (Democratic) 3,378"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Clevenger, Jeremy 007 R Chillicothe 573-751-2917 406-A"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "10"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 49366e97-514f-43b7-ac88-936c7d86a737
+      name: Paul Gatewood
+      party: Republican
+      contacts:
+        phone: 573-751-9755
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 10: Paul Gatewood (Republican) 4,959; LaTonya T. Williams (Democratic) 4,109"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Gatewood, Paul 010 R St. Jospeh 573-751-9755 233-B"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "11"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: b6690a87-81d5-448d-b312-a1933fbbd3e8
+      name: Taylor Crouse
+      party: Republican
+      contacts:
+        phone: 573-751-3643
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 11: Taylor Crouse (Republican) 6,388; Luke Rae (Democratic) 5,037"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Crouse, Taylor 011 R St Joseph 573-751-3643 406-B"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "12"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: cea7fd35-9789-4ede-96ca-a2d57dbe57c0
+      name: Tracey Steele
+      party: Democratic
+      contacts:
+        phone: 573-751-9760
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 12: Tracey Steele (Democratic) 9,291; Jerry Hickey (Republican) 6,575"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Steele, Tracey 012 D Parkville 573-751-9760 109-I"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "13"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 9424be27-4285-4046-8cfd-8ef375e9649c
+      name: John Elliott
+      party: Republican
+      contacts:
+        phone: 573-751-6593
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 13: John Elliott (Republican) 9,643; Jacoby Wynkoop (Democratic) 6,428"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Elliott, John 013 R Smithville 573-751-6593 201-E"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "16"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: f90f4709-7284-42ef-92c6-c5cd3cdf00fe
+      name: Dan Kinate
+      party: Democratic
+      contacts:
+        phone: 573-751-9458
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 16: Dan Kinate (Democratic) 8,341; Chris Brown (Republican) 6,989"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Kinate, Dan 016 D Kansas City 573-751-9458 109-G"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "17"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: cc8e8be2-9772-42e8-bb02-7996e72e3e3e
+      name: Susan Hoisington
+      party: Democratic
+      contacts:
+        phone: 573-751-1218
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 17: Susan Hoisington (Democratic) 7,656; Bill Allen (Republican) 5,276"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Hoisington, Susan 017 D Kansas City 573-751-1218 109-H"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "20"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: e17e84bd-9226-4c19-a883-98fd272ec435
+      name: Jeff Spicer
+      party: Democratic
+      contacts:
+        phone: 573-751-3674
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 20: Jeff Spicer (Democratic) 6,162; Mike Steinmeyer (Republican) 5,826"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Spicer, Jeff 020 D Independence 573-751-3674 105-I"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "23"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: c2ed9501-5c42-4a46-afbc-59cc005997dd
+      name: Tony Van Trece
+      party: Democratic
+      contacts:
+        phone: 573-751-0538
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 23: Tony L. Van Trece (Democratic) 5,619"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Van Trece, Tony 023 D Kansas City 573-751-0538 101-G"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "24"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 70d11ac9-335b-4a91-a04e-b2402e86dba2
+      name: Kevin Garner
+      party: Democratic
+      contacts:
+        phone: 573-751-4485
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 24: Kevin Garner (Democratic) 13,281"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Garner, Kevin 024 D Kansas City 573-751-4485 101-J"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "29"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 51cf9d98-7ade-4393-93a0-35b5eb8bcb10
+      name: Tedi Rowland
+      party: Democratic
+      contacts:
+        phone: 573-751-3623
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 29: Tedi H. Rowland (Democratic) 8,085; Robert Bruette (Republican) 4,974"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Rowland, Tedi 029 D Independence 573-751-3623 105-G"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "30"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: c96adf9d-f325-4c81-b44f-f95e3b4a0f2c
+      name: Kevin Grover
+      party: Democratic
+      contacts:
+        phone: 573-751-0907
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 30: Kevin Grover (Democratic) 10,100; Jeff Martin (Republican) 7,531"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Grover, Kevin 030 D Lee's Summit 573-751-0907 101-H"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "31"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 7ec80840-1d62-4e97-bf83-a60f88cac02c
+      name: Justin Geiser
+      party: Democratic
+      contacts:
+        phone: 573-751-8636
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 31: Justin Geiser (Democratic) 7,709; Ron Fowler (Republican) 6,786"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Geiser, Justin 031 D Blue Springs 573-751-8636 115-J"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "32"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: ffe7a8bd-1a56-40e2-9087-d56e62394eda
+      name: Mike Todd
+      party: Republican
+      contacts:
+        phone: 573-751-8636
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 32: Michael Todd (Republican) 7,806; Jennifer Cassidy (Democratic) 5,888"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Todd, Mike 032 R Grain Valley 573-751-8636 234"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "35"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: abe92e38-3890-42be-b32b-c65b80290337
+      name: Michael Scott
+      party: Democratic
+      contacts:
+        phone: 573-751-1459
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 35: Michael Scott (Democratic) 11,035; Jacquie Aziere Stenger (Republican) 6,759"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Scott, Michael 035 D Lee's Summit 573-751-1459 116-3"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "37"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 1055f3e2-8dde-4a80-a666-5374aa280c1c
+      name: Karissa Varga
+      party: Democratic
+      contacts:
+        phone: 573-751-0238
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 37: Karissa Marie Varga (Democratic) 9,041"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Varga, Karissa 037 D Kansas City 573-751-0238 102-BA"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "43"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 2ed0cf1e-bf17-42f3-bb25-139d4b658425
+      name: Brendan Webber
+      party: Republican
+      contacts:
+        phone: 573-751-3649
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 43: Brendan Webber (Republican) 7,549; Rich Gold (Democratic) 3,018"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Webber, Brendan 043 R Mexico 573-751-3649 203-A"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "51"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 9f2c61cc-ef46-4a7b-8ba6-1ae04dadcd4b
+      name: Stephanie Gooden
+      party: Republican
+      contacts:
+        phone: 573-751-2204
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 51: Stephanie Gooden (Republican) 7,220; Ron Fauss (Democratic) 3,811"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Gooden, Stephanie 051 R Marshall 573-751-2204 203-B"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "52"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 102eb20e-02da-4c96-b076-aa713e985fcc
+      name: Israel Baeza
+      party: Republican
+      contacts:
+        phone: 573-751-9774
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 52: Israel Baeza (Republican) 6,049; Rene Vance (Democratic) 3,424"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Baeza, Israel 052 R Sedalia 573-751-9774 410-B"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "56"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 21732ee8-1fd2-4071-a0c0-91a930b5d8f9
+      name: Staci Czar
+      party: Democratic
+      contacts:
+        phone: 573-751-2175
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 56: Staci Czar (Democratic) 6,965; Steve Baker (Republican) 6,251"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Czar, Staci 056 D Belton 573-751-2175 135-BC"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "57"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 00319dd8-36be-4358-be5e-3c1df463700a
+      name: Matt Sergent
+      party: Republican
+      contacts:
+        phone: 573-751-3971
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 57: Matt Sergent (Republican) 9,032; Michael D. Walbom (Democratic) 3,336"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Sergent, Matt 057 R Knob Noster 573-751-3971 404-B"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "59"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 775e2cc0-fce9-4d7e-b70d-a1421e8ed460
+      name: Carrie Tergin
+      party: Republican
+      contacts:
+        phone: 573-751-0665
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 59: Carrie Tergin (Republican) 10,467; Becky Kroll (Democratic) 5,297"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Tergin, Carrie 059 R Jefferson City 573-751-0665 201-B"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "60"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 5ab573bb-1c63-45fb-a956-93824242b1d9
+      name: Suzanne Luther
+      party: Democratic
+      contacts:
+        phone: 573-751-2412
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 60: Suzanne Luther (Democratic) 6,343; Shane Kampeter (Republican) 6,143"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Luther, Suzanne 060 D Jefferson City 573-751-2412 116-2"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "63"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: bbbb08a2-3f5c-4f55-ae94-605465b61130
+      name: Tony Lovasco
+      party: Republican
+      contacts:
+        phone: 573-751-1460
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 63: Tony Lovasco (Republican) 6,987; Donald R Looney Jr (Democratic) 6,036"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Lovasco, Tony 063 R Wentzville 573-751-1460 413-B"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "71"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 01ee7347-d46d-4166-adef-e3308347b1a3
+      name: Nicole Greer
+      party: Democratic
+      contacts:
+        phone: 573-751-4183
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 71: Nicole Greer (Democratic) 12,724"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Greer, Nicole 071 D Creve Coeur 573-751-4183 116-A2"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "72"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 2289ad7b-d601-4e91-a541-5d67e7cc8880
+      name: Patrick Wroblewski
+      party: Democratic
+      contacts:
+        phone: 573-751-1832
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 72: Patrick James Wroblewski (Democratic) 7,808; Jeffrey Jacks (Republican) 2,727"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Wroblewski, Patrick 072 D St. Louis 573-751-1832 103-BA"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "73"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: c5908dc5-4f5b-4fa3-af9f-467a1b4e254a
+      name: Kennedy Moore
+      party: Democratic
+      contacts:
+        phone: 573-751-0855
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 73: Kennedy Moore (Democratic) 7,424; Joy Denise Dabney (Libertarian) 1,065"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Moore, Kennedy 073 D Ferguson 573-751-0855 116-A1"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "79"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 580d63df-a220-414c-abfc-9c4f46e24b11
+      name: Rachel D'Souza
+      party: Democratic
+      contacts:
+        phone: 573-751-6800
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 79: Rachel D'Souza (Democratic) 8,955; Mike Hebron (Republican) 608"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "D'Souza, Rachel 079 D St. Louis 573-751-6800 105-F"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "81"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: d7e1b33c-160c-4fdb-8790-678644117a96
+      name: Jimmy Lappe
+      party: Democratic
+      contacts:
+        phone: 573-751-0438
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 81: James (Jimmy) Lappe (Democratic) 9,025"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Lappe, Jimmy 081 D St. Louis 573-751-0438 135-AB"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "94"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 8f43e027-fd78-461a-8f70-0584f04bd4d4
+      name: Cathy Summers
+      party: Democratic
+      contacts:
+        phone: 573-751-3719
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 94: Cathy A Summers (Democratic) 7,691; Maryellen Murphy (Republican) 6,520"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Summers, Cathy \"Cat\" 094 D St. Louis 573-751-3719 103-BB"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "95"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 06c1a857-6794-473a-8aad-a4b2d2b372af
+      name: Bob Mahacek
+      party: Republican
+      contacts:
+        phone: 573-751-3762
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 95: Bob Mahacek (Republican) 8,716; Meredith Sumenek (Democratic) 8,216"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Mahacek, Bob 095 R St. Louis 573-751-3762 118-CA"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "96"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 4ba6606b-136b-4193-b00f-9659cd7ae09b
+      name: Matt Vitale
+      party: Democratic
+      contacts:
+        phone: 573-751-2150
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 96: Matt Vitale (Democratic) 9,825; Brad Christ (Republican) 8,368"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Vitale, Matt 096 D St. Louis 573-751-2150 109-D"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "97"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 4b4b7aed-ba7d-4e41-b797-2ab4a8591ae8
+      name: David Robertson
+      party: Republican
+      contacts:
+        phone: 573-751-3751
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 97: David Robertson (Republican) 6,501; Dan Schaefer (Democratic) 5,625"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Robertson, David 097 R High Ridge 573-751-3751 110-A"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "99"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 16cc769a-fe9e-4f0e-bf10-3519422f7722
+      name: Tori Schafer
+      party: Democratic
+      contacts:
+        phone: 573-751-3859
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 99: Tori Schafer (Democratic) 11,548"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Schafer, Tori 099 D Clayton 573-751-3859 105-H"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "100"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 43046236-2e98-4265-97a9-1bdc9d338c22
+      name: Mary Ann Perkins
+      party: Democratic
+      contacts:
+        phone: 573-751-9765
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 100: Mary Ann Perkins (Democratic) 9,782; Philip Oehlerking (Republican) 7,165"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Perkins, Mary Ann 100 D Ballwin 573-751-9765 115-I"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "101"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 15e26a12-e3c0-499b-b499-4ee9629dacb9
+      name: Paul Lentz
+      party: Democratic
+      contacts:
+        phone: 573-751-1247
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 101: Paul Lentz (Democratic) 9,553; Ben Keathley (Republican) 8,876"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Lentz, Paul 101 D Chesterfield 573-751-1247 105-J"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "104"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 26106172-4a01-49be-b52c-1ec6dcb6671c
+      name: Tara Murray
+      party: Democratic
+      contacts:
+        phone: 573-751-2250
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 104: Tara Murray (Democratic) 8,605; Terri Violet (Republican) 6,995"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Murray, Tara 104 D St. Peters 573-751-2250 115-G"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "105"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 69d769d3-baa2-4f27-9fd3-3ba07ab19179
+      name: Cat Clayton
+      party: Democratic
+      contacts:
+        phone: 573-751-2949
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 105: Cat Clayton (Democratic) 6,643; Colin Wellenkamp (Republican) 5,305"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Clayton, Cat 105 D St. Charles 573-751-2949 115-F"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "106"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 3772635f-4fec-45ec-8a79-ba0c2d22ae49
+      name: Jewel Kelly
+      party: Democratic
+      contacts:
+        phone: 573-751-1452
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 106: Jewel Kelly (Democratic) 8,762; Travis Wilson (Republican) 6,977"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Kelly, Jewel 106 D St. Charles 573-751-1452 105-E"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "110"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 68bd2cc7-6c8e-4505-838f-103bdfd179f5
+      name: Niles Stephens
+      party: Republican
+      contacts:
+        phone: 573-751-0562
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 110: Niles Stephens (Republican) 9,314; Claire Heinrich (Democratic) 8,917"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Stephens, Niles 110 R Wildwood 573-751-0562 114-A"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "112"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 58e95830-eabe-4616-921a-21ab0499e523
+      name: Ed Callahan
+      party: Republican
+      contacts:
+        phone: 573-751-3607
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 112: Ed Callahan (Republican) 7,961; Dave Rekosh (Democratic) 5,568"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Callahan, Ed 112 R Imperial 573-751-3607 118-CB"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "114"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: af6ce9b3-47ac-455a-8ac7-e25db57d3fce
+      name: Ann Moloney
+      party: Republican
+      contacts:
+        phone: 573-751-4451
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 114: Ann Moloney (Republican) 7,229; Jessie Shepherd (Democratic) 5,180"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Moloney, Ann 114 R Barnhart 573-751-4451 200-BC"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "116"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 40133207-5d83-42ca-8d28-b3312726bdbc
+      name: Jason Green
+      party: Republican
+      contacts:
+        phone: 573-751-3455
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 116: Jason Green (Republican) 6,131; Whitney Wisker-Brooks (Democratic) 3,562"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Green, Jason 116 R Fredericktown 573-751-3455 114-C"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "118"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 0caef318-a1e2-42e2-adcd-d4a8b7102d80
+      name: Amy DeClue
+      party: Republican
+      contacts:
+        phone: 573-751-2398
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 118: Amy DeClue (Republican) 8,391; Sarah Rachel Puckett (Democratic) 3,484"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "DeClue, Amy 118 R Sullivan 573-751-2398 118-CC"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "121"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: e372ddf3-1e0e-4af8-b764-7b935389036a
+      name: Keith Pritchard
+      party: Republican
+      contacts:
+        phone: 573-751-3834
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 121: Keith Pritchard (Republican) 2,927; Miguel Arellanes (Democratic) 1,863"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Pritchard, Keith 121 R Wayneville 573-751-3834 411-A"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "124"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 02db4a79-6875-4dec-89d4-44ecd5885ac6
+      name: Kevin Onstott
+      party: Republican
+      contacts:
+        phone: 573-751-3604
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 124: Kevin Onstott (Republican) 8,874; Tara Hallmark (Democratic) 2,701"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Onstott, Kevin 124 R Iberia 573-751-3604 201-G"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "127"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 52abbe36-0013-4d52-8446-d4a9bf03c566
+      name: Brenden Kelley
+      party: Republican
+      contacts:
+        phone: 573-751-2165
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 127: Brenden J. Kelley (Republican) 9,127; Marvin Manring (Democratic) 2,129"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Kelley, Brenden 127 R Lamar 573-751-2165 203-C"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "129"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 303f462f-7d35-4eb6-bb46-e9e6bd7947a4
+      name: Will Worsham
+      party: Republican
+      contacts:
+        phone: 573-751-1167
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 129: Will Worsham (Republican) 8,950; John Gray (Democratic) 3,976"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Worsham, Will 129 R ROGERSVILLE 573-751-1167 235"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "133"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 77706d5c-7c3a-4dd5-9310-3259d3c7c269
+      name: Katelyn Zach
+      party: Democratic
+      contacts:
+        phone: 573-751-0136
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 133: Katelyn Zach (Democratic) 5,720; Jerry Angelo (Republican) 3,648"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Zach, Katelyn 133 D Springfield 573-751-0136 101-F"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "135"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: d70583cc-eb1f-4f7d-b2b8-128b67f851a2
+      name: John Chiles
+      party: Democratic
+      contacts:
+        phone: 573-751-9809
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 135: John Michael (Johnny) Chiles (Democratic) 7,346; Michael Hasty (Republican) 4,207"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Chiles, John 135 D Springfield 573-751-9809 109-E"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "142"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: dfa18db3-a7b2-488f-9b30-e4c9476f11e3
+      name: Jeff Brown
+      party: Republican
+      contacts:
+        phone: 573-751-1490
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 142: Jeff Brown (Republican) 8,318; Josh Ray (Democratic) 2,643"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Brown, Jeff 142 R Lebanon 573-751-1490 410-A"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "144"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 34829e4c-4db2-48e5-bf60-c8011ba802ba
+      name: Chris Dinkins
+      party: Republican
+      contacts:
+        phone: 573-751-2112
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 144: Chris Dodson Dinkins (Republican) 8,473; Andrew J Eye (Democratic) 3,097"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Dinkins, Chris 144 R Lesterville 573-751-2112 303-B"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "146"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: b4b6b0a0-00da-424f-a995-2651b592d827
+      name: Lucas Green
+      party: Republican
+      contacts:
+        phone: 573-751-6662
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 146: Lucas Green (Republican) 10,126; Mary Harriet Talbut (Democratic) 3,962"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Green, Lucas 146 R Jackson 573-751-6662 305-B"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "149"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 36160cfb-65a3-40a8-852f-ea2cf5053fe3
+      name: Scott Crumpecker
+      party: Republican
+      contacts:
+        phone: 573-751-4085
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 149: Scott Crumpecker (Republican) 5,621; John Armbruster (Democratic) 2,690"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Crumpecker, Scott 149 R Sikeston 573-751-4085 114-B"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "152"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: eef2ee8a-06ef-4012-991c-1075e264ecd4
+      name: Jeff Shawan
+      party: Republican
+      contacts:
+        phone: 573-751-4039
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 152: Jeff Shawan (Republican) 6,302; Corretta Bishop (Democratic) 2,427"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Shawan, Jeff 152 R Poplar Bluff 573-751-4039 412-C"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "159"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 120f1493-5379-4833-9b9f-975a8352b4db
+      name: Joel Mace
+      party: Republican
+      contacts:
+        phone: 573-751-9801
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 159: Joel Mace (Republican) 9,353"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Mace, Joel 159 R Goodman 573-751-9801 405-A"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "160"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 1a707beb-b4cf-4e97-90b7-6c3890094597
+      name: Cheryle Perkins
+      party: Republican
+      contacts:
+        phone: 573-751-9781
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 160: Cheryle Perkins (Republican) 8,783; Angela Thomas (Democratic) 3,415"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Perkins, Cheryle 160 R Neosho 573-751-9781 400"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "161"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 254efa37-898f-4b7f-b2ea-f01b15f6490f
+      name: Louise Secker
+      party: Republican
+      contacts:
+        phone: 573-751-3791
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 161: Louise Secker (Republican) 4,585; Aaron Joseph Metzger (Democratic) 3,951"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Secker, Louise 161 R Joplin 573-751-3791 201-C"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "162"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: be69b3c5-ac34-4998-a47f-ed2e9a5839a2
+      name: Roger Koch
+      party: Republican
+      contacts:
+        phone: 573-751-7082
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State House District 162: Roger Koch (Republican) 8,752"
+        read_on: 2026-12-08
+      - url: https://house.mo.gov/MemberGridCluster.aspx
+        quote: "Koch, Roger 162 R Carl Junction 573-751-7082 201-A"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "4"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 3f529d4b-d116-43c5-9126-f78cf8f065d2
+      name: Gina Mitten
+      party: Democratic
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State Senate District 4: Gina Mitten (Democratic) 61,773"
+        read_on: 2026-12-08
+  - office: state-senate
+    district: "6"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: c6612f30-4a76-431b-a049-9d82ff8ecaa8
+      name: Jake Vogel
+      party: Republican
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State Senate District 6: Jake Vogel (Republican) 43,776; J. Don Salcedo (Democratic) 19,842"
+        read_on: 2026-12-08
+  - office: state-senate
+    district: "10"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: e4b4e21a-21a8-440d-80e3-88fc14979685
+      name: Mike Deering
+      party: Republican
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State Senate District 10: Mike Deering (Republican) 39,013; John Wells (Democratic) 21,188"
+        read_on: 2026-12-08
+  - office: state-senate
+    district: "20"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: be26cbe9-6d7f-4d88-a314-940d24939192
+      name: Lori Rook
+      party: Republican
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State Senate District 20: Lori Rook (Republican) 45,596; Sean Falconer (Democratic) 22,085"
+        read_on: 2026-12-08
+  - office: state-senate
+    district: "22"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 2f00f49a-c532-4b4f-a845-6958488fb690
+      name: Jim Avery
+      party: Republican
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State Senate District 22: Jim Avery (Republican) 35,620; Jeff Abney (Democratic) 26,207"
+        read_on: 2026-12-08
+  - office: state-senate
+    district: "28"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: a46f42a0-bea9-4c2b-9bac-50468ce894c7
+      name: Sam Alexander
+      party: Republican
+    sources:
+      - url: https://enr.sos.mo.gov/default.aspx
+        quote: "State Senate District 28: Sam Alexander (Republican) 41,697; Mike McCaffree (Democratic) 16,748"
+        read_on: 2026-12-08
