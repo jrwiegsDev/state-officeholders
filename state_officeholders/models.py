@@ -394,9 +394,11 @@ class OpenStatesOverride(Strict):
     """A legislature seat where Open States lags or is wrong, fixed for a time.
 
     DoPolitics applies it on top of Open States: in force from since up to,
-    not including, until, it replaces every Open States role in the seat. A
-    vacant seat shows as vacant; a holder seat shows the person named. A
-    person who left one seat for another needs an override in each seat.
+    not including, until, it replaces every Open States role in the seat. In
+    a district with several seats it replaces only the role of the person in
+    replaces, so the district's other members stay. A vacant seat shows as
+    vacant; a holder seat shows the person named. A person who left one seat
+    for another needs an override in each seat.
     """
 
     # An office here whose holders come from Open States.
@@ -410,6 +412,9 @@ class OpenStatesOverride(Strict):
     until: date | None = None
     # The person, for a holder override only.
     person: OverridePerson | None = None
+    # The Open States uuid (from their file name) of the member whose seat this
+    # is about. Needed where the district has several seats, and only there.
+    replaces: UUID | None = None
     sources: list[Quote] = Field(min_length=1)
 
     @model_validator(mode="after")
@@ -420,6 +425,8 @@ class OpenStatesOverride(Strict):
             raise ValueError(f"override {where}: a holder override needs a person")
         if self.kind is OverrideKind.VACANT and self.person is not None:
             raise ValueError(f"override {where}: a vacant seat names no person")
+        if self.person is not None and self.replaces == self.person.id:
+            raise ValueError(f"override {where}: {self.person.name} replaces themself")
         if self.until is not None and self.until <= self.since:
             raise ValueError(f"override {where}: until must come after since")
         return self
@@ -919,9 +926,9 @@ class StateFile(Strict):
         """Check that overrides fix Open States legislature seats, never two at once."""
         offices = {office.slug: office for office in self.offices}
         holder_names = {holder.id: holder.name for holder in self.holders}
-        by_seat: defaultdict[tuple[str, str], list[OpenStatesOverride]] = defaultdict(
-            list
-        )
+        # In a district with several seats, the member replaced marks the seat.
+        by_seat: defaultdict[tuple[str, str, UUID | None], list[OpenStatesOverride]]
+        by_seat = defaultdict(list)
         by_person: defaultdict[UUID, list[OpenStatesOverride]] = defaultdict(list)
         for override in self.openstates_overrides:
             where = f"override {override.office} district {override.district}"
@@ -934,6 +941,16 @@ class StateFile(Strict):
                 )
             if office.category is not Category.LEGISLATURE:
                 raise ValueError(f"{where}: only legislature seats take overrides")
+            seats = office.seats_by_district.get(override.district, office.seats)
+            if seats > 1 and override.replaces is None:
+                raise ValueError(
+                    f"{where}: the district has {seats} seats, so give replaces,"
+                    " the member whose seat this is"
+                )
+            if seats == 1 and override.replaces is not None:
+                raise ValueError(
+                    f"{where}: the district has one seat, so leave replaces out"
+                )
             person = override.person
             if person is not None:
                 if person.party is not None and office.ballot is Ballot.NONPARTISAN:
@@ -944,9 +961,10 @@ class StateFile(Strict):
                         f"{where}: {person.name} shares an id with {named}"
                     )
                 by_person[person.id].append(override)
-            by_seat[(override.office, override.district)].append(override)
+            seat = (override.office, override.district, override.replaces)
+            by_seat[seat].append(override)
 
-        for (slug, district), overrides in by_seat.items():
+        for (slug, district, _), overrides in by_seat.items():
             day = first_overlap(overrides)
             if day is not None:
                 raise ValueError(
