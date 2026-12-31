@@ -314,7 +314,7 @@ offices:
   # Philadelphia, which fits even-numbered seats in 2026. Titled as the
   # ballot titles it.
   #
-  # Holders from Open States, although it does not list the 2026 class yet:
+  # Holders from Open States. On 2026-12-04 it did not list the 2026 class:
   # its Pennsylvania legislators were last updated 2026-11-05 ("People
   # legislators update pa 2026-11-05-00-33", commit 81ef38c,
   # https://github.com/openstates/people/tree/main/data/pa/legislature),
@@ -322,9 +322,9 @@ offices:
   # terms likely began 2026-12-01 (lead: Art. II, Sec. 2 starts terms "on the first day of
   # December next after their election"; the constitution was not readable,
   # and Open States' role dates fit it: 57 roles start 2022-12-01, 20 start
-  # 2024-12-01). If Open States has not listed the 2026 class by about
-  # 2026-12-15, both chambers turn curated, as for New Hampshire (Joe,
-  # 2026-12-04; research/manual-checks.md). Open States writes the districts
+  # 2024-12-01). It has since listed the 2026 class in both chambers (checked
+  # 2026-12-31; 5 new senators from 2026-12-01), so neither turns curated
+  # (Joe's rule, 2026-12-04; research/manual-checks.md). Open States writes the districts
   # "1" to "50", plain numbers, so no district_names are needed.
   - slug: state-senate
     title: Senator in the General Assembly
@@ -348,9 +348,9 @@ offices:
   # the General Assembly Representative in the General Assembly", 2026
   # calendar, PDF page 20). Titled as the ballot titles it.
   #
-  # Holders from Open States, which does not list the 2026 class yet (last
-  # updated 2026-11-05; see the Senate). The new members' terms likely began
-  # 2026-12-01 (lead, as for the Senate). Open States writes the districts
+  # Holders from Open States, which lists the 2026 class from 2026-12-01 (24
+  # new members; checked 2026-12-31: all 114 Democrats match the House
+  # Democrats' own list, https://www.pahouse.com/Members/Alphabetical). Open States writes the districts
   # "1" to "203", plain numbers, so no district_names are needed.
   - slug: state-house
     title: Representative in the General Assembly

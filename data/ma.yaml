@@ -975,3 +975,252 @@ district_names:
       codes: ["159"]
     - name: "19th Worcester"
       codes: ["160"]
+
+openstates_overrides:
+  # Massachusetts, both chambers, 2027-01-06. Every winner in the Secretary of the Commonwealth's results
+  # database, PD43+, for the general election of 2026-11-03 (160 House and 40 Senate districts; two special
+  # elections for unexpired terms left out) was compared on 2026-12-31 with whom Open States would list on
+  # 2027-01-07 (openstates/people 62845fdc1032). 20 seats are fixed here, 19 House and 1 Senate. Nine would be
+  # empty, three of them empty already (1st Franklin, 16th and 17th Middlesex); in the other 11 Open States gives
+  # the departing member no end date, so that person would keep showing. since: Amendments Art. LXXXII, Sec. 1,
+  # quoted at the offices above. Names as the database prints them. All 20 ids are new.
+  - office: state-house
+    district: "13th Middlesex"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: b2371a97-36da-4fa2-b5ac-d91b4fc968ab
+      name: Ravi Simon
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 13th Middlesex: Ravi Simon (Democratic) 17,130"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "16th Essex"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: a886250d-af02-4b08-b5bf-f287a92bcae0
+      name: Celina A. Reyes
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 16th Essex: Celina A. Reyes (Democratic) 6,322"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "16th Middlesex"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 249a153c-b2ab-437c-b38f-fe0f14925d3c
+      name: Lorena G. Betts
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 16th Middlesex: Lorena G. Betts (Democratic) 8,448; Karla J. Miller (Republican) 3,911"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "17th Middlesex"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 8f3130e1-ca00-46ec-aec3-fd194df3750d
+      name: John Drinkwater
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 17th Middlesex: John Drinkwater (Democratic) 8,645"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "18th Essex"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 642e05e7-3813-4c79-b2a6-5ed1ecc43f8f
+      name: Connor A. Murray
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 18th Essex: Connor A. Murray (Democratic) 12,339; Christopher C. Shepley (Republican) 7,495"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "1st Barnstable"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 77d570f3-ea78-4af4-88bc-e31310b41d13
+      name: Christopher Lambton
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 1st Barnstable: Christopher Lambton (Democratic) 15,295; Joe B. Glynn (Gulf War Veteran) 6,876"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "1st Franklin"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 489c7926-6937-4aa2-85d0-cda6732d962b
+      name: Lora L. Wondolowski
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 1st Franklin: Lora L. Wondolowski (Democratic) 15,476; Amy E. Lavallee (Unenrolled) 5,008"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "1st Worcester"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: c392fa41-127a-4c16-8583-9a5b6f58f002
+      name: Krista Suzanne Ferrante
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 1st Worcester: Krista Suzanne Ferrante (Democratic) 12,363; Stephanie R. Mulroy (Republican) 10,842"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "20th Middlesex"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 53e719ba-2ecf-4c58-bf29-a1e565035b22
+      name: Joseph Markey
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 20th Middlesex: Joseph Markey (Democratic) 12,121; Trevor David Currier (Republican) 9,650"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "22nd Middlesex"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 5db57e4a-a212-4369-84e4-1b0a69ba21a6
+      name: Daniel Ronald Darris-O'Connor
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 22nd Middlesex: Daniel Ronald Darris-O'Connor (Democratic) 9,260; Marc T. Lombardo (Republican) 8,737"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "27th Middlesex"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 0f82fbec-a976-455b-a906-fa8e99d34a03
+      name: Ben Ewen-Campen
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 27th Middlesex: Ben Ewen-Campen (Democratic) 18,095"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "2nd Plymouth"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 50d47c44-0cbe-4b81-8803-2cb2370ecccc
+      name: Sarah G. Hewins
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 2nd Plymouth: Sarah G. Hewins (Democratic) 9,359; John Robert Gaskey (Republican) 9,302"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "2nd Worcester"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 55b781f6-3b7c-4795-8f35-e381e3098ae7
+      name: Michael Joseph Nicholson
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 2nd Worcester: Michael Joseph Nicholson (Democratic) 8,611; John D. Reilly, Jr (Unenrolled) 6,623"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "32nd Middlesex"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 5a73343f-79fe-44a7-a048-b10ffb146a6e
+      name: Leila Bhatti Migliorelli
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 32nd Middlesex: Leila Bhatti Migliorelli (Democratic) 15,586"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "34th Middlesex"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: ea6fb9d9-7fda-4ee5-9e53-599d7cb4cabb
+      name: Will Mbah
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 34th Middlesex: Will Mbah (Democratic) 13,144"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "3rd Barnstable"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 06260e18-e620-4f7a-92ce-83ff2c1a30da
+      name: Jack Peter Richardson
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 3rd Barnstable: Jack Peter Richardson (Democratic) 12,540; David T. Vieira (Republican) 11,667"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "6th Norfolk"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: b0774730-a8e0-468c-aeff-5c7a87a2d3b2
+      name: Lisa R. Lopez
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 6th Norfolk: Lisa R. Lopez (Democratic) 12,680"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "8th Bristol"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 52ff4fc7-e8f8-4133-b652-461d1c527753
+      name: Jesse W. St. Gelais
+      party: Republican
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 8th Bristol: Jesse W. St. Gelais (Republican) 9,077; Steven J. Ouellette (Democratic) 8,719"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "9th Bristol"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 7e1cb07b-ae5a-4921-8b1b-a527700d2762
+      name: Edward M. Pacheco
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:8/stage:General
+        quote: "State House, 9th Bristol: Edward M. Pacheco (Democratic) 9,790; Chester M. Tam (Republican) 7,578"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "Norfolk and Suffolk"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 43f491a5-1deb-44e4-9520-bcf1d0923821
+      name: Persis S. Yu
+      party: Democratic
+    sources:
+      - url: https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:9/stage:General
+        quote: "State Senate, Norfolk and Suffolk: Persis S. Yu (Democratic) 56,646"
+        read_on: 2026-12-31
