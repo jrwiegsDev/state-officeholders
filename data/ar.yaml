@@ -325,23 +325,32 @@ holders:
   #
   # 2026: Positions 3 and 6 were up (handbook: "Two (2) positions are up for
   # election in 2026. Supreme CourtJustice Position 3 Supreme Court Justice
-  # Position 6"). No winner is listed for either: no certified result has
-  # been read, and uncertified winners stay in comments (the 2026-12-04
-  # rule). Follow-up: add both winners from 2027-01-01 once an official page
-  # states them.
-  # - Position 3: contested 2026-03-03 between John Adams and Nick Bronni.
-  #   The only official count read is Pulaski County's: "State Supreme Court
-  #   Associate Justice Position 3 ... 62.59% John Adams 37,006 ... 37.41%
-  #   Arkansas Supreme Court Justice Nick Bronni 22,119" (OFFICIAL SUMMARY
-  #   RESULTS, report dated 03/13/2026,
+  # Position 6").
+  # - Position 3: Nicholas Bronni beat John Adams on 2026-03-03, 217,332
+  #   (54.71%) to 179,940 (45.29%), all 75 counties and 2,897 of 2,897
+  #   precincts. The count is the state's official results file for the "2026
+  #   Preferential Primary" ("IsOfficial": true,
+  #   https://arkansas.tally-enr.com/, closed to tools; saved by Joe
+  #   2026-12-29). That file has ids but no names. The race is the only one in
+  #   it whose Pulaski County votes, 37,006 and 22,119, equal the county's own
+  #   named count: "State Supreme Court Associate Justice Position 3 ... 62.59%
+  #   John Adams 37,006 ... 37.41% Arkansas Supreme Court Justice Nick Bronni
+  #   22,119" (OFFICIAL SUMMARY RESULTS, report dated 03/13/2026,
   #   https://votepulaskiar.gov/wp-content/uploads/Official-Primary-Summary-Results-1.pdf).
-  #   The statewide count and its certification are on
-  #   https://arkansas.tally-enr.com/, closed to tools (robots.txt HTTP 403).
-  #   UNCERTIFIED here (hand check).
-  # - Position 6: on the 2026 ballot per the handbook, but on neither of
-  #   Pulaski County's ballots (March 3, November 3), so it was probably won
-  #   unopposed. Winner UNKNOWN: the candidate list (candidates.arkansas.gov)
-  #   loads its data from a path robots.txt disallows (hand check).
+  #   It is also the file's only statewide nonpartisan race.
+  # - Position 6: Cody Hiland won it unopposed, but no one is listed from
+  #   2027-01-01. His Senate questionnaire: "I subsequently ran unopposed
+  #   for Position 6 on March 3, 2026. I am currently finishing out my
+  #   reappointed term for Position 3, which will conclude on December 31, 2026.
+  #   If I am not confirmed to the United States Court of Appeals for the Eighth
+  #   Circuit, I will be sworn in to Position 6 on January 1, 2027, for a
+  #   shortened term of 4 years."
+  #   (https://www.judiciary.senate.gov/imo/media/doc/hiland_sjq1.pdf). He was
+  #   confirmed: "Confirmed by the Senate on December 15, 2026. Commission not
+  #   yet issued." (https://www.fjc.gov/history/judges/hiland-james-cody, read
+  #   2026-12-29). So Position 6 is treated as open until the court's Justices
+  #   page or the Governor names someone (Joe, 2026-12-29; check from
+  #   2027-01-02).
   # - No Supreme Court runoff: the official statewide results for November 3,
   #   2026 (see the top) list none.
 
@@ -398,10 +407,10 @@ holders:
   # Term end: Position 3 was on the 2026 ballot (handbook), and Hudson won it
   # in 2018 for an eight-year term, so the appointment runs to 2026-12-31,
   # written as ends_on 2027-01-01, the first day after (computed from the
-  # eight-year term on the court's page; the January 1 start of the next term
-  # is inferred from the 2025 starts, not a quoted rule). He cannot run to
-  # succeed himself (Amendment 29, Sec. 2) and was not on the 2026 Position 3
-  # ballot, so no next election.
+  # eight-year term on the court's page). He says the same: his term for
+  # Position 3 "will conclude on December 31, 2026" (Senate questionnaire, see
+  # above). He was not on the 2026 Position 3 ballot, and what follows for
+  # Position 6 is above, so no next election.
   # (Joe approved this call on 2026-12-05: "in office since" counts from a justice's first day on the court.)
   - id: 9f89ca5e-a24f-45af-bdf6-13c354609b74
     office: supreme-court
@@ -416,6 +425,7 @@ holders:
       - https://governor.arkansas.gov/news_post/governor-sanders-announces-cody-hiland-as-newest-arkansas-supreme-court-justice/
       - https://governor.arkansas.gov/news_post/governor-sanders-appoints-jester-as-secretary-of-state-hiland-and-bronni-to-the-supreme-court/
       - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
+      - https://www.judiciary.senate.gov/imo/media/doc/hiland_sjq1.pdf
 
   # Position 4. "Associate Justice Barbara Webb, Position 4 Year Elected or
   # Appointed to Current Position 2020" (her bio); the 2024 ballot printed
@@ -459,7 +469,9 @@ holders:
       - https://arcourts.gov/courts/supreme-court/justices/associate-justice-shawn-a-womack-position-5
       - https://votepulaskiar.gov/Elections/2016_Elections/03012016%20OFFICIAL%20Election%20Summary.html
 
-  # Position 6 (appointed). "Associate Justice Nicholas Bronni, Position 6
+  # Position 3 from 2027-01-01; Position 6 (appointed) until then. The seat label
+  # is the new one, because a person has one row per office.
+  # "Associate Justice Nicholas Bronni, Position 6
   # Year Elected or Appointed to Current Position 2024 Nicholas Bronni was
   # appointed to the Arkansas Supreme Court by Governor Sarah Huckabee
   # Sanders on December 20, 2024, and he began his service on January 1,
@@ -468,25 +480,30 @@ holders:
   # Hiland, and Bronni will all take office January 1, 2025." (Governor's
   # release). He fills the rest of Baker's term, which left Position 6 when
   # she became Chief Justice.
-  # Term end: Position 6 was on the 2026 ballot (handbook), so the
-  # appointment runs to 2026-12-31, written as ends_on 2027-01-01, the first
-  # day after (the January 1 start of the next term is inferred from the 2025
-  # starts, not a quoted rule). Barred from succeeding himself (Amendment 29,
-  # Sec. 2), he ran for Position 3 instead on 2026-03-03 (see above); that
-  # election is past, so no next_election.
+  # That appointment ends with 2026: Position 6 was on the 2026 ballot
+  # (handbook), and its next term starts "January 1, 2027" (Hiland's Senate
+  # questionnaire, see above).
+  # Elected to Position 3 on 2026-03-03 (votes above). The term begins 2027-01-01,
+  # the day after Hiland's Position 3 term "will conclude on December 31, 2026";
+  # its end, 2035-01-01, is computed from the eight-year term. No next_election:
+  # no official page gives the seat's next election date.
   - id: 4f8df203-017a-4584-a54c-7791632f32ea
     office: supreme-court
-    seat: Position 6
+    seat: Position 3
     name: Nicholas Bronni
     took_office_on: 2025-01-01
     terms:
       - began_on: 2025-01-01
         ends_on: 2027-01-01
+      - began_on: 2027-01-01
+        ends_on: 2035-01-01
     sources:
       - https://arcourts.gov/courts/supreme-court/justices/associate-justice-karen-r-baker-position-6
       - https://governor.arkansas.gov/news_post/governor-sanders-appoints-jester-as-secretary-of-state-hiland-and-bronni-to-the-supreme-court/
       - https://sbec.arkansas.gov/wp-content/uploads/2025-Running-for-Public-Office-8-13-25-FINAL-small.pdf
       - https://votepulaskiar.gov/wp-content/uploads/Official-Primary-Summary-Results-1.pdf
+      - https://arkansas.tally-enr.com/
+      - https://www.judiciary.senate.gov/imo/media/doc/hiland_sjq1.pdf
 
   # Position 7. "Associate Justice Rhonda K. Wood, Position 7 Year Elected or
   # Appointed to Current Position 2022 ... Arkansas Court of Appeals Judge,

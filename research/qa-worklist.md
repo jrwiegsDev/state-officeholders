@@ -35,16 +35,15 @@ Tiers: **Tier 1** changes who holds an office, a party, term dates, a 2026 resul
 
 Second pass, 2026-12-07: Tier 1 now keeps only items without which DoPolitics would show a wrong or missing holder, party or term date by 2027-01-18, or which gate a result marked certified. 146 items moved to Tier 2 (vote totals whose winner is already sourced, primary results, first days and oath days that set no term date, chief-justice notes, spellings, rules the data already applies, and second sources for a fact another Tier 1 item asks for); each carries a "Second pass:" line saying why. 10 items were settled (1 by Open States, 9 by a readable official page) and are listed under "Settled in the second pass". Items that stay may also carry a "Second pass:" line with what Open States or a re-read showed. Item text is otherwise unchanged.
 
-## Start here: one visit left
+## Start here: all the priority visits are done
 
-Written 2026-12-22 as seven visits, when Joe stopped at Georgia; refreshed 2026-12-29. These replace working down the list. Only Arkansas is left; the finished ones are listed below it (Louisiana was added on 2026-12-29). Everything else in Tier 1 can wait. Claude found the pages by search and could not open them (the sites refuse tools), so only you can confirm each one.
+Written 2026-12-22 as seven visits, when Joe stopped at Georgia; refreshed 2026-12-29. These replace working down the list. All are done (Louisiana was added on 2026-12-29). Everything else in Tier 1 can wait. Claude found the pages by search and could not open them (the sites refuse tools), so only you can confirm each one.
 
 For each visit: open the page, save the file into `research/incoming/hand-checks/<state>/` (every state has a folder now), tick the box. No need to read or copy anything out of it; Claude does that.
 
-- [ ] **1. Arkansas** (by 2027-01-01, 2 court seats). Save the results of the **March 3, 2026 primary and judicial general election** (it is the primary that is needed: Arkansas elects its Supreme Court justices on primary day, so the November files do not have them): <https://arkansas.tally-enr.com/#election=7f77a178-af02-40ec-92db-c5cc50882c68>. The other years are not needed now.
-
 Done, nothing left to do:
 
+- [x] **Arkansas** (by 2027-01-01, 2 court seats). **Done 2026-12-29: Joe saved the March 3, 2026 primary results.**
 - [x] **Louisiana** (by 2027-01-01, 2 Public Service Commission seats). **Done 2026-12-29: Joe saved the page headed "Official Results".**
 - [x] **Wisconsin** (by 2027-01-04, 5 offices). **Done 2026-12-29: Joe saved the signed canvass.**
 - [x] **Oklahoma** (by 2027-01-11, 4 offices). **Done 2026-12-29: Joe saved the official results, from <https://oklahoma.gov/elections/elections-results/election-results.html> (the results.okelections.us link answered 403).**
