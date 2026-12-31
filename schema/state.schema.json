@@ -701,7 +701,7 @@
     },
     "OpenStatesOverride": {
       "additionalProperties": false,
-      "description": "A legislature seat where Open States lags or is wrong, fixed for a time.\n\nDoPolitics applies it on top of Open States: in force from since up to,\nnot including, until, it replaces every Open States role in the seat. A\nvacant seat shows as vacant; a holder seat shows the person named. A\nperson who left one seat for another needs an override in each seat.",
+      "description": "A legislature seat where Open States lags or is wrong, fixed for a time.\n\nDoPolitics applies it on top of Open States: in force from since up to,\nnot including, until, it replaces every Open States role in the seat. In\na district with several seats it replaces only the role of the person in\nreplaces, so the district's other members stay. A vacant seat shows as\nvacant; a holder seat shows the person named. A person who left one seat\nfor another needs an override in each seat.",
       "properties": {
         "office": {
           "pattern": "^[a-z][a-z0-9-]*$",
@@ -744,6 +744,19 @@
             }
           ],
           "default": null
+        },
+        "replaces": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Replaces"
         },
         "sources": {
           "items": {

@@ -1048,6 +1048,87 @@ def test_two_overrides_of_one_seat_may_not_overlap():
     assert "state-house district 12: two overrides apply on 2027-01-05" in message
 
 
+DEPARTED = str(uuid.uuid4())  # a member of a two-seat district who left
+ALSO_DEPARTED = str(uuid.uuid4())  # the district's other member, who left too
+
+
+def two_seat_house():
+    """A state house where district 12 elects two members."""
+    return house(seats_by_district={"12": 2})
+
+
+def test_an_override_in_a_district_with_several_seats_names_who_it_replaces():
+    filled = seated(replaces=DEPARTED)
+    vacant = override(replaces=ALSO_DEPARTED)
+
+    loaded = StateFile.model_validate(
+        with_overrides([filled, vacant], offices=[two_seat_house()])
+    )
+
+    assert [str(found.replaces) for found in loaded.openstates_overrides] == [
+        DEPARTED,
+        ALSO_DEPARTED,
+    ]
+
+
+@pytest.mark.parametrize("unnamed", [override(), seated()])
+def test_an_override_may_not_replace_every_member_of_several_seats(unnamed):
+    message = refusal(with_overrides([unnamed], offices=[two_seat_house()]))
+
+    assert "district 12: the district has 2 seats, so give replaces" in message
+
+
+def test_every_district_can_have_several_seats():
+    message = refusal(with_overrides([override()], offices=[house(seats=2)]))
+
+    assert "the district has 2 seats, so give replaces" in message
+
+
+def test_an_override_of_a_district_s_only_seat_leaves_replaces_out():
+    named = override(district="14", replaces=DEPARTED)
+
+    message = refusal(with_overrides([named], offices=[two_seat_house()]))
+
+    assert "district 14: the district has one seat, so leave replaces out" in message
+
+
+def test_a_person_may_not_replace_themself():
+    message = refusal(
+        with_overrides([seated(replaces=MOVED_UP)], offices=[two_seat_house()])
+    )
+
+    assert "B. Member replaces themself" in message
+
+
+def test_two_overrides_replacing_one_member_may_not_overlap():
+    vacant = override(replaces=DEPARTED)
+    filled = seated(since="2027-01-05", replaces=DEPARTED)
+
+    message = refusal(with_overrides([vacant, filled], offices=[two_seat_house()]))
+
+    assert "state-house district 12: two overrides apply on 2027-01-05" in message
+
+
+def test_two_overrides_replacing_one_member_may_follow_each_other():
+    vacant = override(until="2027-01-05", replaces=DEPARTED)
+    filled = seated(since="2027-01-05", replaces=DEPARTED)
+
+    loaded = StateFile.model_validate(
+        with_overrides([vacant, filled], offices=[two_seat_house()])
+    )
+
+    assert len(loaded.openstates_overrides) == 2
+
+
+def test_a_person_holds_one_of_a_district_s_seats_at_a_time():
+    one = seated(replaces=DEPARTED)
+    other = seated(replaces=ALSO_DEPARTED)
+
+    message = refusal(with_overrides([one, other], offices=[two_seat_house()]))
+
+    assert f"person {MOVED_UP}: holds two seats on 2026-12-07" in message
+
+
 def test_a_person_holds_one_seat_at_a_time():
     one = seated(district="12")
     other = seated(district="14", since="2026-12-08")
