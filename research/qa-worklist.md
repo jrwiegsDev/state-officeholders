@@ -48,6 +48,7 @@ What is left after batch 2, soonest first. This replaces working down the list. 
 5. **Tennessee, by 2027-01-15 (Governor).** The certified November 3 result: <https://sos.tn.gov/elections/results>. If skipped: the office shows nobody once Bill Lee's term ends.
 6. **Wyoming, any day (38 new members).** The canvass, only as a second check: <https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf>.
 7. **Pennsylvania, by 2027-01-19 (Governor and Lieutenant Governor).** The official returns: <https://www.electionreturns.pa.gov/>. Save the Governor page and, if it is easy, the House and Senate pages. If skipped: both offices show nobody once the terms end.
+8. **Tennessee, from Sunday 2027-01-03 (Senate District 31).** The Senate's page for the district: <https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=S31>. News says Brent Taylor resigned from January 2 to join Congress. If skipped: Taylor stays listed in the state Senate.
 
 Claude's part, no visit needed:
 
