@@ -51,7 +51,7 @@ What is left after batch 2, soonest first. This replaces working down the list. 
 
 Claude's part, no visit needed:
 
-- **By 2027-01-06:** Vermont's districts with two or three members, where 40 winners are missing. This waits on a change to the format (Joe decides in the DoPolitics session).
+- **From 2027-01-06:** Vermont's 2027-2028 roster (<https://legislature.vermont.gov/people/all/2028/House>, still empty on 2027-01-02), to confirm the 63 members added for January 6.
 - **From 2027-01-02:** Arkansas Supreme Court Position 6; Washington Supreme Court Position 3 (an early oath for Jaime Michelle Hawk) and House District 15.
 - **About 2027-01-07:** Vermont's Joint Assembly, which declares the six statewide winners.
 - **By 2027-01-11 to 01-13:** the batch 3 legislatures (GA, KS, OR, WA, SD, MD), and Iowa's joint canvass on 01-11.

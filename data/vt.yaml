@@ -865,10 +865,8 @@ openstates_overrides:
   # of State's official results ("isOfficial": true; 109 House and 16 Senate districts, 180 seats) was compared
   # on 2026-12-31 with whom Open States would list on 2027-01-07 (openstates/people 62845fdc1032). 23 one-member
   # districts are fixed here, 20 House and 3 Senate. Ten would be empty; in the other 13 Open States gives the
-  # departing member no end date, so that person would keep showing. NOT FIXED: 32 districts with two or three
-  # members (28 House, 4 Senate), where 40 winners are missing and 31 departing members would keep showing. An
-  # override replaces everyone in its district, so it would remove the members who stay; a change to the format
-  # is being decided. since: Const. Ch. II, Sec. 46, quoted at the offices above. The results print names in
+  # departing member no end date, so that person would keep showing. Districts with two or three members are in
+  # the second part, below. since: Const. Ch. II, Sec. 46, quoted at the offices above. The results print names in
   # capitals; written here in mixed case, without nicknames. Monique Priestley (House Orange-2 to Senate Orange)
   # keeps her Open States id, as do four former members back in their old districts: Mike Rice, Julia Andrews,
   # Chris Brown and Irene Wrenner. The other 18 are new. Adam Howard (Lamoille-3), elected as an independent, is
@@ -1149,4 +1147,545 @@ openstates_overrides:
     sources:
       - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-sn-20261117185828.json
         quote: "State Senate, Orange: MONIQUE PRIESTLEY (Democratic/Progressive) 5,573; JOHN K. BENSON (Republican) 5,227"
+        read_on: 2026-12-31
+  # Vermont, both chambers, 2027-01-06, the districts that elect two or three members. Same comparison as above,
+  # rerun on 2027-01-02 (Open States unchanged): 40 winners are missing in 32 districts, 36 in 28 House districts
+  # and 4 in 4 Senate districts. Each entry names in replaces the member who leaves, so the members who stay are
+  # untouched. 31 of the 40 departing members have no end date in Open States and would keep showing; the other 9
+  # end there on 2027-01-05 and are named too, because a district with several seats needs replaces. Seats in a
+  # district are not numbered, so where two members leave, who is paired with whom means nothing.
+  #
+  # Two names to read with care. Grand Isle-Chittenden: LELAND Morgan leaves (not on the 2026 ballot) and
+  # Michael R. (Mike) Morgan stays. Elizabeth Burrows moves from House Windsor-1 to Senate Windsor: replaced in
+  # the first and seated in the second, under the same Open States id. Dennis LaBounty (Caledonia-3) also keeps an
+  # Open States id: a Democrat who held the same seat from 2023-01-04 to 2025-01-07. The other 38 are new.
+  #
+  # Franklin-1: Caroline Bright beat Bob Stebbins by 2 votes, 2,100 to 2,098, and no recount changed it. The
+  # Secretary of State's "2026 General Election Recount Results" lists one race, "Caledonia County State Senate ...
+  # Scott L. Beck 5,306 5,306 X David M. Roth 5,134 5,131" (linked from
+  # https://sos.vermont.gov/elections/election-info-resources/elections-results-data, closed to tools; Joe saved the
+  # file on 2027-01-02). The Winner Listing (created 2026-11-12) marks Bright too:
+  # https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf
+  #
+  # party: Open States' words. It lists every sitting member elected as "REP/DEM" as Republican, and as "PROG/DEM"
+  # as Democratic/Progressive, so the same is done here; the quotes keep the ballot's own words.
+  - office: state-house
+    district: "Addison-1"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 8be123df-8882-4564-869c-47dd371c5301
+      name: Mike Roy
+      party: Democratic
+    replaces: f490d01d-80b7-40ae-9577-572bd1c8567a  # Amy Sheldon
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Addison-1 (2 seats): MIKE ROY (Democratic) 2,726; ROBIN SCHEU (Democratic) 2,659"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Addison-3"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 6db0239c-7c6b-41c5-acaf-f3ae00eba10d
+      name: John Stroup
+      party: Democratic
+    replaces: e3e3144c-e166-4b0f-a7e7-e3e24cd40039  # Matt Birong
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Addison-3 (2 seats): JOHN STROUP (Democratic) 2,665; ARIEL BOLLES (Democratic/Progressive) 2,291; ROB NORTH (Republican) 1,953"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Addison-3"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 4a184319-c1c5-44e1-981f-dcdf8cb340e6
+      name: Ariel Bolles
+      party: Democratic/Progressive
+    replaces: 825c4e6c-76c1-4c0c-85af-48be726a9108  # Rob North
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Addison-3 (2 seats): JOHN STROUP (Democratic) 2,665; ARIEL BOLLES (Democratic/Progressive) 2,291; ROB NORTH (Republican) 1,953"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Addison-4"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: d11ce96a-98b0-415b-8d7d-6a7a920c61e0
+      name: Jeanne Albert
+      party: Democratic
+    replaces: d6336e80-d57f-46df-9c49-9931d8efc0b7  # Herb Olson
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Addison-4 (2 seats): JEANNE ALBERT (Democratic) 2,981; KAREN LUEDERS (Democratic) 2,963; LYNN DIKE (Republican) 1,797"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Bennington-4"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 5894dc65-47c1-499d-90d3-cd9c752785aa
+      name: Thomas West
+      party: Democratic
+    replaces: 8b47b675-97d4-4cdc-a3ae-d44c05594b5c  # Kathleen James
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Bennington-4 (2 seats): ROBERT HUNTER (Democratic) 2,479; THOMAS WEST (Democratic) 2,412; ALFORD \"AL\" CLAYTON (Republican) 1,262"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Bennington-5"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 332d73c4-0bad-44a8-8666-2a2f01a84849
+      name: Thomas Blakely
+      party: Democratic
+    replaces: 337fe4da-28df-42bf-82b1-e806bb50e8f3  # Mary Morrissey
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Bennington-5 (2 seats): MICHAEL NIGRO (Democratic) 1,684; THOMAS \"TOM\" BLAKELY (Democratic) 1,644; MARY A. MORRISSEY (Republican) 1,470"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Caledonia-3"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 606c8d52-5ba5-45fa-afef-7b21cd2428cf
+      name: Dennis LaBounty
+      party: Democratic
+    replaces: 730abe31-c817-47fa-bf5b-fe6697996e4c  # Marty Feltus
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Caledonia-3 (2 seats): BETH M. QUIMBY (Republican) 1,875; DENNIS R. LABOUNTY (Democratic) 1,607; ERIK R. LAVALLEE (Republican) 1,510"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Caledonia-Essex"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 9c7caa53-7763-445e-bc86-824b1316c09b
+      name: Amanda Cochrane
+      party: Democratic
+    replaces: b64a9bcc-5c1d-4e8b-931f-81f89ea5137e  # Scott Campbell
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Caledonia-Essex (2 seats): AMANDA COCHRANE (Democratic) 2,003; DEBORAH CORDZ DOLGIN (Republican) 1,332; STEVEN DOLGIN (Republican) 1,301"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Chittenden-13"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 2e792d0e-1340-45c9-8981-db14b4f4f868
+      name: Karen Paul
+      party: Democratic
+    replaces: 8210ead4-c6b3-4316-ab90-7564b9f23cdb  # Tiff Bluemle
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Chittenden-13 (2 seats): BRAM KLEPPNER (Democratic) 3,271; KAREN PAUL (Democratic) 3,237"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Chittenden-14"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 7802d09e-abda-4c66-9997-c345108dee2e
+      name: Elizabeth Allen-Pennebaker
+      party: Democratic
+    replaces: 26b89cd1-55b7-49ef-b47b-d3b21ed81635  # Barbara Rachelson
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Chittenden-14 (2 seats): ELIZABETH ALLEN-PENNEBAKER (Democratic) 1,066; ADAM FRANZ (Progressive/Democratic) 835; AALIYAH DAVILA (Republican) 166"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Chittenden-14"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 5d81581d-88de-4f60-a50b-75d0a095340a
+      name: Adam Franz
+      party: Democratic/Progressive
+    replaces: eda9290c-b27b-4b39-bfc2-c760a63506ef  # Mary-Katherine Stone
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Chittenden-14 (2 seats): ELIZABETH ALLEN-PENNEBAKER (Democratic) 1,066; ADAM FRANZ (Progressive/Democratic) 835; AALIYAH DAVILA (Republican) 166"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Chittenden-15"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 34ddf251-b283-4edc-a40a-68f31dda178d
+      name: Ben Bosley
+      party: Democratic
+    replaces: 4da3dea2-48bb-4162-a1a5-ff0525f7cbf6  # Troy Headrick
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Chittenden-15 (2 seats): BEN BOSLEY (Democratic) 1,629; BRIAN CINA (Progressive/Democratic) 1,525; TROY HEADRICK (Independent) 785"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Chittenden-16"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 34bc8e91-6eda-4f89-b336-b5677f656471
+      name: Trang Do
+      party: Democratic/Progressive
+    replaces: ca098cac-17de-4e6b-ac7c-178d77998970  # Jill Krowinski
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Chittenden-16 (2 seats): TRANG DO (Progressive/Democratic) 2,200; JEFFREY PETERSON (Progressive/Democratic) 1,929; CHRISTOPHER HAESSLY (Independent) 598"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Chittenden-16"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 39a99313-b581-4c31-ba5c-c6889e8cb031
+      name: Jeffrey Peterson
+      party: Democratic/Progressive
+    replaces: 52b7db57-8a72-4d36-9cfa-5f1a5b69a044  # Kate Logan
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Chittenden-16 (2 seats): TRANG DO (Progressive/Democratic) 2,200; JEFFREY PETERSON (Progressive/Democratic) 1,929; CHRISTOPHER HAESSLY (Independent) 598"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Chittenden-18"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 3d7926af-c212-4338-9641-f6c0ffe58e50
+      name: Ali Dieng
+      party: Democratic
+    replaces: c2b1d69e-f1d6-43a6-acb5-d980fdf1ed8c  # Kevin Scully
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Chittenden-18 (2 seats): CAROL ODE (Democratic) 2,545; ALI DIENG (Democratic) 2,330; DAVE HARTNETT (Independent) 2,116"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Chittenden-21"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 86385922-8ddc-4a9a-adf7-43f6492e629e
+      name: Matt Gile
+      party: Democratic/Progressive
+    replaces: 239a4f3b-c9b4-474b-8e2a-eda545f0ef43  # Chloe Tomlinson
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Chittenden-21 (2 seats): DAISY BERBECO (Democratic) 2,347; MATT GILE (Progressive/Democratic) 2,095"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Chittenden-23"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: bc65cd71-9da6-4bec-8148-43420f84f423
+      name: Erik Post
+      party: Democratic
+    replaces: a7ecda71-d1ad-4e61-bc68-16e929cfc11d  # Leonora Dodge
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Chittenden-23 (2 seats): REY GAROFANO (Democratic) 2,631; ERIK POST (Democratic) 2,402; LYNN U. SMITH (Republican) 1,373"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Chittenden-Franklin"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: dd4e8f00-ed3b-407d-92d3-c6d6680b0dbb
+      name: Natalie Cashen
+      party: Democratic
+    replaces: 89c4edc3-e069-4f8f-a0b4-f57986aff04f  # Kumulia Long
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Chittenden-Franklin (2 seats): NATALIE CASHEN (Democratic) 1,667; HENRY A. BONGES III (Democratic) 1,659; ANTHONY \"TONY\" MICKLUS (Republican) 1,625"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Chittenden-Franklin"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: a67f18a0-780c-4be8-b3fa-9424aeefd49c
+      name: Henry A. Bonges III
+      party: Democratic
+    replaces: 9a5bf877-6bb2-4135-a3de-fc344e84c1c6  # Tony Micklus
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Chittenden-Franklin (2 seats): NATALIE CASHEN (Democratic) 1,667; HENRY A. BONGES III (Democratic) 1,659; ANTHONY \"TONY\" MICKLUS (Republican) 1,625"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Franklin-1"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 0ad31586-c4d2-446f-8536-6ce667168278
+      name: Keith Billado
+      party: Republican
+    replaces: 62781794-15d5-4362-82db-d6542a0e2f75  # Ashley Bartley
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Franklin-1 (2 seats): KEITH BILLADO (Republican) 2,129; CAROLINE BRIGHT (Democratic) 2,100; BOB STEBBINS (Republican) 2,098"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Franklin-1"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: ac2aedf7-e62e-4cfe-8d3e-5cbc7a4c1bc9
+      name: Caroline Bright
+      party: Democratic
+    replaces: b910e00e-ce75-426a-a0cc-29948edfce5d  # Carolyn Branagan
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Franklin-1 (2 seats): KEITH BILLADO (Republican) 2,129; CAROLINE BRIGHT (Democratic) 2,100; BOB STEBBINS (Republican) 2,098"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Grand Isle-Chittenden"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: f263713f-0be1-49bc-ab00-cb1cfac1e796
+      name: Dave Skinner
+      party: Democratic
+    replaces: 5b8b4c48-b09c-4669-a145-c733ae32e293  # Leland Morgan
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Grand Isle-Chittenden (2 seats): MICHAEL R. MORGAN (Republican) 2,381; DAVE SKINNER (Democratic) 2,328; SYLVIA JENSEN (Democratic) 2,246"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Lamoille-2"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 281c7cad-98cc-498b-977b-09594da75f16
+      name: James Lipinski
+      party: Democratic
+    replaces: e997532b-9034-4d46-8c99-c92d763d8d0e  # Richard Bailey
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Lamoille-2 (2 seats): DANIEL NOYES (Democratic) 2,037; JAMES \"JIM\" LIPINSKI (Democratic) 1,844; RICHARD J. BAILEY (Republican) 1,562"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Orange-Washington-Addison"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 42d07b51-7529-46db-8b17-5e3d14a65a83
+      name: Emery Mattheis
+      party: Democratic/Progressive
+    replaces: fe86164f-d4c6-4ed6-b9f4-db9a7fb70f6a  # Jay Hooper
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Orange-Washington-Addison (2 seats): LARRY SATCOWITZ (Democratic) 2,158; EMERY MATTHEIS (Progressive/Democratic) 2,060; STEPHEN W. WEBSTER (Republican) 1,724"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Orleans-Lamoille"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 6e14cf8b-0967-4b8b-82ef-6fd2727625a2
+      name: Praneet Menon
+      party: Republican
+    replaces: cffd5316-4723-43a2-bd54-2d41a9e61e16  # Michael Marcotte
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Orleans-Lamoille (2 seats): MARK HIGLEY (Republican/Democratic) 2,815; PRANEET MENON (Republican/Democratic) 1,992"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Washington-1"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: baa268c1-9323-48ab-9b40-8df3a15fbcea
+      name: Lucas J. Herring
+      party: Republican
+    replaces: 5321cd58-caae-4d94-8ba0-f1df47d4e75b  # Anne Donahue
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Washington-1 (2 seats): KENNETH W. GOSLANT (Republican/Democratic) 2,477; LUCAS J. HERRING (Republican/Democratic) 2,154"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Washington-3"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 78305082-24d6-47d4-b9c8-2942f52bad78
+      name: Sonya Spaulding
+      party: Democratic
+    replaces: 86bf6469-26ea-4367-bda5-b191686ca556  # Michael Boutin
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Washington-3 (2 seats): SONYA SPAULDING (Democratic) 1,722; EDWARD \"TEDDY\" WASZAZAK (Democratic) 1,529; MICHAEL BOUTIN (Republican) 1,333"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Washington-4"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 12c373ff-7e6e-4723-ac6f-c68c503fd2a0
+      name: Jared Duval
+      party: Democratic/Progressive
+    replaces: 526f33a9-fcbe-4963-ae6c-abccde1fe4da  # Conor Casey
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Washington-4 (2 seats): JARED DUVAL (Democratic/Progressive) 3,697; KATE MCCANN (Democratic/Progressive) 3,667"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Washington-Chittenden"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 10cef35b-1faa-4828-b511-2117101bc64f
+      name: Katarina Lisaius
+      party: Democratic
+    replaces: 0acb9a2c-6cbb-44b3-828c-4c7ad3fd8ce6  # Tom Stevens
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Washington-Chittenden (2 seats): THERESA A.M. WOOD (Democratic) 3,739; KATARINA LISAIUS (Democratic) 3,495"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Windham-3"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: ef0bb272-55b7-4539-b799-d1ac6b36a7c4
+      name: Chris Lundberg
+      party: Democratic
+    replaces: 90a243b6-e5b2-4f16-b19f-612508863535  # Leslie Goldman
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Windham-3 (2 seats): MICHELLE BOS-LUN (Democratic) 2,598; CHRIS LUNDBERG (Democratic) 2,430; NICOLE AMANDA COTA (Republican) 904"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Windsor-1"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 06e10753-60ac-46e3-b61c-131b980c3878
+      name: John G. Tansey
+      party: Democratic
+    replaces: d12670e1-fd0b-4e78-a471-ec5d4ddfafb8  # John Bartholomew
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Windsor-1 (2 seats): JOHN G. TANSEY (Democratic) 2,733; DYLAN MORSE (Democratic) 2,702; RICH THOMAS (Independent) 1,173"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Windsor-1"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 6644ecc9-563e-404f-8f70-0392a3b5488d
+      name: Dylan Morse
+      party: Democratic
+    replaces: e7232e6f-4a66-45dc-9a4b-ee9d8b763544  # Elizabeth Burrows
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Windsor-1 (2 seats): JOHN G. TANSEY (Democratic) 2,733; DYLAN MORSE (Democratic) 2,702; RICH THOMAS (Independent) 1,173"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Windsor-6"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 9ef1a3ca-4600-4f5a-876d-4a1f53e0be8b
+      name: Alanna Ojibway
+      party: Democratic/Progressive
+    replaces: dfe297f7-6d88-48d5-8b81-f2605f791de0  # Kevin Christie
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Windsor-6 (2 seats): ALANNA OJIBWAY (Democratic/Progressive) 3,345; JAMES \"JIMMY\" COLEMAN (Progressive/Democratic) 2,508"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Windsor-6"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: e536b772-838b-4b6a-bab6-364eaad92750
+      name: James Coleman
+      party: Democratic/Progressive
+    replaces: 62b30d56-d938-4882-b763-2c2495ae6fe5  # Esme Cole
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Windsor-6 (2 seats): ALANNA OJIBWAY (Democratic/Progressive) 3,345; JAMES \"JIMMY\" COLEMAN (Progressive/Democratic) 2,508"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Windsor-Orange-2"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 93a75804-fe76-4d42-80a3-d3ff476a6640
+      name: Dee Gish
+      party: Democratic/Progressive
+    replaces: 610c8e4d-f0c3-4792-a5b6-f935eddc8960  # Rebecca Holcombe
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Windsor-Orange-2 (2 seats): DEE GISH (Democratic/Progressive) 4,134; LAUREN MORANDO RHIM (Democratic) 3,903"
+        read_on: 2026-12-31
+  - office: state-house
+    district: "Windsor-Orange-2"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 0d6d59d3-6f39-4964-9b40-c70cc1ec909f
+      name: Lauren Morando Rhim
+      party: Democratic
+    replaces: 5342eafc-7f58-4ebe-ad1e-0ec4aefe82fe  # Jim Masland
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261117185828.json
+        quote: "State House, Windsor-Orange-2 (2 seats): DEE GISH (Democratic/Progressive) 4,134; LAUREN MORANDO RHIM (Democratic) 3,903"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "Addison"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 3d53c468-788c-4e28-ae15-c864d647f644
+      name: Hannah Sessions
+      party: Democratic
+    replaces: 0eb14129-49c2-4e33-9abd-34c8802958f1  # Steven Heffernan
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-sn-20261117185828.json
+        quote: "State Senate, Addison (2 seats): HANNAH SESSIONS (Democratic) 12,671; RUTH HARDY (Democratic) 12,500; STEVEN HEFFERNAN (Republican) 7,922"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "Chittenden Central"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 6433503b-1c48-4632-80db-a954056774fb
+      name: Nikhil Goyal
+      party: Democratic/Progressive
+    replaces: ba794ad6-45fa-40cc-8642-55e759a94d71  # Phil Baruth
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-sn-20261117185828.json
+        quote: "State Senate, Chittenden Central (3 seats): MARTINE LAROCQUE GULICK (Democratic) 18,258; NIKHIL GOYAL (Democratic/Progressive) 16,850; TANYA VYHOVSKY (Progressive/Democratic) 14,776; LOUIS \"LOUIE\" MANNO (Republican) 5,725"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "Rutland"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: 76512420-3021-4502-b0fe-38b06a167462
+      name: Dave Wolk
+      party: Independent
+    replaces: ba524e3d-a578-4498-8226-6e947840c69f  # Terry Williams
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-sn-20261117185828.json
+        quote: "State Senate, Rutland (3 seats): BRIAN \"BC\" COLLAMORE (Republican/Democratic) 15,755; DAVE WOLK (Independent) 14,260; DAVID H. WEEKS (Republican/Democratic) 13,319; TERRY K. WILLIAMS (Republican/Democratic) 11,191"
+        read_on: 2026-12-31
+  - office: state-senate
+    district: "Windsor"
+    kind: holder
+    since: 2027-01-06
+    person:
+      id: e7232e6f-4a66-45dc-9a4b-ee9d8b763544
+      name: Elizabeth Burrows
+      party: Democratic/Progressive
+    replaces: a366bc32-20d8-41a8-a2cf-939650b7a2c2  # Alison Clarkson
+    sources:
+      - url: https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-sn-20261117185828.json
+        quote: "State Senate, Windsor (3 seats): REBECCA WHITE (Democratic) 18,026; JOE MAJOR (Democratic) 17,289; ELIZABETH BURROWS (Democratic/Progressive) 16,329; ANDREA MURRAY (Republican) 8,843"
         read_on: 2026-12-31
