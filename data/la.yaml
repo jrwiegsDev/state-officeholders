@@ -1132,3 +1132,54 @@ contacts:
     website: https://lpsc.louisiana.gov/District5
     sources:
       - https://lpsc.louisiana.gov/District5
+
+openstates_overrides:
+  # Two members who left for the U.S. House, whose new term begins 2027-01-03. Open States still lists both (checked
+  # 2027-01-02, openstates/people 62845fdc1032). Each chamber's proclamation calls a special election: primary
+  # 2027-02-06, general 2027-03-13. Both are scans, read by eye. since is the first day without a member: House
+  # District 22 falls vacant at 11:59 p.m. on January 2, so the 3rd; the Senate's gives January 2 and no hour, so
+  # the 2nd.
+  - office: state-house
+    district: "22"
+    kind: vacant
+    since: 2027-01-03
+    sources:
+      - url: https://house.louisiana.gov/H_Misc/proclamations/House%20District%20No.%2022%20Proclamation.pdf
+        quote: "a vacancy exists in the office of State Representative, District 22, parishes of Grant, La Salle, and Natchitoches, due to the resignation of Representative Michael \"Gabe\" Firment on December 22, 2026; to become effective at 11:59 p.m. on January 2, 2027."
+        read_on: 2027-01-02
+  - office: state-senate
+    district: "22"
+    kind: vacant
+    since: 2027-01-02
+    sources:
+      - url: https://senate.la.gov/Documents/Proclamations/Signed%20Election%20Proclamation%20to%20SOS%20Sen.%20District%2022_.pdf
+        quote: "a vacancy exists in the office of State Senator, District 22 due to the resignation of Senator Blake John Miguez, effective January 2, 2027"
+        read_on: 2027-01-02
+  # Three more House members who resigned, for reasons the proclamations do not give. Open States still lists all
+  # three (checked 2027-01-02, same commit). Same election dates, also scans read by eye. Districts 94 and 99 fall
+  # vacant at 11:59 p.m. on December 31, so January 1. District 61 falls vacant at 9:30 a.m. on January 4, so that
+  # day.
+  - office: state-house
+    district: "61"
+    kind: vacant
+    since: 2027-01-04
+    sources:
+      - url: https://house.louisiana.gov/H_Misc/proclamations/House%20District%20No.%2061%20Proclamation.pdf
+        quote: "a vacancy exists in the office of State Representative, District 61, parish of East Baton Rouge, due to the resignation of Representative C. Denise Marcelle on December 21, 2026; to become effective at 9:30 a.m. on January 4, 2027."
+        read_on: 2027-01-02
+  - office: state-house
+    district: "94"
+    kind: vacant
+    since: 2027-01-01
+    sources:
+      - url: https://house.louisiana.gov/H_Misc/proclamations/District%2094%20Proclamation%20signed.pdf
+        quote: "a vacancy exists in the office of State Representative, District 94, parishes of Jefferson and Orleans, due to the resignation of Representative Stephanie Hilferty on December 15, 2026; to become effective on 11:59 p.m. on December 31, 2026."
+        read_on: 2027-01-02
+  - office: state-house
+    district: "99"
+    kind: vacant
+    since: 2027-01-01
+    sources:
+      - url: https://house.louisiana.gov/H_Misc/proclamations/12-7-26--District%2099%20Proclamation.pdf
+        quote: "a vacancy exists in the office of State Representative, District 99, parish of Orleans, due to the resignation of Representative Candace N. Newell on December 1, 2026; to become effective on 11:59 p.m. on December 31, 2026."
+        read_on: 2027-01-02

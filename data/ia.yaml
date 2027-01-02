@@ -1378,3 +1378,16 @@ openstates_overrides:
       - url: https://electionresults.iowa.gov/IA/127077/web.345435/#/summary
         quote: "State Senate District 47: Nikhil Wagle (DEM) 15,930; Scott Webster (REP) 15,779"
         read_on: 2026-12-30
+  # Senate District 14: Sarah Trone Garriott left for the U.S. House, whose new term begins 2027-01-03. The
+  # Legislature's member list puts her under "Former Members" with the dates of her service, and prints nobody else
+  # for District 14. Open States still lists the name Sarah Garriott (checked 2027-01-02, openstates/people
+  # 62845fdc1032). Even-numbered districts are next elected in 2028, so a special election fills the seat; no
+  # official page read gives its date yet (hand check).
+  - office: state-senate
+    district: "14"
+    kind: vacant
+    since: 2027-01-01
+    sources:
+      - url: https://www.legis.iowa.gov/legislators/senate
+        quote: "Former Members ... Senate Sarah Trone Garriott (01/13/2025 - 12/31/2026) 14 Democrat Dallas"
+        read_on: 2027-01-02
