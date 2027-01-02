@@ -214,7 +214,8 @@ offices:
   # "can serve up to four consecutive terms." Art. XIX
   # (https://www.azleg.gov/const/19/0.htm): the inspector "shall be elected
   # at general elections, and shall serve for four years", with no start
-  # day. No statute read gives one either (2026-12-08): A.R.S. 27-121
+  # day (for 2027, see Matlock below). No statute read gives one either
+  # (2026-12-08): A.R.S. 27-121
   # (https://www.azleg.gov/ars/27/00121.htm) says only "For terms of office
   # beginning in 2023 and after"; 38-211 covers appointed officers; 38-232
   # (https://www.azleg.gov/ars/38/00232.htm) has the oath taken "at or
@@ -609,26 +610,59 @@ holders:
   # Paul Marsh on August 15th." took_office_on is the appointment date; no
   # swearing-in date was found. He serves the rest of Marsh's term ("only
   # for the unexpired term", A.R.S. 38-295(C)), whose days no rule read
-  # gives (see the office), so they are left out. Guide, PDF p. 29:
-  # "Walter "Les" Presmyk Party: Republican". His name is written as the
-  # guide and results print it.
-  #
-  # Left out: Brian Matlock (Democrat), who won the 2026 race (Pima
-  # canvass, p. 8: "State Mine Inspector MATLOCK, BRIAN (DEM) 247,101 ...
-  # PRESMYK, WALTER "LES" (REP) 153,264"; statewide, from the results site
-  # read 2026-12-04, matching the signed state canvass: "Brian Matlock
-  # Democratic 52.73% 1,314,969; Walter "Les" Presmyk Republican 47.16%
-  # 1,175,949"). Neither Art. XIX nor any statute read gives the day his
-  # term begins (see the office), so he is listed once an official page
-  # gives it (hand check).
+  # gives (see the office), so its start is left out. It ends 2027-01-04,
+  # when Matlock is sworn in (see below). Guide, PDF p. 29: "Walter "Les"
+  # Presmyk Party: Republican". His name is written as the guide and results
+  # print it.
   - id: 35d33565-7334-4a19-b4da-1c99e82bd0a7
     office: mine-inspector
     name: Walter "Les" Presmyk
     party: Republican
     took_office_on: 2025-09-12
+    terms:
+      - ends_on: 2027-01-04
     sources:
       - https://azgovernor.gov/office-arizona-governor/news/2025/09/governor-katie-hobbs-appoints-les-presmyk-serve-state-mine
       - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+
+  # Won the 2026 race (Pima canvass, p. 8: "State Mine Inspector MATLOCK,
+  # BRIAN (DEM) 247,101 ... PRESMYK, WALTER "LES" (REP) 153,264"; statewide,
+  # from the results site read 2026-12-04, matching the signed state canvass:
+  # "Brian Matlock Democratic 52.73% 1,314,969; Walter "Les" Presmyk
+  # Republican 47.16% 1,175,949").
+  #
+  # START DAY FROM A PAGE THAT IS NOT A STATE OFFICE'S. Neither Art. XIX nor
+  # any statute read gives it (see the office). The Eventbrite page for the
+  # "2027 Inaugural Swearing-In Ceremony"
+  # (https://www.eventbrite.com/e/2027-inaugural-swearing-in-ceremony-tickets-2005715340576),
+  # "Monday, January 4 ... 10 AM", 1700 W Washington St, Phoenix, says: "The
+  # swearing-in ceremony will include Governor Katie Hobbs, ... State Mine
+  # Inspector-elect Brian Matlock, and Corporation Commissioners-elect Jonathon
+  # Hill and Clara Pratte." Its organizer is "Arizona Together", with a katiehobbs.org contact address, not
+  # a state office (Joe saved the page on 2027-01-02). Joe accepted it for the
+  # day only, 2027-01-02: the signed canvass proves the win. It is cited here
+  # and left out of sources, which the site shows to visitors as official
+  # pages. Add an official page that gives the day once there is one (hand
+  # check).
+  #
+  # The term's end is left out: no rule read gives the day. Next election
+  # computed: a four-year term (Art. XIX), so A.R.S. 16-211 puts it on
+  # 2030-11-05. First term, so eligible. Open States has no Brian Matlock in
+  # data/az (checked 2027-01-02), so the id is new.
+  - id: 37afe162-c200-4019-baf6-265832964ec8
+    office: mine-inspector
+    name: Brian Matlock
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
+      - https://content.civicplus.com/api/assets/az-pimacounty/9cc92aa3-6e30-4ca4-a512-728b56970fa6
+      - https://www.azleg.gov/const/19/0.htm
+      - https://www.azleg.gov/ars/16/00211.htm
 
   # Corporation Commission (pass 2). The five sitting commissioners, from the
   # home page (https://azcc.gov/, read 2026-12-05): "Commissioners Chair Nick

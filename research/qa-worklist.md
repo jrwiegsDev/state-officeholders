@@ -41,8 +41,8 @@ Second pass, 2026-12-07: Tier 1 now keeps only items without which DoPolitics wo
 
 What is left after batch 2, soonest first. This replaces working down the list. Each visit is one page to open and save into `research/incoming/hand-checks/<state>/`; Claude reads the file. "If skipped" says what the site shows without it.
 
-1. **Arizona, by Sunday 2027-01-03 (State Mine Inspector).** An official page saying Brian Matlock takes office Monday, January 4. Try <https://www.eventbrite.com/e/2027-inaugural-swearing-in-ceremony-tickets-2005715340576> and save it, making sure the organizer's name shows; if the organizer is not a state office, look on <https://asmi.az.gov/>. If skipped: Les Presmyk stays listed after he leaves.
-2. **South Dakota, by Sunday 2027-01-03 (Secretary of State, Attorney General, Auditor, Treasurer).** The 2027 inauguration notice, from <https://news.sd.gov/> or <https://sdsos.gov/>. News reports disagree: the ceremony is January 9, but Heather Baxter may take her oath January 4, and Marty Jackley's term in Congress starts January 3. If skipped: the four departing officers stay listed.
+1. **Arizona, from Monday 2027-01-04 (State Mine Inspector).** An official page saying Brian Matlock took office: <https://asmi.az.gov/>. Matlock is listed from January 4, but on an event page that is not a state office's. If skipped: probably right, with a weak source.
+2. **South Dakota, by Friday 2027-01-08 (Secretary of State, Auditor, Treasurer).** When Heather Baxter, Catherine Barranco and Melissa Hull take their oaths, from <https://news.sd.gov/> or <https://sdsos.gov/>. The official ceremonies are January 9. The Attorney General is done (Lance Russell, January 4). If skipped: the three departing officers stay listed.
 3. **North Carolina, now (House 62).** The State Board's supplemental canvass of December 4: <https://dl.ncsbe.gov/?prefix=State_Board_Meeting_Docs/2026-12-04/>. If skipped: Shelly Headen shows from January 1 without a certified result behind her.
 4. **West Virginia, now (both chambers, seated December 1).** The official 2026 results: <https://results.enr.clarityelections.com/WV/127496/web.345435/#/summary>. Open States lists 44 new members, but the Legislature's own rosters still showed the old ones on 2026-12-31, so nothing official confirms them. If skipped: probably right, not confirmed.
 5. **Tennessee, by 2027-01-15 (Governor).** The certified November 3 result: <https://sos.tn.gov/elections/results>. If skipped: the office shows nobody once Bill Lee's term ends.
@@ -272,6 +272,7 @@ Constituion link I found: https://advance.lexis.com/container?config=0145JAA3MTd
   - Status 2026-12-21 (Claude, from the data): already settled: the term rule, "shall serve for four years" (https://www.azleg.gov/const/19/0.htm, #85). **Still needed: the day the 2027 term begins and the day Presmyk's term ends.**
   - Found: (Joe, 2026-12-08) Read https://www.azleg.gov/const/19/0.htm: the inspector "shall be elected at general elections, and shall serve for four years", with no start day. Still open in manual-checks.md.
   - Review 2026-12-22 (Claude): the saved Ballotpedia page is a lead, not a source, and SCR 1031 is a proposed amendment that gives no start day. Still needed as above.
+  - Update 2027-01-02: Matlock is listed from 2027-01-04 on the inaugural ceremony's Eventbrite page (organizer "Arizona Together", not a state office; accepted by Joe for the day only). An official page is still wanted.
 
 - [x] **AZ, Day Corporation Commission terms begin (seats elected 2022 and 2026)** (added 2026-12-05)
   - Open: <https://www.azleg.gov/ars/40/00102.htm>

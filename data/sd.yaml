@@ -101,18 +101,21 @@
 # that is a prediction from past practice: 3-1-2 allows any day from the first
 # Monday (2027-01-04) to twenty days later. As in data/ga.yaml, the outgoing
 # holders' current terms have no ends_on, so they stay shown until a
-# successor qualifies, and no holder-elect is listed yet.
+# successor qualifies. The Attorney General is the exception: the new one is
+# sworn in on 2027-01-04 (see Jackley and Russell below). The same release
+# puts "South Dakota's official inauguration ceremonies on Jan. 9"; whether
+# the others qualify that day or earlier is not stated.
 #
 # Holders-elect, certified 2026-11-10 (canvass pages 4-9), to be added once an
-# official page gives the 2027 qualifying or inauguration day (hand check:
-# news.sd.gov, the Governor's news portal, loads only in a browser):
+# official page gives their own 2027 qualifying day (hand check: news.sd.gov,
+# the state's news portal, loads only in a browser):
 # - Governor and Lieutenant Governor: Larry Rhoden and Tony Venhuizen
 #   re-elected, "Larry Rhoden and Tony Venhuizen - REP" 193,335 against "Dan
 #   Ahlers and Steven McCleerey - DEM" 111,161 (page 4)
 # - Secretary of State: Heather Baxter, Republican, "Heather Baxter - REP"
 #   172,366 (page 5)
 # - Attorney General: Lance Russell, Republican, "Lance Russell - REP"
-#   193,279, unopposed (page 6)
+#   193,279, unopposed (page 6); listed below from 2027-01-04
 # - State Auditor: Catherine Barranco, Republican, "Catherine Barranco - REP"
 #   182,695 (page 7)
 # - State Treasurer: Melissa Hull, Republican, "Melissa Hull - REP" 182,363
@@ -741,15 +744,17 @@ holders:
   # term began 2023-01-07. Open States starts it 2023-01-02, the first
   # Monday, against the oath. Officials page: "Attorney General Marty Jackley
   # (R) ... Term Expires: 2027". He ran for U.S. Representative instead and
-  # won ("Marty Jackley - REP" 195,589, canvass page 3); that term begins
-  # 2027-01-03, before the AG-elect can qualify (2027-01-04 at the earliest),
-  # so a short vacancy or interim appointment (Art. IV, Sec. 3) may follow;
-  # none is known. Successor: Lance Russell, Republican, unopposed (canvass
-  # page 6, "Lance Russell - REP" 193,279; certified 2026-11-10). Open States
-  # has two retired files for a Lance Russell, District 30 legislator
-  # (Lance-S-Russell-e1665a74-e2bc-4417-85c3-083d60acb007.yml and
-  # Russell-Lance-fb12e7b6-41ec-4fdd-972e-1f6bca7cdefb.yml, one person listed
-  # twice); no official page read ties him to the AG-elect. Open States id
+  # won ("Marty Jackley - REP" 195,589, canvass page 3).
+  #
+  # The term ends 2027-01-04, when Russell is sworn in. The Attorney General's
+  # release of 2026-12-31 (https://news.sd.gov/news?id=news_kb_article_view&sys_id=c00ef93097691f50ca9139b0f053af43,
+  # drawn by script; Joe saved the page on 2027-01-02): "Attorney General
+  # Marty Jackley will be sworn in Sunday, Jan. 3, as South Dakota's sole
+  # member of the House of Representatives, making it necessary for Russell to
+  # assume the duties of Attorney General prior to the traditional
+  # inauguration schedule." It does not say who holds the office on that
+  # Sunday. It calls the handover "seamless" and names no vacancy or interim,
+  # so Jackley is listed through 2027-01-03 (Joe, 2027-01-02). Open States id
   # from its executive folder.
   - id: b305d3f4-6e90-44ab-a228-3ed2933e2989
     office: attorney-general
@@ -758,6 +763,7 @@ holders:
     took_office_on: 2023-01-07
     terms:
       - began_on: 2023-01-07
+        ends_on: 2027-01-04
     # The bio page's portrait, empty alt, no credit
     # (https://atg.sd.gov/OurOffice/bio.aspx, read 2026-12-06;
     # research/incoming/photos-sd.md). The site header also shows a
@@ -773,6 +779,34 @@ holders:
       - https://atg.sd.gov/OurOffice/bio.aspx
       - https://sdsos.gov/general-information/executive-actions/oaths-of-office/search/Default.aspx
       - https://sdsos.gov/elections-voting/election-resources/current-elected-officials.aspx
+      - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+      - https://news.sd.gov/news?id=news_kb_article_view&sys_id=c00ef93097691f50ca9139b0f053af43
+
+  # "Lance Russell will be sworn in Monday, Jan. 4, 2027, as South Dakota's
+  # 34th Attorney General." (the release above). Elected 2026-11-03, unopposed
+  # ("Lance Russell - REP" 193,279, canvass page 6; certified 2026-11-10). The
+  # term's end is left out: SDCL 3-1-2 leaves the day to the next officer.
+  # Next election 2030-11-05, computed (see the top); a first term, so
+  # eligible. Id from Open States' retired file
+  # data/sd/retired/Lance-S-Russell-e1665a74-e2bc-4417-85c3-083d60acb007.yml, a
+  # Republican in District 30 (House 2009 to 2014, then Senate to 2020). The
+  # match is by name and legislative service, as for Oklahoma's Kim David: the
+  # release says "Beginning in 2009, he served four terms in the South Dakota
+  # House of Representatives and later served two terms in the South Dakota
+  # Senate." Open States has a second retired file for the same legislator
+  # (Russell-Lance-fb12e7b6-41ec-4fdd-972e-1f6bca7cdefb.yml, House 2015 to
+  # 2016); the fuller one is used.
+  - id: e1665a74-e2bc-4417-85c3-083d60acb007
+    office: attorney-general
+    name: Lance Russell
+    party: Republican
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://news.sd.gov/news?id=news_kb_article_view&sys_id=c00ef93097691f50ca9139b0f053af43
       - https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
 
   # "First elected to statewide office as State Auditor in 2002 and in 2006,
