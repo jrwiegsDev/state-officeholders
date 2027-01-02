@@ -672,23 +672,29 @@ holders:
   # "Jonathon Hill Party: Democratic";
   # https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf).
   # They take the two seats elected in 2022: Kevin Thompson lost re-election,
-  # and Nick Myers was not on the 2026 ballot (no page read says why). Their
-  # terms begin in January 2027, but no official page gives the day, so they
-  # are not listed yet; they are added as rows once an official page gives
-  # the start day. This follows the Georgia precedent Joe approved on
-  # 2026-12-04 (see data/ga.yaml). Until then Myers and Thompson keep rows
-  # with no end date.
+  # and Nick Myers was not on the 2026 ballot (no page read says why).
   #
-  # Ids: Open States lists none of the five in data/az (executive,
-  # legislature or retired; checked 2026-12-05; the retired "Linda-Lopez-..."
-  # and the legislature's "Chris-Lopez-..." and "Aaron-Marquez-..." are other
-  # people), so each id is new.
+  # The seats change hands on 2027-01-04. The Commission's release of
+  # 2026-12-28, "ACC Swearing In Ceremony to be held Monday, January 4, 2027"
+  # (https://azcc.gov/news/home/2026/12/28/acc-swearing-in-ceremony-to-be-held-monday--january-4--2027),
+  # shows its notice as an image: "ARIZONA CORPORATION COMMISSION SWEARING-IN
+  # CEREMONY CLARA PRATTE COMMISSIONER-ELECT JONATHON HILL COMMISSIONER-ELECT
+  # January 4, 2027 | 2 PM" (read 2027-01-02). No statute read gives the
+  # term's days, so Myers's and Thompson's terms end that day by inference:
+  # the Commission has five seats, and the two winners fill theirs.
+  #
+  # Ids: Open States lists none of the seven in data/az (executive,
+  # legislature or retired; the first five checked 2026-12-05, Pratte and
+  # Hill 2027-01-02; the retired "Linda-Lopez-..." and the legislature's
+  # "Chris-Lopez-..." and "Aaron-Marquez-..." are other people), so each id
+  # is new.
 
   # "Nick Myers serves as the Chairman of the Arizona Corporation Commission
   # (ACC). He was elected to the Commission in 2022" (his page). His term
-  # began in January 2023, with Thompson's (same election), and ends in
-  # January 2027; no page or rule read gives either day, so took_office_on
-  # and terms are left out. Not on the 2026 ballot, so no next election.
+  # began in January 2023, with Thompson's (same election); no page or rule
+  # read gives the day, so took_office_on and the term's start are left out.
+  # It ends 2027-01-04, when the winners are sworn in (see above). Not on the
+  # 2026 ballot, so no next election.
   # Party: "Nick Myers ... 2022, Corporation Commissioner, Republican"
   # (Clean Elections historical candidate data, CSV export from
   # https://www.azcleanelections.gov/arizona-elections/historical-candidate-data,
@@ -697,7 +703,10 @@ holders:
     office: corporation-commission
     name: Nick Myers
     party: Republican
+    terms:
+      - ends_on: 2027-01-04
     sources:
+      - https://azcc.gov/news/home/2026/12/28/acc-swearing-in-ceremony-to-be-held-monday--january-4--2027
       - https://azcc.gov/nick-myers/biography
       - https://azcc.gov/
       - https://www.azcleanelections.gov/arizona-elections/historical-candidate-data
@@ -711,7 +720,8 @@ holders:
   # a swearing-in ceremony at The Arizona Corporation Commission building in
   # Phoenix on Jan. 3, 2023."
   # (https://www.azcentral.com/picture-gallery/news/local/arizona/2023/01/04/az-regulators-pick-oconnor-chairman/10985477002/).
-  # No rule gives the term's days, so terms are left out. Party from
+  # No rule gives the term's days, so its start is left out; it ends
+  # 2027-01-04, when the winners are sworn in (see above). Party from
   # the Pima canvass, p. 8 ("THOMPSON, KEVIN (REP) 139,373") and the
   # guide (PDF p. 31: "Kevin Thompson Party: Republican"). Lost re-election
   # on 2026-11-03 (see above), so no next election. His guide statement's
@@ -722,11 +732,55 @@ holders:
     name: Kevin Thompson
     party: Republican
     took_office_on: 2023-01-03
+    terms:
+      - ends_on: 2027-01-04
     sources:
+      - https://azcc.gov/news/home/2026/12/28/acc-swearing-in-ceremony-to-be-held-monday--january-4--2027
       - https://azcc.gov/kevin-thompson/biography
       - https://www.azcentral.com/picture-gallery/news/local/arizona/2023/01/04/az-regulators-pick-oconnor-chairman/10985477002/
       - https://content.civicplus.com/api/assets/az-pimacounty/9cc92aa3-6e30-4ca4-a512-728b56970fa6
       - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+
+  # Elected 2026-11-03 with the most votes, 1,276,108, and sworn in 2027-01-04
+  # (both above). The term's end is left out: no page read gives the day. Next
+  # election computed as for Walden below: the four-year term expires in
+  # January 2031, so A.R.S. 16-211 puts the election on 2030-11-05. First
+  # term, so eligible. Party: guide, PDF p. 31: "Clara Pratte Party:
+  # Democratic".
+  - id: 8f29c775-49a1-4ac6-80ac-b2b75dd6b1ed
+    office: corporation-commission
+    name: Clara Pratte
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://azcc.gov/news/home/2026/12/28/acc-swearing-in-ceremony-to-be-held-monday--january-4--2027
+      - https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+      - https://www.azleg.gov/const/15/1.htm
+      - https://www.azleg.gov/ars/16/00211.htm
+
+  # Elected 2026-11-03 in second place, 1,224,900 votes, and sworn in
+  # 2027-01-04 (both above). Term and next election as for Pratte. Party:
+  # guide, PDF p. 30: "Jonathon Hill Party: Democratic".
+  - id: c4d5f0fc-bd7a-4a7d-a823-4d1a29de6fd6
+    office: corporation-commission
+    name: Jonathon Hill
+    party: Democrat
+    took_office_on: 2027-01-04
+    terms:
+      - began_on: 2027-01-04
+    next_election: 2030-11-05
+    next_election_kind: contested
+    sources:
+      - https://azcc.gov/news/home/2026/12/28/acc-swearing-in-ceremony-to-be-held-monday--january-4--2027
+      - https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
+      - https://storageccec.blob.core.usgovcloudapi.net/public/docs/1509-1497AllDistrictWebEnglishv2.pdf
+      - https://www.azleg.gov/const/15/1.htm
+      - https://www.azleg.gov/ars/16/00211.htm
 
   # "Rachel Walden was elected to the Arizona Corporation Commission in 2024
   # and currently serves as Vice Chair." (her page). No took_office_on or
