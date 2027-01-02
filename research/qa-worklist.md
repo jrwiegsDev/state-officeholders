@@ -31,7 +31,7 @@ Counts:
 
 **Reviewed 2026-12-28:** Joe saved files for IA to NJ. 13 items closed; the other 14 reviewed items have a "Review 2026-12-28" line saying what is left. Four of the seven visits below are done (MN, ME, NH, IL); AR, WI and OK are left. Tier 1 now has 65 open items.
 
-**Reviewed 2026-12-31 (Claude, no visits):** 14 more Tier 1 items closed from the data and from pages that open to tools; 50 are open. The deadline list below marks every settled item.
+**Reviewed 2026-12-31 (Claude, no visits):** 14 more Tier 1 items closed from the data and from pages that open to tools; 50 are open (49 since 2027-01-02, when Arizona's Corporation Commission was settled). The deadline list below marks every settled item.
 
 Tiers: **Tier 1** changes who holds an office, a party, term dates, a 2026 result or a seat count, or has a deadline. **Tier 2** confirms a value the data already uses, or a term length, ballot type, district or statute rule. **Tier 3** is action links, duty text, member-page and roll-call URL patterns, and other cosmetic facts. Photo terms are optional: a photo shows only with proof, so skipping them makes nothing wrong.
 
@@ -51,7 +51,6 @@ What is left after batch 2, soonest first. This replaces working down the list. 
 
 Claude's part, no visit needed:
 
-- **By 2027-01-04:** Arizona Corporation Commission. The Commission's release of 2026-12-28 is headed "ACC Swearing In Ceremony to be held Monday, January 4, 2027" (<https://azcc.gov/news/home/2026/12/28/acc-swearing-in-ceremony-to-be-held-monday--january-4--2027>), so Clara Pratte and Jonathon Hill can replace Kevin Thompson and Nick Myers.
 - **By 2027-01-06:** Vermont's districts with two or three members, where 40 winners are missing. This waits on a change to the format (Joe decides in the DoPolitics session).
 - **From 2027-01-02:** Arkansas Supreme Court Position 6; Washington Supreme Court Position 3 (an early oath for Jaime Michelle Hawk) and House District 15.
 - **About 2027-01-07:** Vermont's Joint Assembly, which declares the six statewide winners.
@@ -274,7 +273,7 @@ Constituion link I found: https://advance.lexis.com/container?config=0145JAA3MTd
   - Found: (Joe, 2026-12-08) Read https://www.azleg.gov/const/19/0.htm: the inspector "shall be elected at general elections, and shall serve for four years", with no start day. Still open in manual-checks.md.
   - Review 2026-12-22 (Claude): the saved Ballotpedia page is a lead, not a source, and SCR 1031 is a proposed amendment that gives no start day. Still needed as above.
 
-- [ ] **AZ, Day Corporation Commission terms begin (seats elected 2022 and 2026)** (added 2026-12-05)
+- [x] **AZ, Day Corporation Commission terms begin (seats elected 2022 and 2026)** (added 2026-12-05)
   - Open: <https://www.azleg.gov/ars/40/00102.htm>
   - Look for: Find the statute or swearing-in release giving the day the 2022 seats' terms began (January 2023) and the 2026 seats' begin (January 2027), e.g. A.R.S. Title 38 or the azcc.gov January 2023 news.
   - We have now: Month only; no term dates; Pratte and Hill wait on this day (data/az.yaml:601-613, :630-636, :643-647)
@@ -282,6 +281,7 @@ Constituion link I found: https://advance.lexis.com/container?config=0145JAA3MTd
 New - ballotpedia link: https://ballotpedia.org/Arizona_Corporation_Commission 
 also saved in 'az' directory
   - Review 2026-12-22 (Claude): Ballotpedia says "the first Monday in January after the year they are elected": a lead, not a source. Still needed as above.
+  - Settled 2027-01-02 (Claude): the Commission's notice names Pratte and Hill and gives January 4, 2027, 2 PM (<https://azcc.gov/news/home/2026/12/28/acc-swearing-in-ceremony-to-be-held-monday--january-4--2027>). Both are listed from that day in data/az.yaml.
 
 #### www.azcleanelections.gov (1 item)
 
